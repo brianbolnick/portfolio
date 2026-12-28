@@ -162,6 +162,8 @@
         "K9GN-WY2",
         "MJPM-BPZ",
         "2WN9-W6B",
+        "queens19x29",
+        "queens19x207",
         "Q2CX-FKJ2"
       ]
     },
@@ -952,6 +954,8 @@
         "2WN9-W6B",
         "ma28",
         "bg09",
+        "queens19x29",
+        "queens19x207",
         "MSLF-PJZ",
         "Q2CF-GFBX",
         "MSLF-PJH"
@@ -979,6 +983,8 @@
         "K9GN-WY2",
         "MJPM-BPZ",
         "Q2CK-SQDG",
+        "queens19x29",
+        "queens19x207",
         "2WGK-64H",
         "2WDC-B4F",
         "2W3V-BCK",
@@ -3125,6 +3131,16 @@
       "title": "Brooklyn death, June 16, 1910",
       "url": "https://www.familysearch.org/ark:/61903/1:1:2WN9-W6B",
       "type": "Record index"
+    },
+    "queens19x29": {
+      "title": "Jennie Bering • Queens license 1351",
+      "url": "https://archive.org/details/NYC_Marriage_Index_Queens_1919/page/n28/mode/1up",
+      "type": "Original image"
+    },
+    "queens19x207": {
+      "title": "Arthur Reissman • Queens license 1351",
+      "url": "https://archive.org/details/NYC_Marriage_Index_Queens_1919/page/n206/mode/1up",
+      "type": "Original image"
     },
     "bk28b": {
       "title": "Frances La Rosa in the 1928 Brooklyn marriage license index",

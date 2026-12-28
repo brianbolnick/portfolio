@@ -118,8 +118,8 @@ export const notes: Record<string, [string, string]> = {
     "In 1915 Jennie Bering and her six-year-old daughter Genevieve lived in the household of Jennie’s father, John. Five years later John and Minnie appear at the same house number in Queens. Jennie and Genevieve appear together in the Bronx under the surname Reissmann.",
   ],
   g: [
-    "Two names, one birthday",
-    "Genevieve Reissman and Genevieve Bering share a birth date. Census records suggest a change of surname during childhood. The reason remains open.",
+    "From Bering to Reissmann",
+    "In 1915, six-year-old Genevieve and Jennie Bering lived with the Weinmann family. In June 1919, Jennie Bering and Arthur Reissman appear under Queens marriage license 1351. The 1920 census lists Genevieve as Reissmann in Arthur’s household. The records leave her birth father and any formal adoption unresolved.",
   ],
   an: [
     "A birthplace on a wedding record",
