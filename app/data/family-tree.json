@@ -261,7 +261,8 @@
    "name": "Ida Bolnick",
    "aliases": [
     "Ida Strashunsky",
-    "Chaya Gitel bat Eliyahu"
+    "Chaya Gitel bat Eliyahu",
+    "Chaje Bolnik"
    ],
    "sex": "F",
    "summary": "Maiden surname: Strashunsky is the preferred but unresolved reading of the 1923 certificate (Claude; FamilySearch's index of the same certificate agrees; the blind reader read Anoshinsky). Other spellings: Strass (1928), Stra-/Stwa-linski (1902). Hebrew name Chaya Gitel, daughter of Eliyahu (headstone).",
@@ -304,6 +305,17 @@
       40.72,
       -73.84
      ]
+    },
+    {
+     "type": "immigration",
+     "date": "21 Oct 1901",
+     "place": "New York, from Rotterdam (SS Rijndam)",
+     "status": "documented",
+     "source": "S129",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     }
    ],
    "sources": [
@@ -315,7 +327,8 @@
     "S024",
     "S68",
     "S74",
-    "S75"
+    "S75",
+    "S129"
    ]
   },
   {
@@ -10030,6 +10043,15 @@
    "url": "https://www.familysearch.org/ark:/61903/1:1:KQRY-B16",
    "review": "Image read (C198). Edward Berman 35, Gussie 32, two children; Annie Stone, mother-in-law, 65, widowed, b. Russia.",
    "year": 1940
+  },
+  {
+   "id": "S129",
+   "title": "New York passenger list, SS Rijndam from Rotterdam, arrived 21 Oct 1901, list 140, line 23 (Chaje Bolnik)",
+   "type": "immigration",
+   "source_grade": "original",
+   "url": "https://www.ancestry.com/search/collections/7488/records/4002726882",
+   "review": "Image read (C205), Codex blind read agrees: Chaje Bolnik, 20, married, last residence Wilna, joining husband R. Bolnik, 245 E 8th/2nd St, New York.",
+   "year": 1901
   }
  ]
 }
