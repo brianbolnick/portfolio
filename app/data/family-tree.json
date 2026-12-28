@@ -6264,14 +6264,14 @@
      "type": "birth",
      "date": "17 Feb 1857",
      "place": "Germany",
-     "status": "likely",
+     "status": "strongly_supported",
      "source": "S132"
     },
     {
      "type": "death",
      "date": "1 Aug 1924",
      "place": "1716 Himrod St, Ridgewood, Queens, New York",
-     "status": "likely",
+     "status": "strongly_supported",
      "source": "S132",
      "geo": [
       40.72,
@@ -6282,7 +6282,7 @@
      "type": "immigration",
      "date": "abt 1882",
      "place": "New York",
-     "status": "likely",
+     "status": "strongly_supported",
      "source": "S132",
      "geo": [
       40.71,
@@ -6342,6 +6342,17 @@
      "place": "Brooklyn Ward 27, Kings, New York, USA",
      "status": "likely",
      "source": "S133",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "death",
+     "date": "23 Jun 1932",
+     "place": "Kings County Hospital, Brooklyn, New York (usual residence 1716 Himrod St, Ridgewood, Queens)",
+     "status": "strongly_supported",
+     "source": "S134",
      "geo": [
       40.65,
       -73.95
@@ -10205,6 +10216,15 @@
    "url": "https://www.familysearch.org/ark:/61903/1:1:MP13-6S3",
    "review": "Image read (C227), Codex agrees on core fields: John Weinmann 53, married 27 yrs, b. Germany, engineer at gas works; Minnie, wife, 51 (Codex 57), 4 children born / 2 living; Minnie, daughter, 20, b. NY, paster in a paper box factory.",
    "year": 1910
+  },
+  {
+   "id": "S134",
+   "title": "NYC death certificate D-K-1932-0013663: Minna Weinmann, d. 23 Jun 1932, Kings County Hospital, Brooklyn",
+   "type": "death",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/6196550",
+   "review": "Image read (C228), Codex agrees except father's surname (Codex 'Br[illegible]' 35%; Claude and FS index 'Brenners'). Widowed, 73, b. Germany, housework, 50 yrs in US/NYC, father John Br[enners] b. Germany, mother unknown b. Germany, usual residence 1716 Himrod St, buried Lutheran Cemetery 27 Jun 1932, undertaker B. J. Hoek & Son.",
+   "year": 1932
   }
  ]
 }
