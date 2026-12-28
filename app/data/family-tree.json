@@ -5031,7 +5031,9 @@
    "aliases": [
     "Freyda Gutla",
     "Freyda Gutla Bolnik",
-    "Gutla"
+    "Gutla",
+    "Freyda-Gitlya Tapuakh",
+    "Freyda Gitl"
    ],
    "sex": "F",
    "summary": "Rubin's mother; maiden surname not given.",
@@ -5042,6 +5044,17 @@
      "place": "Gelvonai, Vilnius uyezd, Vilna gubernia (Lithuania)",
      "status": "strongly_supported",
      "source": "S153",
+     "geo": [
+      54.69,
+      25.28
+     ]
+    },
+    {
+     "type": "marriage",
+     "date": "10 Aug 1882",
+     "place": "Vilna, Vilna gubernia, Russian Empire",
+     "status": "strongly_supported",
+     "source": "S156",
      "geo": [
       54.69,
       25.28
@@ -11162,6 +11175,11 @@
    "id": "S155",
    "title": "Declaration of intention of Jakob Gross, US Circuit Court, Southern District of New York, sworn 28 Jul 1903 (certified copy filed as Exhibit A with his 1906 EDNY petition, cert. 43)",
    "year": 1903
+  },
+  {
+   "id": "S156",
+   "title": "Vilna Jewish metrical book, marriages 1882, part II, no. 141: Borukh Leibovich Gopshtein of Mikhalishki and the divorcee Freyda-Gitlya [Ionovna?] Tapuakh of Podberezhe, 'by her first husband Bolnik'",
+   "year": 1882
   }
  ]
 }
