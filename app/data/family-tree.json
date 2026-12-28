@@ -6288,6 +6288,28 @@
       40.71,
       -74.0
      ]
+    },
+    {
+     "type": "residence",
+     "date": "1910",
+     "place": "Brooklyn Ward 27, Kings, New York, USA",
+     "status": "likely",
+     "source": "S133",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "marriage",
+     "date": "abt 1882-1883",
+     "place": "New York (not found in the NYC index)",
+     "status": "likely",
+     "source": "S133",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     }
    ],
    "sources": [
@@ -6313,6 +6335,17 @@
      "place": "Germany",
      "status": "likely",
      "source": "S117"
+    },
+    {
+     "type": "residence",
+     "date": "1910",
+     "place": "Brooklyn Ward 27, Kings, New York, USA",
+     "status": "likely",
+     "source": "S133",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -10163,6 +10196,15 @@
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/10844874",
    "review": "Image read (C226), Codex blind read agrees. Married, b. 17 Feb 1857 Germany, machinist, 42 yrs in US/NYC, parents unknown (b. Germany), buried Lutheran Cemetery 4 Aug 1924; undertaker B. J. Hoek & Son, Ridgewood.",
    "year": 1716
+  },
+  {
+   "id": "S133",
+   "title": "1910 US census, Brooklyn Ward 27, Kings, NY, ED 850, lines 17-19 (Weinmann household)",
+   "type": "census",
+   "source_grade": "original",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:MP13-6S3",
+   "review": "Image read (C227), Codex agrees on core fields: John Weinmann 53, married 27 yrs, b. Germany, engineer at gas works; Minnie, wife, 51 (Codex 57), 4 children born / 2 living; Minnie, daughter, 20, b. NY, paster in a paper box factory.",
+   "year": 1910
   }
  ]
 }
