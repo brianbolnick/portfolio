@@ -1602,19 +1602,21 @@
   {
    "id": "genevieveReissman",
    "name": "Genevieve Reissman",
-   "aliases": [],
+   "aliases": [
+    "Genevieve Bering"
+   ],
    "sex": "F",
    "summary": "",
    "events": [
     {
      "type": "birth",
      "date": "8 May 1909",
-     "place": "New York",
-     "status": "likely",
-     "source": "S032",
+     "place": "227 Stanhope St, Brooklyn, New York",
+     "status": "documented",
+     "source": "S112",
      "geo": [
-      40.71,
-      -74.0
+      40.65,
+      -73.95
      ]
     },
     {
@@ -1683,6 +1685,7 @@
     "S032",
     "S034",
     "S109",
+    "S112",
     "S46"
    ]
   },
@@ -2553,7 +2556,7 @@
      "type": "birth",
      "date": "23 Jan 1904",
      "place": "San Biagio (Sobborgo Saffi), Ravenna, Italy",
-     "status": "strongly_supported",
+     "status": "documented",
      "source": "S108"
     },
     {
@@ -4643,12 +4646,51 @@
   },
   {
    "id": "williamReissman",
-   "name": "William Reissman",
-   "aliases": [],
+   "name": "William Bering",
+   "aliases": [
+    "William Reissman"
+   ],
    "sex": "M",
-   "summary": "Named as Genevieve's father on her 1928 marriage (C10). Not found under that name in any other record. The man in the household is Arthur Reissman (see arthurReissman); whether William and Arthur are one man is unresolved.",
-   "events": [],
+   "summary": "Genevieve's father. Wagon driver, born Brooklyn about 1884, son of William Bering and Anna Strecker. Married Jennie Weinmann at St. Brigid's, Brooklyn, 24 May 1908; Genevieve born 8 May 1909 at 227 Stanhope St. Named 'William Reissman' on Genevieve's 1928 marriage, under the surname of her stepfather Arthur Reissman, Jennie's later husband. He died of tuberculosis at 227 Stanhope St on 16 Jun 1910, when Genevieve was 13 months old.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 5 Jan 1884",
+     "place": "Brooklyn, New York",
+     "status": "likely",
+     "source": "S114",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "marriage",
+     "date": "24 May 1908",
+     "place": "St. Brigid's Church, Brooklyn, New York",
+     "status": "strongly_supported",
+     "source": "S113",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "death",
+     "date": "16 Jun 1910",
+     "place": "227 Stanhope St, Brooklyn, New York",
+     "status": "strongly_supported",
+     "source": "S114",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    }
+   ],
    "sources": [
+    "S112",
+    "S113",
+    "S114",
     "S46"
    ]
   },
@@ -4656,9 +4698,12 @@
    "id": "jennieWeinman",
    "name": "Jennie Weinman",
    "aliases": [
+    "Genevive Bering",
+    "Jennie Bering",
     "Jennie Finmann",
     "Jennie Reissman",
-    "Jennie Reissmann"
+    "Jennie Reissmann",
+    "Jennie Weinmann"
    ],
    "sex": "F",
    "summary": "Genevieve's mother. Born 18 Oct 1883 in New York to German-born parents John Finmann (Weinmann?) and Josephine Breineis. Married Arthur Reissman; widowed 1941; died Queens 1945.",
@@ -4689,9 +4734,22 @@
      "type": "other",
      "status": "likely",
      "source": "S96"
+    },
+    {
+     "type": "marriage",
+     "date": "24 May 1908",
+     "place": "St. Brigid's Church, Brooklyn, New York",
+     "status": "strongly_supported",
+     "source": "S113",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
+    "S112",
+    "S113",
     "S46",
     "S96"
    ]
@@ -6019,17 +6077,21 @@
    "summary": "Jennie's father per her 1945 death certificate; born Germany. Surname may be Weinmann.",
    "events": [],
    "sources": [
+    "S113",
     "S96"
    ]
   },
   {
    "id": "josephineBreineis",
    "name": "Josephine Breineis",
-   "aliases": [],
+   "aliases": [
+    "Minnie Beneis"
+   ],
    "sex": "F",
    "summary": "Jennie's mother per her 1945 death certificate; born Germany.",
    "events": [],
    "sources": [
+    "S113",
     "S96"
    ]
   },
@@ -6340,7 +6402,7 @@
    "name": "Ernesta Baroncelli",
    "aliases": [],
    "sex": "F",
-   "summary": "Sister of Giuseppina (Giuseppa) Baroncelli. Witness to her nephew Andrea's 1904 birth act as 'Baroncelli Ernesta di Gaetano', casalinga.",
+   "summary": "Sister of Giuseppina (Giuseppa) Baroncelli. Witness to her nephew Andrea's 1904 birth act as 'Baroncelli Ernesta di Gaetano', casalinga. The 1904 act's witness name reads Ernesta (Claude) or Ernesto (Codex 98%); age 23 and 'casalinga' fit Ernesta b. 3 Jan 1881.",
    "events": [
     {
      "type": "birth",
@@ -6351,6 +6413,46 @@
    ],
    "sources": [
     "S110"
+   ]
+  },
+  {
+   "id": "williamBeringSr",
+   "name": "William Bering",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of William Bering (b. abt 1884), per his son's 1908 marriage.",
+   "events": [
+    {
+     "type": "birth",
+     "place": "Germany",
+     "status": "likely",
+     "source": "S114"
+    }
+   ],
+   "sources": [
+    "S113",
+    "S114"
+   ]
+  },
+  {
+   "id": "annaStrecker",
+   "name": "Anna Strecker",
+   "aliases": [
+    "Anna Stecker"
+   ],
+   "sex": "F",
+   "summary": "Mother of William Bering (b. abt 1884), per his son's 1908 marriage; maiden name reading uncertain.",
+   "events": [
+    {
+     "type": "birth",
+     "place": "Germany",
+     "status": "likely",
+     "source": "S114"
+    }
+   ],
+   "sources": [
+    "S113",
+    "S114"
    ]
   }
  ],
@@ -7627,14 +7729,14 @@
    "parent": "williamReissman",
    "child": "genevieveReissman",
    "status": "documented",
-   "note": "1928 marriage names father William."
+   "note": "1928 marriage names father William. Her 1909 birth certificate (C176) names William Bering and Genevive [Jennie] Wimman."
   },
   {
    "type": "parent",
    "parent": "jennieWeinman",
    "child": "genevieveReissman",
    "status": "documented",
-   "note": "1928 marriage names mother's maiden name Jennie Weinman."
+   "note": "1928 marriage names mother's maiden name Jennie Weinman. Her 1909 birth certificate (C176) names William Bering and Genevive [Jennie] Wimman."
   },
   {
    "type": "parent",
@@ -8201,10 +8303,10 @@
    "type": "parent",
    "parent": "arthurReissman",
    "child": "genevieveReissman",
-   "parent_kind": "unknown",
-   "status": "candidate",
+   "parent_kind": "step",
+   "status": "strongly_supported",
    "basis": "index",
-   "note": "1925 Queens census (C172) lists Genevieve, 16, at 110-93 85th Ave (the 1928 bride's address) as Arthur's NIECE, not daughter (Codex 70%, Claude re-read agrees). 1920 Bronx relationship is index-only. Supports the 1928 certificate's father William, with Genevieve living with Arthur and Jennie. Jennie's 1945 death names Genevieve her daughter (index). Arthur likely an uncle or stepfather, not the father. 1920 image (C174) reads 'Daughter'; evidence conflicts."
+   "note": "STEPFATHER. Genevieve was born Genevieve Bering, daughter of William Bering (C176, C177). Arthur, single in 1910, later married her mother Jennie; Genevieve lived in his household as 'Daughter' (1920) and 'Niece' (1925) and used his surname by 1928."
   },
   {
    "type": "parent",
@@ -8234,17 +8336,18 @@
    "parent": "johnFinmann",
    "child": "jennieWeinman",
    "parent_kind": "biological",
-   "status": "likely",
+   "status": "strongly_supported",
    "basis": "death_certificate",
-   "note": "Informant was Jennie's daughter."
+   "note": "Informant was Jennie's daughter. 1908 marriage names her parents John Weinmann and Minnie Beneis[?]; the 1945 death gives John Finmann and Josephine Breineis."
   },
   {
    "type": "parent",
    "parent": "josephineBreineis",
    "child": "jennieWeinman",
    "parent_kind": "biological",
-   "status": "likely",
-   "basis": "death_certificate"
+   "status": "strongly_supported",
+   "basis": "death_certificate",
+   "note": "1908 marriage names her parents John Weinmann and Minnie Beneis[?]; the 1945 death gives John Finmann and Josephine Breineis."
   },
   {
    "type": "spouse",
@@ -8444,6 +8547,36 @@
    "child": "ernestaBaroncelli",
    "status": "likely",
    "note": "Index of her 1881 birth (parents Gaetano + Giulia 'Cerrocchi') and 'di Gaetano' on the 1904 act (C173, C175)."
+  },
+  {
+   "type": "parent",
+   "parent": "williamBeringSr",
+   "child": "williamReissman",
+   "status": "strongly_supported",
+   "basis": "certificate",
+   "note": "Named on his 1908 marriage (C177) and his 1910 death (C178); two independent records."
+  },
+  {
+   "type": "parent",
+   "parent": "annaStrecker",
+   "child": "williamReissman",
+   "status": "strongly_supported",
+   "basis": "certificate",
+   "note": "Named on his 1908 marriage (C177) and his 1910 death (C178); two independent records."
+  },
+  {
+   "type": "spouse",
+   "person1": "williamBeringSr",
+   "person2": "annaStrecker",
+   "status": "likely"
+  },
+  {
+   "type": "spouse",
+   "person1": "williamReissman",
+   "person2": "jennieWeinman",
+   "status": "strongly_supported",
+   "basis": "certificate",
+   "note": "Married 24 May 1908 (C177); parents of Genevieve (C176)."
   }
  ],
  "sources": [
@@ -9305,8 +9438,35 @@
    "type": "civil_birth",
    "source_grade": "original",
    "url": "https://www.familysearch.org/search/collection/1947700/browse",
-   "review": "Image read (C173). Born 23 Jan 1904, 1 pm, Via Sabbionara, S. Biagio (Sobborgo Saffi), Ravenna; declared 27 Jan 1904 by his mother Giuseppa Baroncelli di Gaetano, 19. Margin: legitimated by the 19 Apr 1906 marriage of Giuseppe Pileri and Giuseppa Baroncelli (act 156).",
+   "review": "Image read (C173). Born 23 Jan 1904, 1 pm, Via Sabbionara 37, S. Biagio (Sobborgo Saffi), Ravenna; declared 27 Jan 1904 by his mother Giuseppa Baroncelli di Gaetano, 19. Margin: legitimated by the 19 Apr 1906 marriage of Giuseppe Pileri and Giuseppa Baroncelli (act 156). Codex blind read agrees on date, hour, act and margin.",
    "year": 1903
+  },
+  {
+   "id": "S112",
+   "title": "NYC birth certificate B-K-1909-0015146, Genevieve Bering (Brooklyn)",
+   "type": "civil_birth",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/2122431",
+   "review": "Image read (C176). Born 8 May 1909 at 227 Stanhope St, Brooklyn; father William Bering, driver, b. Brooklyn, 25; mother Genevive [Jennie] Bering, maiden name Wimman [Weinmann], b. New York, 25; first child; midwife Theresia Rainer, 158 Hamburg Ave; reported 20 May 1909. Codex blind read agrees (Bering 95%, William 99%, maiden name 'Wimman' 60%).",
+   "year": 1909
+  },
+  {
+   "id": "S113",
+   "title": "NYC marriage certificate M-K-1908-0004158, William Bering and Jennie Weinmann (Brooklyn, 24 May 1908)",
+   "type": "civil_marriage",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/8495004",
+   "review": "Image read (C177). St. Brigid's Church, Brooklyn, by P. J. Farrelly, RC priest. Groom William Bering, 24, 126 Himrod St, wagon driver, b. Brooklyn, son of William Bering and Anna Strecker[?]. Bride Jennie Weinmann, 24, 187 Hamburg Ave, b. Brooklyn, daughter of John Weinmann and Minnie Beneis[?]. Witnesses Henry Meier, Minnie Weinmann.",
+   "year": 1908
+  },
+  {
+   "id": "S114",
+   "title": "NYC death certificate D-K-1910-0012412, William Bering (Brooklyn, 16 Jun 1910)",
+   "type": "civil_death",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/4324311",
+   "review": "Image read (C178). Died 16 Jun 1910, 7:35 am, at 227 Stanhope St (tenement), Brooklyn; 26 y 5 m 11 d; married; driver; born Brooklyn; father William Bering, b. Germany; mother Anna Stecker [Strecker], b. Germany; pulmonary phthisis and pulmonary oedema; physician John B. Mering[?], 785 Bushwick Ave. Burial St. John's Cemetery (page 2).",
+   "year": 1910
   }
  ]
 }
