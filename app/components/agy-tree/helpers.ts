@@ -35,7 +35,7 @@ export const BRANCH_PALETTES: Record<string, BranchPalette> = {
   pfriender: {
     key: "pfriender",
     shortLabel: "Pfriender & Holler",
-    subtitle: "Swabia, Black Forest & Queens",
+    subtitle: "Swabia, Baden, Switzerland & Queens",
     fill: "#CAD8E2",
     fillSoft: "#DCE6ED",
     fillHover: "#B5C8D6",
@@ -45,7 +45,7 @@ export const BRANCH_PALETTES: Record<string, BranchPalette> = {
   "larosa-pileri": {
     key: "larosa-pileri",
     shortLabel: "La Rosa & Pileri",
-    subtitle: "Western Sicily, Palermo & Queens",
+    subtitle: "Sicily, Ravenna & Queens",
     fill: "#E3CBC7",
     fillSoft: "#EFE0DD",
     fillHover: "#D6B5B0",
@@ -187,6 +187,17 @@ const HOTSPOTS_BY_BASENAME: Record<string, ArtifactHotspot[]> = {
   "A120-A121-gioacchino-larosa-marianna-tamburello-1828-campobello.jpg": [
     { label: "Donna Marianna Tamburello & Maestro Gioachino La Rosa", x: 63, y: 47, zoom: 3.2 },
     { label: "Master mason (muratore) on Strada Maestra", x: 63, y: 54, zoom: 3.2 },
+  ],
+  "A120-gioacchino-larosa-1855-campobello-death.jpg": [
+    { label: "Maestro Gioachino La Rosa, age 62, fabbriciere", x: 71, y: 55, zoom: 3.1 },
+    { label: "Born in Castelvetrano, Via Maestra resident", x: 71, y: 60, zoom: 3.2 },
+    { label: "Parents: Mastro Gaspare La Rosa & Epifania Certa", x: 71, y: 66, zoom: 3.3 },
+  ],
+  "A121-marianna-tamborello-1837-campobello-death.jpg": [
+    { label: "Donna Marianna Tamborello, age 46 (9 Nov 1837)", x: 28, y: 50, zoom: 3.1 },
+    { label: "Parents: Don Antonino Tamborello & Donna Vita Stallone", x: 28, y: 60, zoom: 3.2 },
+    { label: "1855 Civil Tribunal marginal name rectification", x: 48, y: 55, zoom: 3.4 },
+    { label: "Signature of brother-in-law Salvadore La Rosa", x: 22, y: 90, zoom: 3.3 },
   ],
   "A6-A12-A24-1950-ny-queens-pfriender.jpg": [
     { label: "Three Pfriender generations at 66-48 79th Pl.", x: 33, y: 59, zoom: 3.2 },
