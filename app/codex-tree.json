@@ -51,7 +51,9 @@
         "6X5D-6FYN",
         "X7X4-2PC",
         "sodaPhoto",
-        "stepsPhoto"
+        "stepsPhoto",
+        "janStone",
+        "aprStone"
       ]
     },
     "john": {
@@ -191,9 +193,9 @@
       ]
     },
     "jh": {
-      "name": "Joseph H. Pfriender",
-      "dates": "b. c. 1887",
-      "place": "New York",
+      "name": "Joseph Herman Pfriender",
+      "dates": "b. 1887",
+      "place": "New York City and Middle Village, Queens",
       "parents": [
         {
           "id": "st",
@@ -544,8 +546,8 @@
     },
     "ch": {
       "name": "Christian Holler",
-      "dates": "",
-      "place": "",
+      "dates": "1786 – 1831",
+      "place": "Grafenhausen, Baden",
       "parents": [
         {
           "id": "ben",
@@ -564,7 +566,8 @@
         "Q2D2-9FCW",
         "QKBT-3R31",
         "QP3Z-W3ZK",
-        "catalog"
+        "catalog",
+        "ch86"
       ]
     },
     "vh": {
@@ -653,8 +656,11 @@
         "QKBT-3R31",
         "QP3Z-W3ZK",
         "catalog",
+        "ch86",
         "Q11N-R3N2",
-        "J4Y7-BQD"
+        "J4Y7-BQD",
+        "ben45",
+        "hol37"
       ]
     },
     "ju": {
@@ -677,6 +683,7 @@
         "QKBT-3R31",
         "QP3Z-W3ZK",
         "catalog",
+        "ch86",
         "Q11N-R3N2"
       ]
     },
@@ -728,22 +735,53 @@
       "name": "Michael Holler",
       "dates": "",
       "place": "",
-      "parents": [],
+      "parents": [
+        {
+          "id": "hhg",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "hcl",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
       "records": [
         "Q11N-R3N2",
         "J4Y7-BQD",
-        "QKBT-3R31"
+        "QKBT-3R31",
+        "ch86",
+        "ben45",
+        "hol37",
+        "hol10",
+        "hol07"
       ]
     },
     "ga": {
       "name": "Anna Maria Galler",
       "dates": "",
       "place": "",
-      "parents": [],
+      "parents": [
+        {
+          "id": "gmath",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "gmert",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
       "records": [
         "Q11N-R3N2",
         "J4Y7-BQD",
-        "QKBT-3R31"
+        "QKBT-3R31",
+        "ch86",
+        "ben45",
+        "hol37",
+        "gal09"
       ]
     },
     "js": {
@@ -1566,7 +1604,7 @@
       "parents": [
         {
           "id": "gipil",
-          "role": "Legal father",
+          "role": "Acknowledged father",
           "candidate": false
         },
         {
@@ -1585,7 +1623,9 @@
         "JJ36-LN1",
         "arg21b",
         "J6KQ-H4M",
-        "rav46"
+        "rav46",
+        "rav156",
+        "parco22"
       ]
     },
     "giolar": {
@@ -1665,11 +1705,11 @@
         "6X5D-6FYN",
         "X7X4-2PC",
         "stepsPhoto",
+        "janStone",
+        "aprStone",
         "Q2C6-F3MJ",
         "Q2C6-N62W",
         "certstone",
-        "janStone",
-        "aprStone",
         "joeScan",
         "maxStoneScan",
         "M5Q8-XXB",
@@ -1705,10 +1745,10 @@
         "shop42",
         "sodaPhoto",
         "stepsPhoto",
-        "Q2C6-N62W",
-        "certstone",
         "janStone",
-        "aprStone"
+        "aprStone",
+        "Q2C6-N62W",
+        "certstone"
       ]
     },
     "mxst": {
@@ -2388,14 +2428,27 @@
     },
     "gipil": {
       "name": "Giuseppe Pileri",
-      "dates": "",
-      "place": "Palermo, Sicily",
-      "parents": [],
+      "dates": "b. 1880",
+      "place": "Parco, Palermo and Ravenna",
+      "parents": [
+        {
+          "id": "andpar",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "conter",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
       "records": [
         "arg21",
         "arg21b",
         "J6KQ-H4M",
-        "rav46"
+        "rav46",
+        "rav156",
+        "parco22"
       ]
     },
     "aixdom": {
@@ -2653,28 +2706,107 @@
     },
     "giubaron": {
       "name": "Giuseppa Baroncelli",
-      "dates": "b. c. 1884–85",
+      "dates": "b. 1885",
       "place": "San Biagio, Ravenna",
       "parents": [
         {
           "id": "gaebaron",
           "role": "Father",
           "candidate": false
+        },
+        {
+          "id": "giuver",
+          "role": "Mother",
+          "candidate": false
         }
       ],
       "records": [
         "rav46",
         "arg21",
-        "arg21b"
+        "arg21b",
+        "rav156"
       ]
     },
     "gaebaron": {
       "name": "Gaetano Baroncelli",
       "dates": "",
-      "place": "",
+      "place": "Ravenna",
       "parents": [],
       "records": [
+        "rav46",
+        "rav156"
+      ]
+    },
+    "hhg": {
+      "name": "Hans Georg Holler",
+      "dates": "",
+      "place": "Grafenhausen, Baden",
+      "parents": [],
+      "records": [
+        "hol10",
+        "hol07",
+        "hol37"
+      ]
+    },
+    "hcl": {
+      "name": "Catharina Ludwig",
+      "dates": "",
+      "place": "Grafenhausen, Baden",
+      "parents": [],
+      "records": [
+        "hol10",
+        "hol07",
+        "hol37"
+      ]
+    },
+    "gmath": {
+      "name": "Mathiss Galleer",
+      "dates": "",
+      "place": "Grafenhausen, Baden",
+      "parents": [],
+      "records": [
+        "gal09",
+        "hol37"
+      ]
+    },
+    "gmert": {
+      "name": "Maria Mertzwiler",
+      "dates": "",
+      "place": "Grafenhausen, Baden",
+      "parents": [],
+      "records": [
+        "gal09",
+        "hol37"
+      ]
+    },
+    "giuver": {
+      "name": "Giulia Vernocchi",
+      "dates": "",
+      "place": "Ravenna",
+      "parents": [],
+      "records": [
+        "rav156",
         "rav46"
+      ]
+    },
+    "andpar": {
+      "name": "Andrea Pileri",
+      "dates": "c. 1840 – before April 1906",
+      "place": "Parco, Palermo",
+      "parents": [],
+      "records": [
+        "parco22",
+        "rav156"
+      ]
+    },
+    "conter": {
+      "name": "Concetta Terranova",
+      "dates": "",
+      "place": "Parco, Palermo",
+      "parents": [],
+      "records": [
+        "parco22",
+        "rav156"
       ]
     }
   },
@@ -2758,6 +2890,16 @@
       "title": "On the steps at 479 Warwick Street",
       "url": "https://1940s.nyc/map/photo/nynyma_rec0040_3_04031_0016",
       "type": "Tax photograph"
+    },
+    "janStone": {
+      "title": "Joseph Stone and Rose Herman, January 5, 1927",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/9744440",
+      "type": "Original image"
+    },
+    "aprStone": {
+      "title": "Joseph Stone and Rose, April 9, 1927",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/9750202",
+      "type": "Original image"
     },
     "pf": {
       "title": "Three generations in Queens",
@@ -3084,6 +3226,11 @@
       "url": "https://www.familysearch.org/ark:/61903/1:1:QP3Z-W3ZK",
       "type": "Record index"
     },
+    "ch86": {
+      "title": "Christianus Holler, December 20, 1786",
+      "url": "https://www.ancestry.com/search/collections/9866/records/92761514",
+      "type": "Record index"
+    },
     "QP36-WW34": {
       "title": "Freiburg parish index, July 11, 1814",
       "url": "https://www.familysearch.org/ark:/61903/1:1:QP36-WW34",
@@ -3109,9 +3256,34 @@
       "url": "https://www.familysearch.org/ark:/61903/1:1:J4Y7-BQD",
       "type": "Record index"
     },
+    "ben45": {
+      "title": "Benedictus Hollers baptized March 21, 1745",
+      "url": "https://www.ancestry.com/search/collections/9866/records/54378075",
+      "type": "Record index"
+    },
+    "hol37": {
+      "title": "Michael Holler and Anna Maria Galleerin, August 19, 1737",
+      "url": "https://www.ancestry.com/search/collections/9870/records/10664959",
+      "type": "Record index"
+    },
     "J4Y7-YRX": {
       "title": "Grafenhausen marriage, January 16, 1786",
       "url": "https://www.familysearch.org/ark:/61903/1:1:J4Y7-YRX",
+      "type": "Record index"
+    },
+    "hol10": {
+      "title": "Joannes Michael Holler baptized September 25, 1710",
+      "url": "https://www.ancestry.com/search/collections/9866/records/71882777",
+      "type": "Record index"
+    },
+    "hol07": {
+      "title": "Holler and Ludwig marriage, 1707",
+      "url": "https://www.ancestry.com/search/collections/9870/records/24588196",
+      "type": "Record index"
+    },
+    "gal09": {
+      "title": "Anna Maria Galleer baptized November 29, 1709",
+      "url": "https://www.ancestry.com/search/collections/9866/records/78073508",
       "type": "Record index"
     },
     "Q1H4-RQPZ": {
@@ -3414,6 +3586,16 @@
       "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-G5J9-969Z",
       "type": "Original image"
     },
+    "rav156": {
+      "title": "Pileri and Baroncelli, Ravenna marriage 156, April 19, 1906",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-95N6-6P3",
+      "type": "Original image"
+    },
+    "parco22": {
+      "title": "Giuseppe Pileri, Parco birth 22, February 5, 1880",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-897B-L4MP",
+      "type": "Original image"
+    },
     "XQXH-6HFB": {
       "title": "Domenica Indelicato, March 16, 1875",
       "url": "https://www.familysearch.org/ark:/61903/1:1:XQXH-6HFB",
@@ -3448,16 +3630,6 @@
       "title": "Kings marriage certificates 657 and 6419",
       "url": "https://data.cityofnewyork.us/d/j62e-7maa",
       "type": "City index"
-    },
-    "janStone": {
-      "title": "Joseph Stone and Rose Herman, January 5, 1927",
-      "url": "https://a860-historicalvitalrecords.nyc.gov/view/9744440",
-      "type": "Original image"
-    },
-    "aprStone": {
-      "title": "Joseph Stone and Rose, April 9, 1927",
-      "url": "https://a860-historicalvitalrecords.nyc.gov/view/9750202",
-      "type": "Original image"
     },
     "joeScan": {
       "title": "Joe Stone, 19 Boerum Street, January 17, 1902",

@@ -19,15 +19,19 @@ export const notes: Record<string, [string, string]> = {
   ],
   andreap: [
     "Andrea’s two surnames",
-    "Ravenna recorded Andrea’s birth on January 23, 1904 under his mother’s surname, Baroncelli. A note in the margin identifies Giuseppe Pileri as his legal father through marriage. Biological paternity remains open. Andrea arrived in New York on January 24, 1921. His later declaration gives January 24 as his birthday.",
+    "Ravenna recorded Andrea’s birth on January 23, 1904 under his mother’s surname, Baroncelli. When Giuseppa and Giuseppe Pileri married in 1906, they told the registrar that Andrea was their son. Giuseppe formally acknowledged him. Andrea arrived in New York on January 24, 1921. His later declaration gives January 24 as his birthday.",
   ],
   giubaron: [
     "Giuseppa registered her son",
-    "On January 27, 1904, Giuseppa Baroncelli of San Biagio reported the birth of her son four days earlier. The clerk identified her as Gaetano’s daughter. We infer his surname from hers. A later note records her marriage to Giuseppe Pileri on April 19, 1906.",
+    "On January 27, 1904, Giuseppa Baroncelli of San Biagio reported the birth of her son four days earlier. The clerk identified her as Gaetano’s daughter. We infer his surname from hers. Her marriage record names Giulia Vernocchi as her mother. It gives Giuseppa’s birthday as March 1, 1885, a year younger than her age in the birth register suggests.",
   ],
   gipil: [
-    "The father in Palermo",
-    "Andrea’s passenger list names Giuseppe as his father in Palermo. The Ravenna birth register documents legal fatherhood through marriage. It leaves biological paternity open.",
+    "Two Andreas",
+    "Giuseppe’s 1906 marriage record names his late father Andrea. At the bottom of the same page, Giuseppe acknowledged his two-year-old son, also named Andrea. The clerk cited the boy’s original birth entry, number 46.",
+  ],
+  andpar: [
+    "A farmer in Parco",
+    "On February 6, 1880, Andrea Pileri, a 40-year-old farmer, registered the birth of his son Giuseppe. His wife Concetta Terranova had given birth the previous afternoon. A note in the margin records Giuseppe’s wedding in Ravenna 26 years later.",
   ],
   jwei: [
     "A birthday in Baden",
@@ -40,6 +44,22 @@ export const notes: Record<string, [string, string]> = {
   jg: [
     "The family trade",
     "The 1910 Brooklyn census lists Jacob as a polisher for goldsmiths and his son Samuel as an office boy. Jacob and Lena reported 18 years of marriage. The 1920 household gives Hungary as both parents’ birthplace.",
+  ],
+  ch: [
+    "A Christmas week baptism",
+    "Christianus Holler was born and baptized on December 20, 1786 in Grafenhausen. His baptism and his 1812 marriage to Victoria Hofstätter both name Benedict Holler and Justina Sprang as his parents.",
+  ],
+  ben: [
+    "Holler or Hollers",
+    "A 1745 baptism lists Benedictus Hollers, son of Michael and Anna Maria. The marriage indexes give similar names for his parents but disagree on whether he married Justina in 1770 or 1771.",
+  ],
+  mh: [
+    "Two men who may be the same Michael",
+    "Hans Georg Holler and Catharina Ludwig had a son baptized Joannes Michael in 1710. He would have been 26 when Michael Holler married Anna Maria Galleerin in 1737. The marriage index gives no parents.",
+  ],
+  ga: [
+    "The Galleer name",
+    "Mathiss Galleer and Maria Mertzwiler had a daughter baptized Anna Maria in Grafenhausen in 1709. Her name and age fit the 1737 bride. We still need a record tying the two events together.",
   ],
   rstone: [
     "Rose’s signature",
