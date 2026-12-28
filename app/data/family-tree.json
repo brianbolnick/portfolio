@@ -4836,7 +4836,41 @@
    ],
    "sex": "F",
    "summary": "",
-   "events": [],
+   "events": [
+    {
+     "type": "baptism",
+     "date": "5 Nov 1786",
+     "place": "Grafenhausen, Baden",
+     "status": "likely",
+     "source": "S191",
+     "geo": [
+      48.0,
+      8.2
+     ]
+    },
+    {
+     "type": "marriage",
+     "date": "2 Feb 1812",
+     "place": "Grafenhausen, Baden",
+     "status": "likely",
+     "source": "S191",
+     "geo": [
+      48.0,
+      8.2
+     ]
+    },
+    {
+     "type": "death",
+     "date": "8 Dec 1859",
+     "place": "Grafenhausen, Baden",
+     "status": "likely",
+     "source": "S191",
+     "geo": [
+      48.0,
+      8.2
+     ]
+    }
+   ],
    "sources": [
     "S65"
    ]
@@ -4992,18 +5026,44 @@
    "aliases": [],
    "sex": "M",
    "summary": "",
-   "events": [],
+   "events": [
+    {
+     "type": "marriage",
+     "date": "11 Jul 1814",
+     "place": "Grafenhausen, Baden",
+     "status": "likely",
+     "source": "S192",
+     "geo": [
+      48.0,
+      8.2
+     ]
+    }
+   ],
    "sources": [
     "S64"
    ]
   },
   {
    "id": "mAnnaFleig",
-   "name": "M. Anna (wife of Sebastian Fleig)",
-   "aliases": [],
+   "name": "Maria Anna Kienz",
+   "aliases": [
+    "M. Anna Fleig"
+   ],
    "sex": "F",
    "summary": "Surname not indexed.",
-   "events": [],
+   "events": [
+    {
+     "type": "marriage",
+     "date": "11 Jul 1814",
+     "place": "Grafenhausen, Baden",
+     "status": "likely",
+     "source": "S192",
+     "geo": [
+      48.0,
+      8.2
+     ]
+    }
+   ],
    "sources": [
     "S64"
    ]
@@ -5016,7 +5076,30 @@
    ],
    "sex": "F",
    "summary": "Conflict: a Euphrosine Kurz married Joseph Haemmerle in 1843, yet the 1853 child is baptized Kurz. Which Euphrosina is Magdalena's mother needs the film image.",
-   "events": [],
+   "events": [
+    {
+     "type": "baptism",
+     "date": "29 Jan 1815",
+     "place": "Grafenhausen, Baden",
+     "status": "likely",
+     "source": "S188",
+     "geo": [
+      48.0,
+      8.2
+     ]
+    },
+    {
+     "type": "death",
+     "date": "5 Mar 1890",
+     "place": "Grafenhausen, Baden",
+     "status": "likely",
+     "source": "S188",
+     "geo": [
+      48.0,
+      8.2
+     ]
+    }
+   ],
    "sources": [
     "S64",
     "S65"
@@ -5042,7 +5125,19 @@
    "aliases": [],
    "sex": "M",
    "summary": "",
-   "events": [],
+   "events": [
+    {
+     "type": "marriage",
+     "date": "25 Aug 1806",
+     "place": "Grafenhausen, Baden",
+     "status": "likely",
+     "source": "S189",
+     "geo": [
+      48.0,
+      8.2
+     ]
+    }
+   ],
    "sources": [
     "S65"
    ]
@@ -5053,7 +5148,30 @@
    "aliases": [],
    "sex": "F",
    "summary": "",
-   "events": [],
+   "events": [
+    {
+     "type": "baptism",
+     "date": "4 Feb 1784",
+     "place": "Kuerzell, Baden",
+     "status": "likely",
+     "source": "S190",
+     "geo": [
+      48.0,
+      8.2
+     ]
+    },
+    {
+     "type": "death",
+     "date": "30 Mar 1858",
+     "place": "Grafenhausen, Baden",
+     "status": "likely",
+     "source": "S190",
+     "geo": [
+      48.0,
+      8.2
+     ]
+    }
+   ],
    "sources": [
     "S65"
    ]
@@ -7889,6 +8007,28 @@
       48.1,
       8.73
      ]
+    },
+    {
+     "type": "baptism",
+     "date": "25 Nov 1712",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "likely",
+     "source": "S180",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    },
+    {
+     "type": "marriage",
+     "date": "4 Nov 1736",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "documented",
+     "source": "S182",
+     "geo": [
+      48.1,
+      8.73
+     ]
     }
    ],
    "sources": [
@@ -8048,10 +8188,10 @@
     },
     {
      "type": "birth",
-     "date": "30 Oct 1762",
+     "date": "26 Oct 1762",
      "place": "Weigheim, Wuerttemberg",
-     "status": "strongly_supported",
-     "source": "S178"
+     "status": "documented",
+     "source": "S183"
     },
     {
      "type": "death",
@@ -8147,6 +8287,13 @@
       48.1,
       8.73
      ]
+    },
+    {
+     "type": "baptism",
+     "date": "6 Jul 1759",
+     "place": "Dotternhausen, Wuerttemberg",
+     "status": "documented",
+     "source": "S185"
     }
    ],
    "sources": [
@@ -8177,6 +8324,17 @@
      "place": "Aixheim, Wuerttemberg",
      "status": "likely",
      "source": "S176",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    },
+    {
+     "type": "baptism",
+     "date": "29 Apr 1717",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S181",
      "geo": [
       48.1,
       8.73
@@ -8236,16 +8394,41 @@
    "aliases": [],
    "sex": "M",
    "summary": "Of Dotternhausen; father of Elisabetha Sauter (fol. 19).",
-   "events": [],
+   "events": [
+    {
+     "type": "baptism",
+     "date": "2 Feb 1719",
+     "place": "Dotternhausen, Wuerttemberg",
+     "status": "likely",
+     "source": "S186"
+    },
+    {
+     "type": "death",
+     "date": "30 Sep 1781",
+     "place": "Dotternhausen, Wuerttemberg",
+     "status": "likely",
+     "source": "S186"
+    }
+   ],
    "sources": []
   },
   {
    "id": "annaSengle",
    "name": "Anna Sengle",
-   "aliases": [],
+   "aliases": [
+    "Anna Maria Senglin"
+   ],
    "sex": "F",
    "summary": "Mother of Elisabetha Sauter (fol. 19, geb. Senglen[?]).",
-   "events": [],
+   "events": [
+    {
+     "type": "baptism",
+     "date": "17 Feb 1722",
+     "place": "Dotternhausen, Wuerttemberg",
+     "status": "likely",
+     "source": "S187"
+    }
+   ],
    "sources": []
   },
   {
@@ -8275,6 +8458,13 @@
      "place": "Weigheim, Wuerttemberg",
      "status": "likely",
      "source": "S178"
+    },
+    {
+     "type": "baptism",
+     "date": "29 Sep 1717",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "likely",
+     "source": "S184"
     }
    ],
    "sources": []
@@ -8302,7 +8492,29 @@
    "aliases": [],
    "sex": "M",
    "summary": "Tailor (Schneider) in Weigheim; father of Anna Bertsche (fol. 165).",
-   "events": [],
+   "events": [
+    {
+     "type": "birth",
+     "date": "1 Sep 1727",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S183"
+    },
+    {
+     "type": "marriage",
+     "date": "28 Jan 1761",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S183"
+    },
+    {
+     "type": "death",
+     "date": "25 Jun 1801",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S183"
+    }
+   ],
    "sources": []
   },
   {
@@ -8311,6 +8523,231 @@
    "aliases": [],
    "sex": "F",
    "summary": "Mother of Anna Bertsche (fol. 165).",
+   "events": [
+    {
+     "type": "birth",
+     "date": "21 Jul 1735",
+     "place": "Spaichingen, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S183"
+    },
+    {
+     "type": "death",
+     "date": "9 Nov 1815",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S183"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "joannesPfriender1711",
+   "name": "Joannes Pfriender",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of Conrad Pfriender (bapt. 25 Nov 1712, Aixheim; C339).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "catharinaEffingerPfriender",
+   "name": "Catharina Effinger",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Conrad Pfriender (bapt. 1712; C339).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "wilhelmGuldin",
+   "name": "Wilhelm Guldin",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of Philipp Jakob Gulden (bapt. 29 Apr 1717, Aixheim; C339).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "mariaVeeser",
+   "name": "Maria Veeser",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Philipp Jakob Gulden (bapt. 1717; C339).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "franzBertsche",
+   "name": "Franz Bertsche",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of Johann Bertsche (fol. 39). Pencil: b. 18 Jan 1692, d. 25 Sep 1766, Weigheim.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "18 Jan 1692",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "likely",
+     "source": "S183"
+    },
+    {
+     "type": "marriage",
+     "date": "8 Feb 1720",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "likely",
+     "source": "S183"
+    },
+    {
+     "type": "death",
+     "date": "25 Sep 1766",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "likely",
+     "source": "S183"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "mariaTritschler",
+   "name": "Maria Tritschler",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Johann Bertsche (fol. 39). Pencil: b. ca 1692, d. 2 Jul 1742.",
+   "events": [
+    {
+     "type": "death",
+     "date": "2 Jul 1742",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "likely",
+     "source": "S183"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "philippBuehler",
+   "name": "Philipp Buehler",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Of Spaichingen; father of Magdalena Buehler (fol. 39).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "mariaBuegler",
+   "name": "Maria Buegler",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Magdalena Buehler (fol. 39).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "joannesHeld",
+   "name": "Joannes Held",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of Michael Held (bapt. 29 Sep 1717, Weigheim; C340).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "annaLauffer",
+   "name": "Anna Lauffer",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Michael Held (bapt. 1717; C340).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "josephSauter",
+   "name": "Joseph Sauter",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of Joannes Sauter (bapt. 2 Feb 1719, Dotternhausen; C341).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "reginaKleiber",
+   "name": "Regina Kleiber",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Joannes Sauter (bapt. 1719; C341).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "christianSengle",
+   "name": "Christian Sengle",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of Anna Sengle (bapt. 17 Feb 1722, Dotternhausen; C341).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "reginaEffinger",
+   "name": "Regina Effinger",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Anna Sengle (bapt. 1722; C341). Surname read Efingerin by Claude, Feigerin by Codex (C345).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "johannKurz",
+   "name": "Johann Kurz",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of Jakob Kurz (1806 marriage index; C343).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "catharinaRichterKurz",
+   "name": "Catharina Richter",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Jakob Kurz (1806 marriage index; C343).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "benedictWachenheim",
+   "name": "Benedict Wachenheim",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Of Kuerzell; father of Agatha Wachenheim (1784 baptism, 1806 marriage indexes; C343).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "barbaraKempf",
+   "name": "Barbara Kempf",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Agatha Wachenheim (Kempff / Keuepf in the indexes; C343).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "sebastianHofstetter",
+   "name": "Sebastian Hofstetter",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of Victoria Hofstetter (1786 baptism, 1812 marriage indexes; C344).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "barbaraOberle",
+   "name": "Barbara Oberle",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Victoria Hofstetter (C344).",
    "events": [],
    "sources": []
   }
@@ -9554,17 +9991,17 @@
    "type": "parent",
    "parent": "jakobKurz",
    "child": "euphrosinaKurz",
-   "status": "candidate",
-   "basis": "secondary_compilation",
-   "note": "1843 marriage index of a Euphrosine Kurz; may be a different Euphrosina."
+   "status": "likely",
+   "basis": "index",
+   "note": "Only Euphrosina Kurz baptized in Grafenhausen 1800-35 (29 Jan 1815, parents Jacob Kurz + Agatha Wachenheim); she married Joseph Haemmerle 1843 and is the mother of Magdalena (1853). Index only (C343)."
   },
   {
    "type": "parent",
    "parent": "agathaWachenheim",
    "child": "euphrosinaKurz",
-   "status": "candidate",
-   "basis": "secondary_compilation",
-   "note": "1843 marriage index; same caveat."
+   "status": "likely",
+   "basis": "index",
+   "note": "Only Euphrosina Kurz baptized in Grafenhausen 1800-35 (29 Jan 1815, parents Jacob Kurz + Agatha Wachenheim); she married Joseph Haemmerle 1843 and is the mother of Magdalena (1853). Index only (C343)."
   },
   {
    "type": "parent",
@@ -10789,18 +11226,18 @@
    "parent": "johannSauter",
    "child": "elisabethaEffinger",
    "parent_kind": "biological",
-   "status": "strongly_supported",
+   "status": "documented",
    "basis": "original_record",
-   "note": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+   "note": "1759 baptism and Aixheim register fol. 19 (C335, C341)."
   },
   {
    "type": "parent",
    "parent": "annaSengle",
    "child": "elisabethaEffinger",
    "parent_kind": "biological",
-   "status": "strongly_supported",
+   "status": "documented",
    "basis": "original_record",
-   "note": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+   "note": "1759 baptism and Aixheim register fol. 19 (C335, C341)."
   },
   {
    "type": "parent",
@@ -10825,18 +11262,198 @@
    "parent": "johannBertsche",
    "child": "annaSchneiderHeld",
    "parent_kind": "biological",
-   "status": "strongly_supported",
+   "status": "documented",
    "basis": "original_record",
-   "note": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+   "note": "Weigheim register fol. 39 lists Anna b. 26 Oct 1762, married here 26 Apr 1785, see fol. 165; fol. 165 names her parents (C335, C340)."
   },
   {
    "type": "parent",
    "parent": "magdalenaBuehler",
    "child": "annaSchneiderHeld",
    "parent_kind": "biological",
+   "status": "documented",
+   "basis": "original_record",
+   "note": "Weigheim register fol. 39 lists Anna b. 26 Oct 1762, married here 26 Apr 1785, see fol. 165; fol. 165 names her parents (C335, C340)."
+  },
+  {
+   "type": "parent",
+   "parent": "joannesPfriender1711",
+   "child": "conradPfriender",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "1712 baptism read; identity with the 1736 groom by name, place and age; index control incomplete (C339)."
+  },
+  {
+   "type": "parent",
+   "parent": "catharinaEffingerPfriender",
+   "child": "conradPfriender",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Same as father (C339)."
+  },
+  {
+   "type": "parent",
+   "parent": "wilhelmGuldin",
+   "child": "philippGulden",
+   "parent_kind": "biological",
    "status": "strongly_supported",
    "basis": "original_record",
-   "note": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+   "note": "1717 baptism read; date matches the family register note for Philipp (C335, C339)."
+  },
+  {
+   "type": "parent",
+   "parent": "mariaVeeser",
+   "child": "philippGulden",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Same as father (C339)."
+  },
+  {
+   "type": "parent",
+   "parent": "franzBertsche",
+   "child": "johannBertsche",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Familienregister fol. 39 (C340)."
+  },
+  {
+   "type": "parent",
+   "parent": "mariaTritschler",
+   "child": "johannBertsche",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Familienregister fol. 39 (C340)."
+  },
+  {
+   "type": "parent",
+   "parent": "philippBuehler",
+   "child": "magdalenaBuehler",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Familienregister fol. 39 (C340)."
+  },
+  {
+   "type": "parent",
+   "parent": "mariaBuegler",
+   "child": "magdalenaBuehler",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Familienregister fol. 39 (C340)."
+  },
+  {
+   "type": "parent",
+   "parent": "joannesHeld",
+   "child": "michaelHeld",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "1717 baptism; date matches fol. 165 pencil note; unexplained cross under the name (C340)."
+  },
+  {
+   "type": "parent",
+   "parent": "annaLauffer",
+   "child": "michaelHeld",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Same as father (C340)."
+  },
+  {
+   "type": "parent",
+   "parent": "josephSauter",
+   "child": "johannSauter",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Baptism read; identity with the adult by name, place and the age at burial cited by agy, not yet read (C341)."
+  },
+  {
+   "type": "parent",
+   "parent": "reginaKleiber",
+   "child": "johannSauter",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Baptism read; identity with the adult by name, place and the age at burial cited by agy, not yet read (C341)."
+  },
+  {
+   "type": "parent",
+   "parent": "christianSengle",
+   "child": "annaSengle",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Baptism read; identity with the adult by name, place and the age at burial cited by agy, not yet read (C341)."
+  },
+  {
+   "type": "parent",
+   "parent": "reginaEffinger",
+   "child": "annaSengle",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Baptism read; identity with the adult by name, place and the age at burial cited by agy, not yet read (C341)."
+  },
+  {
+   "type": "parent",
+   "parent": "johannKurz",
+   "child": "jakobKurz",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "index",
+   "note": "FamilySearch index only; Codex and agy agree (C343)."
+  },
+  {
+   "type": "parent",
+   "parent": "catharinaRichterKurz",
+   "child": "jakobKurz",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "index",
+   "note": "FamilySearch index only; Codex and agy agree (C343)."
+  },
+  {
+   "type": "parent",
+   "parent": "benedictWachenheim",
+   "child": "agathaWachenheim",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "index",
+   "note": "FamilySearch index only; Codex and agy agree (C343)."
+  },
+  {
+   "type": "parent",
+   "parent": "barbaraKempf",
+   "child": "agathaWachenheim",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "index",
+   "note": "FamilySearch index only; Codex and agy agree (C343)."
+  },
+  {
+   "type": "parent",
+   "parent": "sebastianHofstetter",
+   "child": "victoriaHofstetter",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "index",
+   "note": "Baptism and marriage indexes agree (C344)."
+  },
+  {
+   "type": "parent",
+   "parent": "barbaraOberle",
+   "child": "victoriaHofstetter",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "index",
+   "note": "Baptism and marriage indexes agree (C344)."
   }
  ],
  "sources": [
@@ -12148,6 +12765,70 @@
   {
    "id": "S179",
    "title": "Familienregister I fol. 221, Jakob Pfriender and Agnes Pfriender, Aixheim"
+  },
+  {
+   "id": "S180",
+   "title": "Baptism, Conradus Pfriender, Aixheim, 25 Nov 1712",
+   "year": 1712
+  },
+  {
+   "id": "S181",
+   "title": "Baptism, Philippus Jacobus Guldin, Aixheim, 29 Apr 1717",
+   "year": 1717
+  },
+  {
+   "id": "S182",
+   "title": "Marriages, Conradus Pfriender + Maria Schneckenburgerin (4 Nov 1736) and Georgius Pfriender + Francisca Schneiderin (24 Nov 1736), Aixheim",
+   "year": 1736
+  },
+  {
+   "id": "S183",
+   "title": "Familienregister I fol. 39, Johann Bertsche and Magdalena Buehler, Weigheim"
+  },
+  {
+   "id": "S184",
+   "title": "Baptism, Michael Held, Weigheim, 29 Sep 1717",
+   "year": 1717
+  },
+  {
+   "id": "S185",
+   "title": "Baptism, Elisabetha Sauter, Dotternhausen, 6 Jul 1759",
+   "year": 1759
+  },
+  {
+   "id": "S186",
+   "title": "Baptism, Joannes Sauter, Dotternhausen, 2 Feb 1719",
+   "year": 1719
+  },
+  {
+   "id": "S187",
+   "title": "Baptism, Anna Senglin, Dotternhausen, 17 Feb 1722",
+   "year": 1722
+  },
+  {
+   "id": "S188",
+   "title": "FamilySearch indexes: Euphrosina Kurz, b. 29 Jan 1815 Grafenhausen (baptism, 1843 marriage, 1890 burial)",
+   "year": 1815
+  },
+  {
+   "id": "S189",
+   "title": "FamilySearch index: marriage, Jacobus Kurz and Agatha Wachenheim, Grafenhausen, 25 Aug 1806, with both sets of parents",
+   "year": 1806
+  },
+  {
+   "id": "S190",
+   "title": "FamilySearch index: baptism, Maria Agatha Wachenheim, Kuerzell, 4 Feb 1784; death 30 Mar 1858 Grafenhausen",
+   "year": 1784
+  },
+  {
+   "id": "S191",
+   "title": "FamilySearch indexes: Victoria Hofstaetter, bapt. 5 Nov 1786 Grafenhausen; marriage 2 Feb 1812 to Christian Holler; death 8 Dec 1859",
+   "year": 1786
+  },
+  {
+   "id": "S192",
+   "title": "FamilySearch index: marriage, Sebastian Fleig and Maria Anna Kienz, Grafenhausen, 11 Jul 1814",
+   "year": 1814
   }
  ]
 }
