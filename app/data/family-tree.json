@@ -6259,6 +6259,35 @@
      "place": "Germany",
      "status": "likely",
      "source": "S117"
+    },
+    {
+     "type": "birth",
+     "date": "17 Feb 1857",
+     "place": "Germany",
+     "status": "likely",
+     "source": "S132"
+    },
+    {
+     "type": "death",
+     "date": "1 Aug 1924",
+     "place": "1716 Himrod St, Ridgewood, Queens, New York",
+     "status": "likely",
+     "source": "S132",
+     "geo": [
+      40.72,
+      -73.84
+     ]
+    },
+    {
+     "type": "immigration",
+     "date": "abt 1882",
+     "place": "New York",
+     "status": "likely",
+     "source": "S132",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     }
    ],
    "sources": [
@@ -10125,6 +10154,15 @@
    "url": "https://www.familysearch.org/ark:/61903/1:1:6X5H-MQST",
    "review": "Image read (C223), Codex blind read agrees: Edward Berman 44, Gussie 42, Harvey 20, Elaine 16; Annie Stone, mother-in-law, 75, widowed, b. Russia.",
    "year": 1950
+  },
+  {
+   "id": "S132",
+   "title": "NYC death certificate D-Q-1924-0003347: John Weinmann, d. 1 Aug 1924, 1716 Himrod St, Queens",
+   "type": "death",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/10844874",
+   "review": "Image read (C226), Codex blind read agrees. Married, b. 17 Feb 1857 Germany, machinist, 42 yrs in US/NYC, parents unknown (b. Germany), buried Lutheran Cemetery 4 Aug 1924; undertaker B. J. Hoek & Son, Ridgewood.",
+   "year": 1716
   }
  ]
 }
