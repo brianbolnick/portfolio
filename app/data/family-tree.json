@@ -710,6 +710,13 @@
      "place": "Hungary",
      "status": "likely",
      "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "Apr 1950",
+     "place": "Avenue J, Brooklyn, New York (with daughter Celia Fisher)",
+     "status": "documented",
+     "source": "S81"
     }
    ],
    "sources": [
@@ -724,7 +731,8 @@
     "S44",
     "S54",
     "S55",
-    "S025"
+    "S025",
+    "S81"
    ]
   },
   {
@@ -2382,6 +2390,13 @@
      "place": "Brooklyn, New York",
      "status": "documented",
      "source": "S38"
+    },
+    {
+     "type": "death",
+     "date": "Jul 1977",
+     "place": "Brooklyn, Kings, New York, USA",
+     "status": "likely",
+     "source": "S80"
     }
    ],
    "sources": [
@@ -2395,7 +2410,8 @@
     "S029",
     "S032",
     "S52",
-    "S38"
+    "S38",
+    "S80"
    ]
   },
   {
@@ -2525,8 +2541,10 @@
   },
   {
    "id": "murayHerman",
-   "name": "Muray Herman",
-   "aliases": [],
+   "name": "Murray Herman",
+   "aliases": [
+    "Muray Herman"
+   ],
    "sex": "M",
    "summary": "",
    "events": [
@@ -2543,11 +2561,19 @@
      "place": "Brooklyn, Kings",
      "status": "likely",
      "source": "S015"
+    },
+    {
+     "type": "marriage",
+     "date": "6 Feb 1927",
+     "place": "790 Broadway, Brooklyn, New York",
+     "status": "documented",
+     "source": "S79"
     }
    ],
    "sources": [
     "S001",
-    "S015"
+    "S015",
+    "S79"
    ]
   },
   {
@@ -2584,13 +2610,24 @@
   },
   {
    "id": "hilHerman",
-   "name": "Hil Herman",
-   "aliases": [],
+   "name": "Chiel (Hil) Herman",
+   "aliases": [
+    "Hil Herman",
+    "Chiel Herman"
+   ],
    "sex": "M",
-   "summary": "REJECTED as Rose's father: built on Solomon Berman's 1910 census entry (R14). His 1858 Warsaw birth and 1910 residence came from that entry and are removed. Kept for review only.",
-   "events": [],
+   "summary": "Father of Rose and Murray Herman. His son Murray's 1927 marriage certificate names him Chiel (a Yiddish form of Yechiel, often shortened to Hil), with mother Anna and the family address 3064 E. 6th St. Anna was a widow by 1920, so he died before then. The old tree's 1858 Warsaw birth and 1910 census came from a different family (Solomon Berman) and are not his.",
+   "events": [
+    {
+     "type": "death",
+     "date": "before 1920",
+     "status": "likely",
+     "source": "S007"
+    }
+   ],
    "sources": [
-    "S001"
+    "S001",
+    "S79"
    ]
   },
   {
@@ -4843,9 +4880,9 @@
    "type": "spouse",
    "person1": "hilHerman",
    "person2": "annaHerman",
-   "status": "candidate",
-   "basis": "family_memory",
-   "note": "Hil Herman rests on Solomon Berman's rejected 1910 census household (R14); Anna Finkelstein's husband is unproven."
+   "status": "strongly_supported",
+   "basis": "indirect_records",
+   "note": "Murray's 1927 marriage names his parents Chiel and Anna; Anna was widowed by 1920."
   },
   {
    "type": "parent",
@@ -4966,9 +5003,8 @@
    "parent": "annaHerman",
    "child": "murayHerman",
    "parent_kind": "biological",
-   "status": "likely",
-   "basis": "family_memory",
-   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+   "status": "documented",
+   "note": "1927 marriage certificate names mother Anna; address 3064 E. 6th St matches the 1925 Anna Herman household and Rose's 1927 address."
   },
   {
    "type": "parent",
@@ -5578,6 +5614,22 @@
    "status": "likely",
    "basis": "secondary_compilation",
    "note": "Joint parents in the 1872 and 1875 Parco birth indexes; no marriage record found, date unknown."
+  },
+  {
+   "type": "parent",
+   "parent": "hilHerman",
+   "child": "murayHerman",
+   "parent_kind": "biological",
+   "status": "documented",
+   "note": "1927 marriage certificate (image read, blind second read agrees) names father Chiel."
+  },
+  {
+   "type": "parent",
+   "parent": "hilHerman",
+   "child": "roseHerman",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "note": "Rose's own 1927 certificate gives a father's name beginning with H, partly illegible. Her brother Murray, at the same address a month later, names their father Chiel (Hil)."
   }
  ],
  "sources": [
@@ -6082,6 +6134,30 @@
    "source_grade": "primary_derivative",
    "url": "https://www.familysearch.org/search/record/results",
    "review": "Index only (C82): naturalization b. 11 Nov 1872 Parco; NUMIDENT parents Andrew Pileri and Concetta Terranova; 1917 marriage parents Andrea and 'Co... Terano...'; d. Brooklyn 5 Apr 1948, where the death index gives birth year 1876 and mother 'Maria' (conflicts)."
+  },
+  {
+   "id": "S79",
+   "title": "NYC marriage certificate M-K-1927-0002684: Murray Herman and Rebecca Gottschalk, Brooklyn, 6 Feb 1927",
+   "type": "civil registration image",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/9746467",
+   "review": "Image read (C129); blind second read agrees. Groom Murray Herman, 22, chauffeur, 3064 E. 6th St, b. Brooklyn; father Chiel; mother Anna (no maiden name given)."
+  },
+  {
+   "id": "S80",
+   "title": "U.S. Social Security Death Index: Joseph Stone, b. 17 Jan 1902, d. Jul 1977, Brooklyn 11230",
+   "type": "published index",
+   "source_grade": "derivative",
+   "url": "https://www.ancestry.com/search/collections/3693/",
+   "review": "Index only (C127). Birth date matches the 1902 Brooklyn birth certificate exactly."
+  },
+  {
+   "id": "S81",
+   "title": "1950 U.S. census, Brooklyn ED 24-125, sheet 10: Leo and Celia Fisher household with Lena Gross",
+   "type": "census image",
+   "source_grade": "original",
+   "url": "https://www.ancestry.com/search/collections/62308/",
+   "review": "Image read (C122); blind second read agrees. Lena Gross, mother-in-law, 72, widowed, b. Hungary, naturalized."
   }
  ]
 }
