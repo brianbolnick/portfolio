@@ -4359,9 +4359,22 @@
    "aliases": [],
    "sex": "M",
    "summary": "Earliest Pfriender reached. Named only as father in Georg's 1709 baptism index.",
-   "events": [],
+   "events": [
+    {
+     "type": "burial",
+     "date": "Jan 1751",
+     "place": "Aixheim, Wuerttemberg, Germany",
+     "status": "likely",
+     "source": "S160",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    }
+   ],
    "sources": [
     "S157",
+    "S160",
     "S64"
    ]
   },
@@ -8698,9 +8711,9 @@
    "type": "parent",
    "parent": "matthiasPfriender",
    "child": "georgPfriender1709",
-   "status": "likely",
+   "status": "strongly_supported",
    "basis": "original_record",
-   "note": "1709 baptism original read (C310). Identity of the baby with the 1736 groom: only Georg Pfriender baptized 1708-Jan 1716 (C312), bachelor at marriage, age 27; marriage names no parents."
+   "note": "1709 baptism original read (C310). Identity of the baby with the 1736 groom: only Georg Pfriender baptized 1708-Jan 1716 (C312), bachelor at marriage, age 27; marriage names no parents. 1751 burial calls Matthias \"father of Georg Pfriender\" (C314)."
   },
   {
    "type": "parent",
@@ -11212,6 +11225,11 @@
    "id": "S159",
    "title": "Aixheim Catholic parish register M 0523 B 001 (burials, 'Nomina in Christo defunctorum'), image 162: 6 Jun 1738 Maria Schneckenburgerin, with 'Matthias Pfriender' written above the name",
    "year": 1738
+  },
+  {
+   "id": "S160",
+   "title": "Aixheim Catholic parish register M 0523 B 001, burials ('Liber eorum qui ... dormierunt', from 14 Jan 1749), image 164: 'Mathias Pfriender pater Georgii Pfriender', [16 or 26] January 1751; note above: 'Maria Schneckenburger[in], Agatha Lehmann[in]'",
+   "year": 1749
   }
  ]
 }
