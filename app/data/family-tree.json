@@ -1675,13 +1675,14 @@
    ],
    "sources": [
     "S001",
-    "S008",
-    "S034",
     "S002",
     "S004",
+    "S008",
     "S026",
     "S029",
     "S032",
+    "S034",
+    "S109",
     "S46"
    ]
   },
@@ -2550,7 +2551,7 @@
     },
     {
      "type": "birth",
-     "date": "21 Jan 1904",
+     "date": "Jan 1904",
      "place": "San Biagio (Sobborgo Saffi), Ravenna, Italy",
      "status": "strongly_supported",
      "source": "S108"
@@ -2805,7 +2806,7 @@
      "type": "birth",
      "date": "1 Mar 1885",
      "place": "Via Sabbionara 22, San Biagio, Ravenna, Italy",
-     "status": "strongly_supported",
+     "status": "documented",
      "source": "S106"
     },
     {
@@ -6422,7 +6423,7 @@
    "type": "spouse",
    "person1": "giuseppePileri",
    "person2": "giuseppinaPileri",
-   "status": "strongly_supported",
+   "status": "documented",
    "basis": "original_record",
    "note": "Married 19 Apr 1906, Ravenna, act 156."
   },
@@ -7704,7 +7705,7 @@
    "type": "parent",
    "parent": "andreaPileri",
    "child": "giuseppePileri",
-   "status": "strongly_supported",
+   "status": "documented",
    "basis": "original_record",
    "note": "Parco birth index 1876-85: 'Pileri Giuseppe di Andrea', 1880, act 22. The 1921 manifest's uncle Salvatore Pileri may be the Parco-born son (1872) of an Andrea Pileri, which would fit, but that identity is unproven. UPDATE C170: his 1906 Ravenna marriage act names him 'figlio di fu Andrea' and of 'Terranova Concetta, residente in Parco'."
   },
@@ -7911,7 +7912,7 @@
    "type": "parent",
    "parent": "concettaTerranova",
    "child": "giuseppePileri",
-   "status": "strongly_supported",
+   "status": "documented",
    "basis": "original_record",
    "note": "Hypothesis: no record names Giuseppe's mother. Giuseppe is 'di Andrea' (Parco 1880 index); his son's 1921 manifest names an uncle Salvatore Pileri in New York. If that uncle is the Parco-born Salvatore (1872) of the indexes, son of Andrea Pileri and Concetta Terranova, Concetta is probably Giuseppe's mother. Two unproven steps: the uncle's identity (no matching address yet) and shared maternity. UPDATE C170: his 1906 Ravenna marriage act names him 'figlio di fu Andrea' and of 'Terranova Concetta, residente in Parco'."
   },
@@ -8182,9 +8183,9 @@
    "parent": "arthurReissman",
    "child": "genevieveReissman",
    "parent_kind": "unknown",
-   "status": "candidate",
+   "status": "likely",
    "basis": "index",
-   "note": "1920 census lists Genevieve as Arthur's daughter (index). Conflicts with the 1928 marriage naming her father William. Could be the same man or a stepfather."
+   "note": "Arthur heads Genevieve's household as her father in 1920 (Bronx) and 1925 (Queens, 110-93 85th Ave, 'Dau', 16), and 110-93 85th Ave is the bride's address on her 1928 marriage, which names the father 'William'. Jennie's 1945 death names Genevieve her daughter. Arthur was single in the 1910 census, after Genevieve's May 1909 birth, so he may be a stepfather. Biological vs step still open."
   },
   {
    "type": "parent",
@@ -8313,7 +8314,7 @@
    "parent": "gaetanoBaroncelli",
    "child": "giuseppinaPileri",
    "parent_kind": "biological",
-   "status": "strongly_supported",
+   "status": "documented",
    "basis": "original_record",
    "note": "Her birth act (declared by Gaetano) and her marriage act."
   },
@@ -8322,7 +8323,7 @@
    "parent": "giuliaVernocchi",
    "child": "giuseppinaPileri",
    "parent_kind": "biological",
-   "status": "strongly_supported",
+   "status": "documented",
    "basis": "original_record",
    "note": "Her birth act (declared by Gaetano) and her marriage act."
   },
@@ -8368,7 +8369,7 @@
    "parent": "francescoBaroncelli",
    "child": "gaetanoBaroncelli",
    "parent_kind": "biological",
-   "status": "strongly_supported",
+   "status": "documented",
    "basis": "original_record",
    "note": "1875 marriage act; 1885 birth act names Gaetano 'di Francesco'."
   },
@@ -8377,7 +8378,7 @@
    "parent": "teresaMelandri",
    "child": "gaetanoBaroncelli",
    "parent_kind": "biological",
-   "status": "strongly_supported",
+   "status": "documented",
    "basis": "original_record"
   },
   {
@@ -8393,7 +8394,7 @@
    "parent": "andreaVernocchi",
    "child": "giuliaVernocchi",
    "parent_kind": "biological",
-   "status": "strongly_supported",
+   "status": "documented",
    "basis": "original_record"
   },
   {
@@ -8401,7 +8402,7 @@
    "parent": "luigiaZanotti",
    "child": "giuliaVernocchi",
    "parent_kind": "biological",
-   "status": "strongly_supported",
+   "status": "documented",
    "basis": "original_record"
   },
   {
@@ -9235,7 +9236,7 @@
    "type": "civil_register",
    "source_grade": "original",
    "url": "https://www.familysearch.org/ark:/61903/1:1:XQHV-T28J",
-   "review": "Image read (C168). Declared 3 Mar 1885 by Gaetano Baroncelli di Francesco, 38, bracciante, of S. Biagio; born 1 Mar 1885, 8 pm, Via Sabbionara 22, of Giulia Vernocchi his wife. Margin: married 19 Apr 1906 at Ravenna Pileri Giuseppe fu Andrea, marriage act 156, part I, office I, 1906.",
+   "review": "Image read (C168). Declared 2 or 3 Mar 1885 (Claude \"Tre\", Codex \"Due\" at 95%) by Gaetano Baroncelli di Francesco, 38, bracciante, of S. Biagio; born 1 Mar 1885, 8 pm, Via Sabbionara 22, of Giulia Vernocchi his wife. Margin: married 19 Apr 1906 at Ravenna Pileri Giuseppe fu Andrea, marriage act 156, part I, office I, 1906.",
    "year": 1885
   },
   {
@@ -9252,9 +9253,18 @@
    "title": "Ravenna, Atti di matrimonio 1906, act 156: Giuseppe Pileri and Giuseppa Baroncelli, 19 Apr 1906 (FamilySearch, Ravenna Marriage Records 1906, image 87; not indexed)",
    "type": "civil_register",
    "source_grade": "original",
-   "url": "https://www.familysearch.org/search/catalog",
-   "review": "Image read (C170). Groom single, b. Parco 5 Feb 1880, shoemaker, res. Parco, son of the late Andrea and of Concetta Terranova of Parco; bride single, b. San Biagio 1 Mar 1885, res. Sobborgo Darsena, daughter of Gaetano and Giulia Vernocchi of Darsena. Banns at Ravenna and Parco 25 Mar and 1 Apr 1906. Recognition and legitimation of Andrea, born 21 Jan 1904 at S. Biagio (Sobborgo Saffi) as natural son of Giuseppa Baroncelli, birth act 46, part I, 1904.",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-95N6-6P3",
+   "review": "Image read (C170). Groom single, b. Parco 5 Feb 1880, shoemaker, res. Parco, son of the late Andrea and of Concetta Terranova of Parco; bride single, b. San Biagio 1 Mar 1885, res. Sobborgo Darsena, daughter of Gaetano and Giulia Vernocchi of Darsena. Banns at Ravenna and Parco 25 Mar and 1 Apr 1906. Recognition and legitimation of Andrea, born 23 Jan 1904 (\"ventitre\"; Claude first read \"ventun\", Codex 95% and Claude re-read agree on 23) at S. Biagio (Sobborgo Saffi) as natural son of Giuseppa Baroncelli, birth act 46, part I, 1904.",
    "year": 1906
+  },
+  {
+   "id": "S109",
+   "title": "1925 New York State census, Queens, AD 5, ED 5, page 12, lines 13-15, 110-93 85th Ave (Ancestry 2704, record 21597278)",
+   "type": "census",
+   "source_grade": "original",
+   "url": "https://www.ancestry.com/search/collections/2704/records/21597278",
+   "review": "Image read (C172). Arthur Reissman, head, 42, b. US, manufacturing paper boxes; Jennie, wife, 41; Genevieve, daughter, 16, clerk.",
+   "year": 1925
   }
  ]
 }
