@@ -6727,6 +6727,17 @@
       40.72,
       -73.84
      ]
+    },
+    {
+     "type": "residence",
+     "date": "Apr 1910",
+     "place": "Queens Ward 2 (Ridgewood area), Queens, New York",
+     "status": "likely",
+     "source": "S136",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     }
    ],
    "sources": [
@@ -10245,6 +10256,15 @@
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/5080452",
    "review": "Image read (C229), Codex agrees on all fields. Widowed, b. 11 Jan 1849 Germany, 68 y 8 m 17 d, retired brewer, 33 yrs in US/NYC, parents not ascertainable (both b. Germany), buried St. John's Cemetery 1 Oct 1917, undertaker William Eckert, 1800 Myrtle Ave.",
    "year": 1917
+  },
+  {
+   "id": "S136",
+   "title": "1910 US census, Queens Ward 2, Queens, NY, image 118 of 1,115, lines 55-58 (Bering household)",
+   "type": "census",
+   "source_grade": "original",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:M578-G4Q",
+   "review": "Image read (C232), Codex agrees: William Bering head 61 (Codex 64), b. Germany, marital status Wd written over an earlier entry with '27' years married left standing; sons Charles 23 (first written 'Wife', corrected to 'Son') and Frederick 16, daughter Theresa 17. Next household: Charles and Anna Rossmeissen with son Charles.",
+   "year": 1910
   }
  ]
 }
