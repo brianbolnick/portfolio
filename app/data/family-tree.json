@@ -785,7 +785,7 @@
    "name": "Jacob Gross",
    "aliases": [],
    "sex": "M",
-   "summary": "",
+   "summary": "The 1941 Brooklyn death (D-K-1941-0010408) once attached here belongs to another Jacob Gross, b. Russia, of 108 Hopkins St, whose wife Lena was b. Austria (1940 census, C257). Our Jacob probably died before Jan 1920, when Lena is first listed as a widow; death not yet found.",
    "events": [
     {
      "type": "residence",
@@ -832,17 +832,6 @@
      ]
     },
     {
-     "type": "death",
-     "date": "14 May 1941",
-     "place": "Kings County Hospital, Brooklyn, New York",
-     "status": "likely",
-     "source": "S55",
-     "geo": [
-      40.65,
-      -73.95
-     ]
-    },
-    {
      "type": "birth",
      "date": "abt 1869",
      "place": "Hungary",
@@ -886,8 +875,7 @@
     "S120",
     "S122",
     "S44",
-    "S54",
-    "S55"
+    "S54"
    ]
   },
   {
@@ -904,7 +892,7 @@
     "Linna Gross"
    ],
    "sex": "F",
-   "summary": "The tree's March 1904 death belonged to another Lena Gross: she bore Flora in Dec 1904. A Lena Gross was Jacob's informant in May 1941, yet census entries show her widowed in 1920-1940; resolve which household is hers. Likely the Lena Bleier (b. ~1873 Hungary, daughter of Herman Bleier and Regi Keller) who married Julius/Harry Brull in 1889 and had Davis (1890) and Fany (1892) before marrying Jacob Gross.",
+   "summary": "Widowed by Jan 1920 (1920, 1930, 1940 censuses); the Lena Gross who was informant for a Jacob Gross's death in 1941 was another woman, b. Austria (C257). Likely the Lena Bleier (b. ~1873 Hungary, daughter of Herman Bleier and Regi Keller) who married Julius/Harry Brull in 1889 and had Davis (1890) and Fany (1892) before marrying Jacob Gross. The tree's March 1904 death belonged to another Lena Gross: she bore Flora in Dec 1904.",
    "events": [
     {
      "type": "residence",
@@ -1100,7 +1088,6 @@
     "S122",
     "S44",
     "S54",
-    "S55",
     "S81",
     "S98",
     "S99"
@@ -4941,30 +4928,6 @@
    ]
   },
   {
-   "id": "samGross",
-   "name": "Sam Gross",
-   "aliases": [],
-   "sex": "M",
-   "summary": "Named on Jacob's 1941 death certificate (informant: Lena, his wife).",
-   "events": [],
-   "sources": [
-    "S55"
-   ]
-  },
-  {
-   "id": "marieGrossinger",
-   "name": "Marie Grossinger",
-   "aliases": [
-    "Marie Grossenger"
-   ],
-   "sex": "F",
-   "summary": "Surname reading uncertain.",
-   "events": [],
-   "sources": [
-    "S55"
-   ]
-  },
-  {
    "id": "maxStone",
    "name": "Max Stone",
    "aliases": [],
@@ -8392,20 +8355,6 @@
   },
   {
    "type": "parent",
-   "parent": "samGross",
-   "child": "jacobGross",
-   "status": "likely",
-   "note": "1941 death, informant his wife; single document."
-  },
-  {
-   "type": "parent",
-   "parent": "marieGrossinger",
-   "child": "jacobGross",
-   "status": "likely",
-   "note": "1941 death; surname reading uncertain."
-  },
-  {
-   "type": "parent",
    "parent": "maxStone",
    "child": "josephStone",
    "status": "strongly_supported",
@@ -9684,15 +9633,6 @@
    "review": "Image read (C19); blind second read done (see research/second-readings).",
    "year": 1893,
    "transcription": "**1. Record type and date**\n\nCertificate and Record of Birth, City of New York, County of New York, State of New York. Birth: October 22, 1893. Report and recording: October 28, 1893.\n\n**2. Every filled-in field**\n\n- No. of Certificate → 42638\n- Stamped number → 42638\n- Name of Child → Cecilie Gross\n- Signature [person making this report] → Julia Kohn\n- Residence [person making this report] → 216 Stanton St\n- Date of Report → Oct. 28th 1893\n- Name → Cecilie Gross\n- Sex → Girl\n- Color → White\n- Date of Birth → Oct. 22th. 1893\n- Place of Birth → 228. Stanton St\n- Father’s Name → Jacob Gross\n- Residence [father] → 228 Stanton St.\n- Birthplace [father] → Hungary\n- Age [father] → 25 Years\n- Occupation [father] → Jewler\n- Mother’s Name → Lin[?]a Gross\n- Mother’s Name before Marriage → Lin[?]a Bleier\n- Residence [mother] → 228 Stanton St\n- Birthplace [mother] → Hungary\n- Age [mother] → 24. Years\n- Number of previous Children → 2\n- How many now living (in all) → 2\n- Date of Record → Oct. 28th 1893\n\n**3. Parent-name readings**\n\n- **Father:** Jacob Gross. No substantial ambiguity.\n- **Mother’s maiden name:** Best reading: **Linna Bleier**. Alternative: **Lina Bleier**. The uncertainty concerns whether the given name contains one or two *n*s."
-  },
-  {
-   "id": "S55",
-   "title": "NYC death certificate D-K-1941-0010408: Jacob Gross, Brooklyn, 14 May 1941",
-   "type": "civil register",
-   "source_grade": "primary_original",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/",
-   "review": "Image read (C20); informant wife Lena; blind second read agrees.",
-   "year": 1941
   },
   {
    "id": "S56",
