@@ -1777,6 +1777,8 @@
       ],
       "records": [
         "Q2C6-N6LW",
+        "stone437",
+        "her437",
         "KQG3-8MG",
         "6X5D-6FYN",
         "X7X4-2PC",
@@ -1786,7 +1788,8 @@
         "janStone",
         "aprStone",
         "Q2C6-N62W",
-        "certstone"
+        "certstone",
+        "murray437"
       ]
     },
     "mxst": {
@@ -1869,7 +1872,8 @@
         "certstone",
         "X7X4-2PC",
         "janStone",
-        "aprStone"
+        "aprStone",
+        "murray437"
       ]
     },
     "afher": {
@@ -1882,7 +1886,8 @@
         "certstone",
         "X7X4-2PC",
         "janStone",
-        "aprStone"
+        "aprStone",
+        "murray437"
       ]
     },
     "theober": {
@@ -3810,6 +3815,21 @@
       "title": "Rose Herman, Brooklyn, April 9, 1927",
       "url": "https://www.familysearch.org/ark:/61903/1:1:Q2C6-N6LW",
       "type": "Record index"
+    },
+    "stone437": {
+      "title": "1320 East 9th Street, Brooklyn",
+      "url": "https://1940s.nyc/map/photo/nynyma_rec0040_3_06571_0011",
+      "type": "Tax photograph"
+    },
+    "her437": {
+      "title": "115 Seigel Street, later parcel view",
+      "url": "https://1940s.nyc/map/photo/nynyma_rec0040_3_03089_0036",
+      "type": "Tax photograph"
+    },
+    "murray437": {
+      "title": "Murray Herman and Rebecca Gottschalk, 1927",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/9746467",
+      "type": "Original image"
     },
     "6NC1-T17K": {
       "title": "Giovanni La Rosa, March 30, 1905",

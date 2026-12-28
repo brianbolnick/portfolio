@@ -62,8 +62,8 @@ export const notes: Record<string, [string, string]> = {
     "Mathiss Galleer and Maria Mertzwiler had a daughter baptized Anna Maria in Grafenhausen in 1709. Her name and age fit the 1737 bride. We still need a record tying the two events together.",
   ],
   rstone: [
-    "Rose’s signature",
-    "A city index spells her surname Heiman. Rose signed her name Herman. The January and April 1927 marriage records agree on her mother’s name, Anna Finkelstein.",
+    "Three families on East 9th Street",
+    "Rose signed her name Herman. She and Murray Herman gave the same address on their 1927 marriage papers, 3064 East 6th Street. In 1930 the census listed the Stones, the Hermans and the Petersons at 1320 East 9th Street. Joseph and Murray both drove taxis.",
   ],
   ap: [
     "The two towns called Grafenhausen",
