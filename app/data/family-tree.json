@@ -3306,7 +3306,11 @@
   {
    "id": "roseHerman",
    "name": "Rose Herman",
-   "aliases": [],
+   "aliases": [
+    "Beckie Herman",
+    "Beckie Hyman",
+    "Rose Hyman"
+   ],
    "sex": "F",
    "summary": "Father's name on the 1927 marriage starts with H (Hirsch/Hillel/Herbert); unread. The tree's Hil Herman and 1910 census were Solomon Berman's household, and the 1903 Manhattan birth was a different Rosie: both detached. 1925 census house number 3064 matches her 1927 address.",
    "events": [
@@ -3423,12 +3427,12 @@
     {
      "type": "birth",
      "date": "12 Nov 1899",
-     "place": "New York City",
-     "status": "likely",
-     "source": "S93",
+     "place": "147 Stanton St, Manhattan, New York",
+     "status": "documented",
+     "source": "S94",
      "geo": [
-      40.71,
-      -74.0
+      40.78,
+      -73.97
      ]
     }
    ],
@@ -3444,7 +3448,9 @@
     "S38",
     "S87",
     "S92",
-    "S93"
+    "S93",
+    "S94",
+    "S95"
    ]
   },
   {
@@ -3511,6 +3517,17 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "residence",
+     "date": "15 Apr 1910",
+     "place": "Siegel St, Brooklyn",
+     "status": "likely",
+     "source": "S95",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -3519,7 +3536,8 @@
     "S79",
     "S85",
     "S87",
-    "S92"
+    "S92",
+    "S95"
    ]
   },
   {
@@ -3533,7 +3551,7 @@
     "Annie Hyman"
    ],
    "sex": "F",
-   "summary": "Birth in Warsaw and 1910 residence came from Solomon Berman's census entry (wrong family); removed. Maiden name Finkelstein from her daughter Rose's 1927 marriage certificate. Maiden name conflict: Finkelstein on Rose's 1927 marriage; Ch[e/a]rycho on the 1904 Morris birth (S85); Chernik on the 1923 Sam marriage (S88); Tcharka on a 1899 Manhattan birth index (unread); Charkey in six Ancestry member trees (unsourced). Four of five point to a Ch-/Tch- name (C147).",
+   "summary": "Birth in Warsaw and 1910 residence came from Solomon Berman's census entry (wrong family); removed. Maiden name Finkelstein from her daughter Rose's 1927 marriage certificate. Maiden name conflict: Finkelstein on Rose's 1927 marriage; Ch[e/a]rycho on the 1904 Morris birth (S85); Chernik on the 1923 Sam marriage (S88); Tcharka on a 1899 Manhattan birth index (unread); Charkey in six Ancestry member trees (unsourced). Four of five point to a Ch-/Tch- name (C147). C154: twins' 1899 birth certificate gives Tcharka/Tchaika (Codex Scharka). C155: 10 children born, 6 living in 1910.",
    "events": [
     {
      "type": "residence",
@@ -3589,6 +3607,28 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "residence",
+     "date": "15 Apr 1910",
+     "place": "Siegel St, Brooklyn Ward 16",
+     "status": "likely",
+     "source": "S95",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "other",
+     "date": "12 Nov 1899",
+     "place": "147 Stanton St, Manhattan",
+     "status": "documented",
+     "source": "S94",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     }
    ],
    "sources": [
@@ -3598,7 +3638,9 @@
     "S38",
     "S89",
     "S91",
-    "S92"
+    "S92",
+    "S94",
+    "S95"
    ]
   },
   {
@@ -3681,6 +3723,17 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "residence",
+     "date": "15 Apr 1910",
+     "place": "Siegel St, Brooklyn Ward 16",
+     "status": "likely",
+     "source": "S95",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -3689,7 +3742,8 @@
     "S86",
     "S89",
     "S91",
-    "S92"
+    "S92",
+    "S95"
    ]
   },
   {
@@ -5578,12 +5632,24 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "residence",
+     "date": "15 Apr 1910",
+     "place": "Siegel St, Brooklyn",
+     "status": "likely",
+     "source": "S95",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
     "S88",
     "S89",
-    "S92"
+    "S92",
+    "S95"
    ]
   },
   {
@@ -5638,12 +5704,24 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "residence",
+     "date": "15 Apr 1910",
+     "place": "Siegel St, Brooklyn",
+     "status": "likely",
+     "source": "S95",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
     "S015",
     "S89",
-    "S92"
+    "S92",
+    "S95"
    ]
   },
   {
@@ -5677,12 +5755,24 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "residence",
+     "date": "15 Apr 1910",
+     "place": "Siegel St, Brooklyn",
+     "status": "likely",
+     "source": "S95",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
     "S015",
     "S89",
-    "S92"
+    "S92",
+    "S95"
    ]
   },
   {
@@ -5723,12 +5813,12 @@
     {
      "type": "birth",
      "date": "12 Nov 1899",
-     "place": "New York City",
-     "status": "likely",
-     "source": "S93",
+     "place": "147 Stanton St, Manhattan",
+     "status": "documented",
+     "source": "S94",
      "geo": [
-      40.71,
-      -74.0
+      40.78,
+      -73.97
      ]
     },
     {
@@ -6629,8 +6719,8 @@
    "parent": "annaHerman",
    "child": "roseHerman",
    "parent_kind": "biological",
-   "status": "likely",
-   "note": "1927 marriage names mother Anna Finkelstein; address matches the 1925 Anna Herman household."
+   "status": "documented",
+   "note": "1899 birth certificate (Beckie, amended ROSE 1966) names Hill and Annie Herman; she is in their household 1900, 1905, 1910, 1915; 1927 marriage names parents Chiel and Anna."
   },
   {
    "type": "spouse",
@@ -7350,8 +7440,8 @@
    "parent": "hilHerman",
    "child": "roseHerman",
    "parent_kind": "biological",
-   "status": "likely",
-   "note": "Rose's own 1927 certificate gives a father's name beginning with H, partly illegible. Her brother Murray, at the same address a month later, names their father Chiel (Hil)."
+   "status": "documented",
+   "note": "1899 birth certificate (Beckie, amended ROSE 1966) names Hill and Annie Herman; she is in their household 1900, 1905, 1910, 1915; 1927 marriage names parents Chiel and Anna."
   },
   {
    "type": "parent",
@@ -7570,7 +7660,7 @@
    "parent": "hilHerman",
    "child": "benjaminHyman1899",
    "parent_kind": "biological",
-   "status": "likely",
+   "status": "documented",
    "basis": "original_record",
    "note": "Death certificate names Hill and Hannah Hyman; 1900 census son Bernard."
   },
@@ -7579,7 +7669,7 @@
    "parent": "annaHerman",
    "child": "benjaminHyman1899",
    "parent_kind": "biological",
-   "status": "likely",
+   "status": "documented",
    "basis": "original_record",
    "note": "Death certificate names Hill and Hannah Hyman; 1900 census son Bernard."
   }
@@ -8292,6 +8382,24 @@
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/3861038",
    "review": "Image read (C153), blind read agrees. Age 8 months 5 days (b. ~12 Nov 1899), born US; father Hill Hyman, Russia; mother Hannah Hyman, Russia; 106 Varet St; pneumonia; buried Bay Side 17 Jul 1900.",
    "year": 1900
+  },
+  {
+   "id": "S94",
+   "title": "Manhattan birth certificate B-M-1899-0043487/43488, twins Bennie and Beckie (amended ROSE) Herman, 12 Nov 1899",
+   "type": "birth certificate image",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/1110210",
+   "review": "Image read (C154), blind read agrees. 147 Stanton St; father Hill Herman, 33, Russia, cloak maker; mother Annie Herman, maiden name Tcharka/Tchaika (Codex: Scharka), 32, Russia; 6th child, 5 living; reported by Mrs M. Biebertraut, 147 Suffolk St. 'Beckie' struck and 'ROSE' entered under changes approved by the Commissioner of Health 19 Dec 1966.",
+   "year": 1899
+  },
+  {
+   "id": "S95",
+   "title": "1910 US census, Brooklyn Ward 16, Siegel St, family 360: Herman Hill [Hill Herman] household",
+   "type": "census image",
+   "source_grade": "original",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:M5Q8-S1Q",
+   "review": "Image read (C155), blind read agrees. Surname and given name reversed by the enumerator. Head 42, M1 25 yrs, Russia Yiddish, naturalized(?), tailor, clothing; Annie 4?, M1 25 yrs, 10 children born, 6 living; Jennie 16, Sam 14, Rose 10, Flora 7, Morris 5 (next page).",
+   "year": 1910
   }
  ]
 }
