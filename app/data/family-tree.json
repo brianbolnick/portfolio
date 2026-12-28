@@ -838,17 +838,30 @@
       47.2,
       19.5
      ]
+    },
+    {
+     "type": "immigration",
+     "date": "1889",
+     "place": "New York",
+     "status": "likely",
+     "source": "S119",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     }
    ],
    "sources": [
     "S001",
     "S008",
-    "S018",
     "S014",
-    "S55",
+    "S018",
+    "S025",
+    "S119",
+    "S120",
     "S44",
     "S54",
-    "S025"
+    "S55"
    ]
   },
   {
@@ -1008,6 +1021,28 @@
       40.78,
       -73.97
      ]
+    },
+    {
+     "type": "immigration",
+     "date": "1890",
+     "place": "New York",
+     "status": "likely",
+     "source": "S119",
+     "geo": [
+      40.71,
+      -74.0
+     ]
+    },
+    {
+     "type": "residence",
+     "date": "1902-1903",
+     "place": "Czeke [Céke], Hungary",
+     "status": "likely",
+     "source": "S120",
+     "geo": [
+      47.2,
+      19.5
+     ]
     }
    ],
    "sources": [
@@ -1021,6 +1056,9 @@
     "S018",
     "S025",
     "S100",
+    "S119",
+    "S120",
+    "S121",
     "S44",
     "S54",
     "S55",
@@ -3022,7 +3060,7 @@
      "date": "abt 1901",
      "place": "Hungary",
      "status": "likely",
-     "source": "S014",
+     "source": "S119",
      "geo": [
       47.2,
       19.5
@@ -3049,12 +3087,25 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "immigration",
+     "date": "23 Nov 1903",
+     "place": "Ellis Island, New York",
+     "status": "likely",
+     "source": "S120",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     }
    ],
    "sources": [
     "S001",
+    "S014",
     "S018",
-    "S014"
+    "S119",
+    "S120"
    ]
   },
   {
@@ -6564,6 +6615,52 @@
    "sources": [
     "S116"
    ]
+  },
+  {
+   "id": "benjaminGross",
+   "name": "Benjamin Gross",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Son of Lena Bleier; clerk; died at 17 in 1909. May be Davis Brüll, Lena's son by her first husband, raised under the Gross name.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1890-1892",
+     "place": "New York",
+     "status": "likely",
+     "source": "S121",
+     "geo": [
+      40.71,
+      -74.0
+     ]
+    },
+    {
+     "type": "immigration",
+     "date": "23 Nov 1903",
+     "place": "Ellis Island, New York",
+     "status": "likely",
+     "source": "S120",
+     "geo": [
+      40.71,
+      -74.0
+     ]
+    },
+    {
+     "type": "death",
+     "date": "7 Jul 1909",
+     "place": "Kings County Hospital, Brooklyn, New York",
+     "status": "documented",
+     "source": "S121",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    }
+   ],
+   "sources": [
+    "S120",
+    "S121"
+   ]
   }
  ],
  "relationships": [
@@ -8731,6 +8828,22 @@
    "person1": "michaelStrecker",
    "person2": "barbaraHofner",
    "status": "likely"
+  },
+  {
+   "type": "parent",
+   "parent": "lenaBleierOr",
+   "child": "benjaminGross",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "note": "Death certificate names mother Lena Bleier; 1903 manifest lists him with Lina Gross."
+  },
+  {
+   "type": "parent",
+   "parent": "jacobGross",
+   "child": "benjaminGross",
+   "parent_kind": "biological",
+   "status": "candidate",
+   "note": "Certificate names father 'John Gross'; Jacob may be his stepfather (C189)."
   }
  ],
  "sources": [
@@ -9646,7 +9759,7 @@
    "type": "civil_birth",
    "source_grade": "original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/160709",
-   "review": "Image read (C181). Born 20 Oct 1883 at 21 Forsyth St; father John Weiman, b. Germany, 26, laborer; mother Minnie Weiman née Brennes, b. Germany, 24; second child, one living.",
+   "review": "Image read (C181). Born 20 Oct 1883 at 21 Forsyth St; father John Weiman, b. Germany, 26, laborer; mother Minnie Weiman née Brennes, b. Germany, 24; second child, one living. Codex blind read agrees (maiden name Brennes 55%, alt. Bremme).",
    "year": 1883
   },
   {
@@ -9657,6 +9770,33 @@
    "url": "https://www.familysearch.org/ark:/61903/1:1:MSLF-PJZ",
    "review": "Image read (C183). William Bering b. Jan 1850 Germany, imm. 1881, naturalized, brewer, married 17 yrs; Annie b. 1861 Germany, 6 children 5 living; children William (Jan 1884), Charles (Dec 1885), Annie (Oct 1888), Fredie (Feb 1894), Jessie (May 1898), all b. New York.",
    "year": 1900
+  },
+  {
+   "id": "S119",
+   "title": "1910 US census, Brooklyn Ward 26, ED 983, sheet 6B, Jacob Gross household",
+   "type": "census",
+   "source_grade": "original",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:MP19-6VQ",
+   "review": "Image read (C187). Jacob 41, imm. 1889, naturalized, polisher at goldsmiths; Lena, married 18 yrs, 8 children / 6 living, imm. 1890; Freda 9 b. Hungary, imm. 1903.",
+   "year": 1910
+  },
+  {
+   "id": "S120",
+   "title": "Ellis Island arrival, SS Zeeland, 23 Nov 1903, Lina Gross and children",
+   "type": "passenger_list",
+   "source_grade": "original",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:JFYG-3PT",
+   "review": "Image read (C188). Lina Gross 31, married, last residence Czeke [Hungary], in US 1890-1902; Benjamin 9, Cilla 8, Samuel 6, Carles 5, Frida 2; joining husband James Gross c/o Luxenberg & Nadel, 239 Centre St, New York.",
+   "year": 1903
+  },
+  {
+   "id": "S121",
+   "title": "Brooklyn death certificate D-K-1909-0012725, Benjamin Gross (7 Jul 1909)",
+   "type": "civil_death",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/4255324",
+   "review": "Image read (C189). 17, clerk, b. US; father John Gross; mother Lena Bleier; 1106 Blake Ave; buried Mount Zion Cemetery.",
+   "year": 1909
   }
  ]
 }
