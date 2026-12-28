@@ -785,7 +785,7 @@
    "name": "Jacob Gross",
    "aliases": [],
    "sex": "M",
-   "summary": "The 1941 Brooklyn death (D-K-1941-0010408) once attached here belongs to another Jacob Gross, b. Russia, of 108 Hopkins St, whose wife Lena was b. Austria (1940 census, C257). His own death is D-K-1917-0022487: 20 Nov 1917 at 389 Atkins Ave, the address his daughter Celia gave in May 1916 (C260).",
+   "summary": "The 1941 Brooklyn death (D-K-1941-0010408) once attached here belongs to another Jacob Gross, b. Russia, of 108 Hopkins St, whose wife Lena was b. Austria (1940 census, C257). His own death is D-K-1917-0022487: 20 Nov 1917 at 389 Atkins Ave, the address his daughter Celia gave in May 1916 (C260). Naturalized 21 Sep 1906 in Brooklyn (C261), b. 23 Nov 1868 Austria, arrived 19 Jul 1890.",
    "events": [
     {
      "type": "residence",
@@ -874,6 +874,39 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "birth",
+     "date": "23 Nov 1868",
+     "place": "Austria[-Hungary]",
+     "status": "strongly_supported",
+     "source": "S142",
+     "geo": [
+      47.2,
+      19.5
+     ]
+    },
+    {
+     "type": "immigration",
+     "date": "19 Jul 1890",
+     "place": "New York",
+     "status": "strongly_supported",
+     "source": "S142",
+     "geo": [
+      40.71,
+      -74.0
+     ]
+    },
+    {
+     "type": "naturalization",
+     "date": "21 Sep 1906",
+     "place": "US District Court, Eastern District of New York, Brooklyn",
+     "status": "strongly_supported",
+     "source": "S142",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -887,7 +920,8 @@
     "S122",
     "S44",
     "S54",
-    "S141"
+    "S141",
+    "S142"
    ]
   },
   {
@@ -10465,6 +10499,15 @@
    "review": "Image read by Claude (C260); Codex blind read agrees. 389 Atkins Ave; married; metal polisher; b. 23 Nov 1876 Austria-Hungary; 28 yrs in US; father Joseph Gross, mother Selma Friedman; buried Mt. Carmel.",
    "year": 1917,
    "transcription": "| Field | Transcription |\n|---|---|\n| Place of death — borough | Brooklyn |\n| Street address | 389 Atkins Ave. |\n| Character of premises | Private |\n| Full name | Jacob Gross |\n| Sex | Male |\n| Color or race | White |\n| Marital status | Married |\n| Date of birth | November 23rd, 1876 |\n| Age | 40 years, 11 months, 27 days |\n| Occupation | Metal polisher |\n| Birthplace | Austria-Hungary |\n| Years in United States | 28 years |\n| Years in New York City | 28 years |\n| Father’s name | Joseph Gross |\n| Father’s birthplace | Austria-Hungary |\n| Mother’s maiden name | Selma Friedman |\n| Mother’s birthplace | Austria-Hungary |\n| Date of death | November 20th, 1917 |\n| Time of death | 12:40 A.M. |\n| Physician attended deceased | October 28th, 1917, to November 20th, 1917 |\n| Last seen alive | November 19th, 1917 |\n| Cause of death | “Pneumonia after prolonged chronic Lead poisoning” |\n| Duration | 6 months |\n| Contributory cause | Pneumonia |\n| Contributory duration | 2 days |\n| Physician | Arnold J. Selove [?], M.D. |\n| Physician’s address | 472 West End Ave. |\n| Physician’s certification date | November 20, 1917 |\n| Place of burial | Mt. Carmel Ce[?] |\n| Date of burial | November 20, 1917 |\n| Undertaker | E. J. Morris [?] |\n| Undertaker’s address | 171 [remaining address illegible] [?] |\n| Date filed | NOV 20 1917 |\n| Certificate number | 22487 |\n| Registered number | 22487 |"
+  },
+  {
+   "id": "S142",
+   "title": "Naturalization petition, US District Court EDNY, Jacob (Jakob) Gross, sworn 21 Sep 1906, certificate 43",
+   "type": "naturalization",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6TVT-PBN4",
+   "review": "Image read by Claude (C261); Codex blind read agrees (witness Adolf Blau). Polisher; 850 Myrtle Ave; b. Austria 23 Nov 1868; arr. NY 19 Jul 1890; witness Adolf Blau, 308 Atlantic Ave, storekeeper, known 15 yrs.",
+   "year": 1906,
+   "transcription": "`[?]` marks an uncertain reading.\n\n| Field | Transcription |\n|---|---|\n| Number at upper right | **43** |\n| Petitioner’s name, heading | **Jacob Gross** |\n| Petitioner’s name, lower affidavit | **Jacob Gross** |\n| Petitioner’s signature, upper petition | **Jakob Gross** |\n| Petitioner’s signature, bottom affidavit | **Jakob Gross** |\n| Occupation, heading and witness’s statement | **Polisher** |\n| Date filed | **SEPTEMBER 26[?], 1906** — the stamped day is blurred |\n| Date sworn, upper petition | **21 September 1906** |\n| Date sworn, witness’s affidavit | **21 September 1906** |\n| Date sworn, petitioner’s bottom affidavit | **21 September 1906** |\n| Witness’s name, written in body | **Adolf Blau** |\n| Witness’s name, signature | **Adolf Blau[?]** |\n| Witness’s surname, letter by letter | Body: **B-l-a-u**. Signature: **B-l-a-u[?]**; the final letter is less distinct |\n| Witness’s address | **308 Atlantic Av.**, Brooklyn, City of New York |\n| Witness’s occupation | **Store-keeper** |\n| Years witness has known petitioner | **15** |\n| Petitioner’s residence, witness’s statement | **850 Myrtle Av.**, Brooklyn, City of New York |\n| Petitioner’s residence, own affidavit | **850 Myrtle Av.**, Brooklyn, City of New York |\n| Country of birth | **Austria** |\n| Day and month of birth | **23 November** |\n| Birth year | **“sixty eight”**, completing the printed “one thousand eight hundred and”: **1868** |\n| Port of arrival | **New York** |\n| State of arrival | **New York** |\n| Date of arrival | **19 July 1890** |\n| U.S. residence since, witness’s statement | **1891**; month/day space contains a dash |\n| New York State residence since, witness’s statement | **1891**; month/day space contains a dash |\n| U.S. residence since, petitioner’s statement | **July 1890** |\n| Place entered after that residence date | **Brooklyn Borough** |\n| New York State residence since, petitioner’s statement | **July 1890** |\n| Notary/commissioner signatures at the three oaths | **[illegible][?]** |\n\nThe residence dates differ on the page: the witness gives **1891**, while the petitioner gives **July 1890**."
   }
  ]
 }
