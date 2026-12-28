@@ -1,0 +1,6087 @@
+{
+ "root": "brianJonathanBolnick",
+ "exported": "2026-12-27",
+ "tree_updated": "2026-12-27",
+ "people": [
+  {
+   "id": "brianJonathanBolnick",
+   "name": "Brian Jonathan Bolnick",
+   "living": true
+  },
+  {
+   "id": "ashleyNicoleHolmes",
+   "name": "Ashley Nicole Holmes",
+   "living": true
+  },
+  {
+   "id": "joanneElizabethPfriender",
+   "name": "Joanne Elizabeth Pfriender",
+   "living": true
+  },
+  {
+   "id": "charlesBolnick",
+   "name": "Charles Bolnick",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "23 Mar 1930",
+     "place": "New York, USA",
+     "status": "likely",
+     "source": "S006"
+    },
+    {
+     "type": "residence",
+     "date": "1935-1993",
+     "place": "Tamarac, FL",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1 Apr 1940",
+     "place": "New York, Kings, New York, United States",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1993",
+     "place": "Lakewood, CO",
+     "status": "likely",
+     "source": "S005"
+    },
+    {
+     "type": "death",
+     "date": "18 Sep 2009",
+     "place": "Fort Lauderdale, Broward, Florida, USA",
+     "status": "likely",
+     "source": "S006"
+    },
+    {
+     "type": "burial",
+     "place": "North Lauderdale, Broward County, Florida, USA",
+     "status": "likely",
+     "source": "S006"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S008",
+    "S003",
+    "S005",
+    "S002",
+    "S004",
+    "S024",
+    "S029",
+    "S006"
+   ]
+  },
+  {
+   "id": "rubinBolnick",
+   "name": "Rubin Bolnick",
+   "aliases": [
+    "Reuben Bolnick",
+    "Rubin Bolnik",
+    "Rubin Balnik",
+    "Reuvin ben Shmuel"
+   ],
+   "sex": "M",
+   "summary": "b. 4 Dec 1879 Wilna, Russia (age evidence varies, 1876-1879); arr. New York 4 Dec 1900; painter; m. Ida (d. 1923), then Minnie Slatkowitz 1926; d. 8 Feb 1950 Brooklyn. Father Samuel (Shmuel). Merged with the duplicate import entry (b. 1876, d. 1950) on the 1942 draft card, the 1950 death index and the gravestone. Max's 1902 birth names the father 'Sylster'.",
+   "events": [
+    {
+     "type": "residence",
+     "date": "1917-1918",
+     "place": "Manhattan, New York, New York",
+     "status": "likely",
+     "source": "S023"
+    },
+    {
+     "type": "residence",
+     "date": "1935",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1 Apr 1940",
+     "place": "New York, Kings, New York, USA",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "place": "Yelwann",
+     "status": "likely",
+     "source": "S009"
+    },
+    {
+     "type": "marriage",
+     "date": "30 Oct 1926",
+     "place": "Manhattan, New York",
+     "status": "documented",
+     "source": "S51"
+    },
+    {
+     "type": "residence",
+     "date": "1 Jan 1920",
+     "place": "Manhattan (Assembly District 17, ED 1191), New York",
+     "status": "documented",
+     "source": "S68"
+    },
+    {
+     "type": "birth",
+     "date": "4 Dec 1879",
+     "place": "Wilna, Russia",
+     "status": "strongly_supported",
+     "source": "S69"
+    },
+    {
+     "type": "immigration",
+     "date": "4 Dec 1900",
+     "place": "New York, from Bremen",
+     "status": "strongly_supported",
+     "source": "S72"
+    },
+    {
+     "type": "naturalization",
+     "date": "24 May 1906",
+     "place": "New York",
+     "status": "likely",
+     "source": "S73"
+    },
+    {
+     "type": "residence",
+     "date": "Apr 1942",
+     "place": "1836 48th St, Brooklyn, New York",
+     "status": "documented",
+     "source": "S69"
+    },
+    {
+     "type": "death",
+     "date": "8 Feb 1950",
+     "place": "Brooklyn, New York",
+     "status": "likely",
+     "source": "S70"
+    },
+    {
+     "type": "burial",
+     "place": "Mount Zion Cemetery, Maspeth, Queens, New York",
+     "status": "likely",
+     "source": "S71"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S013",
+    "S008",
+    "S012",
+    "S002",
+    "S007",
+    "S023",
+    "S009",
+    "S51",
+    "S68",
+    "S69",
+    "S70",
+    "S71",
+    "S72",
+    "S73",
+    "S024"
+   ]
+  },
+  {
+   "id": "idaBolnick",
+   "name": "Ida Bolnick",
+   "aliases": [
+    "Ida Strashunsky",
+    "Chaya Gitel bat Eliyahu"
+   ],
+   "sex": "F",
+   "summary": "Maiden surname: Strashunsky is the preferred but unresolved reading of the 1923 certificate (Claude; FamilySearch's index of the same certificate agrees; the blind reader read Anoshinsky). Other spellings: Strass (1928), Stra-/Stwa-linski (1902). Hebrew name Chaya Gitel, daughter of Eliyahu (headstone).",
+   "events": [
+    {
+     "type": "birth",
+     "date": "22 Aug 1881",
+     "place": "Russia",
+     "status": "strongly_supported",
+     "source": "S42"
+    },
+    {
+     "type": "death",
+     "date": "23 Aug 1923",
+     "place": "1593 Madison Ave, Manhattan, New York",
+     "status": "documented",
+     "source": "S42"
+    },
+    {
+     "type": "residence",
+     "date": "1 Jan 1920",
+     "place": "Manhattan (Assembly District 17, ED 1191), New York",
+     "status": "documented",
+     "source": "S68"
+    },
+    {
+     "type": "burial",
+     "place": "Mount Zion Cemetery, Maspeth, Queens, New York",
+     "status": "documented",
+     "source": "S75"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S008",
+    "S007",
+    "S42",
+    "S43",
+    "S024",
+    "S68",
+    "S74",
+    "S75"
+   ]
+  },
+  {
+   "id": "emanuelBolnick",
+   "name": "Emanuel Bolnick",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "7 Jan 1904",
+     "place": "Manhattan, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Manhattan Assembly District 17, New York, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "death",
+     "date": "28 Mar 1976",
+     "place": "Dade, Florida, United States",
+     "status": "likely",
+     "source": "S001"
+    },
+    {
+     "type": "birth",
+     "date": "7 Jan 1904",
+     "place": "Manhattan, New York, USA",
+     "status": "likely",
+     "source": "S001"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S008",
+    "S007"
+   ]
+  },
+  {
+   "id": "alexanderCharlesBolnick",
+   "name": "Alexander Charles Bolnick",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Death recorded as 28 Jan 1981 (imported tree) and 29 Jan 1981 (S024); not resolved. Both kept.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "14 Jun 1909",
+     "place": "New York",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Manhattan Assembly District 17, New York, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "death",
+     "date": "28 Jan 1981",
+     "place": "Miami, Miami-dade, Florida, USA",
+     "status": "likely",
+     "source": "S001"
+    },
+    {
+     "type": "birth",
+     "date": "14 Jun 1909",
+     "place": "New York County (Manhattan), New York, USA",
+     "status": "likely",
+     "source": "S024"
+    },
+    {
+     "type": "death",
+     "date": "29 January 1981",
+     "place": "Miami, Miami-dade, Florida, USA",
+     "status": "likely",
+     "source": "S024"
+    },
+    {
+     "type": "burial",
+     "place": "West Babylon, Suffolk County, New York, USA",
+     "status": "likely",
+     "source": "S024"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S008",
+    "S007",
+    "S024"
+   ]
+  },
+  {
+   "id": "florenceFloraGross",
+   "name": "Florence \"Flora\" Gross",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "residence",
+     "date": "1910",
+     "place": "Brooklyn Ward 26, Kings, New York, USA",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1910",
+     "place": "Brooklyn Ward 26, Kings, New York, USA",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1 June 1915",
+     "place": "New York, Kings, New York, United States",
+     "status": "likely",
+     "source": "S018"
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Brooklyn Assembly District 22, Kings, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1 June 1925",
+     "place": "Brooklyn, Kings, New York, United States",
+     "status": "likely",
+     "source": "S015"
+    },
+    {
+     "type": "residence",
+     "date": "1930",
+     "place": "Brooklyn, Kings, New York",
+     "status": "likely",
+     "source": "S016"
+    },
+    {
+     "type": "residence",
+     "date": "1935",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1 Apr 1940",
+     "place": "New York, Kings, New York, United States",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "death",
+     "date": "Jan 1996",
+     "place": "Denver, Denver, Colorado, USA",
+     "status": "likely",
+     "source": "S004"
+    },
+    {
+     "type": "birth",
+     "date": "13 Dec 1904",
+     "place": "334 E 11th St, Manhattan, New York",
+     "status": "documented",
+     "source": "S44"
+    },
+    {
+     "type": "birth",
+     "date": "13 Dec 1904",
+     "place": "NY, New York",
+     "status": "likely",
+     "source": "S025"
+    },
+    {
+     "type": "death",
+     "date": "Jan 1996",
+     "place": "Denver, Denver, Colorado, United States of America",
+     "status": "likely",
+     "source": "S025"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S008",
+    "S002",
+    "S018",
+    "S015",
+    "S004",
+    "S007",
+    "S016",
+    "S014",
+    "S44",
+    "S39",
+    "S025"
+   ]
+  },
+  {
+   "id": "rayBolnick",
+   "name": "Ray Bolnick",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Daughter in the 1920 census (R25).",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1906",
+     "place": "New York",
+     "status": "likely",
+     "source": "S001"
+    },
+    {
+     "type": "birth",
+     "date": "1906",
+     "place": "New York",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Manhattan Assembly District 17, New York, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S008",
+    "S007"
+   ]
+  },
+  {
+   "id": "beverlyStone",
+   "name": "Beverly Stone",
+   "living": true
+  },
+  {
+   "id": "johnAPfriender",
+   "name": "John A. Pfriender",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "4 Sep 1928",
+     "place": "Queens, New York",
+     "status": "likely",
+     "source": "S032"
+    },
+    {
+     "type": "residence",
+     "date": "1935",
+     "place": "New York, Queens, New York",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1940",
+     "place": "New York, Queens, New York, USA",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1950",
+     "place": "New York, Queens, New York, USA",
+     "status": "likely",
+     "source": "S032"
+    },
+    {
+     "type": "residence",
+     "date": "1960",
+     "place": "Jericho, NY",
+     "status": "likely",
+     "source": "S005"
+    },
+    {
+     "type": "residence",
+     "place": "Middlevillage, New York",
+     "status": "likely",
+     "source": "S027"
+    },
+    {
+     "type": "residence",
+     "place": "New York, Queens, New York",
+     "status": "likely",
+     "source": "S032"
+    },
+    {
+     "type": "death",
+     "date": "March 27, 2017",
+     "place": "Jericho, Nassau, New York, USA",
+     "status": "likely",
+     "source": "S001"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S005",
+    "S002",
+    "S028",
+    "S027",
+    "S032"
+   ]
+  },
+  {
+   "id": "ninaPfriender",
+   "name": "Nina Pfriender",
+   "living": true
+  },
+  {
+   "id": "jacobGross",
+   "name": "Jacob Gross",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "residence",
+     "date": "1910",
+     "place": "Brooklyn Ward 26, Kings, New York, USA",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1910",
+     "place": "Brooklyn Ward 26, Kings, New York, USA",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1 June 1915",
+     "place": "New York, Kings, New York, United States",
+     "status": "likely",
+     "source": "S018"
+    },
+    {
+     "type": "birth",
+     "date": "abt 1868",
+     "place": "Hungary",
+     "status": "strongly_supported",
+     "source": "S44"
+    },
+    {
+     "type": "death",
+     "date": "14 May 1941",
+     "place": "Kings County Hospital, Brooklyn, New York",
+     "status": "likely",
+     "source": "S55"
+    },
+    {
+     "type": "birth",
+     "date": "abt 1869",
+     "place": "Hungary",
+     "status": "likely",
+     "source": "S014"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S008",
+    "S018",
+    "S014",
+    "S55",
+    "S44",
+    "S54",
+    "S025"
+   ]
+  },
+  {
+   "id": "lenaBleierOr",
+   "name": "Lena Bleier",
+   "aliases": [
+    "Lena Blair",
+    "Lina Gross",
+    "Lena Gross"
+   ],
+   "sex": "F",
+   "summary": "The tree's March 1904 death belonged to another Lena Gross: she bore Flora in Dec 1904. A Lena Gross was Jacob's informant in May 1941, yet census entries show her widowed in 1920-1940; resolve which household is hers.",
+   "events": [
+    {
+     "type": "residence",
+     "date": "1910",
+     "place": "Brooklyn Ward 26, Kings, New York, USA",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1910",
+     "place": "Brooklyn Ward 26, Kings, New York, USA",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1 June 1915",
+     "place": "New York, Kings, New York, United States",
+     "status": "likely",
+     "source": "S018"
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Brooklyn Assembly District 22, Kings, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Brooklyn Assembly District 22, Kings, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1 June 1925",
+     "place": "Brooklyn, Kings, New York, United States",
+     "status": "likely",
+     "source": "S015"
+    },
+    {
+     "type": "residence",
+     "date": "1930",
+     "place": "Brooklyn, Kings, New York",
+     "status": "likely",
+     "source": "S016"
+    },
+    {
+     "type": "residence",
+     "date": "1935",
+     "place": "New York, Kings, New York",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1 Apr 1940",
+     "place": "New York, Kings, New York, United States",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "birth",
+     "date": "abt 1871",
+     "place": "Hungary",
+     "status": "likely",
+     "source": "S44"
+    },
+    {
+     "type": "birth",
+     "date": "abt 1872",
+     "place": "Hungary",
+     "status": "likely",
+     "source": "S014"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S008",
+    "S002",
+    "S018",
+    "S015",
+    "S007",
+    "S016",
+    "S014",
+    "S44",
+    "S54",
+    "S55",
+    "S025"
+   ]
+  },
+  {
+   "id": "ceciliaGross",
+   "name": "Cecilia Gross",
+   "aliases": [
+    "Celia Gross"
+   ],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "residence",
+     "date": "1910",
+     "place": "Brooklyn Ward 26, Kings, New York, USA",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1910",
+     "place": "Brooklyn Ward 26, Kings, New York, USA",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1 June 1915",
+     "place": "New York, Kings, New York, United States",
+     "status": "likely",
+     "source": "S018"
+    },
+    {
+     "type": "residence",
+     "date": "1935",
+     "place": "New York, Kings, New York",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1 Apr 1940",
+     "place": "New York, Kings, New York, United States",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "birth",
+     "date": "22 Oct 1893",
+     "place": "228 Stanton St, Manhattan, New York",
+     "status": "documented",
+     "source": "S54"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S008",
+    "S002",
+    "S018",
+    "S014",
+    "S54"
+   ]
+  },
+  {
+   "id": "samuelGross",
+   "name": "Samuel Gross",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "8 Feb 1895",
+     "place": "Brooklyn, Kings, NY USA",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1910",
+     "place": "Brooklyn Ward 26, Kings, New York, USA",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1910",
+     "place": "Brooklyn Ward 26, Kings, New York, USA",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1 June 1915",
+     "place": "New York, Kings, New York, United States",
+     "status": "likely",
+     "source": "S018"
+    },
+    {
+     "type": "death",
+     "date": "27 Jun 1954",
+     "place": "Brooklyn, Kings, NY USA",
+     "status": "likely",
+     "source": "S001"
+    },
+    {
+     "type": "birth",
+     "date": "abt 1895",
+     "place": "New York",
+     "status": "likely",
+     "source": "S014"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S008",
+    "S018",
+    "S014"
+   ]
+  },
+  {
+   "id": "charlesGross",
+   "name": "Charles Gross",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "18 Aug 1898",
+     "place": "Manhatton, NY USA",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1910",
+     "place": "Brooklyn Ward 26, Kings, New York, USA",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1910",
+     "place": "Brooklyn Ward 26, Kings, New York, USA",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1 June 1915",
+     "place": "New York, Kings, New York, United States",
+     "status": "likely",
+     "source": "S018"
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Brooklyn Assembly District 22, Kings, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "death",
+     "date": "18 Jun 1929",
+     "place": "Brooklyn, Kings, NY USA",
+     "status": "likely",
+     "source": "S001"
+    },
+    {
+     "type": "birth",
+     "date": "abt 1899",
+     "place": "New York",
+     "status": "likely",
+     "source": "S014"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S008",
+    "S018",
+    "S007",
+    "S014"
+   ]
+  },
+  {
+   "id": "hattieGross",
+   "name": "Hattie Gross",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1908",
+     "place": "Brooklyn Ward 26, Kings, New York",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1910",
+     "place": "Brooklyn Ward 26, Kings, New York, USA",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1910",
+     "place": "Brooklyn Ward 26, Kings, New York, USA",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "death",
+     "date": "abt 1915",
+     "place": "Brooklyn Ward 26, Kings, New York",
+     "status": "likely",
+     "source": "S001"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S008",
+    "S014"
+   ]
+  },
+  {
+   "id": "harryGross",
+   "name": "Harry Gross",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "10 Sept 1896",
+     "place": "Manhatton, New York, NY USA",
+     "status": "likely",
+     "source": "S001"
+    },
+    {
+     "type": "death",
+     "date": "30 Apr 1898",
+     "place": "Manhatton, New York, NY USA",
+     "status": "likely",
+     "source": "S001"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S008"
+   ]
+  },
+  {
+   "id": "friedaGross",
+   "name": "Frieda Gross",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1907",
+     "place": "Brooklyn Ward 26, Kings, New York",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1910",
+     "place": "Brooklyn Ward 26, Kings, New York, USA",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1 June 1915",
+     "place": "New York, Kings, New York, United States",
+     "status": "likely",
+     "source": "S018"
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Brooklyn Assembly District 22, Kings, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1930",
+     "place": "Brooklyn, Kings, New York",
+     "status": "likely",
+     "source": "S016"
+    },
+    {
+     "type": "residence",
+     "date": "1935",
+     "place": "New York, Kings, New York",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1 Apr 1940",
+     "place": "New York, Kings, New York, United States",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "death",
+     "date": "16 Nov 1994",
+     "place": "Brooklyn Ward 26, Kings, New York",
+     "status": "likely",
+     "source": "S001"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S008",
+    "S002",
+    "S018",
+    "S007",
+    "S016",
+    "S014"
+   ]
+  },
+  {
+   "id": "andrewNPfriender",
+   "name": "Andrew N Pfriender",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Brooklyn Assembly District 19, Kings, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1 June 1925",
+     "place": "New York, Queens, New York, United States",
+     "status": "likely",
+     "source": "S015"
+    },
+    {
+     "type": "residence",
+     "date": "1935-1993",
+     "place": "Jericho, NY",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1940",
+     "place": "New York, Queens, New York, USA",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1950",
+     "place": "New York, Queens, New York, USA",
+     "status": "likely",
+     "source": "S032"
+    },
+    {
+     "type": "death",
+     "place": "New York, USA",
+     "status": "likely",
+     "source": "S001"
+    },
+    {
+     "type": "birth",
+     "date": "15 Apr 1909",
+     "place": "295 Troutman St, Brooklyn, New York",
+     "status": "documented",
+     "source": "S45"
+    },
+    {
+     "type": "marriage",
+     "date": "19 Feb 1928",
+     "place": "Church of the Holy Child Jesus, Queens, New York",
+     "status": "documented",
+     "source": "S46"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S008",
+    "S037",
+    "S003",
+    "S034",
+    "S002",
+    "S015",
+    "S007",
+    "S026",
+    "S029",
+    "S036",
+    "S032",
+    "S45",
+    "S46"
+   ]
+  },
+  {
+   "id": "genevieveReissman",
+   "name": "Genevieve Reissman",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "8 May 1909",
+     "place": "New York",
+     "status": "likely",
+     "source": "S032"
+    },
+    {
+     "type": "residence",
+     "date": "1935",
+     "place": "New York, Queens, New York",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1940",
+     "place": "New York, Queens, New York, USA",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1950",
+     "place": "New York, Queens, New York, USA",
+     "status": "likely",
+     "source": "S032"
+    },
+    {
+     "type": "death",
+     "date": "May 1987",
+     "place": "Loch Sheldrake, Sullivan, New York, USA",
+     "status": "likely",
+     "source": "S004"
+    },
+    {
+     "type": "marriage",
+     "date": "19 Feb 1928",
+     "place": "Queens, New York",
+     "status": "documented",
+     "source": "S46"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S008",
+    "S034",
+    "S002",
+    "S004",
+    "S026",
+    "S029",
+    "S032",
+    "S46"
+   ]
+  },
+  {
+   "id": "josephHermanPfriender",
+   "name": "Joseph Herman Pfriender",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "19 Jul 1887",
+     "place": "New York City, New York",
+     "status": "likely",
+     "source": "S032"
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Brooklyn Assembly District 19, Kings, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1 June 1925",
+     "place": "New York, Queens, New York, United States",
+     "status": "likely",
+     "source": "S015"
+    },
+    {
+     "type": "residence",
+     "date": "1930",
+     "place": "Queens, Queens, New York",
+     "status": "likely",
+     "source": "S016"
+    },
+    {
+     "type": "residence",
+     "date": "1935",
+     "place": "New York, Queens, New York",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1940",
+     "place": "New York, Queens, New York, USA",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1942",
+     "place": "Queens, New York",
+     "status": "likely",
+     "source": "S013"
+    },
+    {
+     "type": "residence",
+     "date": "1950",
+     "place": "New York, Queens, New York, USA",
+     "status": "likely",
+     "source": "S032"
+    },
+    {
+     "type": "marriage",
+     "date": "21 Nov 1908",
+     "place": "Brooklyn, New York",
+     "status": "documented",
+     "source": "S47"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S013",
+    "S002",
+    "S015",
+    "S007",
+    "S016",
+    "S036",
+    "S032",
+    "S47",
+    "S45"
+   ]
+  },
+  {
+   "id": "annaPfriender",
+   "name": "Anna Holler",
+   "aliases": [
+    "Anna Pfriender"
+   ],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Brooklyn Assembly District 19, Kings, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1 June 1925",
+     "place": "New York, Queens, New York, United States",
+     "status": "likely",
+     "source": "S015"
+    },
+    {
+     "type": "residence",
+     "date": "1930",
+     "place": "Queens, Queens, New York",
+     "status": "likely",
+     "source": "S016"
+    },
+    {
+     "type": "residence",
+     "date": "1935",
+     "place": "New York, Queens, New York",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1940",
+     "place": "New York, Queens, New York, USA",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1950",
+     "place": "New York, Queens, New York, USA",
+     "status": "likely",
+     "source": "S032"
+    },
+    {
+     "type": "birth",
+     "date": "abt 1889",
+     "place": "Grafenhausen, Baden, Germany",
+     "status": "documented",
+     "source": "S47"
+    },
+    {
+     "type": "immigration",
+     "date": "23 Feb 1893",
+     "place": "New York",
+     "status": "documented",
+     "source": "S57"
+    },
+    {
+     "type": "marriage",
+     "date": "21 Nov 1908",
+     "place": "St. Leonard's R.C. Church, Brooklyn, New York",
+     "status": "documented",
+     "source": "S47"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S002",
+    "S015",
+    "S007",
+    "S016",
+    "S036",
+    "S032",
+    "S45",
+    "S47",
+    "S57"
+   ]
+  },
+  {
+   "id": "francescaLaRosa",
+   "name": "Francesca La Rosa",
+   "aliases": [
+    "Frances Pileri",
+    "Frances La Rosa"
+   ],
+   "sex": "F",
+   "summary": "The tree's 1910, 1915 and 1930 census entries were an adult Frances La Rosa (b. ~1885); events and citations detached.",
+   "events": [
+    {
+     "type": "residence",
+     "place": "Crapani, Italy",
+     "status": "likely",
+     "source": "S009"
+    },
+    {
+     "type": "death",
+     "date": "1993",
+     "place": "New York",
+     "status": "likely",
+     "source": "S001"
+    },
+    {
+     "type": "birth",
+     "date": "30 Jan 1909",
+     "place": "Via Cavour, Campobello di Mazara, Trapani, Sicily",
+     "status": "documented",
+     "source": "S58"
+    },
+    {
+     "type": "immigration",
+     "date": "13 May 1914",
+     "place": "New York",
+     "status": "documented",
+     "source": "S41"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S008",
+    "S009",
+    "S58",
+    "S41",
+    "S67",
+    "S62"
+   ]
+  },
+  {
+   "id": "stellaStone",
+   "name": "Stella Stone",
+   "living": true
+  },
+  {
+   "id": "carlHerman",
+   "name": "Carl Herman",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1878",
+     "place": "Germany",
+     "status": "likely",
+     "source": "S016"
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Queens Assembly District 3, Queens, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1930",
+     "place": "Queens, Queens, New York",
+     "status": "likely",
+     "source": "S016"
+    },
+    {
+     "type": "residence",
+     "date": "1935",
+     "place": "New York, Queens, New York",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1 Apr 1940",
+     "place": "New York, Queens, New York, United States",
+     "status": "likely",
+     "source": "S002"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S002",
+    "S007",
+    "S016"
+   ]
+  },
+  {
+   "id": "theresaHerman",
+   "name": "Theresa Herman",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1886",
+     "place": "New York",
+     "status": "likely",
+     "source": "S016"
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Queens Assembly District 3, Queens, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1930",
+     "place": "Queens, Queens, New York",
+     "status": "likely",
+     "source": "S016"
+    },
+    {
+     "type": "residence",
+     "date": "1935",
+     "place": "New York, Queens, New York",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1 Apr 1940",
+     "place": "New York, Queens, New York, United States",
+     "status": "likely",
+     "source": "S002"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S002",
+    "S007",
+    "S016"
+   ]
+  },
+  {
+   "id": "carlHerman2",
+   "name": "Carl Herman",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1905",
+     "place": "New York",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Queens Assembly District 3, Queens, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S007"
+   ]
+  },
+  {
+   "id": "antonHerman",
+   "name": "Anton Herman",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1908",
+     "place": "New York",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Queens Assembly District 3, Queens, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S007"
+   ]
+  },
+  {
+   "id": "helenHerrman",
+   "name": "Helen Herrman",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1908",
+     "place": "England",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1935",
+     "place": "New York, Queens, New York",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1 Apr 1940",
+     "place": "New York, Queens, New York, United States",
+     "status": "likely",
+     "source": "S002"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S002"
+   ]
+  },
+  {
+   "id": "charlesHerrman",
+   "name": "Charles Herrman",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1908",
+     "place": "New York",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1935",
+     "place": "New York, Queens, New York",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1 Apr 1940",
+     "place": "New York, Queens, New York, United States",
+     "status": "likely",
+     "source": "S002"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S002"
+   ]
+  },
+  {
+   "id": "kellyChristinaBolnick",
+   "name": "Kelly Christina Bolnick",
+   "living": true
+  },
+  {
+   "id": "martinBock",
+   "name": "Martin Bock",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "1900",
+     "place": "New York",
+     "status": "likely",
+     "source": "S016"
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Brooklyn Assembly District 6, Kings, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1930",
+     "place": "Brooklyn, Kings, New York",
+     "status": "likely",
+     "source": "S016"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S007",
+    "S016"
+   ]
+  },
+  {
+   "id": "henryBock",
+   "name": "Henry Bock",
+   "living": true
+  },
+  {
+   "id": "henryBock2",
+   "name": "Henry Bock",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "1864",
+     "place": "Germany",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Brooklyn Assembly District 6, Kings, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S007"
+   ]
+  },
+  {
+   "id": "helenBock",
+   "name": "Helen Bock",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "1867",
+     "place": "Hungary",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Brooklyn Assembly District 6, Kings, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S007"
+   ]
+  },
+  {
+   "id": "maryFeinstein",
+   "name": "Mary Feinstein",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "1898",
+     "place": "New York",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Brooklyn Assembly District 6, Kings, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S007"
+   ]
+  },
+  {
+   "id": "solomonBock",
+   "name": "Solomon Bock",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "1904",
+     "place": "New York",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Brooklyn Assembly District 6, Kings, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S007"
+   ]
+  },
+  {
+   "id": "williamBock",
+   "name": "William Bock",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "1906",
+     "place": "New York",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Brooklyn Assembly District 6, Kings, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S007"
+   ]
+  },
+  {
+   "id": "lawrenceHowardBolnick",
+   "name": "Lawrence Howard Bolnick",
+   "living": true
+  },
+  {
+   "id": "andrewPileri",
+   "name": "Andrew Pileri",
+   "aliases": [
+    "Andrea Pileri"
+   ],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "death",
+     "date": "27 Oct 1991",
+     "place": "Elmont, Nassau, New York, USA",
+     "status": "likely",
+     "source": "S004"
+    },
+    {
+     "type": "birth",
+     "date": "21 Jan 1904",
+     "place": "'Ravenna', Italy (place unidentified)",
+     "status": "likely",
+     "source": "S40"
+    },
+    {
+     "type": "immigration",
+     "date": "24 Jan 1921",
+     "place": "New York",
+     "status": "likely",
+     "source": "S63"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S004",
+    "S40",
+    "S63",
+    "S62"
+   ]
+  },
+  {
+   "id": "pietraPileri",
+   "name": "Pietra Pileri",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "place": "italy",
+     "status": "likely",
+     "source": "S001"
+    },
+    {
+     "type": "marriage",
+     "date": "5 Maggio 1888",
+     "place": "Palermo, Palermo, Sicilia, Italia",
+     "status": "likely",
+     "source": "S021"
+    },
+    {
+     "type": "marriage",
+     "date": "18 Novembre 1893",
+     "place": "Palermo, Palermo, Sicilia, Italia",
+     "status": "likely",
+     "source": "S021"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S021"
+   ]
+  },
+  {
+   "id": "luciaPiazza",
+   "name": "Lucia Piazza",
+   "living": true
+  },
+  {
+   "id": "luciaPiazza2",
+   "name": "Lucia Piazza",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "place": "Italy",
+     "status": "likely",
+     "source": "S001"
+    },
+    {
+     "type": "marriage",
+     "date": "18 Novembre 1893",
+     "place": "Palermo, Palermo, Sicilia, Italia",
+     "status": "likely",
+     "source": "S021"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S021"
+   ]
+  },
+  {
+   "id": "gaetanoPileri",
+   "name": "Gaetano Pileri",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "16 Maggio 1905",
+     "place": "italy",
+     "status": "likely",
+     "source": "S020"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S020"
+   ]
+  },
+  {
+   "id": "angelaSaecone",
+   "name": "Angela Saecone",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "place": "italy",
+     "status": "likely",
+     "source": "S001"
+    },
+    {
+     "type": "marriage",
+     "date": "18 Novembre 1893",
+     "place": "Palermo, Palermo, Sicilia, Italia",
+     "status": "likely",
+     "source": "S021"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S021"
+   ]
+  },
+  {
+   "id": "robertJohnPfriender",
+   "name": "Robert John Pfriender",
+   "living": true
+  },
+  {
+   "id": "susanNinaPfriender",
+   "name": "Susan Nina Pfriender",
+   "living": true
+  },
+  {
+   "id": "ninaMariePfriender",
+   "name": "Nina Marie Pfriender",
+   "living": true
+  },
+  {
+   "id": "oliverJonathanBolnick",
+   "name": "Private (minor)",
+   "living": true
+  },
+  {
+   "id": "susanKippen",
+   "name": "Susan Kippen",
+   "living": true
+  },
+  {
+   "id": "matthewTurnerHolmes",
+   "name": "Matthew Turner Holmes",
+   "living": true
+  },
+  {
+   "id": "giuseppePileri",
+   "name": "Giuseppe Pileri",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "residence",
+     "place": "Palermo, Palermo, Sicilia, Italia",
+     "status": "likely",
+     "source": "S022"
+    },
+    {
+     "type": "birth",
+     "date": "5 Feb 1880",
+     "place": "Parco (now Altofonte), Palermo, Sicily",
+     "status": "documented",
+     "source": "S40"
+    },
+    {
+     "type": "immigration",
+     "date": "18 Feb 1921",
+     "place": "Philadelphia, Pennsylvania",
+     "status": "strongly_supported",
+     "source": "S48"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S022",
+    "S40",
+    "S48",
+    "S59",
+    "S63"
+   ]
+  },
+  {
+   "id": "giuseppinaPileri",
+   "name": "Giuseppina Pileri",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Maiden name unknown. Married Giuseppe March 1906 at 'Ravenna' per his petition (son born 1904).",
+   "events": [
+    {
+     "type": "birth",
+     "date": "10 Mar 1885",
+     "place": "'Ravenna', Italy (place unidentified)",
+     "status": "documented",
+     "source": "S40"
+    },
+    {
+     "type": "immigration",
+     "date": "10 Jul 1921",
+     "place": "New York",
+     "status": "documented",
+     "source": "S40"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S40"
+   ]
+  },
+  {
+   "id": "domenicaInteligato",
+   "name": "Domenica Indelicato",
+   "aliases": [
+    "Domenica Inteligato",
+    "Dominica Larose"
+   ],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1875",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66"
+    },
+    {
+     "type": "immigration",
+     "date": "13 May 1914",
+     "place": "New York",
+     "status": "documented",
+     "source": "S41"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S58",
+    "S41",
+    "S66"
+   ]
+  },
+  {
+   "id": "alexanderBolnick",
+   "name": "Alexander Bolnick",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1909",
+     "place": "New York",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1935",
+     "place": "New York, Kings, New York",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1 Apr 1940",
+     "place": "New York, Kings, New York, USA",
+     "status": "likely",
+     "source": "S002"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S002"
+   ]
+  },
+  {
+   "id": "adelineGraceBolnick",
+   "name": "Private (minor)",
+   "living": true
+  },
+  {
+   "id": "nancyBolnick",
+   "name": "Nancy Bolnick",
+   "living": true
+  },
+  {
+   "id": "maxBolnick",
+   "name": "Max Bolnick",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "death",
+     "date": "9 Jan 1994",
+     "place": "Denver, Denver, Colorado, United States of America",
+     "status": "likely",
+     "source": "S024"
+    },
+    {
+     "type": "burial",
+     "place": "North Lauderdale, Broward County, Florida, USA",
+     "status": "likely",
+     "source": "S024"
+    },
+    {
+     "type": "birth",
+     "date": "27 Dec 1902",
+     "place": "53 Rutgers St, Manhattan, New York",
+     "status": "documented",
+     "source": "S43"
+    },
+    {
+     "type": "marriage",
+     "date": "17 Jun 1928",
+     "place": "Hotel St. George, Brooklyn, New York",
+     "status": "documented",
+     "source": "S39"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S008",
+    "S004",
+    "S024",
+    "S43",
+    "S39"
+   ]
+  },
+  {
+   "id": "fredaGross",
+   "name": "Freda Gross",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1901",
+     "place": "Hungary",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1910",
+     "place": "Brooklyn Ward 26, Kings, New York, USA",
+     "status": "likely",
+     "source": "S014"
+    },
+    {
+     "type": "residence",
+     "date": "1 June 1915",
+     "place": "New York, Kings, New York, United States",
+     "status": "likely",
+     "source": "S018"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S018",
+    "S014"
+   ]
+  },
+  {
+   "id": "brewsterMerril",
+   "name": "Brewster Merril",
+   "living": true
+  },
+  {
+   "id": "alexMerril",
+   "name": "Alex Merril",
+   "living": true
+  },
+  {
+   "id": "joannaMerril",
+   "name": "Joanna Merril",
+   "living": true
+  },
+  {
+   "id": "giacomoLaRosa",
+   "name": "Gioacchino La Rosa",
+   "aliases": [
+    "Giacomo La Rosa"
+   ],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "6 Jul 1868",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S67"
+    },
+    {
+     "type": "marriage",
+     "date": "29 May 1899",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66"
+    },
+    {
+     "type": "immigration",
+     "date": "13 May 1914",
+     "place": "New York",
+     "status": "documented",
+     "source": "S41"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S58",
+    "S41",
+    "S66",
+    "S67"
+   ]
+  },
+  {
+   "id": "joanDoloresPfriender",
+   "name": "Joan Dolores Pfriender",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "20 Nov 1932",
+     "place": "Kings County (Brooklyn), New York, United States of America",
+     "status": "likely",
+     "source": "S032"
+    },
+    {
+     "type": "residence",
+     "date": "1935",
+     "place": "New York, Queens, New York",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1940",
+     "place": "New York, Queens, New York, USA",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1950",
+     "place": "New York, Queens, New York, USA",
+     "status": "likely",
+     "source": "S032"
+    },
+    {
+     "type": "death",
+     "date": "13 Dec 1965",
+     "place": "North Vancouver, British Columbia, Canada",
+     "status": "likely",
+     "source": "S037"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S008",
+    "S037",
+    "S002",
+    "S032"
+   ]
+  },
+  {
+   "id": "josephStone",
+   "name": "Joseph Stone",
+   "aliases": [],
+   "sex": "M",
+   "summary": "The tree's 21 Apr 1944 death was Joseph J. Stone (wife Elsie, Irish parents), a different man. Ours was alive in 1950.",
+   "events": [
+    {
+     "type": "residence",
+     "date": "1930",
+     "place": "Brooklyn, Kings, New York, USA",
+     "status": "likely",
+     "source": "S016"
+    },
+    {
+     "type": "residence",
+     "date": "1935",
+     "place": "New York, Kings, New York",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1940",
+     "place": "New York, Kings, New York, USA",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1942",
+     "status": "likely",
+     "source": "S034"
+    },
+    {
+     "type": "residence",
+     "date": "1950",
+     "place": "New York, Kings, New York, USA",
+     "status": "likely",
+     "source": "S032"
+    },
+    {
+     "type": "birth",
+     "date": "17 Jan 1902",
+     "place": "19 Boerum St, Brooklyn, New York",
+     "status": "strongly_supported",
+     "source": "S52"
+    },
+    {
+     "type": "marriage",
+     "date": "5 Jan 1927",
+     "place": "Brooklyn, New York",
+     "status": "documented",
+     "source": "S38"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S034",
+    "S002",
+    "S016",
+    "S009",
+    "S026",
+    "S025",
+    "S029",
+    "S032",
+    "S52",
+    "S38"
+   ]
+  },
+  {
+   "id": "stellaStone2",
+   "name": "Stella Stone",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1929",
+     "place": "New York",
+     "status": "likely",
+     "source": "S025"
+    },
+    {
+     "type": "residence",
+     "date": "1930",
+     "place": "Brooklyn, Kings, New York, USA",
+     "status": "likely",
+     "source": "S016"
+    },
+    {
+     "type": "residence",
+     "date": "1935",
+     "place": "New York, Kings, New York",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1940",
+     "place": "New York, Kings, New York, USA",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "death",
+     "date": "27 Mar 1992",
+     "status": "likely",
+     "source": "S025"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S002",
+    "S016",
+    "S025"
+   ]
+  },
+  {
+   "id": "roseHerman",
+   "name": "Rose Herman",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Father's name on the 1927 marriage starts with H (Hirsch/Hillel/Herbert); unread. The tree's Hil Herman and 1910 census were Solomon Berman's household, and the 1903 Manhattan birth was a different Rosie: both detached. 1925 census house number 3064 matches her 1927 address.",
+   "events": [
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Brooklyn Assembly District 6, Kings, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1925",
+     "place": "Brooklyn, Kings",
+     "status": "likely",
+     "source": "S015"
+    },
+    {
+     "type": "residence",
+     "date": "1930",
+     "place": "Brooklyn, Kings, New York, USA",
+     "status": "likely",
+     "source": "S016"
+    },
+    {
+     "type": "residence",
+     "date": "1935",
+     "place": "New York, Kings, New York",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1940",
+     "place": "New York, Kings, New York, USA",
+     "status": "likely",
+     "source": "S002"
+    },
+    {
+     "type": "residence",
+     "date": "1950",
+     "place": "New York, Kings, New York, USA",
+     "status": "likely",
+     "source": "S032"
+    },
+    {
+     "type": "birth",
+     "date": "abt 1903",
+     "place": "Brooklyn, New York",
+     "status": "documented",
+     "source": "S38"
+    },
+    {
+     "type": "marriage",
+     "date": "5 Jan 1927",
+     "place": "Brooklyn, New York",
+     "status": "documented",
+     "source": "S38"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S002",
+    "S015",
+    "S007",
+    "S016",
+    "S025",
+    "S029",
+    "S032",
+    "S38"
+   ]
+  },
+  {
+   "id": "murayHerman",
+   "name": "Muray Herman",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1904",
+     "place": "USA",
+     "status": "likely",
+     "source": "S015"
+    },
+    {
+     "type": "residence",
+     "date": "1925",
+     "place": "Brooklyn, Kings",
+     "status": "likely",
+     "source": "S015"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S015"
+   ]
+  },
+  {
+   "id": "annaHerman",
+   "name": "Anna Finkelstein",
+   "aliases": [
+    "Anna Herman",
+    "Anne Herman"
+   ],
+   "sex": "F",
+   "summary": "Birth in Warsaw and 1910 residence came from Solomon Berman's census entry (wrong family); removed.",
+   "events": [
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Brooklyn Assembly District 6, Kings, New York, USA",
+     "status": "likely",
+     "source": "S007"
+    },
+    {
+     "type": "residence",
+     "date": "1925",
+     "place": "Brooklyn, Kings",
+     "status": "likely",
+     "source": "S015"
+    }
+   ],
+   "sources": [
+    "S001",
+    "S015",
+    "S007",
+    "S38"
+   ]
+  },
+  {
+   "id": "hilHerman",
+   "name": "Hil Herman",
+   "aliases": [],
+   "sex": "M",
+   "summary": "REJECTED as Rose's father: built on Solomon Berman's 1910 census entry (R14). His 1858 Warsaw birth and 1910 residence came from that entry and are removed. Kept for review only.",
+   "events": [],
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "id": "samuelHerman",
+   "name": "Samuel Herman",
+   "aliases": [],
+   "sex": "M",
+   "summary": "His 1896 birth and 1910 residence came from the 1910 census entry of Solomon Berman's household, rejected for Rose (R14); removed. Parentage unproven.",
+   "events": [],
+   "sources": [
+    "S001"
+   ]
+  },
+  {
+   "id": "eleanorJaneBolnick",
+   "name": "Private (minor)",
+   "living": true
+  },
+  {
+   "id": "islaNicoleBolnick",
+   "name": "Private (minor)",
+   "living": true
+  },
+  {
+   "id": "maryAnnPfriender",
+   "name": "Mary Ann Pfriender",
+   "living": true
+  },
+  {
+   "id": "andrewPfriender",
+   "name": "Andrew Pfriender",
+   "living": true
+  },
+  {
+   "id": "stephanPfriender",
+   "name": "Stephan Pfriender",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "baptism",
+     "date": "19 Dec 1854",
+     "place": "Aixheim, Wuerttemberg, Germany",
+     "status": "likely",
+     "source": "S64"
+    },
+    {
+     "type": "marriage",
+     "date": "Aug 1880",
+     "place": "Manhattan, New York",
+     "status": "documented",
+     "source": "S49"
+    }
+   ],
+   "sources": [
+    "S64",
+    "S49",
+    "S61"
+   ]
+  },
+  {
+   "id": "idaMaier",
+   "name": "Ida Maier",
+   "aliases": [
+    "Ida Pfriender",
+    "Ida Meyer",
+    "Ida Juich",
+    "Ida Hafenfinger"
+   ],
+   "sex": "F",
+   "summary": "Joseph's 1908 marriage gives his mother as 'Ida Hafenfinger'; her 1880 marriage and 1928 death say born Maier/Meyer, mother a Metzger. First married name Juich.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "18 Jan 1860",
+     "place": "New York",
+     "status": "likely",
+     "source": "S50"
+    },
+    {
+     "type": "death",
+     "date": "28 Apr 1928",
+     "place": "18 Bleecker St, Brooklyn, New York",
+     "status": "documented",
+     "source": "S50"
+    }
+   ],
+   "sources": [
+    "S49",
+    "S50",
+    "S61"
+   ]
+  },
+  {
+   "id": "wilhelmPfriender",
+   "name": "Wilhelm Pfriender",
+   "aliases": [
+    "William Pfriender"
+   ],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "29 Mar 1821",
+     "place": "Aixheim, Wuerttemberg, Germany",
+     "status": "likely",
+     "source": "S65"
+    },
+    {
+     "type": "marriage",
+     "date": "20 Oct 1846",
+     "place": "Aixheim, Wuerttemberg, Germany",
+     "status": "likely",
+     "source": "S65"
+    }
+   ],
+   "sources": [
+    "S65",
+    "S49"
+   ]
+  },
+  {
+   "id": "mariaGulden",
+   "name": "Maria Gulden",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "13 Jun 1824",
+     "place": "Aixheim, Wuerttemberg, Germany",
+     "status": "likely",
+     "source": "S65"
+    }
+   ],
+   "sources": [
+    "S65",
+    "S49"
+   ]
+  },
+  {
+   "id": "georgPfriender1783",
+   "name": "Georg Pfriender",
+   "aliases": [
+    "Georgius Pfriender"
+   ],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "5 Mar 1783",
+     "place": "Aixheim, Wuerttemberg, Germany",
+     "status": "likely",
+     "source": "S64"
+    },
+    {
+     "type": "marriage",
+     "date": "18 Jun 1810",
+     "place": "Aixheim, Wuerttemberg, Germany",
+     "status": "likely",
+     "source": "S65"
+    }
+   ],
+   "sources": [
+    "S64",
+    "S65"
+   ]
+  },
+  {
+   "id": "annaEffinger",
+   "name": "Anna Effinger",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S65"
+   ]
+  },
+  {
+   "id": "jakobPfriender1744",
+   "name": "Jakob Pfriender",
+   "aliases": [
+    "Jacobus Pfriender"
+   ],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "baptism",
+     "date": "24 Jul 1744",
+     "place": "Aixheim, Wuerttemberg, Germany",
+     "status": "likely",
+     "source": "S64"
+    },
+    {
+     "type": "marriage",
+     "date": "30 May 1768",
+     "place": "Aixheim, Wuerttemberg, Germany",
+     "status": "likely",
+     "source": "S65"
+    }
+   ],
+   "sources": [
+    "S64",
+    "S65"
+   ]
+  },
+  {
+   "id": "agnesPfriender",
+   "name": "Agnes Pfriender",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Indexed maiden surname Pfriender; may be an extraction default.",
+   "events": [],
+   "sources": [
+    "S65"
+   ]
+  },
+  {
+   "id": "georgPfriender1709",
+   "name": "Georg Pfriender",
+   "aliases": [
+    "Georgius Pfriender"
+   ],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "baptism",
+     "date": "27 Mar 1709",
+     "place": "Aixheim, Wuerttemberg, Germany",
+     "status": "candidate",
+     "source": "S64"
+    },
+    {
+     "type": "marriage",
+     "date": "24 Nov 1736",
+     "place": "Aixheim, Wuerttemberg, Germany",
+     "status": "likely",
+     "source": "S65"
+    }
+   ],
+   "sources": [
+    "S64",
+    "S65"
+   ]
+  },
+  {
+   "id": "franciscaSchneider",
+   "name": "Francisca Schneider",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S64",
+    "S65"
+   ]
+  },
+  {
+   "id": "matthiasPfriender",
+   "name": "Matthias Pfriender",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Earliest Pfriender reached. Named only as father in Georg's 1709 baptism index.",
+   "events": [],
+   "sources": [
+    "S64"
+   ]
+  },
+  {
+   "id": "mariaSchneckenburger",
+   "name": "Maria Schneckenburger",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S64"
+   ]
+  },
+  {
+   "id": "dominikusGulden",
+   "name": "Dominikus Gulden",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "15 Aug 1793",
+     "place": "Aixheim, Wuerttemberg, Germany",
+     "status": "likely",
+     "source": "S65"
+    },
+    {
+     "type": "marriage",
+     "date": "20 Jul 1819",
+     "place": "Aixheim, Wuerttemberg, Germany",
+     "status": "likely",
+     "source": "S65"
+    }
+   ],
+   "sources": [
+    "S65"
+   ]
+  },
+  {
+   "id": "josephaHeld",
+   "name": "Josepha Held",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S65"
+   ]
+  },
+  {
+   "id": "jakobGulden",
+   "name": "Jakob Gulden",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S65"
+   ]
+  },
+  {
+   "id": "mariaEffinger",
+   "name": "Maria Effinger",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S65"
+   ]
+  },
+  {
+   "id": "alexanderMaier",
+   "name": "Alexander Maier",
+   "aliases": [
+    "John Meyer"
+   ],
+   "sex": "M",
+   "summary": "Named Alexander Maier on the 1880 marriage and John Meyer on the 1928 death. Given name unresolved.",
+   "events": [],
+   "sources": [
+    "S49",
+    "S50"
+   ]
+  },
+  {
+   "id": "christinaMetzger",
+   "name": "Christina Metzger",
+   "aliases": [
+    "Crescentia Metzger"
+   ],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S49",
+    "S50"
+   ]
+  },
+  {
+   "id": "rudolphHoller",
+   "name": "Rudolph Holler",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "17 Aug 1849",
+     "place": "Grafenhausen, Baden, Germany",
+     "status": "likely",
+     "source": "S64"
+    },
+    {
+     "type": "marriage",
+     "date": "18 Nov 1878",
+     "place": "Grafenhausen, Baden, Germany",
+     "status": "likely",
+     "source": "S65"
+    },
+    {
+     "type": "immigration",
+     "date": "23 Feb 1893",
+     "place": "New York",
+     "status": "documented",
+     "source": "S57"
+    },
+    {
+     "type": "death",
+     "date": "3 Sep 1899",
+     "place": "175 Montrose Ave, Brooklyn, New York",
+     "status": "documented",
+     "source": "S56"
+    }
+   ],
+   "sources": [
+    "S64",
+    "S65",
+    "S56",
+    "S57",
+    "S47"
+   ]
+  },
+  {
+   "id": "magdalenaKurz",
+   "name": "Magdalena Kurz",
+   "aliases": [
+    "Maria Magdalena Kurz",
+    "Maria Holler"
+   ],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "18 Jul 1853",
+     "place": "Grafenhausen, Baden, Germany",
+     "status": "likely",
+     "source": "S64"
+    }
+   ],
+   "sources": [
+    "S64",
+    "S65",
+    "S47",
+    "S57"
+   ]
+  },
+  {
+   "id": "coelestinHoller",
+   "name": "Coelestin Holler",
+   "aliases": [
+    "Celestin Holler"
+   ],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "31 Mar 1815",
+     "place": "Grafenhausen, Baden, Germany",
+     "status": "likely",
+     "source": "S64"
+    },
+    {
+     "type": "marriage",
+     "date": "3 Jun 1839",
+     "place": "Grafenhausen, Baden, Germany",
+     "status": "likely",
+     "source": "S65"
+    }
+   ],
+   "sources": [
+    "S64",
+    "S65",
+    "S56"
+   ]
+  },
+  {
+   "id": "apolloniaFleig",
+   "name": "Apollonia Fleig",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "8 Feb 1819",
+     "place": "Grafenhausen, Baden, Germany",
+     "status": "likely",
+     "source": "S64"
+    }
+   ],
+   "sources": [
+    "S64",
+    "S65"
+   ]
+  },
+  {
+   "id": "christianHoller",
+   "name": "Christian Holler",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "20 Dec 1786",
+     "place": "Grafenhausen, Baden, Germany",
+     "status": "likely",
+     "source": "S64"
+    },
+    {
+     "type": "marriage",
+     "date": "2 Feb 1812",
+     "place": "Grafenhausen, Baden, Germany",
+     "status": "likely",
+     "source": "S65"
+    }
+   ],
+   "sources": [
+    "S64",
+    "S65"
+   ]
+  },
+  {
+   "id": "victoriaHofstetter",
+   "name": "Victoria Hofstetter",
+   "aliases": [
+    "Victoria Hofstaetter"
+   ],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S65"
+   ]
+  },
+  {
+   "id": "benedictHoller",
+   "name": "Benedict Holler",
+   "aliases": [
+    "Benedictus Holler"
+   ],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "baptism",
+     "date": "21 Mar 1745",
+     "place": "Grafenhausen, Baden, Germany",
+     "status": "likely",
+     "source": "S64"
+    },
+    {
+     "type": "marriage",
+     "date": "28 Jan 1771",
+     "place": "Grafenhausen, Baden, Germany",
+     "status": "likely",
+     "source": "S65"
+    }
+   ],
+   "sources": [
+    "S64",
+    "S65"
+   ]
+  },
+  {
+   "id": "justinaSprang",
+   "name": "Justina Sprang",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S65"
+   ]
+  },
+  {
+   "id": "michaelHoller",
+   "name": "Michael Holler",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "baptism",
+     "date": "25 Sep 1710",
+     "place": "Grafenhausen, Baden, Germany",
+     "status": "candidate",
+     "source": "S64"
+    },
+    {
+     "type": "marriage",
+     "date": "19 Aug 1737",
+     "place": "Grafenhausen, Baden, Germany",
+     "status": "likely",
+     "source": "S65"
+    }
+   ],
+   "sources": [
+    "S64",
+    "S65"
+   ]
+  },
+  {
+   "id": "annaMariaGalleer",
+   "name": "Anna Maria Galleer",
+   "aliases": [
+    "Anna Maria Gallecer"
+   ],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S65"
+   ]
+  },
+  {
+   "id": "hansGeorgHoller",
+   "name": "Hans Georg Holler",
+   "aliases": [
+    "Joannes Georgius Holler"
+   ],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "marriage",
+     "date": "5 Sep 1707",
+     "place": "Grafenhausen, Baden, Germany",
+     "status": "likely",
+     "source": "S65"
+    }
+   ],
+   "sources": [
+    "S64",
+    "S65"
+   ]
+  },
+  {
+   "id": "catharinaLudwig",
+   "name": "Catharina Ludwig",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S64",
+    "S65"
+   ]
+  },
+  {
+   "id": "jacobHoller",
+   "name": "Jacob Holler",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Earliest Holler reached (generation 11). Named only as father in the 1707 marriage index.",
+   "events": [],
+   "sources": [
+    "S65"
+   ]
+  },
+  {
+   "id": "sebastianFleig",
+   "name": "Sebastian Fleig",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S64"
+   ]
+  },
+  {
+   "id": "mAnnaFleig",
+   "name": "M. Anna (wife of Sebastian Fleig)",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Surname not indexed.",
+   "events": [],
+   "sources": [
+    "S64"
+   ]
+  },
+  {
+   "id": "euphrosinaKurz",
+   "name": "Euphrosina Kurz",
+   "aliases": [
+    "Euphrosine Kurz"
+   ],
+   "sex": "F",
+   "summary": "Conflict: a Euphrosine Kurz married Joseph Haemmerle in 1843, yet the 1853 child is baptized Kurz. Which Euphrosina is Magdalena's mother needs the film image.",
+   "events": [],
+   "sources": [
+    "S64",
+    "S65"
+   ]
+  },
+  {
+   "id": "josefHaemmerle",
+   "name": "Josef Haemmerle",
+   "aliases": [
+    "Joseph Haemmerle",
+    "Josef Hämmerle"
+   ],
+   "sex": "M",
+   "summary": "Named as father in the 1853 baptism index only.",
+   "events": [],
+   "sources": [
+    "S64"
+   ]
+  },
+  {
+   "id": "jakobKurz",
+   "name": "Jakob Kurz",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S65"
+   ]
+  },
+  {
+   "id": "agathaWachenheim",
+   "name": "Agatha Wachenheim",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S65"
+   ]
+  },
+  {
+   "id": "williamReissman",
+   "name": "William Reissman",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S46"
+   ]
+  },
+  {
+   "id": "jennieWeinman",
+   "name": "Jennie Weinman",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S46"
+   ]
+  },
+  {
+   "id": "samuelBolnick",
+   "name": "Samuel Bolnick",
+   "aliases": [
+    "Shmuel"
+   ],
+   "sex": "M",
+   "summary": "Rubin's father: Samuel on Rubin's 1926 marriage; Shmuel on Rubin's gravestone as transcribed by Find a Grave and JOWBR. Rubin reported birth in Wilna; Samuel's own place is not established.",
+   "events": [],
+   "sources": [
+    "S51",
+    "S71"
+   ]
+  },
+  {
+   "id": "gitelBolnick",
+   "name": "Gitel",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Rubin's mother; maiden surname not given.",
+   "events": [],
+   "sources": [
+    "S51"
+   ]
+  },
+  {
+   "id": "eliStrashunsky",
+   "name": "Eli Strashunsky",
+   "aliases": [
+    "Eli Anoshinsky",
+    "Eliyahu"
+   ],
+   "sex": "M",
+   "summary": "Ida's father. 'Eli' on her death certificate (surname read Strashunsky or Anoshinsky; FamilySearch's index of the same certificate gives Strashunsky); 'Eliyahu' on her headstone. Surname unresolved.",
+   "events": [],
+   "sources": [
+    "S42",
+    "S74",
+    "S75"
+   ]
+  },
+  {
+   "id": "miriamCohen",
+   "name": "Miriam Cohen",
+   "aliases": [
+    "Meriam Cohen",
+    "Merian Cohen"
+   ],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S42",
+    "S74"
+   ]
+  },
+  {
+   "id": "samGross",
+   "name": "Sam Gross",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Named on Jacob's 1941 death certificate (informant: Lena, his wife).",
+   "events": [],
+   "sources": [
+    "S55"
+   ]
+  },
+  {
+   "id": "marieGrossinger",
+   "name": "Marie Grossinger",
+   "aliases": [
+    "Marie Grossenger"
+   ],
+   "sex": "F",
+   "summary": "Surname reading uncertain.",
+   "events": [],
+   "sources": [
+    "S55"
+   ]
+  },
+  {
+   "id": "maxStone",
+   "name": "Max Stone",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1871",
+     "place": "Russia",
+     "status": "documented",
+     "source": "S53"
+    },
+    {
+     "type": "marriage",
+     "date": "1 Sep 1895",
+     "place": "Brooklyn, New York",
+     "status": "documented",
+     "source": "S53"
+    }
+   ],
+   "sources": [
+    "S53",
+    "S52",
+    "S61"
+   ]
+  },
+  {
+   "id": "annieCohn",
+   "name": "Annie Cohn",
+   "aliases": [
+    "Anna Cohen",
+    "Annie Stone"
+   ],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1874",
+     "place": "Russia",
+     "status": "likely",
+     "source": "S53"
+    }
+   ],
+   "sources": [
+    "S53",
+    "S52",
+    "S38",
+    "S61"
+   ]
+  },
+  {
+   "id": "salomonStone",
+   "name": "Salomon Stone",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S53"
+   ]
+  },
+  {
+   "id": "esterCitrenberg",
+   "name": "Ester Citrenberg",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S53"
+   ]
+  },
+  {
+   "id": "benjaminCohn",
+   "name": "Benjamin Cohn",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S53"
+   ]
+  },
+  {
+   "id": "gischeBlum",
+   "name": "Gische Blum",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S53"
+   ]
+  },
+  {
+   "id": "andreaPileri",
+   "name": "Andrea Pileri",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of Giuseppe (Parco 1880 index) and, with Concetta Terranova, of Salvatore (1872), Giuseppa (1875) and Serafina (~1864) per the Parco indexes. Marriage date unknown (not found in 1855; Parco marriages 1846-1854 are not online); a marriage before ~1855 is suggested only by a Serafina b. ~1855 whose identity is uncertain. A witness of the same name, farmer of Parco, in Jan 1904 (age unreadable) is a lead only.",
+   "events": [],
+   "sources": [
+    "S59",
+    "S60",
+    "S77",
+    "S78",
+    "S76"
+   ]
+  },
+  {
+   "id": "giovanniLaRosa",
+   "name": "Giovanni La Rosa",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "3 Sep 1826",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66"
+    },
+    {
+     "type": "death",
+     "date": "30 Mar 1905",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66"
+    }
+   ],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "giuseppaAgugliotta",
+   "name": "Giuseppa Agugliotta",
+   "aliases": [
+    "Giuseppa Agoglitta",
+    "Giuseppa Aguglitta"
+   ],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1842",
+     "place": "Castelvetrano, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66"
+    },
+    {
+     "type": "death",
+     "date": "5 May 1920",
+     "place": "Trapani province, Sicily (index place may be the registration district)",
+     "status": "likely",
+     "source": "S66"
+    }
+   ],
+   "sources": [
+    "S66",
+    "S41"
+   ]
+  },
+  {
+   "id": "gioachinoLaRosa",
+   "name": "Gioachino La Rosa",
+   "aliases": [
+    "Mastro Gioachino La Rosa"
+   ],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1793",
+     "place": "Castelvetrano, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66"
+    },
+    {
+     "type": "death",
+     "date": "14 Mar 1855",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66"
+    }
+   ],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "mariannaTamburello",
+   "name": "Marianna Tamburello",
+   "aliases": [
+    "Marianna Tamborello",
+    "Maria Anna Tamburello"
+   ],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1791",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66"
+    },
+    {
+     "type": "death",
+     "date": "9 Nov 1837",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66"
+    }
+   ],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "gaspareLaRosa",
+   "name": "Gaspare La Rosa",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Earliest La Rosa reached; named only as Gioachino's father in his 1855 death index.",
+   "events": [],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "epifaniaCorsa",
+   "name": "Epifania Corsa",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "antoninoTamborello",
+   "name": "Antonino Tamborello",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "vitaStallone",
+   "name": "Vita Stallone",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "vincenzoAgugliotta",
+   "name": "Vincenzo Agugliotta",
+   "aliases": [
+    "Vincenzo Agoglitta"
+   ],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1814",
+     "place": "Castelvetrano, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66"
+    },
+    {
+     "type": "death",
+     "date": "21 Dec 1864",
+     "place": "Castelvetrano, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66"
+    }
+   ],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "francescaScirica",
+   "name": "Francesca Scirica",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1821",
+     "place": "Castelvetrano, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66"
+    },
+    {
+     "type": "death",
+     "date": "6 Aug 1891",
+     "place": "Castelvetrano, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66"
+    }
+   ],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "damianoAgugliotta",
+   "name": "Damiano Agugliotta",
+   "aliases": [
+    "Damiano Agoglitta"
+   ],
+   "sex": "M",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "giuseppaFerro",
+   "name": "Giuseppa Ferro",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "vitoScirica",
+   "name": "Vito Scirica",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "rosaZurturrici",
+   "name": "Rosa Zurturrici",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "pietroIndelicato",
+   "name": "Pietro Indelicato",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1843",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66"
+    },
+    {
+     "type": "death",
+     "date": "8 May 1905",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66"
+    }
+   ],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "mariaAccardo",
+   "name": "Maria Accardo",
+   "aliases": [],
+   "sex": "F",
+   "summary": "No principal record indexed; parents unknown.",
+   "events": [],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "vincenzoIndelicato",
+   "name": "Vincenzo Indelicato",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1810",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66"
+    },
+    {
+     "type": "death",
+     "date": "18 Jul 1860",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66"
+    }
+   ],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "domenicaGuccione",
+   "name": "Domenica Guccione",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1810",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66"
+    },
+    {
+     "type": "death",
+     "date": "20 Jan 1875",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66"
+    }
+   ],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "pietroIndelicatoSr",
+   "name": "Pietro Indelicato",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "filippaTamburello",
+   "name": "Filippa Tamburello",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "giovanniGuccione",
+   "name": "Giovanni Guccione",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "antoninaMoceri",
+   "name": "Antonina Moceri",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "concettaTerranova",
+   "name": "Concetta Terranova",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Wife of Andrea Pileri of Parco; mother of Salvatore (1872) and Giuseppa (1875) per the birth indexes. Candidate mother of Giuseppe (1880): see the link note.",
+   "events": [],
+   "sources": [
+    "S77",
+    "S78"
+   ]
+  },
+  {
+   "id": "salvatorePileri",
+   "name": "Salvatore Pileri",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Probably the 'uncle Pileri Salvatore' in New York named on Andrew's 1921 manifest (C80), in which case he may be Giuseppe's sibling; not proven (no matching address yet). The 1948 death index gives mother 'Maria' and birth year 1876, against Concetta Terranova and 1872 in the NUMIDENT and naturalization indexes.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "16 Nov 1872",
+     "place": "Parco (now Altofonte), Palermo, Sicily",
+     "status": "likely",
+     "source": "S77"
+    },
+    {
+     "type": "marriage",
+     "date": "1 Jul 1917",
+     "place": "Manhattan, New York",
+     "status": "likely",
+     "source": "S78"
+    },
+    {
+     "type": "death",
+     "date": "5 Apr 1948",
+     "place": "Brooklyn, New York",
+     "status": "likely",
+     "source": "S78"
+    }
+   ],
+   "sources": [
+    "S77",
+    "S78",
+    "S76"
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "type": "spouse",
+   "person1": "martinBock",
+   "person2": "friedaGross",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "martinBock",
+   "child": "henryBock",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "friedaGross",
+   "child": "henryBock",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "spouse",
+   "person1": "lawrenceHowardBolnick",
+   "person2": "joanneElizabethPfriender",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "lawrenceHowardBolnick",
+   "child": "brianJonathanBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "joanneElizabethPfriender",
+   "child": "brianJonathanBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "lawrenceHowardBolnick",
+   "child": "kellyChristinaBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "joanneElizabethPfriender",
+   "child": "kellyChristinaBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "spouse",
+   "person1": "andrewPileri",
+   "person2": "francescaLaRosa",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "andrewPileri",
+   "child": "ninaPfriender",
+   "parent_kind": "biological",
+   "status": "likely"
+  },
+  {
+   "type": "parent",
+   "parent": "francescaLaRosa",
+   "child": "ninaPfriender",
+   "parent_kind": "biological",
+   "status": "likely"
+  },
+  {
+   "type": "spouse",
+   "person1": "giuseppePileri",
+   "person2": "giuseppinaPileri",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "giuseppePileri",
+   "child": "andrewPileri",
+   "parent_kind": "biological",
+   "status": "likely",
+   "note": "Petition names only son Andrea b. 21 Jan 1904; Andrea's 1921 arrival names father Giuseppe of Parco."
+  },
+  {
+   "type": "parent",
+   "parent": "giuseppinaPileri",
+   "child": "andrewPileri",
+   "parent_kind": "biological",
+   "status": "likely",
+   "note": "Petition names wife Giuseppina and only son Andrea."
+  },
+  {
+   "type": "parent",
+   "parent": "idaBolnick",
+   "child": "maxBolnick",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "note": "1902 birth and 1928 marriage name mother Ida; maiden surname read Strass / Stra-(Stwa-)linski; 1920 household."
+  },
+  {
+   "type": "parent",
+   "parent": "idaBolnick",
+   "child": "emanuelBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "idaBolnick",
+   "child": "rayBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "indirect_records",
+   "note": "1920 census (image read) lists Ray, 14, as the head's daughter and Ida as the head's wife; Ida's maternity is inferred, not stated."
+  },
+  {
+   "type": "parent",
+   "parent": "idaBolnick",
+   "child": "alexanderCharlesBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "indirect_records",
+   "note": "1920 census (image read) lists Charles, 10, as the head's son and Ida as the head's wife; Ida's maternity is inferred, not stated."
+  },
+  {
+   "type": "spouse",
+   "person1": "johnAPfriender",
+   "person2": "ninaPfriender",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "johnAPfriender",
+   "child": "susanNinaPfriender",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "ninaPfriender",
+   "child": "susanNinaPfriender",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "johnAPfriender",
+   "child": "robertJohnPfriender",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "ninaPfriender",
+   "child": "robertJohnPfriender",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "johnAPfriender",
+   "child": "joanneElizabethPfriender",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "ninaPfriender",
+   "child": "joanneElizabethPfriender",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "johnAPfriender",
+   "child": "ninaMariePfriender",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "ninaPfriender",
+   "child": "ninaMariePfriender",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "spouse",
+   "person1": "pietraPileri",
+   "person2": "luciaPiazza2",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "spouse",
+   "person1": "brewsterMerril",
+   "person2": "nancyBolnick",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "brewsterMerril",
+   "child": "alexMerril",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "nancyBolnick",
+   "child": "alexMerril",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "brewsterMerril",
+   "child": "joannaMerril",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "nancyBolnick",
+   "child": "joannaMerril",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "spouse",
+   "person1": "brianJonathanBolnick",
+   "person2": "ashleyNicoleHolmes",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "brianJonathanBolnick",
+   "child": "oliverJonathanBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "ashleyNicoleHolmes",
+   "child": "oliverJonathanBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "brianJonathanBolnick",
+   "child": "adelineGraceBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "ashleyNicoleHolmes",
+   "child": "adelineGraceBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "brianJonathanBolnick",
+   "child": "eleanorJaneBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "ashleyNicoleHolmes",
+   "child": "eleanorJaneBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "brianJonathanBolnick",
+   "child": "islaNicoleBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "ashleyNicoleHolmes",
+   "child": "islaNicoleBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "spouse",
+   "person1": "andrewNPfriender",
+   "person2": "genevieveReissman",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "19 Feb 1928 · Queens, New York, USA"
+  },
+  {
+   "type": "parent",
+   "parent": "andrewNPfriender",
+   "child": "johnAPfriender",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "indirect_records",
+   "note": "R1 1940 grandson of Joseph in Andrew's household; R2 1950 son. Index only. Brian: family knowledge."
+  },
+  {
+   "type": "parent",
+   "parent": "genevieveReissman",
+   "child": "johnAPfriender",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "indirect_records",
+   "note": "R1/R2 1940 and 1950 censuses. Index only."
+  },
+  {
+   "type": "parent",
+   "parent": "andrewNPfriender",
+   "child": "joanDoloresPfriender",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "genevieveReissman",
+   "child": "joanDoloresPfriender",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "andrewNPfriender",
+   "child": "maryAnnPfriender",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "genevieveReissman",
+   "child": "maryAnnPfriender",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "spouse",
+   "person1": "andrewNPfriender",
+   "person2": "andrewPfriender",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "andrewPfriender",
+   "child": "joanDoloresPfriender",
+   "parent_kind": "biological",
+   "status": "candidate",
+   "basis": "family_memory"
+  },
+  {
+   "type": "spouse",
+   "person1": "matthewTurnerHolmes",
+   "person2": "susanKippen",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "matthewTurnerHolmes",
+   "child": "ashleyNicoleHolmes",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "susanKippen",
+   "child": "ashleyNicoleHolmes",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "spouse",
+   "person1": "giacomoLaRosa",
+   "person2": "domenicaInteligato",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "giacomoLaRosa",
+   "child": "francescaLaRosa",
+   "parent_kind": "biological",
+   "status": "documented",
+   "note": "1909 birth act: declarant Gioacchino La Rosa, mother Domenica Indelicato."
+  },
+  {
+   "type": "parent",
+   "parent": "domenicaInteligato",
+   "child": "francescaLaRosa",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "note": "1909 birth act names mother Domenica (surname read Indelicato by Claude, Imbriato by blind reader); birth and marriage indexes and 1914 manifest give Indelicato."
+  },
+  {
+   "type": "spouse",
+   "person1": "maxBolnick",
+   "person2": "florenceFloraGross",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "maxBolnick",
+   "child": "charlesBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "indirect_records",
+   "note": "R4 1940 census son. Index only."
+  },
+  {
+   "type": "parent",
+   "parent": "florenceFloraGross",
+   "child": "charlesBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "indirect_records",
+   "note": "R4 1940 census son. Index only."
+  },
+  {
+   "type": "spouse",
+   "person1": "jacobGross",
+   "person2": "lenaBleierOr",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "jacobGross",
+   "child": "ceciliaGross",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "lenaBleierOr",
+   "child": "ceciliaGross",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "jacobGross",
+   "child": "samuelGross",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "lenaBleierOr",
+   "child": "samuelGross",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "jacobGross",
+   "child": "harryGross",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "lenaBleierOr",
+   "child": "harryGross",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "jacobGross",
+   "child": "charlesGross",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "lenaBleierOr",
+   "child": "charlesGross",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "jacobGross",
+   "child": "florenceFloraGross",
+   "parent_kind": "biological",
+   "status": "documented",
+   "basis": "family_memory",
+   "note": "1904 birth and 1928 marriage name father Jacob; 1910 household.; Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "lenaBleierOr",
+   "child": "florenceFloraGross",
+   "parent_kind": "biological",
+   "status": "documented",
+   "basis": "family_memory",
+   "note": "1904 birth names mother Lina, maiden name Bleier.; Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "jacobGross",
+   "child": "friedaGross",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "lenaBleierOr",
+   "child": "friedaGross",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "jacobGross",
+   "child": "hattieGross",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "lenaBleierOr",
+   "child": "hattieGross",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "spouse",
+   "person1": "josephHermanPfriender",
+   "person2": "annaPfriender",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "josephHermanPfriender",
+   "child": "andrewNPfriender",
+   "parent_kind": "biological",
+   "status": "documented",
+   "note": "1909 birth and 1928 marriage name father Joseph."
+  },
+  {
+   "type": "parent",
+   "parent": "annaPfriender",
+   "child": "andrewNPfriender",
+   "parent_kind": "biological",
+   "status": "documented",
+   "note": "1909 birth and 1928 marriage name mother Anna Holler."
+  },
+  {
+   "type": "spouse",
+   "person1": "gaetanoPileri",
+   "person2": "angelaSaecone",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "gaetanoPileri",
+   "child": "pietraPileri",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "angelaSaecone",
+   "child": "pietraPileri",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "spouse",
+   "person1": "charlesBolnick",
+   "person2": "beverlyStone",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "charlesBolnick",
+   "child": "lawrenceHowardBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "beverlyStone",
+   "child": "lawrenceHowardBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "charlesBolnick",
+   "child": "nancyBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "beverlyStone",
+   "child": "nancyBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "jacobGross",
+   "child": "fredaGross",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "lenaBleierOr",
+   "child": "fredaGross",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "spouse",
+   "person1": "rubinBolnick",
+   "person2": "idaBolnick",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "rubinBolnick",
+   "child": "emanuelBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "rubinBolnick",
+   "child": "rayBolnick",
+   "parent_kind": "biological",
+   "status": "documented",
+   "note": "1920 census (image read) lists daughter Ray, 14, with Rubin and Ida."
+  },
+  {
+   "type": "parent",
+   "parent": "rubinBolnick",
+   "child": "alexanderCharlesBolnick",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "note": "1920 census (image read) lists son Charles, 10; Rubin's 1942 draft card names 'Chares Alexander Bolnick' at the same address as the person who will know his address."
+  },
+  {
+   "type": "spouse",
+   "person1": "carlHerman",
+   "person2": "theresaHerman",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "carlHerman",
+   "child": "carlHerman2",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "theresaHerman",
+   "child": "carlHerman2",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "carlHerman",
+   "child": "antonHerman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "theresaHerman",
+   "child": "antonHerman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "carlHerman",
+   "child": "helenHerrman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "theresaHerman",
+   "child": "helenHerrman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "carlHerman",
+   "child": "charlesHerrman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "theresaHerman",
+   "child": "charlesHerrman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "spouse",
+   "person1": "josephStone",
+   "person2": "roseHerman",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "5 Jan 1927 · New York City, New York, USA"
+  },
+  {
+   "type": "parent",
+   "parent": "josephStone",
+   "child": "stellaStone2",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "roseHerman",
+   "child": "stellaStone2",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "josephStone",
+   "child": "beverlyStone",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "indirect_records"
+  },
+  {
+   "type": "parent",
+   "parent": "roseHerman",
+   "child": "beverlyStone",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "indirect_records"
+  },
+  {
+   "type": "spouse",
+   "person1": "hilHerman",
+   "person2": "annaHerman",
+   "status": "candidate",
+   "basis": "family_memory",
+   "note": "Hil Herman rests on Solomon Berman's rejected 1910 census household (R14); Anna Finkelstein's husband is unproven."
+  },
+  {
+   "type": "parent",
+   "parent": "hilHerman",
+   "child": "samuelHerman",
+   "parent_kind": "biological",
+   "status": "candidate",
+   "basis": "family_memory",
+   "note": "From the rejected 1910 Berman household (R14)."
+  },
+  {
+   "type": "parent",
+   "parent": "annaHerman",
+   "child": "samuelHerman",
+   "parent_kind": "biological",
+   "status": "candidate",
+   "basis": "family_memory",
+   "note": "From the rejected 1910 Berman household (R14); not shown to be Anna Finkelstein's son."
+  },
+  {
+   "type": "parent",
+   "parent": "annaHerman",
+   "child": "roseHerman",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "note": "1927 marriage names mother Anna Finkelstein; address matches the 1925 Anna Herman household."
+  },
+  {
+   "type": "spouse",
+   "person1": "henryBock2",
+   "person2": "helenBock",
+   "status": "likely",
+   "basis": "family_memory"
+  },
+  {
+   "type": "parent",
+   "parent": "henryBock2",
+   "child": "maryFeinstein",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "helenBock",
+   "child": "maryFeinstein",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "henryBock2",
+   "child": "martinBock",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "helenBock",
+   "child": "martinBock",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "henryBock2",
+   "child": "solomonBock",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "helenBock",
+   "child": "solomonBock",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "henryBock2",
+   "child": "williamBock",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "helenBock",
+   "child": "williamBock",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "rubinBolnick",
+   "child": "alexanderBolnick",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "annaHerman",
+   "child": "murayHerman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "family_memory",
+   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+  },
+  {
+   "type": "parent",
+   "parent": "stephanPfriender",
+   "child": "josephHermanPfriender",
+   "status": "strongly_supported",
+   "note": "1908 marriage names father Stephan; 1900 census household (Stefan, Ida, Joseph 12)."
+  },
+  {
+   "type": "parent",
+   "parent": "idaMaier",
+   "child": "josephHermanPfriender",
+   "status": "likely",
+   "note": "1900 census mother Ida; 1908 marriage names mother 'Ida Hafenfinger' (conflict with her Maier birth name)."
+  },
+  {
+   "type": "parent",
+   "parent": "wilhelmPfriender",
+   "child": "stephanPfriender",
+   "status": "strongly_supported",
+   "note": "1880 marriage names parents William and Maria Gulden; Aixheim baptism 1854 to Wilhelm and Maria."
+  },
+  {
+   "type": "parent",
+   "parent": "mariaGulden",
+   "child": "stephanPfriender",
+   "status": "strongly_supported",
+   "note": "1880 marriage names mother Maria Gulden; 1846 Aixheim marriage Wilhelm + Maria Gulden."
+  },
+  {
+   "type": "parent",
+   "parent": "georgPfriender1783",
+   "child": "wilhelmPfriender",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1846 marriage index names parents Georg Pfriender and Anna Effinger."
+  },
+  {
+   "type": "parent",
+   "parent": "annaEffinger",
+   "child": "wilhelmPfriender",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1846 marriage index."
+  },
+  {
+   "type": "parent",
+   "parent": "jakobPfriender1744",
+   "child": "georgPfriender1783",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1783 baptism and 1810 marriage index name Jakob and Agnes."
+  },
+  {
+   "type": "parent",
+   "parent": "agnesPfriender",
+   "child": "georgPfriender1783",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1783 baptism and 1810 marriage index."
+  },
+  {
+   "type": "parent",
+   "parent": "georgPfriender1709",
+   "child": "jakobPfriender1744",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1744 baptism index names Georg Pfriender and Francisca Schneider; only Jakob baptism in Aixheim 1730-1750."
+  },
+  {
+   "type": "parent",
+   "parent": "franciscaSchneider",
+   "child": "jakobPfriender1744",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1744 baptism index."
+  },
+  {
+   "type": "parent",
+   "parent": "matthiasPfriender",
+   "child": "georgPfriender1709",
+   "status": "candidate",
+   "basis": "secondary_compilation",
+   "note": "1709 baptism index; identity with the 1736 groom by name and age only."
+  },
+  {
+   "type": "parent",
+   "parent": "mariaSchneckenburger",
+   "child": "georgPfriender1709",
+   "status": "candidate",
+   "basis": "secondary_compilation",
+   "note": "1709 baptism index."
+  },
+  {
+   "type": "parent",
+   "parent": "dominikusGulden",
+   "child": "mariaGulden",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1846 marriage index names Maria's parents."
+  },
+  {
+   "type": "parent",
+   "parent": "josephaHeld",
+   "child": "mariaGulden",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1846 marriage index."
+  },
+  {
+   "type": "parent",
+   "parent": "jakobGulden",
+   "child": "dominikusGulden",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1819 marriage index names Dominikus's parents."
+  },
+  {
+   "type": "parent",
+   "parent": "mariaEffinger",
+   "child": "dominikusGulden",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1819 marriage index."
+  },
+  {
+   "type": "parent",
+   "parent": "alexanderMaier",
+   "child": "idaMaier",
+   "status": "likely",
+   "note": "Father Alexander Maier (1880) / John Meyer (1928): given name conflicts."
+  },
+  {
+   "type": "parent",
+   "parent": "christinaMetzger",
+   "child": "idaMaier",
+   "status": "strongly_supported",
+   "note": "Mother a Metzger on both the 1880 marriage and the 1928 death."
+  },
+  {
+   "type": "parent",
+   "parent": "rudolphHoller",
+   "child": "annaPfriender",
+   "status": "strongly_supported",
+   "note": "1908 marriage names Rudolf Holler and Magdalena Kurz; 1893 arrival family; 1878 Grafenhausen marriage."
+  },
+  {
+   "type": "parent",
+   "parent": "magdalenaKurz",
+   "child": "annaPfriender",
+   "status": "strongly_supported",
+   "note": "1908 marriage names mother Magdalena Kurz; 1878 Grafenhausen marriage Rudolph + Magdalena Kurz."
+  },
+  {
+   "type": "parent",
+   "parent": "coelestinHoller",
+   "child": "rudolphHoller",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1849 baptism and 1878 marriage indexes; 1899 death names father Coelestine."
+  },
+  {
+   "type": "parent",
+   "parent": "apolloniaFleig",
+   "child": "rudolphHoller",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1849 baptism and 1878 marriage indexes; 1899 death names mother Apolonia (maiden name read D-ig)."
+  },
+  {
+   "type": "parent",
+   "parent": "christianHoller",
+   "child": "coelestinHoller",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1815 baptism and 1839 marriage indexes."
+  },
+  {
+   "type": "parent",
+   "parent": "victoriaHofstetter",
+   "child": "coelestinHoller",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1815 baptism and 1839 marriage indexes."
+  },
+  {
+   "type": "parent",
+   "parent": "benedictHoller",
+   "child": "christianHoller",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1786 baptism and 1812 marriage indexes."
+  },
+  {
+   "type": "parent",
+   "parent": "justinaSprang",
+   "child": "christianHoller",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1786 baptism and 1812 marriage indexes."
+  },
+  {
+   "type": "parent",
+   "parent": "michaelHoller",
+   "child": "benedictHoller",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1745 baptism and 1771 marriage indexes."
+  },
+  {
+   "type": "parent",
+   "parent": "annaMariaGalleer",
+   "child": "benedictHoller",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1745 baptism and 1771 marriage indexes."
+  },
+  {
+   "type": "parent",
+   "parent": "hansGeorgHoller",
+   "child": "michaelHoller",
+   "status": "candidate",
+   "basis": "secondary_compilation",
+   "note": "1710 baptism index; identity with the 1737 groom by name, parish and age only."
+  },
+  {
+   "type": "parent",
+   "parent": "catharinaLudwig",
+   "child": "michaelHoller",
+   "status": "candidate",
+   "basis": "secondary_compilation",
+   "note": "1710 baptism index."
+  },
+  {
+   "type": "parent",
+   "parent": "jacobHoller",
+   "child": "hansGeorgHoller",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1707 marriage index names father Jacob."
+  },
+  {
+   "type": "parent",
+   "parent": "sebastianFleig",
+   "child": "apolloniaFleig",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1819 baptism index; only Apollonia Fleig in Grafenhausen +/-10 years."
+  },
+  {
+   "type": "parent",
+   "parent": "mAnnaFleig",
+   "child": "apolloniaFleig",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1819 baptism index."
+  },
+  {
+   "type": "parent",
+   "parent": "euphrosinaKurz",
+   "child": "magdalenaKurz",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1853 baptism and 1878 marriage indexes name mother Euphrosina Kurz; birth date matches."
+  },
+  {
+   "type": "parent",
+   "parent": "josefHaemmerle",
+   "child": "magdalenaKurz",
+   "status": "candidate",
+   "basis": "secondary_compilation",
+   "note": "Named as father in the 1853 baptism index only; see conflict note on Euphrosina."
+  },
+  {
+   "type": "parent",
+   "parent": "jakobKurz",
+   "child": "euphrosinaKurz",
+   "status": "candidate",
+   "basis": "secondary_compilation",
+   "note": "1843 marriage index of a Euphrosine Kurz; may be a different Euphrosina."
+  },
+  {
+   "type": "parent",
+   "parent": "agathaWachenheim",
+   "child": "euphrosinaKurz",
+   "status": "candidate",
+   "basis": "secondary_compilation",
+   "note": "1843 marriage index; same caveat."
+  },
+  {
+   "type": "parent",
+   "parent": "williamReissman",
+   "child": "genevieveReissman",
+   "status": "documented",
+   "note": "1928 marriage names father William."
+  },
+  {
+   "type": "parent",
+   "parent": "jennieWeinman",
+   "child": "genevieveReissman",
+   "status": "documented",
+   "note": "1928 marriage names mother's maiden name Jennie Weinman."
+  },
+  {
+   "type": "parent",
+   "parent": "samuelBolnick",
+   "child": "rubinBolnick",
+   "status": "documented",
+   "note": "1926 marriage names father Samuel; the gravestone inscription (per Find a Grave and JOWBR) reads 'Reuvin son of Shmuel'."
+  },
+  {
+   "type": "parent",
+   "parent": "gitelBolnick",
+   "child": "rubinBolnick",
+   "status": "documented",
+   "note": "1926 marriage names mother Gitel."
+  },
+  {
+   "type": "parent",
+   "parent": "eliStrashunsky",
+   "child": "idaBolnick",
+   "status": "strongly_supported",
+   "note": "Death certificate names father Eli (surname read Strashunsky by Claude, Anoshinsky by the blind reader; FamilySearch's index of the same certificate gives Strashunsky); the headstone independently gives 'bat R' Eliyahu' (given name only)."
+  },
+  {
+   "type": "parent",
+   "parent": "miriamCohen",
+   "child": "idaBolnick",
+   "status": "documented",
+   "note": "1923 death names mother Miriam Cohen (both readers); FamilySearch index 'Merian Cohen'."
+  },
+  {
+   "type": "parent",
+   "parent": "samGross",
+   "child": "jacobGross",
+   "status": "likely",
+   "note": "1941 death, informant his wife; single document."
+  },
+  {
+   "type": "parent",
+   "parent": "marieGrossinger",
+   "child": "jacobGross",
+   "status": "likely",
+   "note": "1941 death; surname reading uncertain."
+  },
+  {
+   "type": "parent",
+   "parent": "maxStone",
+   "child": "josephStone",
+   "status": "strongly_supported",
+   "note": "1902 birth to Max and Annie (Cohn/Cohen) Stone; 1910 household; 1927 marriage mother Anna Cohen. Conflict: the 1927 groom's father reads Max (Claude) or Wolf (blind reader); no address bridge yet."
+  },
+  {
+   "type": "parent",
+   "parent": "annieCohn",
+   "child": "josephStone",
+   "status": "strongly_supported",
+   "note": "1902 birth names mother Annie Cohn; 1927 marriage names mother Anna Cohen."
+  },
+  {
+   "type": "parent",
+   "parent": "salomonStone",
+   "child": "maxStone",
+   "status": "documented",
+   "note": "1895 marriage names Max's parents."
+  },
+  {
+   "type": "parent",
+   "parent": "esterCitrenberg",
+   "child": "maxStone",
+   "status": "documented",
+   "note": "1895 marriage."
+  },
+  {
+   "type": "parent",
+   "parent": "benjaminCohn",
+   "child": "annieCohn",
+   "status": "documented",
+   "note": "1895 marriage names Annie's parents."
+  },
+  {
+   "type": "parent",
+   "parent": "gischeBlum",
+   "child": "annieCohn",
+   "status": "documented",
+   "note": "1895 marriage."
+  },
+  {
+   "type": "parent",
+   "parent": "andreaPileri",
+   "child": "giuseppePileri",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "Parco birth index 1876-85: 'Pileri Giuseppe di Andrea', 1880, act 22. The 1921 manifest's uncle Salvatore Pileri may be the Parco-born son (1872) of an Andrea Pileri, which would fit, but that identity is unproven."
+  },
+  {
+   "type": "parent",
+   "parent": "giovanniLaRosa",
+   "child": "giacomoLaRosa",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1899 marriage index names father Giovanni La Rosa (index only)."
+  },
+  {
+   "type": "parent",
+   "parent": "giuseppaAgugliotta",
+   "child": "giacomoLaRosa",
+   "status": "strongly_supported",
+   "basis": "indirect_records",
+   "note": "1899 marriage index names mother Giuseppa Agugliotta; 1914 manifest (image read) names Gioacchino's mother Agoglitta Giuseppa."
+  },
+  {
+   "type": "parent",
+   "parent": "gioachinoLaRosa",
+   "child": "giovanniLaRosa",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1826 birth and 1905 death indexes agree."
+  },
+  {
+   "type": "parent",
+   "parent": "mariannaTamburello",
+   "child": "giovanniLaRosa",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1826 birth and 1905 death indexes agree."
+  },
+  {
+   "type": "parent",
+   "parent": "gaspareLaRosa",
+   "child": "gioachinoLaRosa",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1855 death index."
+  },
+  {
+   "type": "parent",
+   "parent": "epifaniaCorsa",
+   "child": "gioachinoLaRosa",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1855 death index."
+  },
+  {
+   "type": "parent",
+   "parent": "antoninoTamborello",
+   "child": "mariannaTamburello",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1837 death index."
+  },
+  {
+   "type": "parent",
+   "parent": "vitaStallone",
+   "child": "mariannaTamburello",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1837 death index."
+  },
+  {
+   "type": "parent",
+   "parent": "vincenzoAgugliotta",
+   "child": "giuseppaAgugliotta",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1920 death index."
+  },
+  {
+   "type": "parent",
+   "parent": "francescaScirica",
+   "child": "giuseppaAgugliotta",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1920 death index."
+  },
+  {
+   "type": "parent",
+   "parent": "damianoAgugliotta",
+   "child": "vincenzoAgugliotta",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1864 death index."
+  },
+  {
+   "type": "parent",
+   "parent": "giuseppaFerro",
+   "child": "vincenzoAgugliotta",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1864 death index."
+  },
+  {
+   "type": "parent",
+   "parent": "vitoScirica",
+   "child": "francescaScirica",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1891 death index."
+  },
+  {
+   "type": "parent",
+   "parent": "rosaZurturrici",
+   "child": "francescaScirica",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1891 death index."
+  },
+  {
+   "type": "parent",
+   "parent": "pietroIndelicato",
+   "child": "domenicaInteligato",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1899 marriage index names Pietro Indelicato + Maria Accardo."
+  },
+  {
+   "type": "parent",
+   "parent": "mariaAccardo",
+   "child": "domenicaInteligato",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1899 marriage index."
+  },
+  {
+   "type": "parent",
+   "parent": "vincenzoIndelicato",
+   "child": "pietroIndelicato",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1905 death index."
+  },
+  {
+   "type": "parent",
+   "parent": "domenicaGuccione",
+   "child": "pietroIndelicato",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1905 death index."
+  },
+  {
+   "type": "parent",
+   "parent": "pietroIndelicatoSr",
+   "child": "vincenzoIndelicato",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1860 death index."
+  },
+  {
+   "type": "parent",
+   "parent": "filippaTamburello",
+   "child": "vincenzoIndelicato",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1860 death index."
+  },
+  {
+   "type": "parent",
+   "parent": "giovanniGuccione",
+   "child": "domenicaGuccione",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1875 death index."
+  },
+  {
+   "type": "parent",
+   "parent": "antoninaMoceri",
+   "child": "domenicaGuccione",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "1875 death index."
+  },
+  {
+   "type": "parent",
+   "parent": "rubinBolnick",
+   "child": "maxBolnick",
+   "status": "strongly_supported",
+   "note": "1928 marriage names father Reubin; 1920 census (image read) lists son Max, 17, office broker, with Rubin and Ida; Rubin's 1926 marriage is at Ida's 1923 death address. Max's 1902 birth names the father 'Sylster'."
+  },
+  {
+   "type": "parent",
+   "parent": "andreaPileri",
+   "child": "salvatorePileri",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "Parco 1872 birth index and NUMIDENT name father Andrea Pileri."
+  },
+  {
+   "type": "parent",
+   "parent": "concettaTerranova",
+   "child": "salvatorePileri",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "Parco 1872 birth index (mother indexed 'Lorranona') and NUMIDENT name mother Concetta Terranova."
+  },
+  {
+   "type": "parent",
+   "parent": "concettaTerranova",
+   "child": "giuseppePileri",
+   "status": "candidate",
+   "basis": "indirect_records",
+   "note": "Hypothesis: no record names Giuseppe's mother. Giuseppe is 'di Andrea' (Parco 1880 index); his son's 1921 manifest names an uncle Salvatore Pileri in New York. If that uncle is the Parco-born Salvatore (1872) of the indexes, son of Andrea Pileri and Concetta Terranova, Concetta is probably Giuseppe's mother. Two unproven steps: the uncle's identity (no matching address yet) and shared maternity."
+  },
+  {
+   "type": "spouse",
+   "person1": "andreaPileri",
+   "person2": "concettaTerranova",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "Joint parents in the 1872 and 1875 Parco birth indexes; no marriage record found, date unknown."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "Imported GEDCOM: Family Tree.ged (2026-12-26)",
+   "type": "family recollection",
+   "review": "Initial GEDCOM intake (91 people, 143 links); verify claims against primary records."
+  },
+  {
+   "id": "S002",
+   "title": "1940 United States Federal Census",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S003",
+   "title": "U.S. Public Records Index, Volume 2",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S004",
+   "title": "U.S., Social Security Death Index, 1935-Current",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S005",
+   "title": "U.S. Public Records Index, Volume 1",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S006",
+   "title": "Web: Florida, Find A Grave Index, 1800-2012",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S007",
+   "title": "1920 United States Federal Census",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S008",
+   "title": "Ancestry Family Trees",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S009",
+   "title": "New York, Passenger Lists, 1820-1957",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S012",
+   "title": "JewishGen Online Worldwide Burial Registry (JOWBR)",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S013",
+   "title": "U.S., World War II Draft Registration Cards, 1942",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S014",
+   "title": "1910 United States Federal Census",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S015",
+   "title": "New York, State Census, 1925",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S016",
+   "title": "1930 United States Federal Census",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S018",
+   "title": "New York, State Census, 1915",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S020",
+   "title": "Palermo, Italy, Births, 1896-1905",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S021",
+   "title": "Palermo, Italy, Marriages, 1820-1895",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S022",
+   "title": "Selected U.S. Naturalization Records - Original Documents, 1790-1974",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S023",
+   "title": "U.S., World War I Draft Registration Cards, 1917-1918",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S024",
+   "title": "U.S., Find A Grave Index, 1600s-Current",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S025",
+   "title": "U.S., Social Security Applications and Claims Index, 1936-2007",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S026",
+   "title": "New York, New York, Marriage Index 1866-1937",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S027",
+   "title": "New York, New York National Guard Service Cards, 1917-1954",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S028",
+   "title": "U.S., Obituary Collection, 1930-2018",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S029",
+   "title": "New York, New York, U.S., Marriage License Indexes, 1907-2018",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S032",
+   "title": "1950 United States Federal Census",
+   "type": "secondary reference",
+   "review": "Population Schedules for the 1950 Census, 1950 - 1950"
+  },
+  {
+   "id": "S034",
+   "title": "U.S., World War II Draft Cards Young Men, 1940-1947",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S036",
+   "title": "New York, New York, U.S., Index to Birth Certificates, 1866-1909",
+   "type": "secondary reference",
+   "review": "New York City Birth Certificates"
+  },
+  {
+   "id": "S037",
+   "title": "U.S., Reports of Deaths of American Citizens Abroad, 1835-1974",
+   "type": "secondary reference",
+   "review": "Imported from GEDCOM SOUR record; verify against original."
+  },
+  {
+   "id": "S38",
+   "title": "NYC marriage certificate M-K-1927-0000657: Joseph Stone and Rose Herman, Brooklyn, 5 Jan 1927",
+   "type": "civil register",
+   "source_grade": "primary_original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "review": "Image read (C1). Blind second read agrees on Anna Cohen; fathers' names disputed (Max/Wolf; Hirsch/Herbert). Finkelstein was read on screen; the saved crop cuts it."
+  },
+  {
+   "id": "S39",
+   "title": "NYC marriage certificate M-K-1928-0009580: Max Bolnick and Florence Gross, Brooklyn, 17 Jun 1928",
+   "type": "civil register",
+   "source_grade": "primary_original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "review": "Image read (C3); blind second read agrees."
+  },
+  {
+   "id": "S40",
+   "title": "US District Court EDNY petition for naturalization no. 42649: Giuseppe Pileri (1924-27)",
+   "type": "original archival / government record",
+   "source_grade": "primary_original",
+   "url": "https://www.ancestry.com/search/collections/2280/records/3375604",
+   "review": "Image read (C4/C69); blind second read agrees except arrival year."
+  },
+  {
+   "id": "S41",
+   "title": "Passenger manifest, SS Hamburg, Palermo to New York, arr. 13 May 1914 (La Rosa family)",
+   "type": "original immigration manifest",
+   "source_grade": "primary_original",
+   "url": "https://www.ancestry.com/search/collections/7488/records/4014779804",
+   "review": "Image read (C5); blind second read agrees."
+  },
+  {
+   "id": "S42",
+   "title": "NYC death certificate D-M-1923-0021543: Ida Bolnick, Manhattan, 23 Aug 1923",
+   "type": "civil register",
+   "source_grade": "primary_original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "review": "Image read (C6). Second read disagrees on father's surname (Strashunsky vs Anoshinsky)."
+  },
+  {
+   "id": "S43",
+   "title": "NYC birth certificate B-M-1902-0052026: Max Bolnick, Manhattan, 27 Dec 1902",
+   "type": "civil register",
+   "source_grade": "primary_original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "review": "Image read (C7). Father's name reads 'Sylster' (both readers): conflicts with Rubin."
+  },
+  {
+   "id": "S44",
+   "title": "NYC birth certificate B-M-1904-0057531: Flora Gross, Manhattan, 13 Dec 1904",
+   "type": "civil register",
+   "source_grade": "primary_original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "review": "Image read (C8); blind second read agrees."
+  },
+  {
+   "id": "S45",
+   "title": "NYC birth certificate B-K-1909-0012598: Andrew Pfriender, Brooklyn, 15 Apr 1909",
+   "type": "civil register",
+   "source_grade": "primary_original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "review": "Image read (C9); blind second read agrees."
+  },
+  {
+   "id": "S46",
+   "title": "NYC marriage certificate M-Q-1928-0000428: Andrew Pfriender and Genevieve Reissman, Queens, 19 Feb 1928",
+   "type": "civil register",
+   "source_grade": "primary_original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "review": "Image read (C10); blind second read agrees."
+  },
+  {
+   "id": "S47",
+   "title": "NYC marriage certificate M-K-1908-0009303: Joseph Pfriender and Anna Holler, Brooklyn, 21 Nov 1908",
+   "type": "civil register",
+   "source_grade": "primary_original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "review": "Image read (C11); blind second read agrees."
+  },
+  {
+   "id": "S48",
+   "title": "US District Court EDNY petition for naturalization no. 42649: Giuseppe Pileri, lower part (arrival and family)",
+   "type": "original archival / government record",
+   "source_grade": "primary_original",
+   "url": "https://www.ancestry.com/search/collections/2280/records/3375604",
+   "review": "Image read (C4/C69); blind second read reads the arrival year 1901, Claude 1921."
+  },
+  {
+   "id": "S49",
+   "title": "NYC marriage return M-M-1880-0005498: Stephan Pfriender and Ida Juich (born Maier), Manhattan, return dated 25 Aug 1880",
+   "type": "civil register",
+   "source_grade": "primary_original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "review": "Image read (C12); blind second read agrees on names and parents and reads the return date 25 Aug 1880; the ceremony date is not established."
+  },
+  {
+   "id": "S50",
+   "title": "NYC death certificate D-K-1928-0009795: Ida Pfriender, Brooklyn, 28 Apr 1928",
+   "type": "civil register",
+   "source_grade": "primary_original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "review": "Image read (C13); blind second read agrees."
+  },
+  {
+   "id": "S51",
+   "title": "NYC marriage certificate M-M-1926-0033511: Rubin Bolnick and Minnie Slatkowitz, Manhattan, 30 Oct 1926",
+   "type": "civil register",
+   "source_grade": "primary_original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "review": "Image read (C15); blind second read done (see research/second-readings)."
+  },
+  {
+   "id": "S52",
+   "title": "NYC birth certificate B-K-1902-0002903: Joe Stone, Brooklyn, 17 Jan 1902",
+   "type": "civil register",
+   "source_grade": "primary_original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "review": "Image read (C16); blind second read done (see research/second-readings)."
+  },
+  {
+   "id": "S53",
+   "title": "NYC marriage return M-K-1895-0004035: Max Stone and Annie Cohn, Brooklyn, 1 Sep 1895",
+   "type": "civil register",
+   "source_grade": "primary_original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "review": "Image read (C17); blind second read done (see research/second-readings)."
+  },
+  {
+   "id": "S54",
+   "title": "NYC birth certificate B-M-1893-0042638: Cecilie Gross, Manhattan, 22 Oct 1893",
+   "type": "civil register",
+   "source_grade": "primary_original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "review": "Image read (C19); blind second read done (see research/second-readings)."
+  },
+  {
+   "id": "S55",
+   "title": "NYC death certificate D-K-1941-0010408: Jacob Gross, Brooklyn, 14 May 1941",
+   "type": "civil register",
+   "source_grade": "primary_original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "review": "Image read (C20); informant wife Lena; blind second read agrees."
+  },
+  {
+   "id": "S56",
+   "title": "NYC death certificate D-K-1899-0015303: Rudolph Holler, Brooklyn, 3 Sep 1899",
+   "type": "civil register",
+   "source_grade": "primary_original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "review": "Image read (C21); blind second read agrees on father Coelestine and reads mother 'Apolonia Holler nee D[?]ig' (Deig), compatible with but not a reading of Fleig."
+  },
+  {
+   "id": "S57",
+   "title": "Passenger list, La Normandie, Le Havre to New York, arr. 23 Feb 1893 (Holler family)",
+   "type": "original immigration manifest",
+   "source_grade": "primary_original",
+   "url": "https://www.ancestry.com/search/collections/7488/records/4000205147",
+   "review": "Image read on screen (C23), not saved."
+  },
+  {
+   "id": "S58",
+   "title": "Campobello di Mazara, Nati 1909, act 59: Francesca La Rosa (Archivio di Stato di Trapani, Antenati)",
+   "type": "civil register",
+   "source_grade": "primary_original",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua16096192/5dyk8yG",
+   "review": "Image read (C57); blind second read done (see research/second-readings)."
+  },
+  {
+   "id": "S59",
+   "title": "Parco (Altofonte), Nati, decennial index 1876-1885: 'Pileri Giuseppe di Andrea', 1880, act 22",
+   "type": "civil register",
+   "source_grade": "primary_derivative",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua36076114",
+   "review": "Index page image read (C58). The 1880 register itself is not online."
+  },
+  {
+   "id": "S60",
+   "title": "Parco (Altofonte), Nati 1904, acts 12-23 (Antenati)",
+   "type": "civil register",
+   "source_grade": "primary_original",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua36081032",
+   "review": "Images read (C70): no Andrea Pileri birth 10-28 Jan 1904; an Andrea Pileri, farmer, witnesses acts 18 and 22 (age read 40s or 60s; unusable)."
+  },
+  {
+   "id": "S61",
+   "title": "US and NY State censuses 1900-1950 read on Ancestry (index entries R1-R28; see research/verification-log.md)",
+   "type": "census",
+   "source_grade": "primary_derivative",
+   "url": "https://www.ancestry.com/search/collections/2442/",
+   "review": "Index entries; the 1930 Peleri page (R21) was image-read."
+  },
+  {
+   "id": "S62",
+   "title": "1930 US census, Brooklyn ED 24-373 sheet 10A: Peleri household (Andrew, Frances, Lena)",
+   "type": "census",
+   "source_grade": "primary_original",
+   "url": "https://www.ancestry.com/search/collections/6224/records/39942311",
+   "review": "Image read (R21); blind second read agrees."
+  },
+  {
+   "id": "S63",
+   "title": "Ancestry passenger lists: Andrea Pileri arr. NY 24 Jan 1921 (ss Argentina); Giuseppe Pileri arr. Philadelphia 18 Feb 1921",
+   "type": "published transcription / index",
+   "source_grade": "primary_derivative",
+   "url": "https://www.ancestry.com/search/collections/7488/records/4024995722",
+   "review": "Index entries (C67, C68)."
+  },
+  {
+   "id": "S64",
+   "title": "Germany, Select Births and Baptisms, 1558-1898 (FamilySearch extraction; Grafenhausen and Aixheim Catholic parishes)",
+   "type": "published transcription / index",
+   "source_grade": "primary_derivative",
+   "url": "https://www.ancestry.com/search/collections/9866/",
+   "review": "Index only (C24, C27, C28, C30, C32, C34, C37, C39, C42, C44, C46). FHL film images not yet read."
+  },
+  {
+   "id": "S65",
+   "title": "Germany, Select Marriages, 1558-1929 (FamilySearch extraction; Grafenhausen and Aixheim Catholic parishes)",
+   "type": "published transcription / index",
+   "source_grade": "primary_derivative",
+   "url": "https://www.ancestry.com/search/collections/9870/",
+   "review": "Index only (C25, C26, C29, C31, C33, C35, C36, C38, C40, C41, C43, C45, C47, C48). FHL film images not yet read."
+  },
+  {
+   "id": "S66",
+   "title": "Italy, Trapani, Civil Registration (State Archive), FamilySearch index (Campobello di Mazara and Castelvetrano)",
+   "type": "published transcription / index",
+   "source_grade": "primary_derivative",
+   "url": "https://www.familysearch.org/search/record/results",
+   "review": "Index only (C49, C51-C55, C60-C66)."
+  },
+  {
+   "id": "S67",
+   "title": "FamilySearch naturalization indexes: Francesca La Rosa Pileri (1936, 1940); Gioacchino La Rosa (1925)",
+   "type": "published transcription / index",
+   "source_grade": "primary_derivative",
+   "url": "https://www.familysearch.org/search/record/results",
+   "review": "Index only (C50, C51 note)."
+  },
+  {
+   "id": "S68",
+   "title": "1920 US census, Manhattan ED 1191, sheets 17B-18A: Rubin Bolnick household",
+   "type": "census",
+   "source_grade": "primary_original",
+   "url": "https://www.ancestry.com/search/collections/6061/",
+   "review": "Image read (C71). Blind second read agrees on names, relationships and occupation; Rubin's age read 41 (Claude) or 44 (Codex)."
+  },
+  {
+   "id": "S69",
+   "title": "US WWII draft registration card 1942, serial U2322, Local Board 169 Kings: Rubin Bolnick",
+   "type": "original military record",
+   "source_grade": "primary_original",
+   "url": "https://www.ancestry.com/search/collections/1002/",
+   "review": "Image read (C72); blind second read agrees on every field."
+  },
+  {
+   "id": "S70",
+   "title": "New York City Death Index 1949-1965: Rubin Bolnick, d. 8 Feb 1950, Brooklyn, cert. 2837",
+   "type": "published transcription / index",
+   "source_grade": "primary_derivative",
+   "url": "https://www.ancestry.com/search/collections/",
+   "review": "Index only (C73). A second index gives b. 4 Dec 1879."
+  },
+  {
+   "id": "S71",
+   "title": "Find a Grave memorial 80994552 and JOWBR entry: Rubin Bolnick, Mount Zion Cemetery, Maspeth (Wilkomirer Progressive Young Men's plot)",
+   "type": "cemetery memorial / index",
+   "source_grade": "primary_derivative",
+   "url": "https://www.findagrave.com/memorial/80994552",
+   "review": "Memorial transcription and JOWBR index (C74, C75): 'Reuvin son of Shmuel', aged 70. JOWBR's 1940 death year conflicts with C72 and C73. Family links on the memorial are leads only."
+  },
+  {
+   "id": "S72",
+   "title": "Passenger manifest, Bremen to New York, arr. 4 Dec 1900, sheet 229 line 11: Rubin Bolnik",
+   "type": "original immigration manifest",
+   "source_grade": "primary_original",
+   "url": "https://www.ancestry.com/search/collections/7488/",
+   "review": "Image read (C76). Blind second read agrees on name, age 21 and the Brooklyn cousin; disagrees on occupation (painter/joiner) and last residence (Gelwan/Janow)."
+  },
+  {
+   "id": "S73",
+   "title": "Naturalization index: Rubin Blnick (Balnick), naturalized 24 May 1906, arrival 4 Dec 1900",
+   "type": "published transcription / index",
+   "source_grade": "primary_derivative",
+   "url": "https://www.ancestry.com/search/collections/",
+   "review": "Index only (C77); papers not read."
+  },
+  {
+   "id": "S74",
+   "title": "Find a Grave memorial 167158370: Ida Stroshinsky Bolnick, quoting the FamilySearch NYC Municipal Deaths index (cert 21543)",
+   "type": "cemetery memorial / index",
+   "source_grade": "primary_derivative",
+   "url": "https://www.findagrave.com/memorial/167158370",
+   "review": "Memorial quoting an independent index of Ida's death certificate (C78): father Eli Strashunsky, mother Merian Cohen."
+  },
+  {
+   "id": "S75",
+   "title": "Headstone of Ida Bolnick, Mount Zion Cemetery, Maspeth (photograph on Find a Grave 167158370)",
+   "type": "original gravestone / cemetery record",
+   "source_grade": "primary_original",
+   "url": "https://www.findagrave.com/memorial/167158370/ida-bolnick/photo",
+   "review": "Photograph read (C79): 'Chaya Gitel bat R' Eliyahu', d. 12 Elul 5683; 'Ida Bolnick, died Aug. 23, 1923, age 42'."
+  },
+  {
+   "id": "S76",
+   "title": "Passenger manifest, ss Argentina, Palermo to New York, arr. 24 Jan 1921, list 36 line 25: Andrea Pileri",
+   "type": "original immigration manifest",
+   "source_grade": "primary_original",
+   "url": "https://www.ancestry.com/search/collections/7488/records/4024995722",
+   "review": "Image read (C80): father Giuseppe Pileri, Palermo; uncle Salvatore Pileri, New York."
+  },
+  {
+   "id": "S77",
+   "title": "FamilySearch index, Italy, Palermo, Civil Registration (State Archive): Parco births of Salvatore (1872) and Giuseppa (1875) Pileri, children of Andrea Pileri and Concetta Terranova; Giuseppa's 1906 marriage",
+   "type": "published transcription / index",
+   "source_grade": "primary_derivative",
+   "url": "https://www.familysearch.org/search/record/results",
+   "review": "Index only (C81)."
+  },
+  {
+   "id": "S78",
+   "title": "FamilySearch indexes, New York: Salvatore Pileri (naturalization, NUMIDENT, 1917 marriage, 1948 death)",
+   "type": "published transcription / index",
+   "source_grade": "primary_derivative",
+   "url": "https://www.familysearch.org/search/record/results",
+   "review": "Index only (C82): naturalization b. 11 Nov 1872 Parco; NUMIDENT parents Andrew Pileri and Concetta Terranova; 1917 marriage parents Andrea and 'Co... Terano...'; d. Brooklyn 5 Apr 1948, where the death index gives birth year 1876 and mother 'Maria' (conflicts)."
+  }
+ ]
+}
