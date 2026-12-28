@@ -785,7 +785,7 @@
    "name": "Jacob Gross",
    "aliases": [],
    "sex": "M",
-   "summary": "The 1941 Brooklyn death (D-K-1941-0010408) once attached here belongs to another Jacob Gross, b. Russia, of 108 Hopkins St, whose wife Lena was b. Austria (1940 census, C257). Our Jacob probably died before Jan 1920, when Lena is first listed as a widow; death not yet found.",
+   "summary": "The 1941 Brooklyn death (D-K-1941-0010408) once attached here belongs to another Jacob Gross, b. Russia, of 108 Hopkins St, whose wife Lena was b. Austria (1940 census, C257). His own death is D-K-1917-0022487: 20 Nov 1917 at 389 Atkins Ave, the address his daughter Celia gave in May 1916 (C260).",
    "events": [
     {
      "type": "residence",
@@ -863,6 +863,17 @@
       47.2,
       19.5
      ]
+    },
+    {
+     "type": "death",
+     "date": "20 Nov 1917",
+     "place": "389 Atkins Ave, Brooklyn, New York",
+     "status": "strongly_supported",
+     "source": "S141",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -875,7 +886,8 @@
     "S120",
     "S122",
     "S44",
-    "S54"
+    "S54",
+    "S141"
    ]
   },
   {
@@ -7058,6 +7070,52 @@
    "sources": [
     "S137"
    ]
+  },
+  {
+   "id": "josephGrossSr",
+   "name": "Joseph Gross",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of Jacob Gross, per Jacob's 1917 death certificate (C260). Single document.",
+   "events": [
+    {
+     "type": "birth",
+     "place": "Austria-Hungary",
+     "status": "likely",
+     "source": "S141",
+     "geo": [
+      47.2,
+      19.5
+     ]
+    }
+   ],
+   "sources": [
+    "S141"
+   ]
+  },
+  {
+   "id": "selmaFriedman",
+   "name": "Selma Friedman",
+   "aliases": [
+    "Zelma Friedman"
+   ],
+   "sex": "F",
+   "summary": "Mother of Jacob Gross (maiden name), per Jacob's 1917 death certificate (C260). Single document.",
+   "events": [
+    {
+     "type": "birth",
+     "place": "Austria-Hungary",
+     "status": "likely",
+     "source": "S141",
+     "geo": [
+      47.2,
+      19.5
+     ]
+    }
+   ],
+   "sources": [
+    "S141"
+   ]
   }
  ],
  "relationships": [
@@ -9267,6 +9325,31 @@
    "person2": "catharineFink",
    "status": "likely",
    "basis": "marriage_record"
+  },
+  {
+   "type": "parent",
+   "parent": "josephGrossSr",
+   "child": "jacobGross",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "certificate",
+   "note": "Jacob's 1917 death certificate; single document, Codex blind read agrees (C260)."
+  },
+  {
+   "type": "parent",
+   "parent": "selmaFriedman",
+   "child": "jacobGross",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "certificate",
+   "note": "Jacob's 1917 death certificate; single document, Codex blind read agrees (C260)."
+  },
+  {
+   "type": "spouse",
+   "person1": "josephGrossSr",
+   "person2": "selmaFriedman",
+   "status": "likely",
+   "basis": "certificate"
   }
  ],
  "sources": [
@@ -10373,6 +10456,15 @@
    "url": "https://www.ancestry.com/search/collections/6061/records/87200170",
    "review": "Image read (C255). Blind Codex read agrees on names, ages and relationships (reads Rose as 'Rae'). Annie 52, widowed, immigrated 1885, naturalized 1902, cannot read or write; Jennie 24, Samuel 23, Rose 19, Flora 17, Morris 16.",
    "year": 1166
+  },
+  {
+   "id": "S141",
+   "title": "NYC death certificate D-K-1917-0022487: Jacob Gross, Brooklyn, 20 Nov 1917",
+   "type": "death_certificate",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/5094828",
+   "review": "Image read by Claude (C260); Codex blind read agrees. 389 Atkins Ave; married; metal polisher; b. 23 Nov 1876 Austria-Hungary; 28 yrs in US; father Joseph Gross, mother Selma Friedman; buried Mt. Carmel.",
+   "year": 1917,
+   "transcription": "| Field | Transcription |\n|---|---|\n| Place of death — borough | Brooklyn |\n| Street address | 389 Atkins Ave. |\n| Character of premises | Private |\n| Full name | Jacob Gross |\n| Sex | Male |\n| Color or race | White |\n| Marital status | Married |\n| Date of birth | November 23rd, 1876 |\n| Age | 40 years, 11 months, 27 days |\n| Occupation | Metal polisher |\n| Birthplace | Austria-Hungary |\n| Years in United States | 28 years |\n| Years in New York City | 28 years |\n| Father’s name | Joseph Gross |\n| Father’s birthplace | Austria-Hungary |\n| Mother’s maiden name | Selma Friedman |\n| Mother’s birthplace | Austria-Hungary |\n| Date of death | November 20th, 1917 |\n| Time of death | 12:40 A.M. |\n| Physician attended deceased | October 28th, 1917, to November 20th, 1917 |\n| Last seen alive | November 19th, 1917 |\n| Cause of death | “Pneumonia after prolonged chronic Lead poisoning” |\n| Duration | 6 months |\n| Contributory cause | Pneumonia |\n| Contributory duration | 2 days |\n| Physician | Arnold J. Selove [?], M.D. |\n| Physician’s address | 472 West End Ave. |\n| Physician’s certification date | November 20, 1917 |\n| Place of burial | Mt. Carmel Ce[?] |\n| Date of burial | November 20, 1917 |\n| Undertaker | E. J. Morris [?] |\n| Undertaker’s address | 171 [remaining address illegible] [?] |\n| Date filed | NOV 20 1917 |\n| Certificate number | 22487 |\n| Registered number | 22487 |"
   }
  ]
 }
