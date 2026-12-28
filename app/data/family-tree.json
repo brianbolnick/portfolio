@@ -4987,11 +4987,11 @@
     "Maria Accardi"
    ],
    "sex": "F",
-   "summary": "Married Pietro Indelicato in Campobello on 21 Nov 1865, aged 21.",
+   "summary": "Born in Campobello on 28 Jan 1845; married Pietro Indelicato there on 21 Nov 1865.",
    "events": [
     {
      "type": "birth",
-     "date": "abt 1844",
+     "date": "28 Jan 1845",
      "place": "Campobello di Mazara, Trapani, Sicily",
      "status": "likely",
      "source": "S66",
@@ -5231,6 +5231,121 @@
     "Andrea Accardi"
    ],
    "sex": "M",
+   "summary": "Farm worker of Via San Michele, Campobello. Married Anna Gentile in 1832; died 4 Jan 1856, aged 50.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1806",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
+    },
+    {
+     "type": "marriage",
+     "date": "30 Aug 1832",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
+    },
+    {
+     "type": "death",
+     "date": "4 Jan 1856",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "documented",
+     "source": "S84",
+     "geo": [
+      37.64,
+      12.75
+     ]
+    }
+   ],
+   "sources": [
+    "S66",
+    "S84"
+   ]
+  },
+  {
+   "id": "annaGentile",
+   "name": "Anna Gentile",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Married Andrea Accardo in 1832, about 16; died in Campobello on 21 May 1861.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1816",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
+    },
+    {
+     "type": "marriage",
+     "date": "30 Aug 1832",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
+    },
+    {
+     "type": "death",
+     "date": "21 May 1861",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
+    }
+   ],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "antoninoAccardo",
+   "name": "Antonino Accardo",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S66",
+    "S84"
+   ]
+  },
+  {
+   "id": "lauraGiorgio",
+   "name": "Laura Giorgio",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S66",
+    "S84"
+   ]
+  },
+  {
+   "id": "giuseppeGentile",
+   "name": "Giuseppe Gentile",
+   "aliases": [],
+   "sex": "M",
    "summary": "",
    "events": [],
    "sources": [
@@ -5238,8 +5353,8 @@
    ]
   },
   {
-   "id": "annaGentile",
-   "name": "Anna Gentile",
+   "id": "ninfaAccardo",
+   "name": "Ninfa Accardo",
    "aliases": [],
    "sex": "F",
    "summary": "",
@@ -6923,7 +7038,7 @@
    "child": "mariaAccardo",
    "status": "likely",
    "basis": "secondary_compilation",
-   "note": "Named as the bride's parents in the 1865 marriage index, act 53 (C134)."
+   "note": "Named as her parents in her 1845 birth index and her 1865 marriage index (C134, C135)."
   },
   {
    "type": "parent",
@@ -6931,14 +7046,15 @@
    "child": "mariaAccardo",
    "status": "likely",
    "basis": "secondary_compilation",
-   "note": "Named as the bride's parents in the 1865 marriage index, act 53 (C134)."
+   "note": "Named as her parents in her 1845 birth index and her 1865 marriage index (C134, C135)."
   },
   {
    "type": "spouse",
    "person1": "andreaAccardo",
    "person2": "annaGentile",
    "status": "likely",
-   "basis": "secondary_compilation"
+   "basis": "secondary_compilation",
+   "note": "1832 marriage index; his 1856 death act; her 1861 death index."
   },
   {
    "type": "spouse",
@@ -6947,6 +7063,52 @@
    "status": "likely",
    "basis": "secondary_compilation",
    "note": "Marriage index, Campobello, 21 Nov 1865 (C134)."
+  },
+  {
+   "type": "parent",
+   "parent": "antoninoAccardo",
+   "child": "andreaAccardo",
+   "status": "documented",
+   "basis": "original_record",
+   "note": "Named as father in Andrea's 1856 death act, image read with a blind second read (C135); also in his 1832 marriage index."
+  },
+  {
+   "type": "parent",
+   "parent": "lauraGiorgio",
+   "child": "andreaAccardo",
+   "status": "documented",
+   "basis": "original_record",
+   "note": "Named as mother in Andrea's 1856 death act, image read with a blind second read (C135); also in his 1832 marriage index."
+  },
+  {
+   "type": "parent",
+   "parent": "giuseppeGentile",
+   "child": "annaGentile",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "Named as father in Anna's 1832 marriage and 1861 death indexes (C135)."
+  },
+  {
+   "type": "parent",
+   "parent": "ninfaAccardo",
+   "child": "annaGentile",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "Named as mother in Anna's 1832 marriage and 1861 death indexes (C135)."
+  },
+  {
+   "type": "spouse",
+   "person1": "antoninoAccardo",
+   "person2": "lauraGiorgio",
+   "status": "documented",
+   "basis": "original_record"
+  },
+  {
+   "type": "spouse",
+   "person1": "giuseppeGentile",
+   "person2": "ninfaAccardo",
+   "status": "likely",
+   "basis": "secondary_compilation"
   }
  ],
  "sources": [
@@ -7576,6 +7738,15 @@
    "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1422817/5GV2WP2",
    "review": "Image read (C132); blind second read agrees. 12 Jul 1842, Rosa Tortorici, 64, widow of Vito Scirica, born in Menfi, Via San Leonardo; daughter of the late Antonino, farmer of Menfi, and the late Catarina Vivona.",
    "year": 1842
+  },
+  {
+   "id": "S84",
+   "title": "Campobello civil death register 1856, act 2: Andrea Accardo",
+   "type": "civil registration image",
+   "source_grade": "original",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1392136/02OJMWn",
+   "review": "Image read (C135); blind second read agrees on name, age, parents. 4 Jan 1856, Andrea Accardo, 50, farm worker, born in Campobello, Via San Michele; husband of Anna Gentile (second reader unsure of the surname); son of the late Antonino and the late Laura Giorgio.",
+   "year": 1856
   }
  ]
 }
