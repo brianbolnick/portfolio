@@ -3516,11 +3516,23 @@
      "date": "before 1920",
      "status": "likely",
      "source": "S007"
+    },
+    {
+     "type": "death",
+     "date": "26 Oct 1919",
+     "place": "Methodist Episcopal Hospital, Brooklyn, New York",
+     "status": "candidate",
+     "source": "S86",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
     "S001",
-    "S79"
+    "S79",
+    "S86"
    ]
   },
   {
@@ -7761,6 +7773,15 @@
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/1562993",
    "review": "Image read (C140) with blind second read. Father Heal Herman (second reader: Isaac?), 40, tailor, b. Russia; mother Annie, maiden name Chaycho/Cherycho, 34, b. Russia; 421 Humboldt St. Candidate for Murray Herman only: the maiden name conflicts with Finkelstein on Rose's 1927 marriage.",
    "year": 1904
+  },
+  {
+   "id": "S86",
+   "title": "Brooklyn death certificate D-K-1919-0021000: Hill Herman, 26 Oct 1919",
+   "type": "civil registration image",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/5273055",
+   "review": "Image read (C142) with blind second read, which agrees on every key field. Hill Herman, married, 52, merchant, b. Russia, 35 years in the US; father Hyman Herman, mother Florence; 2599 Atlantic Ave; died Methodist Episcopal Hospital, Brooklyn; buried Bayside Cemetery. Candidate for Chiel (Hil) Herman: name and timing fit, but no record yet ties him to Anna or the children.",
+   "year": 1919
   }
  ]
 }
