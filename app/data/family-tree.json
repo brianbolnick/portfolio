@@ -856,11 +856,15 @@
    "name": "Lena Bleier",
    "aliases": [
     "Lena Blair",
+    "Lena Brull",
+    "Lena Gross",
+    "Lina Bleyer",
+    "Lina Brull",
     "Lina Gross",
-    "Lena Gross"
+    "Linna Gross"
    ],
    "sex": "F",
-   "summary": "The tree's March 1904 death belonged to another Lena Gross: she bore Flora in Dec 1904. A Lena Gross was Jacob's informant in May 1941, yet census entries show her widowed in 1920-1940; resolve which household is hers.",
+   "summary": "The tree's March 1904 death belonged to another Lena Gross: she bore Flora in Dec 1904. A Lena Gross was Jacob's informant in May 1941, yet census entries show her widowed in 1920-1940; resolve which household is hers. Likely the Lena Bleier (b. ~1873 Hungary, daughter of Herman Bleier and Regi Keller) who married Julius/Harry Brull in 1889 and had Davis (1890) and Fany (1892) before marrying Jacob Gross.",
    "events": [
     {
      "type": "residence",
@@ -993,22 +997,36 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "marriage",
+     "date": "1 Dec 1889",
+     "place": "Manhattan, New York",
+     "status": "likely",
+     "source": "S98",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     }
    ],
    "sources": [
     "S001",
-    "S008",
     "S002",
-    "S018",
-    "S015",
     "S007",
-    "S016",
+    "S008",
     "S014",
+    "S015",
+    "S016",
+    "S018",
+    "S025",
+    "S100",
     "S44",
     "S54",
     "S55",
-    "S025",
-    "S81"
+    "S81",
+    "S98",
+    "S99"
    ]
   },
   {
@@ -5973,6 +5991,141 @@
    "sources": [
     "S96"
    ]
+  },
+  {
+   "id": "hermanBleier",
+   "name": "Herman Bleier",
+   "aliases": [
+    "Hermann Bleier"
+   ],
+   "sex": "M",
+   "summary": "Father of Lena (1889) and Sarah (1891) Bleier, both born in Hungary.",
+   "events": [],
+   "sources": [
+    "S98",
+    "S101"
+   ]
+  },
+  {
+   "id": "regiKeller",
+   "name": "Regi Keller",
+   "aliases": [
+    "Regina Keller"
+   ],
+   "sex": "F",
+   "summary": "Mother of Lena and Sarah Bleier.",
+   "events": [],
+   "sources": [
+    "S98",
+    "S101"
+   ]
+  },
+  {
+   "id": "sarahBleier",
+   "name": "Sarah Bleier",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Lena's sister: same parents on both marriage certificates.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1873",
+     "place": "Hungary",
+     "status": "likely",
+     "source": "S101",
+     "geo": [
+      47.2,
+      19.5
+     ]
+    },
+    {
+     "type": "marriage",
+     "date": "1 Sep 1891",
+     "place": "Manhattan, New York",
+     "status": "documented",
+     "source": "S101",
+     "geo": [
+      40.78,
+      -73.97
+     ]
+    }
+   ],
+   "sources": [
+    "S101"
+   ]
+  },
+  {
+   "id": "juliusBrull",
+   "name": "Julius (Harry) Brull",
+   "aliases": [
+    "Harry Brull"
+   ],
+   "sex": "M",
+   "summary": "Lena Bleier's first husband. Julius on the 1889 marriage, Harry on both children's births.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1866",
+     "place": "Hungary",
+     "status": "likely",
+     "source": "S98",
+     "geo": [
+      47.2,
+      19.5
+     ]
+    }
+   ],
+   "sources": [
+    "S98",
+    "S99",
+    "S100"
+   ]
+  },
+  {
+   "id": "davisBrull",
+   "name": "Davis Brull",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Son of Harry Brull and Lina Bleyer; half-brother of Flora Gross if the identity holds.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "11 Jul 1890",
+     "place": "266 Stanton St, Manhattan",
+     "status": "documented",
+     "source": "S99",
+     "geo": [
+      40.78,
+      -73.97
+     ]
+    }
+   ],
+   "sources": [
+    "S99"
+   ]
+  },
+  {
+   "id": "fanyBrull",
+   "name": "Fany Brull",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Daughter of Harry Brull and Lina Bleyer; half-sister of Flora Gross if the identity holds.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "6 Feb 1892",
+     "place": "E 5th/6th St, Manhattan",
+     "status": "documented",
+     "source": "S100",
+     "geo": [
+      40.78,
+      -73.97
+     ]
+    }
+   ],
+   "sources": [
+    "S100"
+   ]
   }
  ],
  "relationships": [
@@ -7872,6 +8025,81 @@
    "person2": "josephineBreineis",
    "status": "likely",
    "basis": "death_certificate"
+  },
+  {
+   "type": "parent",
+   "parent": "hermanBleier",
+   "child": "lenaBleierOr",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "certificate+identity",
+   "note": "Named on the 1889 Brull-Bleier marriage; that bride is likely our Lena (C163)."
+  },
+  {
+   "type": "parent",
+   "parent": "regiKeller",
+   "child": "lenaBleierOr",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "certificate+identity"
+  },
+  {
+   "type": "spouse",
+   "person1": "hermanBleier",
+   "person2": "regiKeller",
+   "status": "likely",
+   "basis": "certificates"
+  },
+  {
+   "type": "parent",
+   "parent": "hermanBleier",
+   "child": "sarahBleier",
+   "parent_kind": "biological",
+   "status": "documented"
+  },
+  {
+   "type": "parent",
+   "parent": "regiKeller",
+   "child": "sarahBleier",
+   "parent_kind": "biological",
+   "status": "documented"
+  },
+  {
+   "type": "spouse",
+   "person1": "juliusBrull",
+   "person2": "lenaBleierOr",
+   "status": "likely",
+   "basis": "certificate+identity",
+   "note": "Married 1 Dec 1889; ended by 1893 (no death or divorce found)."
+  },
+  {
+   "type": "parent",
+   "parent": "juliusBrull",
+   "child": "davisBrull",
+   "parent_kind": "biological",
+   "status": "likely",
+   "note": "Father named Harry on the birth."
+  },
+  {
+   "type": "parent",
+   "parent": "lenaBleierOr",
+   "child": "davisBrull",
+   "parent_kind": "biological",
+   "status": "candidate"
+  },
+  {
+   "type": "parent",
+   "parent": "juliusBrull",
+   "child": "fanyBrull",
+   "parent_kind": "biological",
+   "status": "likely"
+  },
+  {
+   "type": "parent",
+   "parent": "lenaBleierOr",
+   "child": "fanyBrull",
+   "parent_kind": "biological",
+   "status": "candidate"
   }
  ],
  "sources": [
@@ -8618,6 +8846,42 @@
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/6929610",
    "review": "Image read by Claude (C159) and Codex blind read (agrees). 1708 Linden St, Queens; married, wife Jennie (informant); b. 10 Jul 1882 New York; laborer, paperbox factory; father Charles Reissman b. Germany, mother Anna Petry b. Germany; buried Lutheran Cem. 14 Jan 1941; funeral director Jacob Stenger (same as Jennie 1945).",
    "year": 1941
+  },
+  {
+   "id": "S98",
+   "title": "Marriage certificate M-M-1889-0013226: Julius Brull and Lena Bleier, Manhattan, 1 Dec 1889",
+   "type": "certificate",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/7951369",
+   "review": "Image read by Claude and Codex blind read (agree). Bride Lena Bleier, 246 Stanton St, 17, b. Hungary, father Herman Bleier, mother Regi Keller, first marriage. Groom Julius Brull, 24, tailor, b. Hungary, father Leopold Brull, mother Fani Politzer. Congr. Ohab Zedek, Rev. Herman Helfgott (C162).",
+   "year": 1889
+  },
+  {
+   "id": "S99",
+   "title": "Birth certificate B-M-1890-0021365: Davis Brull, b. 11 Jul 1890, 266 Stanton St",
+   "type": "certificate",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/360850",
+   "review": "Claude and Codex agree. Father Harry Brull, 24, tailor; mother Lina, maiden name Bleyer, 18, b. Hungary; 1st child (C163).",
+   "year": 1890
+  },
+  {
+   "id": "S100",
+   "title": "Birth certificate B-M-1892-0005356: Fany Brull, b. 6 Feb 1892, E 5th/6th St",
+   "type": "certificate",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/576870",
+   "review": "Claude and Codex agree. Father Harry Brull, 26, tailor, b. Hungary; mother Lina Brull, maiden name Bleyer, 20, b. Hungary; previous children 2, living 2 (C163).",
+   "year": 1892
+  },
+  {
+   "id": "S101",
+   "title": "Marriage certificate M-M-1891-0010739: Sarah Bleier, Manhattan, 1 Sep 1891",
+   "type": "certificate",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/11805313",
+   "review": "Image read by Claude, front only. Bride Sarah Bleier, 118 Columbia St, 18, b. Hungary, father Hermann Bleier, mother Regina Keller (C162). Groom surname unclear (Yonap?). No Codex read: used only to show a sibling.",
+   "year": 1891
   }
  ]
 }
