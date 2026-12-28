@@ -7744,13 +7744,15 @@
    "id": "sophieMagdaleneReissmann",
    "name": "Sophie Magdalene (divorced Reißmann)",
    "aliases": [
+    "Sophie Magdalene Dorothee Weise (probable)",
     "Sophie Magdalene Reißmann"
    ],
    "sex": "F",
-   "summary": "Of Kahla; mother of Charlotte Marie Rink (illegitimate), grandmother of Charles Reissman. Maiden name not stated; 'Reißmann' read at 65% by the blind read (C319).",
+   "summary": "Of Kahla; mother of Charlotte Marie Rink (illegitimate), grandmother of Charles Reissman. Maiden name not stated; 'Reißmann' read at 65% by the blind read (C319). Probably Sophie Magdalene Dorothee Weise of Reinstädt, who married Johann August Theodor Reißmann of Kahla on 28 Nov 1820 (S167); he had a new wife by 1838, fitting a divorce. Not yet proven; Charlotte's own baptism not found (C321).",
    "events": [],
    "sources": [
-    "S166"
+    "S166",
+    "S167"
    ]
   }
  ],
@@ -11371,6 +11373,11 @@
    "id": "S166",
    "title": "Kahla (Sachsen-Altenburg) Lutheran baptisms 1842, church-book duplicate, no. 19: Christian Carl, illegitimate, born 5 May 1842 5 a.m., baptized 8 May 1842 by Diac. Seidel; mother Charlotte Marie Rink, illegitimate daughter of Fr. Sophie Magdalene, divorced Reißmann, of Kahla; her first illegitimate child; father column blank",
    "year": 1842
+  },
+  {
+   "id": "S167",
+   "title": "Geunitz/Reinstädt (Pfarrei Könitz) Lutheran marriages 1820, church-book duplicate, no. 7: 28 Nov 1820, Reinstädt, Johann August Theodor Reißmann, citizen and Galanteriehändler (fancy-goods dealer) in Kahla, son of Mstr. Johann Heinrich Adolph Reißmann, citizen of Kahla, x Sophie Magdalene Dorothee Weise, 5th child and 3rd daughter of Johann Heinrich Weise of Reinstädt",
+   "year": 1820
   }
  ]
 }
