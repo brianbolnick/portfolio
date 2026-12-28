@@ -7208,11 +7208,29 @@
       48.0,
       8.2
      ]
+    },
+    {
+     "type": "birth",
+     "date": "8 Oct 1825",
+     "status": "possible",
+     "source": "S148"
+    },
+    {
+     "type": "marriage",
+     "date": "13 Feb 1854",
+     "place": "Waldkirch, Baden, Germany",
+     "status": "likely",
+     "source": "S148",
+     "geo": [
+      48.0,
+      8.2
+     ]
     }
    ],
    "sources": [
     "S137",
-    "S147"
+    "S147",
+    "S148"
    ]
   },
   {
@@ -7236,11 +7254,29 @@
       48.0,
       8.2
      ]
+    },
+    {
+     "type": "birth",
+     "date": "22 Oct 1828",
+     "status": "possible",
+     "source": "S148"
+    },
+    {
+     "type": "marriage",
+     "date": "13 Feb 1854",
+     "place": "Waldkirch, Baden, Germany",
+     "status": "likely",
+     "source": "S148",
+     "geo": [
+      48.0,
+      8.2
+     ]
     }
    ],
    "sources": [
     "S137",
-    "S147"
+    "S147",
+    "S148"
    ]
   },
   {
@@ -7368,6 +7404,50 @@
    ],
    "sources": [
     "S145"
+   ]
+  },
+  {
+   "id": "josephWeinmann",
+   "name": "Joseph Weinmann",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Named as a parent in the 1854 Waldkirch marriage index (S148). Index only; image restricted; graded possible (C276).",
+   "events": [],
+   "sources": [
+    "S148"
+   ]
+  },
+  {
+   "id": "mariaAnnaGung",
+   "name": "Maria Anna Gung",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Named as a parent in the 1854 Waldkirch marriage index (S148). Index only; image restricted; graded possible (C276).",
+   "events": [],
+   "sources": [
+    "S148"
+   ]
+  },
+  {
+   "id": "ulrichGampp",
+   "name": "Ulrich Gampp",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Named as a parent in the 1854 Waldkirch marriage index (S148). Index only; image restricted; graded possible (C276).",
+   "events": [],
+   "sources": [
+    "S148"
+   ]
+  },
+  {
+   "id": "kreszentiaHilpert",
+   "name": "Kreszentia Hilpert",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Named as a parent in the 1854 Waldkirch marriage index (S148). Index only; image restricted; graded possible (C276).",
+   "events": [],
+   "sources": [
+    "S148"
    ]
   }
  ],
@@ -9639,6 +9719,58 @@
    "status": "likely",
    "basis": "certificate",
    "note": "Anna Maria Reissman's 1909 death certificate; father's field reads only 'Peterli'. Codex blind read agrees (C266)."
+  },
+  {
+   "type": "parent",
+   "parent": "josephWeinmann",
+   "child": "johannWeinmannSr",
+   "parent_kind": "biological",
+   "status": "possible",
+   "basis": "church_index",
+   "note": "Index only (1854 Waldkirch marriage, S148); image restricted at FamilySearch. Possible until the register image is read."
+  },
+  {
+   "type": "parent",
+   "parent": "mariaAnnaGung",
+   "child": "johannWeinmannSr",
+   "parent_kind": "biological",
+   "status": "possible",
+   "basis": "church_index",
+   "note": "Index only (1854 Waldkirch marriage, S148); image restricted at FamilySearch. Possible until the register image is read."
+  },
+  {
+   "type": "parent",
+   "parent": "ulrichGampp",
+   "child": "gertrudeGaupp",
+   "parent_kind": "biological",
+   "status": "possible",
+   "basis": "church_index",
+   "note": "Index only (1854 Waldkirch marriage, S148); image restricted at FamilySearch. Possible until the register image is read."
+  },
+  {
+   "type": "parent",
+   "parent": "kreszentiaHilpert",
+   "child": "gertrudeGaupp",
+   "parent_kind": "biological",
+   "status": "possible",
+   "basis": "church_index",
+   "note": "Index only (1854 Waldkirch marriage, S148); image restricted at FamilySearch. Possible until the register image is read."
+  },
+  {
+   "type": "spouse",
+   "person1": "josephWeinmann",
+   "person2": "mariaAnnaGung",
+   "status": "possible",
+   "basis": "church_index",
+   "note": "Index only (1854 Waldkirch marriage, S148); image restricted at FamilySearch. Possible until the register image is read."
+  },
+  {
+   "type": "spouse",
+   "person1": "ulrichGampp",
+   "person2": "kreszentiaHilpert",
+   "status": "possible",
+   "basis": "church_index",
+   "note": "Index only (1854 Waldkirch marriage, S148); image restricted at FamilySearch. Possible until the register image is read."
   }
  ],
  "sources": [
@@ -10799,6 +10931,11 @@
    "id": "S147",
    "title": "Weinmann-Gampp family, Waldkirch (Baden) Catholic parish: baptisms, burials and marriages 1854-1894 (FamilySearch index, Deutschland, Baden, Erzbistum Freiburg, katholische Kirchenbuecher 1463-1931)",
    "year": 1463
+  },
+  {
+   "id": "S148",
+   "title": "Marriage, Johann Weinmann (b. 8 Oct 1825) and Gertrud Gampp (b. 22 Oct 1828), Waldkirch (Baden) Catholic parish, 13 Feb 1854, entry no. 3",
+   "year": 1825
   }
  ]
 }
