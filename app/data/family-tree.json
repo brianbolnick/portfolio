@@ -4733,7 +4733,7 @@
    "name": "Gaspare La Rosa",
    "aliases": [],
    "sex": "M",
-   "summary": "Earliest La Rosa reached; named only as Gioachino's father in his 1855 death index.",
+   "summary": "Earliest La Rosa reached; named with his wife Epifania Corsa as Gioachino's parents in Gioachino's 1855 death index.",
    "events": [],
    "sources": [
     "S66"
@@ -4871,8 +4871,31 @@
    "name": "Vito Scirica",
    "aliases": [],
    "sex": "M",
-   "summary": "",
-   "events": [],
+   "summary": "Died in Castelvetrano in 1840, about 70. His death index names his parents and his wife Rosa.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1770",
+     "place": "Castelvetrano, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66",
+     "geo": [
+      37.68,
+      12.79
+     ]
+    },
+    {
+     "type": "death",
+     "date": "12 Dec 1840",
+     "place": "Castelvetrano, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66",
+     "geo": [
+      37.68,
+      12.79
+     ]
+    }
+   ],
    "sources": [
     "S66"
    ]
@@ -4880,10 +4903,36 @@
   {
    "id": "rosaZurturrici",
    "name": "Rosa Zurturrici",
-   "aliases": [],
+   "aliases": [
+    "Rosa Tortorici",
+    "Rosa Turturici"
+   ],
    "sex": "F",
-   "summary": "",
-   "events": [],
+   "summary": "Died in Castelvetrano in 1842, about 64, widow of Vito Scirica. Her surname is written Tortorici in most records.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1778",
+     "place": "Castelvetrano, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66",
+     "geo": [
+      37.68,
+      12.79
+     ]
+    },
+    {
+     "type": "death",
+     "date": "12 Jul 1842",
+     "place": "Castelvetrano, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66",
+     "geo": [
+      37.68,
+      12.79
+     ]
+    }
+   ],
    "sources": [
     "S66"
    ]
@@ -5102,6 +5151,50 @@
     "S77",
     "S78",
     "S76"
+   ]
+  },
+  {
+   "id": "giuseppeScirica",
+   "name": "Giuseppe Scirica",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "annaCragara",
+   "name": "Anna Cragara",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "antoninoTortorici",
+   "name": "Antonino Tortorici",
+   "aliases": [],
+   "sex": "M",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "catarinaVivona",
+   "name": "Catarina Vivona",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S66"
    ]
   }
  ],
@@ -6726,6 +6819,52 @@
    "parent_kind": "biological",
    "status": "strongly_supported",
    "note": "Rose's own 1927 certificate gives a father's name beginning with H, partly illegible. Her brother Murray, at the same address a month later, names their father Chiel (Hil)."
+  },
+  {
+   "type": "parent",
+   "parent": "giuseppeScirica",
+   "child": "vitoScirica",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "Named as parent in the child's death index (C131)."
+  },
+  {
+   "type": "parent",
+   "parent": "annaCragara",
+   "child": "vitoScirica",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "Named as parent in the child's death index (C131)."
+  },
+  {
+   "type": "parent",
+   "parent": "antoninoTortorici",
+   "child": "rosaZurturrici",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "Named as parent in the child's death index (C131)."
+  },
+  {
+   "type": "parent",
+   "parent": "catarinaVivona",
+   "child": "rosaZurturrici",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "Named as parent in the child's death index (C131)."
+  },
+  {
+   "type": "spouse",
+   "person1": "giuseppeScirica",
+   "person2": "annaCragara",
+   "status": "likely",
+   "basis": "secondary_compilation"
+  },
+  {
+   "type": "spouse",
+   "person1": "antoninoTortorici",
+   "person2": "catarinaVivona",
+   "status": "likely",
+   "basis": "secondary_compilation"
   }
  ],
  "sources": [
@@ -7202,7 +7341,7 @@
    "type": "published transcription / index",
    "source_grade": "primary_derivative",
    "url": "https://www.familysearch.org/search/record/results",
-   "review": "Index only (C49, C51-C55, C60-C66)."
+   "review": "Index only (C49, C51-C55, C60-C66, C131)."
   },
   {
    "id": "S67",
