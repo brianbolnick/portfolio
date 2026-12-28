@@ -6332,13 +6332,54 @@
   },
   {
    "id": "annaPetry",
-   "name": "Anna Petry",
-   "aliases": [],
+   "name": "Anna Maria Peterli",
+   "aliases": [
+    "Anna Petry",
+    "Anna Maria Reissman"
+   ],
    "sex": "F",
-   "summary": "Arthur Reissman's mother, per his 1941 death certificate; born Germany (a 1910 census index gives Switzerland).",
-   "events": [],
+   "summary": "Arthur Reissman's mother. Named Anna Petry on his 1941 death certificate; her own 1909 death certificate gives Anna Maria Reissman, b. Switzerland, father Peterli (C266). Died before Charles, who was widowed by 1910.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt Dec 1843",
+     "place": "Switzerland",
+     "status": "likely",
+     "source": "S145"
+    },
+    {
+     "type": "immigration",
+     "date": "abt 1866",
+     "place": "United States",
+     "status": "likely",
+     "source": "S145"
+    },
+    {
+     "type": "death",
+     "date": "7 Nov 1909",
+     "place": "920 Forest Ave, Bronx, New York",
+     "status": "strongly_supported",
+     "source": "S145",
+     "geo": [
+      40.71,
+      -74.0
+     ]
+    },
+    {
+     "type": "burial",
+     "date": "10 Nov 1909",
+     "place": "Bronx, New York",
+     "status": "likely",
+     "source": "S145",
+     "geo": [
+      40.71,
+      -74.0
+     ]
+    }
+   ],
    "sources": [
-    "S97"
+    "S97",
+    "S145"
    ]
   },
   {
@@ -7251,6 +7292,24 @@
    ],
    "sources": [
     "S144"
+   ]
+  },
+  {
+   "id": "peterliSr",
+   "name": "Peterli",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of Anna Maria (Peterli) Reissman, per her 1909 death certificate, which gives only the surname (C266). Given name unknown.",
+   "events": [
+    {
+     "type": "birth",
+     "place": "Switzerland",
+     "status": "likely",
+     "source": "S145"
+    }
+   ],
+   "sources": [
+    "S145"
    ]
   }
  ],
@@ -9078,7 +9137,8 @@
    "person1": "charlesReissman",
    "person2": "annaPetry",
    "status": "likely",
-   "basis": "death_certificate"
+   "basis": "death_certificate",
+   "note": "Both died at 920 Forest Ave, Bronx (1909, 1914) (C266)."
   },
   {
    "type": "parent",
@@ -9512,6 +9572,15 @@
    "status": "likely",
    "basis": "certificate",
    "note": "Named as Charles Reissman's parents (C265)."
+  },
+  {
+   "type": "parent",
+   "parent": "peterliSr",
+   "child": "annaPetry",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "certificate",
+   "note": "Anna Maria Reissman's 1909 death certificate; father's field reads only 'Peterli'. Codex blind read agrees (C266)."
   }
  ],
  "sources": [
@@ -10653,6 +10722,15 @@
    "review": "Image read by Claude; Codex blind read agrees (C265). Informant not named.",
    "year": 1914,
    "transcription": "**Certificate no. 3277.** `[?]` marks an uncertain reading.\n\n| Field | Transcription |\n|---|---|\n| Place of death | Bronx |\n| Address | 920 Forest Ave. |\n| Character of premises | Private |\n| Full name | Charles Reissman |\n| Sex | Male |\n| Color or race | White |\n| Marital status | Widower |\n| Date of birth | May 5, 1842 — superscript after “5” unclear [?] |\n| Age | 72 yrs.; — mos.; 9 ds. |\n| Occupation | Paper Box Manufacturer [?] |\n| Birthplace | Germany |\n| Years in United States | 61 years |\n| Years in New York City | 61 years |\n| Name of father | Jacob Reissman |\n| Birthplace of father | Germany |\n| Maiden name of mother | **Mary Rink [?]** |\n| Mother’s name, letter by letter | **M-a-r-y R[?]-i-n-k**. Alternative: **Bink [?]**, if the initial is B. |\n| Birthplace of mother | Germany |\n| Date of death | May 14, 1914 |\n| Cause of death | Cardiac Dilatation |\n| Contributory cause | Arterio Sclerosis |\n| Place of burial | Woodlawn |\n| Date of burial | May 17th, 1914 |\n| Undertaker | Michael Blasius |\n| Undertaker’s address | 929 Forest Ave., Bronx |\n| Filing date | MAY 16 1914 |"
+  },
+  {
+   "id": "S145",
+   "title": "NYC death certificate D-B-1909-0005578, Anna Maria Reissman, Bronx, 7 Nov 1909",
+   "type": "death_certificate",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/4277756",
+   "review": "Image read by Claude; Codex blind read agrees (C266). FS index 1:1:2WD2-LQF gives burial 10 Nov 1909.",
+   "year": 1909,
+   "transcription": "[?] marks uncertain handwriting. Spelling is preserved.\n\n| Field | Transcription |\n|---|---|\n| Certificate number | **5578** |\n| Full name | **Anna Maria Reissman** — A-n-n-a / M-a-r-i-a / R-e-i-s-s-m-a-n |\n| Sex | Female |\n| Color | White |\n| Age | 65 Yrs.; 11 Mos.; — Days |\n| Marital status | Married |\n| Occupation | Housewife |\n| Birthplace | Switzerland |\n| Years in U.S. | 43 yrs. |\n| Years in New York City | 43 yrs. |\n| Place of death | 920 Forest Ave. |\n| Character of premises | Tenement |\n| Father’s name | **Peterli [?]** — P-e-t-e[?]-r-l-i. Alternative: **Petarli [?]**, if the second rounded vowel is “a.” No separate given name appears. |\n| Father’s birthplace | Switzerland |\n| Mother’s maiden name | — *(dash; a blue X also appears in this field)* |\n| Mother’s birthplace | Switzerland |\n| Dates attended | November 1st, **1907 [?]**, to November 7th, **1909** |\n| Last seen alive | 7 day of November 1909 |\n| Date of death | 7th day of November 1909 |\n| Time of death | About 11 o’clock P.M. *(printed “A.M.” is crossed out)* |\n| Cause of death | **Diabetus Mellitus** |\n| Physician’s name | **Carl Wurm [?]** |\n| Physician’s address | **606 East 169[?] St.** |\n| Date signed | 9th day of November 1909 |\n\nThe attendance start year’s final digit resembles **7**; I have not changed it to match the other dates."
   }
  ]
 }
