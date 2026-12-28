@@ -6286,18 +6286,48 @@
    "name": "Charles Reissman",
    "aliases": [],
    "sex": "M",
-   "summary": "Arthur Reissman's father, per Arthur's 1941 death certificate (informant: Arthur's wife).",
+   "summary": "Arthur Reissman's father per Arthur's 1941 death certificate. Paper box manufacturer, widower, d. 14 May 1914 Bronx (C265); his trade matches Arthur's paperbox-factory work and the 1910 Bronx household.",
    "events": [
     {
      "type": "birth",
-     "date": "abt 1843",
+     "date": "5 May 1842",
      "place": "Germany",
-     "status": "candidate",
-     "source": "S97"
+     "status": "likely",
+     "source": "S144"
+    },
+    {
+     "type": "immigration",
+     "date": "abt 1853",
+     "place": "United States",
+     "status": "likely",
+     "source": "S144"
+    },
+    {
+     "type": "death",
+     "date": "14 May 1914",
+     "place": "920 Forest Ave, Bronx, New York",
+     "status": "likely",
+     "source": "S144",
+     "geo": [
+      40.71,
+      -74.0
+     ]
+    },
+    {
+     "type": "burial",
+     "date": "17 May 1914",
+     "place": "Woodlawn Cemetery, Bronx, New York",
+     "status": "likely",
+     "source": "S144",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     }
    ],
    "sources": [
-    "S97"
+    "S97",
+    "S144"
    ]
   },
   {
@@ -7183,6 +7213,44 @@
    ],
    "sources": [
     "S141"
+   ]
+  },
+  {
+   "id": "jacobReissmanSr",
+   "name": "Jacob Reissman",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of Charles Reissman, per Charles's 1914 death certificate (C265).",
+   "events": [
+    {
+     "type": "birth",
+     "place": "Germany",
+     "status": "likely",
+     "source": "S144"
+    }
+   ],
+   "sources": [
+    "S144"
+   ]
+  },
+  {
+   "id": "maryRink",
+   "name": "Mary Rink",
+   "aliases": [
+    "Mary Bink"
+   ],
+   "sex": "F",
+   "summary": "Mother of Charles Reissman, per his 1914 death certificate (C265). Surname read Rink by both readers; Bink is possible.",
+   "events": [
+    {
+     "type": "birth",
+     "place": "Germany",
+     "status": "likely",
+     "source": "S144"
+    }
+   ],
+   "sources": [
+    "S144"
    ]
   }
  ],
@@ -9418,6 +9486,32 @@
    "person2": "selmaFriedman",
    "status": "likely",
    "basis": "certificate"
+  },
+  {
+   "type": "parent",
+   "parent": "jacobReissmanSr",
+   "child": "charlesReissman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "certificate",
+   "note": "Charles's 1914 death certificate; single document, Codex blind read agrees (C265)."
+  },
+  {
+   "type": "parent",
+   "parent": "maryRink",
+   "child": "charlesReissman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "certificate",
+   "note": "Charles's 1914 death certificate; single document, Codex blind read agrees (C265)."
+  },
+  {
+   "type": "spouse",
+   "person1": "jacobReissmanSr",
+   "person2": "maryRink",
+   "status": "likely",
+   "basis": "certificate",
+   "note": "Named as Charles Reissman's parents (C265)."
   }
  ],
  "sources": [
@@ -10550,6 +10644,15 @@
    "url": "https://www.mountcarmelcemetery.com/interment/?id=6318904",
    "review": "Cemetery's own online index (C263). Adjacent grave 1-D-11-6-4: Jacob Gross, same society, date not shown. Find a Grave 96002511 copies this entry. Index only, no image.",
    "year": 1951
+  },
+  {
+   "id": "S144",
+   "title": "NYC death certificate D-B-1914-0003277, Charles Reissman, Bronx, 14 May 1914",
+   "type": "death_certificate",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/4881641",
+   "review": "Image read by Claude; Codex blind read agrees (C265). Informant not named.",
+   "year": 1914,
+   "transcription": "**Certificate no. 3277.** `[?]` marks an uncertain reading.\n\n| Field | Transcription |\n|---|---|\n| Place of death | Bronx |\n| Address | 920 Forest Ave. |\n| Character of premises | Private |\n| Full name | Charles Reissman |\n| Sex | Male |\n| Color or race | White |\n| Marital status | Widower |\n| Date of birth | May 5, 1842 — superscript after “5” unclear [?] |\n| Age | 72 yrs.; — mos.; 9 ds. |\n| Occupation | Paper Box Manufacturer [?] |\n| Birthplace | Germany |\n| Years in United States | 61 years |\n| Years in New York City | 61 years |\n| Name of father | Jacob Reissman |\n| Birthplace of father | Germany |\n| Maiden name of mother | **Mary Rink [?]** |\n| Mother’s name, letter by letter | **M-a-r-y R[?]-i-n-k**. Alternative: **Bink [?]**, if the initial is B. |\n| Birthplace of mother | Germany |\n| Date of death | May 14, 1914 |\n| Cause of death | Cardiac Dilatation |\n| Contributory cause | Arterio Sclerosis |\n| Place of burial | Woodlawn |\n| Date of burial | May 17th, 1914 |\n| Undertaker | Michael Blasius |\n| Undertaker’s address | 929 Forest Ave., Bronx |\n| Filing date | MAY 16 1914 |"
   }
  ]
 }
