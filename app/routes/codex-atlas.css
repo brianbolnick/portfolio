@@ -267,6 +267,11 @@
   padding: 24px;
   margin-top: 50px;
 }
+.atlas .chronicle .storyPhoto {
+  display: block;
+  margin-top: 14px;
+  line-height: 1.5;
+}
 .atlas .chronicle p {
   font:
     21px/1.7 Georgia,

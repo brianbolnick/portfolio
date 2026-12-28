@@ -33,7 +33,25 @@ const places: [string, number, number, string][] = [
   ],
   ["Vilnius", 25.28, 54.68, "reb ids"],
 ];
+const storyPhotos: Record<string, string[]> = {
+  stone: ["sodaPhoto", "stepsPhoto"],
+  reb: ["rubPhoto"],
+  andreap: ["troutPhoto"],
+  pileri: ["heyPhoto"],
+};
 const abstracts: Record<string, string> = {
+  sodaPhoto:
+    "The board in front reads 6172–3 BK. It identifies the parcel on Joseph’s draft card. The signs confirm a candy store, though the photograph does not identify the operator.",
+  stepsPhoto:
+    "The number above the door matches the Stones’ 1940 census entry. Two households rented here. The people on the steps are unidentified.",
+  rubPhoto:
+    "The brick house stands on the parcel Rubin listed on his 1942 draft card.",
+  troutPhoto:
+    "Andrea’s 1934 declaration gives the address of this parcel, one door from the family’s likely 1930 census address.",
+  heyPhoto:
+    "Francesca gave this address in both her 1936 declaration and 1940 petition.",
+  char30:
+    "The Brooklyn register lists Charles I. Bolnick under number 12950. It omits the parents’ names.",
   shop42:
     "Joseph Stone wrote “Self” and “Candy Store” on the card. A handwritten change of address connects the store to the home where Joseph and Rose lived in 1950.",
   "JJ36-LN1":
@@ -298,6 +316,17 @@ export default function Atlas() {
                     <Link preventScrollReset to={base + "&focus=" + id}>
                       {people[id].name} ↗
                     </Link>
+                    {storyPhotos[id]?.map((key) => (
+                      <a
+                        className="storyPhoto"
+                        key={key}
+                        href={records[key].url}
+                        rel="noreferrer"
+                        target="_blank"
+                      >
+                        View photo — {records[key].title} ↗
+                      </a>
+                    ))}
                   </article>
                 ))}
             </section>

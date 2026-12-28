@@ -63,11 +63,11 @@ export const notes: Record<string, [string, string]> = {
   ],
   c: [
     "A boy in Brooklyn",
-    "The 1940 census lists a ten-year-old Charles in Max and Flora’s household. His age fits the Charles who later lived in Florida. We still need a record naming the adult Charles’s parents to connect the two.",
+    "A Brooklyn birth index lists Charles I. Bolnick under certificate 12950. The 1940 census lists a ten-year-old Charles in Max and Flora’s household. His age fits the Charles who later lived in Florida. We still need a record naming the adult Charles’s parents to connect the two.",
   ],
   stone: [
     "The family candy store",
-    "The family remembered a candy shop somewhere in New York. In 1940 Joseph hauled candy for wages. Two years later he wrote “Self” and “Candy Store” on his draft card at 7017 18th Avenue, Brooklyn. A note in the margin leads to Joseph and Rose’s 1950 home. We’re still checking whether this is our Stone family.",
+    "In 1940 Joseph hauled candy for wages. In 1942 he wrote “Self” and “Candy Store” on his draft card. A city photographer captured the storefront at that address. Above the door, a sign for ice cream sits between “Soda-Candy” and “Stationery.” The photo may predate Joseph’s time there.",
   ],
   john: [
     "Three generations in Queens",
@@ -75,7 +75,7 @@ export const notes: Record<string, [string, string]> = {
   ],
   pileri: [
     "From Sicily to Brooklyn",
-    "Francesca La Rosa crossed the Atlantic as a child in 1914. Her family sailed from Palermo aboard the Hamburg. On the facing page of the passenger list, one Brooklyn contact appears as brother, brother-in-law and uncle.",
+    "Francesca La Rosa crossed the Atlantic as a child in 1914. Her family sailed from Palermo aboard the Hamburg. The same Brooklyn contact appears as brother, brother-in-law and uncle on the passenger list. By 1936 Francesca lived on Heyward Street. Four years later she gave the same address on her citizenship petition.",
   ],
   reb: [
     "Two birthdays",
@@ -105,9 +105,13 @@ export const notes: Record<string, [string, string]> = {
     "A signature in Brooklyn",
     "Her January 30, 1909 birth index names Gioacchino La Rosa and Domenica Indelicato. In 1936 Francesca named Campobello di Mazara as her birthplace. Her naturalization papers include a signed portrait. She later signed as Frances Pileri.",
   ],
+  mxst: [
+    "Four children in Brooklyn",
+    "In 1900 Max and Annie Stone lived with two children. Ten years later Max waited tables in a café, and the census listed Martha, Benjamin, Joseph and Gussie at home. Annie reported five births and four surviving children.",
+  ],
   jstone: [
     "From a candy shop to a taxi",
-    "Joseph’s 1942 draft card lists his candy store. By the 1950 census, he drove a taxi and reported a 60-hour workweek.",
+    "Joseph drove a taxi in 1930. He later ran a candy store, then went back to driving a taxi. In 1950 he reported a 60-hour workweek. A note on his draft card connects the store to his later home.",
   ],
 };
 export const paths = new Map<string, string[]>();

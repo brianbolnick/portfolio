@@ -25,7 +25,8 @@
         "Q2C6-LXSM",
         "WQZB-J4N2",
         "maxWed",
-        "maxBorn"
+        "maxBorn",
+        "char30"
       ]
     },
     "stone": {
@@ -36,19 +37,21 @@
         {
           "id": "jstone",
           "role": "Father",
-          "candidate": true
+          "candidate": false
         },
         {
           "id": "rstone",
           "role": "Mother",
-          "candidate": true
+          "candidate": false
         }
       ],
       "records": [
         "shop42",
         "KQG3-8MG",
         "6X5D-6FYN",
-        "X7X4-2PC"
+        "X7X4-2PC",
+        "sodaPhoto",
+        "stepsPhoto"
       ]
     },
     "john": {
@@ -89,7 +92,7 @@
         {
           "id": "andreap",
           "role": "Father",
-          "candidate": true
+          "candidate": false
         }
       ],
       "records": [
@@ -99,7 +102,8 @@
         "destinationFr",
         "decFr",
         "6B6G-SG2V",
-        "W4MF-L3ZM"
+        "W4MF-L3ZM",
+        "arg21"
       ]
     },
     "a": {
@@ -176,6 +180,7 @@
         }
       ],
       "records": [
+        "heyPhoto",
         "JJ36-LN1",
         "destinationFr",
         "decFr",
@@ -780,6 +785,7 @@
         "WQZB-J4N2",
         "maxWed",
         "maxBorn",
+        "char30",
         "idaScan",
         "rubScan",
         "rubCen",
@@ -813,6 +819,7 @@
         "WQZB-J4N2",
         "maxWed",
         "maxBorn",
+        "char30",
         "Q2C6-LX37",
         "gross10",
         "K9JR-TYG",
@@ -1045,6 +1052,7 @@
         }
       ],
       "records": [
+        "rubPhoto",
         "rubDraft",
         "rubScan",
         "rubCen",
@@ -1516,10 +1524,12 @@
         }
       ],
       "records": [
+        "troutPhoto",
         "decFr",
         "6B6G-SG2V",
         "W4MF-L3ZM",
         "arg21",
+        "JJ36-LN1",
         "arg21b",
         "J6KQ-H4M"
       ]
@@ -1594,11 +1604,13 @@
         }
       ],
       "records": [
+        "sodaPhoto",
         "2WHH-Y1J",
         "shop42",
         "KQG3-8MG",
         "6X5D-6FYN",
         "X7X4-2PC",
+        "stepsPhoto",
         "Q2C6-F3MJ",
         "Q2C6-N62W",
         "certstone",
@@ -1607,7 +1619,12 @@
         "joeScan",
         "maxStoneScan",
         "M5Q8-XXB",
-        "K9R7-8YC"
+        "K9R7-8YC",
+        "stone00",
+        "stone10",
+        "2W4X-8Y8",
+        "2WCB-6R8",
+        "stone95"
       ]
     },
     "rstone": {
@@ -1632,6 +1649,8 @@
         "6X5D-6FYN",
         "X7X4-2PC",
         "shop42",
+        "sodaPhoto",
+        "stepsPhoto",
         "Q2C6-N62W",
         "certstone",
         "janStone",
@@ -1646,7 +1665,7 @@
         {
           "id": "salst",
           "role": "Father",
-          "candidate": true
+          "candidate": false
         },
         {
           "id": "estcit",
@@ -1665,7 +1684,12 @@
         "maxStoneScan",
         "shop42",
         "M5Q8-XXB",
-        "K9R7-8YC"
+        "K9R7-8YC",
+        "stone00",
+        "stone10",
+        "2W4X-8Y8",
+        "2WCB-6R8",
+        "stone95"
       ]
     },
     "acst": {
@@ -1676,7 +1700,7 @@
         {
           "id": "bencoh",
           "role": "Father",
-          "candidate": true
+          "candidate": false
         },
         {
           "id": "gibl",
@@ -1695,7 +1719,12 @@
         "maxStoneScan",
         "shop42",
         "M5Q8-XXB",
-        "K9R7-8YC"
+        "K9R7-8YC",
+        "stone00",
+        "stone10",
+        "2W4X-8Y8",
+        "2WCB-6R8",
+        "stone95"
       ]
     },
     "hher": {
@@ -1773,7 +1802,12 @@
       "parents": [],
       "records": [
         "maxStoneScan",
-        "joeScan"
+        "joeScan",
+        "stone00",
+        "stone10",
+        "2W4X-8Y8",
+        "2WCB-6R8",
+        "stone95"
       ]
     },
     "estcit": {
@@ -1783,7 +1817,12 @@
       "parents": [],
       "records": [
         "maxStoneScan",
-        "joeScan"
+        "joeScan",
+        "stone00",
+        "stone10",
+        "2W4X-8Y8",
+        "2WCB-6R8",
+        "stone95"
       ]
     },
     "bencoh": {
@@ -1793,7 +1832,12 @@
       "parents": [],
       "records": [
         "maxStoneScan",
-        "joeScan"
+        "joeScan",
+        "stone00",
+        "stone10",
+        "2W4X-8Y8",
+        "2WCB-6R8",
+        "stone95"
       ]
     },
     "gibl": {
@@ -1803,7 +1847,12 @@
       "parents": [],
       "records": [
         "maxStoneScan",
-        "joeScan"
+        "joeScan",
+        "stone00",
+        "stone10",
+        "2W4X-8Y8",
+        "2WCB-6R8",
+        "stone95"
       ]
     },
     "sambol": {
@@ -2341,6 +2390,11 @@
       "url": "https://a860-historicalvitalrecords.nyc.gov/view/1335572",
       "type": "Original image"
     },
+    "char30": {
+      "title": "Charles I. Bolnick, Brooklyn birth index, 1930",
+      "url": "https://www.newyorkfamilyhistory.org/online-records/new-york-city-birth-index/617-19302/45",
+      "type": "Printed index"
+    },
     "shop42": {
       "title": "Joseph Stone’s candy store, February 15, 1942",
       "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C341-6QBL-S",
@@ -2360,6 +2414,16 @@
       "title": "1930 Brooklyn, lines 38–40",
       "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRCN-35K",
       "type": "Original image"
+    },
+    "sodaPhoto": {
+      "title": "Soda, candy and stationery",
+      "url": "https://1940s.nyc/map/photo/nynyma_rec0040_3_06172_0003",
+      "type": "Tax photograph"
+    },
+    "stepsPhoto": {
+      "title": "On the steps at 479 Warwick Street",
+      "url": "https://1940s.nyc/map/photo/nynyma_rec0040_3_04031_0016",
+      "type": "Tax photograph"
     },
     "pf": {
       "title": "Three generations in Queens",
@@ -2426,6 +2490,11 @@
       "url": "https://www.familysearch.org/ark:/61903/1:1:W4MF-L3ZM",
       "type": "Original image"
     },
+    "arg21": {
+      "title": "Argentina, Palermo to New York, 1921",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C955-P76Q-S",
+      "type": "Original image"
+    },
     "2WZY-C94": {
       "title": "Brooklyn birth, April 15, 1909",
       "url": "https://www.familysearch.org/ark:/61903/1:1:2WZY-C94",
@@ -2480,6 +2549,11 @@
       "title": "Brooklyn death, June 16, 1910",
       "url": "https://www.familysearch.org/ark:/61903/1:1:2WN9-W6B",
       "type": "Record index"
+    },
+    "heyPhoto": {
+      "title": "A fire escape on Heyward Street",
+      "url": "https://1940s.nyc/map/photo/nynyma_rec0040_3_02234_0012",
+      "type": "Tax photograph"
     },
     "Q2CK-37ZZ": {
       "title": "Brooklyn marriage, November 21, 1908",
@@ -2861,6 +2935,11 @@
       "url": "https://www.familysearch.org/ark:/61903/1:1:7MMK-37PZ",
       "type": "Record index"
     },
+    "rubPhoto": {
+      "title": "A brick house on 48th Street",
+      "url": "https://1940s.nyc/map/photo/nynyma_rec0040_3_05450_0019",
+      "type": "Tax photograph"
+    },
     "vilOrig": {
       "title": "Vilna marriage 158 in Russian and Hebrew",
       "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89GQ-XRW9",
@@ -2946,10 +3025,10 @@
       "url": "https://a860-historicalvitalrecords.nyc.gov/view/7671979",
       "type": "Original image"
     },
-    "arg21": {
-      "title": "Argentina, Palermo to New York, 1921",
-      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C955-P76Q-S",
-      "type": "Original image"
+    "troutPhoto": {
+      "title": "One doorway over on Troutman Street",
+      "url": "https://1940s.nyc/map/photo/nynyma_rec0040_3_03175_0042",
+      "type": "Tax photograph"
     },
     "arg21b": {
       "title": "Argentina, destination and birthplace, 1921",
@@ -3025,6 +3104,31 @@
       "title": "Joseph Stone in New York, 1915",
       "url": "https://www.familysearch.org/ark:/61903/1:1:K9R7-8YC",
       "type": "Record index"
+    },
+    "stone00": {
+      "title": "Max and Annie Stone, Brooklyn, 1900",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6WVS-8N",
+      "type": "Original image"
+    },
+    "stone10": {
+      "title": "The Stone siblings in Brooklyn, 1910",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RVJ-6GP",
+      "type": "Original image"
+    },
+    "2W4X-8Y8": {
+      "title": "Benjamin Stone, Brooklyn, June 18, 1899",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2W4X-8Y8",
+      "type": "Record index"
+    },
+    "2WCB-6R8": {
+      "title": "Gussia Stone, Brooklyn, April 26, 1907",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2WCB-6R8",
+      "type": "Record index"
+    },
+    "stone95": {
+      "title": "Max Stone and Annie Cohn, September 1, 1895",
+      "url": "https://data.cityofnewyork.us/d/j62e-7maa",
+      "type": "Index"
     },
     "Q2C6-N6LW": {
       "title": "Rose Herman, Brooklyn, April 9, 1927",
