@@ -6716,6 +6716,17 @@
      "place": "United States",
      "status": "likely",
      "source": "S118"
+    },
+    {
+     "type": "death",
+     "date": "28 Sep 1917",
+     "place": "957 Seneca Ave, Ridgewood, Queens, New York",
+     "status": "likely",
+     "source": "S135",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     }
    ],
    "sources": [
@@ -10225,6 +10236,15 @@
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/6196550",
    "review": "Image read (C228), Codex agrees except father's surname (Codex 'Br[illegible]' 35%; Claude and FS index 'Brenners'). Widowed, 73, b. Germany, housework, 50 yrs in US/NYC, father John Br[enners] b. Germany, mother unknown b. Germany, usual residence 1716 Himrod St, buried Lutheran Cemetery 27 Jun 1932, undertaker B. J. Hoek & Son.",
    "year": 1932
+  },
+  {
+   "id": "S135",
+   "title": "NYC death certificate D-Q-1917-0004267: William Bering, d. 28 Sep 1917, 957 Seneca Ave, Queens",
+   "type": "death",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/5080452",
+   "review": "Image read (C229), Codex agrees on all fields. Widowed, b. 11 Jan 1849 Germany, 68 y 8 m 17 d, retired brewer, 33 yrs in US/NYC, parents not ascertainable (both b. Germany), buried St. John's Cemetery 1 Oct 1917, undertaker William Eckert, 1800 Myrtle Ave.",
+   "year": 1917
   }
  ]
 }
