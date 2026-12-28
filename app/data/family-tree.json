@@ -6339,11 +6339,23 @@
       40.71,
       -74.0
      ]
+    },
+    {
+     "type": "marriage",
+     "date": "29 Mar 1873",
+     "place": "Manhattan, New York",
+     "status": "likely",
+     "source": "S151",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     }
    ],
    "sources": [
     "S97",
-    "S144"
+    "S144",
+    "S151"
    ]
   },
   {
@@ -6351,7 +6363,9 @@
    "name": "Anna Maria Peterli",
    "aliases": [
     "Anna Petry",
-    "Anna Maria Reissman"
+    "Anna Maria Reissman",
+    "Anna Peterle",
+    "Anna Ehlert"
    ],
    "sex": "F",
    "summary": "Arthur Reissman's mother. Named Anna Petry on his 1941 death certificate; her own 1909 death certificate gives Anna Maria Reissman, b. Switzerland, father Peterli (C266). Died before Charles, who was widowed by 1910.",
@@ -6395,7 +6409,8 @@
    ],
    "sources": [
     "S97",
-    "S145"
+    "S145",
+    "S151"
    ]
   },
   {
@@ -7377,9 +7392,11 @@
   {
    "id": "jacobReissmanSr",
    "name": "Jacob Reissman",
-   "aliases": [],
+   "aliases": [
+    "Carl Reismann"
+   ],
    "sex": "M",
-   "summary": "Father of Charles Reissman, per Charles's 1914 death certificate (C265).",
+   "summary": "Father of Charles Reissman. Given name CONFLICTS: Jacob on Charles's 1914 death certificate (informant unknown, C265); Carl on the 1873 marriage index, where Charles himself was likely the informant (C280).",
    "events": [
     {
      "type": "birth",
@@ -7389,17 +7406,19 @@
     }
    ],
    "sources": [
-    "S144"
+    "S144",
+    "S151"
    ]
   },
   {
    "id": "maryRink",
    "name": "Mary Rink",
    "aliases": [
-    "Mary Bink"
+    "Mary Bink",
+    "Maria Rink"
    ],
    "sex": "F",
-   "summary": "Mother of Charles Reissman, per his 1914 death certificate (C265). Surname read Rink by both readers; Bink is possible.",
+   "summary": "Mother of Charles Reissman, per his 1914 death certificate (C265). Surname read Rink by both readers; Bink is possible. Confirmed as Maria Rink on the 1873 marriage index (C280).",
    "events": [
     {
      "type": "birth",
@@ -7409,15 +7428,19 @@
     }
    ],
    "sources": [
-    "S144"
+    "S144",
+    "S151"
    ]
   },
   {
    "id": "peterliSr",
-   "name": "Peterli",
-   "aliases": [],
+   "name": "Anton Peterle",
+   "aliases": [
+    "Peterli",
+    "Anson Peterle"
+   ],
    "sex": "M",
-   "summary": "Father of Anna Maria (Peterli) Reissman, per her 1909 death certificate, which gives only the surname (C266). Given name unknown.",
+   "summary": "Father of Anna Maria (Peterle) Reissman. Her 1909 death certificate gives only 'Peterli' (C266); the 1873 marriage index gives Anton Peterle (C280, index only).",
    "events": [
     {
      "type": "birth",
@@ -7427,7 +7450,8 @@
     }
    ],
    "sources": [
-    "S145"
+    "S145",
+    "S151"
    ]
   },
   {
@@ -7476,6 +7500,19 @@
    "events": [],
    "sources": [
     "S148"
+   ]
+  },
+  {
+   "id": "agatheHagendoken",
+   "name": "Agathe Hagendoken",
+   "aliases": [
+    "Agathe Hagendorsen"
+   ],
+   "sex": "F",
+   "summary": "Mother of Anna Maria (Peterle) Reissman, per the 1873 Manhattan marriage index only (C280). Surname spelling uncertain.",
+   "events": [],
+   "sources": [
+    "S151"
    ]
   }
  ],
@@ -9302,9 +9339,9 @@
    "type": "spouse",
    "person1": "charlesReissman",
    "person2": "annaPetry",
-   "status": "likely",
+   "status": "strongly_supported",
    "basis": "death_certificate",
-   "note": "Both died at 920 Forest Ave, Bronx (1909, 1914) (C266)."
+   "note": "Both died at 920 Forest Ave, Bronx (1909, 1914) (C266). 1873 Manhattan marriage index: her Swiss birth and father Peterle match her death record; his mother Rink matches his (C280)."
   },
   {
    "type": "parent",
@@ -9720,16 +9757,16 @@
    "parent_kind": "biological",
    "status": "likely",
    "basis": "certificate",
-   "note": "Charles's 1914 death certificate; single document, Codex blind read agrees (C265)."
+   "note": "Charles's 1914 death certificate; single document, Codex blind read agrees (C265). The 1873 marriage index names the father Carl: given name in conflict (C280)."
   },
   {
    "type": "parent",
    "parent": "maryRink",
    "child": "charlesReissman",
    "parent_kind": "biological",
-   "status": "likely",
+   "status": "strongly_supported",
    "basis": "certificate",
-   "note": "Charles's 1914 death certificate; single document, Codex blind read agrees (C265)."
+   "note": "Charles's 1914 death certificate; single document, Codex blind read agrees (C265). Agrees with the 1873 marriage index (C280)."
   },
   {
    "type": "spouse",
@@ -9746,7 +9783,7 @@
    "parent_kind": "biological",
    "status": "likely",
    "basis": "certificate",
-   "note": "Anna Maria Reissman's 1909 death certificate; father's field reads only 'Peterli'. Codex blind read agrees (C266)."
+   "note": "Anna Maria Reissman's 1909 death certificate; father's field reads only 'Peterli'. Codex blind read agrees (C266). Given name Anton from the 1873 marriage index (C280)."
   },
   {
    "type": "parent",
@@ -9799,6 +9836,23 @@
    "status": "likely",
    "basis": "church_index",
    "note": "Index only (1854 Waldkirch marriage, S148); image restricted at FamilySearch. Possible until the register image is read."
+  },
+  {
+   "type": "parent",
+   "parent": "agatheHagendoken",
+   "child": "annaPetry",
+   "parent_kind": "biological",
+   "status": "possible",
+   "basis": "index",
+   "note": "1873 marriage index only, no image (C280)."
+  },
+  {
+   "type": "spouse",
+   "person1": "peterliSr",
+   "person2": "agatheHagendoken",
+   "status": "possible",
+   "basis": "index",
+   "note": "Named as Anna's parents in the 1873 marriage index (C280)."
   }
  ],
  "sources": [
@@ -10974,6 +11028,11 @@
    "id": "S150",
    "title": "Baptism, Gertrud Gampp, Freiburg (Baden) Catholic, 22 Oct 1828; parents Ulrich Gampp, Crescentia Paul",
    "year": 1828
+  },
+  {
+   "id": "S151",
+   "title": "Marriage, Charles Reismann and Anna (Peterle) Ehlert, Manhattan, 29 Mar 1873 (re-index gives 1874)",
+   "year": 1873
   }
  ]
 }
