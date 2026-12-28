@@ -4668,7 +4668,7 @@
      "type": "marriage",
      "date": "24 May 1908",
      "place": "St. Brigid's Church, Brooklyn, New York",
-     "status": "strongly_supported",
+     "status": "documented",
      "source": "S113",
      "geo": [
       40.65,
@@ -4679,7 +4679,7 @@
      "type": "death",
      "date": "16 Jun 1910",
      "place": "227 Stanhope St, Brooklyn, New York",
-     "status": "strongly_supported",
+     "status": "documented",
      "source": "S114",
      "geo": [
       40.65,
@@ -4703,6 +4703,7 @@
     "Jennie Finmann",
     "Jennie Reissman",
     "Jennie Reissmann",
+    "Jennie Weiman",
     "Jennie Weinmann"
    ],
    "sex": "F",
@@ -4739,7 +4740,7 @@
      "type": "marriage",
      "date": "24 May 1908",
      "place": "St. Brigid's Church, Brooklyn, New York",
-     "status": "strongly_supported",
+     "status": "documented",
      "source": "S113",
      "geo": [
       40.65,
@@ -4750,6 +4751,7 @@
    "sources": [
     "S112",
     "S113",
+    "S117",
     "S46",
     "S96"
    ]
@@ -6069,29 +6071,50 @@
   },
   {
    "id": "johnFinmann",
-   "name": "John Finmann",
+   "name": "John Weinmann",
    "aliases": [
-    "John Weinmann"
+    "John Finmann",
+    "John Weiman"
    ],
    "sex": "M",
    "summary": "Jennie's father per her 1945 death certificate; born Germany. Surname may be Weinmann.",
-   "events": [],
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1857",
+     "place": "Germany",
+     "status": "likely",
+     "source": "S117"
+    }
+   ],
    "sources": [
     "S113",
+    "S117",
     "S96"
    ]
   },
   {
    "id": "josephineBreineis",
-   "name": "Josephine Breineis",
+   "name": "Minnie Brennes",
    "aliases": [
-    "Minnie Beneis"
+    "Josephine Breineis",
+    "Minnie Beneis",
+    "Minnie Weiman"
    ],
    "sex": "F",
    "summary": "Jennie's mother per her 1945 death certificate; born Germany.",
-   "events": [],
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1859",
+     "place": "Germany",
+     "status": "likely",
+     "source": "S117"
+    }
+   ],
    "sources": [
     "S113",
+    "S117",
     "S96"
    ]
   },
@@ -6424,35 +6447,98 @@
    "events": [
     {
      "type": "birth",
-     "place": "Germany",
+     "date": "abt 1850",
+     "place": "Prussia",
      "status": "likely",
-     "source": "S114"
+     "source": "S116"
+    },
+    {
+     "type": "marriage",
+     "date": "23 Jun 1883",
+     "place": "Church of the Annunciation, Brooklyn, New York",
+     "status": "strongly_supported",
+     "source": "S116",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
     "S113",
-    "S114"
+    "S114",
+    "S115",
+    "S116"
    ]
   },
   {
    "id": "annaStrecker",
    "name": "Anna Strecker",
    "aliases": [
-    "Anna Stecker"
+    "Anna Stecker",
+    "Annie Strecker",
+    "Annie Bering"
    ],
    "sex": "F",
    "summary": "Mother of William Bering (b. abt 1884), per his son's 1908 marriage; maiden name reading uncertain.",
    "events": [
     {
      "type": "birth",
-     "place": "Germany",
+     "date": "abt 1861",
+     "place": "Bavaria, Germany",
      "status": "likely",
-     "source": "S114"
+     "source": "S116"
     }
    ],
    "sources": [
     "S113",
-    "S114"
+    "S114",
+    "S115",
+    "S116"
+   ]
+  },
+  {
+   "id": "theodorBering",
+   "name": "Theodor Bering",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of William Bering (b. abt 1850, Prussia), per the 1883 marriage.",
+   "events": [],
+   "sources": [
+    "S116"
+   ]
+  },
+  {
+   "id": "christineMuller",
+   "name": "Christine Müller",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of William Bering (b. abt 1850), per the 1883 marriage; surname reading uncertain.",
+   "events": [],
+   "sources": [
+    "S116"
+   ]
+  },
+  {
+   "id": "michaelStrecker",
+   "name": "Michael Strecker",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of Anna Strecker (b. abt 1861, Bavaria), per the 1883 marriage.",
+   "events": [],
+   "sources": [
+    "S116"
+   ]
+  },
+  {
+   "id": "barbaraHofner",
+   "name": "Barbara Hofner",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Anna Strecker, per the 1883 marriage; surname reading uncertain.",
+   "events": [],
+   "sources": [
+    "S116"
    ]
   }
  ],
@@ -8568,15 +8654,59 @@
    "type": "spouse",
    "person1": "williamBeringSr",
    "person2": "annaStrecker",
-   "status": "likely"
+   "status": "strongly_supported"
   },
   {
    "type": "spouse",
    "person1": "williamReissman",
    "person2": "jennieWeinman",
-   "status": "strongly_supported",
+   "status": "documented",
    "basis": "certificate",
    "note": "Married 24 May 1908 (C177); parents of Genevieve (C176)."
+  },
+  {
+   "type": "parent",
+   "parent": "theodorBering",
+   "child": "williamBeringSr",
+   "status": "likely",
+   "basis": "certificate",
+   "note": "1883 marriage (C179b); single document, Codex pending; the marriage-to-family link is itself LIKELY."
+  },
+  {
+   "type": "parent",
+   "parent": "christineMuller",
+   "child": "williamBeringSr",
+   "status": "likely",
+   "basis": "certificate",
+   "note": "1883 marriage (C179b); single document, Codex pending; the marriage-to-family link is itself LIKELY."
+  },
+  {
+   "type": "parent",
+   "parent": "michaelStrecker",
+   "child": "annaStrecker",
+   "status": "likely",
+   "basis": "certificate",
+   "note": "1883 marriage (C179b); single document, Codex pending; the marriage-to-family link is itself LIKELY."
+  },
+  {
+   "type": "parent",
+   "parent": "barbaraHofner",
+   "child": "annaStrecker",
+   "status": "likely",
+   "basis": "certificate",
+   "note": "1883 marriage (C179b); single document, Codex pending; the marriage-to-family link is itself LIKELY."
+  },
+  {
+   "type": "spouse",
+   "person1": "theodorBering",
+   "person2": "christineMuller",
+   "status": "likely"
+  },
+  {
+   "type": "spouse",
+   "person1": "michaelStrecker",
+   "person2": "barbaraHofner",
+   "status": "likely"
   }
  ],
  "sources": [
@@ -9456,7 +9586,7 @@
    "type": "civil_marriage",
    "source_grade": "original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/8495004",
-   "review": "Image read (C177). St. Brigid's Church, Brooklyn, by P. J. Farrelly, RC priest. Groom William Bering, 24, 126 Himrod St, wagon driver, b. Brooklyn, son of William Bering and Anna Strecker[?]. Bride Jennie Weinmann, 24, 187 Hamburg Ave, b. Brooklyn, daughter of John Weinmann and Minnie Beneis[?]. Witnesses Henry Meier, Minnie Weinmann.",
+   "review": "Image read (C177). St. Brigid's Church, Brooklyn, by P. J. Farrelly, RC priest. Groom William Bering, 24, 126 Himrod St, wagon driver, b. Brooklyn, son of William Bering and Anna Strecker[?]. Bride Jennie Weinmann, 24, 187 Hamburg Ave, b. Brooklyn, daughter of John Weinmann and Minnie Beneis[?]. Witnesses Henry Meier, Minnie Weinmann. Codex blind read agrees.",
    "year": 1908
   },
   {
@@ -9465,8 +9595,35 @@
    "type": "civil_death",
    "source_grade": "original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/4324311",
-   "review": "Image read (C178). Died 16 Jun 1910, 7:35 am, at 227 Stanhope St (tenement), Brooklyn; 26 y 5 m 11 d; married; driver; born Brooklyn; father William Bering, b. Germany; mother Anna Stecker [Strecker], b. Germany; pulmonary phthisis and pulmonary oedema; physician John B. Mering[?], 785 Bushwick Ave. Burial St. John's Cemetery (page 2).",
+   "review": "Image read (C178). Died 16 Jun 1910, 7:35 am, at 227 Stanhope St (tenement), Brooklyn; 26 y 5 m 11 d; married; driver; born Brooklyn; father William Bering, b. Germany; mother Anna Stecker [Strecker], b. Germany; pulmonary phthisis and pulmonary oedema; physician John B. Mering[?], 785 Bushwick Ave. Burial St. John's Cemetery (page 2). Codex blind read agrees.",
    "year": 1910
+  },
+  {
+   "id": "S115",
+   "title": "Brooklyn birth certificate B-K-1884-0000057, unnamed Bering child (Jan 1884)",
+   "type": "civil_birth",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/2544",
+   "review": "Image read (C179a). Born Jan 13[?] 1884, 7 am, 17[?] Graham Ave, 16th Ward; first child; mother Annie Bering (née Stricker/Strecker), 23, b. Germany; father William Bering, 35, b. Germany. Child unnamed.",
+   "year": 1884
+  },
+  {
+   "id": "S116",
+   "title": "Brooklyn marriage certificate M-K-1883-0001822, William Bering and Anna Strecker (23 Jun 1883)",
+   "type": "civil_marriage",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/7671979",
+   "review": "Image read (C179b). Church of the Annunciation, Brooklyn. Groom 33, b. Prussia, son of Theodor Bering and Christine M[ül]ler. Bride 22, b. Bavaria, daughter of Michael Strecker and Barbara H[o]fner. Codex blind read pending.",
+   "year": 1883
+  },
+  {
+   "id": "S117",
+   "title": "NYC birth return B-M-1883-0380630, Jennie Weiman (Manhattan, 20 Oct 1883)",
+   "type": "civil_birth",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/160709",
+   "review": "Image read (C181). Born 20 Oct 1883 at 21 Forsyth St; father John Weiman, b. Germany, 26, laborer; mother Minnie Weiman née Brennes, b. Germany, 24; second child, one living.",
+   "year": 1883
   }
  ]
 }
