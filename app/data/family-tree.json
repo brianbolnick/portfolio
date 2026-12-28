@@ -3792,6 +3792,17 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "residence",
+     "date": "Jan 1920",
+     "place": "Siegel Street, Brooklyn, New York",
+     "status": "strongly_supported",
+     "source": "S139",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -3799,6 +3810,7 @@
     "S007",
     "S015",
     "S138",
+    "S139",
     "S38",
     "S89",
     "S91",
@@ -6137,31 +6149,6 @@
     "S89",
     "S92",
     "S95"
-   ]
-  },
-  {
-   "id": "benjaminHerman",
-   "name": "Benjamin Herman",
-   "aliases": [
-    "Benjamin Pterman"
-   ],
-   "sex": "M",
-   "summary": "Son, 11, in Anne Herman's 1920 household (indexed Pterman) with Rose. Conflict: not named among Hill Herman's heirs in the Dec 1919 probate petition; the petition's only Benjamin is Hill's brother Benjamin M. Herman.",
-   "events": [
-    {
-     "type": "birth",
-     "date": "abt 1909",
-     "place": "New York",
-     "status": "likely",
-     "source": "S007",
-     "geo": [
-      40.71,
-      -74.0
-     ]
-    }
-   ],
-   "sources": [
-    "S007"
    ]
   },
   {
@@ -8835,8 +8822,8 @@
    "parent": "annaHerman",
    "child": "samHerman",
    "parent_kind": "biological",
-   "status": "likely",
-   "note": "1923 marriage names parents Hill and Anna Chernik; 1905 census has son Samuel in Hill and Annie's household at 42 Humboldt St (C149)."
+   "status": "strongly_supported",
+   "note": "1923 marriage names parents Hill and Anna Chernik; 1905 census has son Samuel in Hill and Annie's household at 42 Humboldt St (C149). C255: in Annie Herman's 1920 Siegel St household (S139), and named as an heir of her husband Hill in 1919 (S138)."
   },
   {
    "type": "parent",
@@ -8870,9 +8857,9 @@
    "parent": "annaHerman",
    "child": "jeanHerman",
    "parent_kind": "biological",
-   "status": "likely",
+   "status": "strongly_supported",
    "basis": "original_record",
-   "note": "Jennetta, 11, in the 1905 household; Jean, 24, in Anna Herman's 1925 household (ages of the daughters run younger in 1925)."
+   "note": "Jennetta, 11, in the 1905 household; Jean, 24, in Anna Herman's 1925 household (ages of the daughters run younger in 1925). C255: in Annie Herman's 1920 Siegel St household (S139), and named as an heir of her husband Hill in 1919 (S138)."
   },
   {
    "type": "parent",
@@ -8888,27 +8875,9 @@
    "parent": "annaHerman",
    "child": "florenceHerman",
    "parent_kind": "biological",
-   "status": "likely",
+   "status": "strongly_supported",
    "basis": "original_record",
-   "note": "Florence, 2, in the 1905 household; Flo, 18, in Anna Herman's 1925 household."
-  },
-  {
-   "type": "parent",
-   "parent": "hilHerman",
-   "child": "benjaminHerman",
-   "parent_kind": "biological",
-   "status": "possible",
-   "basis": "original_record",
-   "note": "Son, 11, in Anne Herman's 1920 household (indexed Pterman) with Rose. Not named in the 1919 estate file (S138), which lists Sam, Morris, Jennie, Rosie and Flora; recheck. C254: Hill Herman's 1919 probate petition (S138, images 86-87; blind Codex read agrees) lists every heir and next of kin: widow Annie; sons Morris L. and Samuel; daughters Rachel (Ray) Finkelstein, Jennie, Rosie and Flora; and BROTHERS Benjamin M. Herman (214 Meserole St) and Joseph H. Herman (Coney Island). No minor son Benjamin is named, though a son of about 10 would be an heir. The 1920 'Benjamin, 11, son' (S007, indexed Pterman) is therefore in conflict; possibly a mis-indexed entry or a relative. Downgraded to possible."
-  },
-  {
-   "type": "parent",
-   "parent": "annaHerman",
-   "child": "benjaminHerman",
-   "parent_kind": "biological",
-   "status": "possible",
-   "basis": "original_record",
-   "note": "Son, 11, in Anne Herman's 1920 household (indexed Pterman) with Rose. C254: Hill Herman's 1919 probate petition (S138, images 86-87; blind Codex read agrees) lists every heir and next of kin: widow Annie; sons Morris L. and Samuel; daughters Rachel (Ray) Finkelstein, Jennie, Rosie and Flora; and BROTHERS Benjamin M. Herman (214 Meserole St) and Joseph H. Herman (Coney Island). No minor son Benjamin is named, though a son of about 10 would be an heir. The 1920 'Benjamin, 11, son' (S007, indexed Pterman) is therefore in conflict; possibly a mis-indexed entry or a relative. Downgraded to possible."
+   "note": "Florence, 2, in the 1905 household; Flo, 18, in Anna Herman's 1925 household. C255: in Annie Herman's 1920 Siegel St household (S139), and named as an heir of her husband Hill in 1919 (S138)."
   },
   {
    "type": "parent",
@@ -10455,6 +10424,15 @@
    "url": "https://www.familysearch.org/ark:/61903/1:1:N7P9-XY7",
    "review": "Image read by Claude (images 73-75 of 445); blind Codex second read agrees on the list of parties (research/second-readings/Kings-probate-1919_hill-herman.codex.md). Crop: documents/evidence/herman/Kings-probate-1919_hill-herman_parties.png",
    "year": 1919
+  },
+  {
+   "id": "S139",
+   "title": "1920 US census, Brooklyn AD 19, ED 1166, sheet 6A, Siegel Street: Annie Herman household (Ancestry record 87200170)",
+   "type": "census",
+   "source_grade": "original",
+   "url": "https://www.ancestry.com/search/collections/6061/records/87200170",
+   "review": "Image read (C255). Blind Codex read agrees on names, ages and relationships (reads Rose as 'Rae'). Annie 52, widowed, immigrated 1885, naturalized 1902, cannot read or write; Jennie 24, Samuel 23, Rose 19, Flora 17, Morris 16.",
+   "year": 1166
   }
  ]
 }
