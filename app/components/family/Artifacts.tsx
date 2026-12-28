@@ -3,7 +3,7 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { Link, useNavigate } from "react-router";
 import { shortTitle } from "./PersonDrawer";
-import { isPublicRecordUrl, LINES, lineOfPerson, peopleInSource, recordKind, sources, type Source } from "./model";
+import { cleanReview, isPublicRecordUrl, LINES, lineOfPerson, peopleInSource, recordKind, sources, type Source } from "./model";
 
 // Records that name at least one ancestor, oldest first.
 export const RECORDS = sources
@@ -175,7 +175,7 @@ export function ArtifactViewer({
             {s.year ? ` · ${s.year}` : ""}
           </div>
           <h3 className="mt-1 font-['Instrument_Serif'] text-[28px] leading-[1.08]">{shortTitle(s.title)}</h3>
-          {s.review && <p className="mt-4 text-[14px] leading-relaxed text-white/80">{s.review}</p>}
+          {s.review && <p className="mt-4 text-[14px] leading-relaxed text-white/80">{cleanReview(s.review)}</p>}
 
           {ppl.length > 0 && (
             <div className="mt-6">

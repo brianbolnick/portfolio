@@ -245,3 +245,9 @@ export const initials = (name: string) =>
     .concat(name.split(/\s+/).slice(-1).map((w) => w[0]))
     .join("")
     .toUpperCase();
+
+export const cleanReview = (r?: string) =>
+  (r ?? "")
+    .replace(/Imported from GEDCOM SOUR record; verify against original\.?/i, "From the old family tree file. Not yet checked against the original.")
+    .replace(/\s*\((?:C\d+[^)]*|[A-Z]\d+)\)/g, "")
+    .trim();

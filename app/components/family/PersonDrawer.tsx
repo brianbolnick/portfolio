@@ -1,6 +1,7 @@
 import { Link } from "react-router";
 import {
   byId,
+  cleanReview,
   childrenOf,
   initials,
   isPublicRecordUrl,
@@ -181,7 +182,7 @@ export function PersonDrawer({
                     <Link to={href({ tab: "artifacts", doc: s.id })} preventScrollReset className="font-medium text-[#24211D] hover:underline">
                       {s.title}
                     </Link>
-                    {s.review && <p className="mt-1 text-[13px] leading-relaxed" style={{ color: MUTED }}>{s.review}</p>}
+                    {s.review && <p className="mt-1 text-[13px] leading-relaxed" style={{ color: MUTED }}>{cleanReview(s.review)}</p>}
                     {isPublicRecordUrl(s.url) && (
                       <a href={s.url} target="_blank" rel="noreferrer" className="mt-1 inline-block text-[12px] underline decoration-black/20 underline-offset-2">
                         Open the original
@@ -228,7 +229,8 @@ export function PersonDrawer({
 
 export function shortTitle(t?: string) {
   if (!t) return "";
-  return t.replace(/^(NYC|US|Web:)\s*/i, "").split(":")[0];
+  const x = t.replace(/^(NYC|Web:)\s*/i, "").split(":")[0].trim();
+  return x.charAt(0).toUpperCase() + x.slice(1);
 }
 
 function Section({ title, aside, children }: { title: string; aside?: string; children: React.ReactNode }) {

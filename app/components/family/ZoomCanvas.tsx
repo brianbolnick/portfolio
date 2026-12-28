@@ -2,7 +2,7 @@ import { useCallback, useEffect, useLayoutEffect, useRef, useState, type ReactNo
 
 // Pan by dragging, zoom with the wheel or the buttons. A drag never counts as a click,
 // so links inside the canvas only fire on a real click.
-export function ZoomCanvas({ children, controls, fitKey }: { children: ReactNode; controls?: ReactNode; fitKey?: string }) {
+export function ZoomCanvas({ children, controls, fitKey, shift }: { children: ReactNode; controls?: ReactNode; fitKey?: string; shift?: boolean }) {
   const outer = useRef<HTMLDivElement>(null);
   const inner = useRef<HTMLDivElement>(null);
   const [view, setView] = useState({ x: 0, y: 0, k: 1 });
@@ -104,7 +104,7 @@ export function ZoomCanvas({ children, controls, fitKey }: { children: ReactNode
           {children}
         </div>
       </div>
-      <div className="pointer-events-none absolute bottom-5 right-5 flex items-center gap-2">
+      <div className={`pointer-events-none absolute bottom-5 right-5 flex items-center gap-2 ${shift ? "sm:right-[460px]" : ""}`}>
         {controls}
         <div className="pointer-events-auto flex items-center rounded-full border border-black/5 bg-white/85 px-1.5 py-1 text-[13px] shadow-sm backdrop-blur">
           <button type="button" aria-label="Zoom out" className="h-7 w-7 rounded-full hover:bg-black/5" onClick={() => zoomAt(1 / 1.25)}>

@@ -63,6 +63,7 @@ export default function ClaudeTree() {
       {tab === "tree" && (
         <ZoomCanvas
           fitKey={`${chart}-${root}-${depth}`}
+          shift={!!person}
           controls={
             <>
               <div className={`${pill} flex items-center p-1 text-[13px]`}>
@@ -113,6 +114,7 @@ export default function ClaudeTree() {
         ) : (
           <ZoomCanvas
             fitKey={`places-${era.key}`}
+            shift={!!person}
             controls={
               <div className={`${pill} hidden items-center p-1 text-[13px] sm:flex`}>
                 {ERAS.map((e) => (
