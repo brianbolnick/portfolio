@@ -4158,8 +4158,8 @@
      "type": "birth",
      "date": "29 Mar 1821",
      "place": "Aixheim, Wuerttemberg, Germany",
-     "status": "likely",
-     "source": "S65",
+     "status": "documented",
+     "source": "S173",
      "geo": [
       48.1,
       8.73
@@ -4169,8 +4169,8 @@
      "type": "marriage",
      "date": "20 Oct 1846",
      "place": "Aixheim, Wuerttemberg, Germany",
-     "status": "likely",
-     "source": "S65",
+     "status": "documented",
+     "source": "S173",
      "geo": [
       48.1,
       8.73
@@ -4219,8 +4219,8 @@
      "type": "birth",
      "date": "5 Mar 1783",
      "place": "Aixheim, Wuerttemberg, Germany",
-     "status": "likely",
-     "source": "S64",
+     "status": "documented",
+     "source": "S174",
      "geo": [
       48.1,
       8.73
@@ -4230,8 +4230,8 @@
      "type": "marriage",
      "date": "18 Jun 1810",
      "place": "Aixheim, Wuerttemberg, Germany",
-     "status": "likely",
-     "source": "S65",
+     "status": "documented",
+     "source": "S174",
      "geo": [
       48.1,
       8.73
@@ -4249,9 +4249,22 @@
    "aliases": [],
    "sex": "F",
    "summary": "",
-   "events": [],
+   "events": [
+    {
+     "type": "birth",
+     "date": "Jul 1788 (6th, Codex 8th)",
+     "place": "Aixheim, Württemberg, Germany",
+     "status": "documented",
+     "source": "S174",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    }
+   ],
    "sources": [
-    "S65"
+    "S65",
+    "S174"
    ]
   },
   {
@@ -4451,10 +4464,22 @@
       48.1,
       8.73
      ]
+    },
+    {
+     "type": "marriage",
+     "date": "Jul 1819",
+     "place": "Aixheim, Württemberg, Germany",
+     "status": "documented",
+     "source": "S172",
+     "geo": [
+      48.1,
+      8.73
+     ]
     }
    ],
    "sources": [
-    "S65"
+    "S65",
+    "S172"
    ]
   },
   {
@@ -4463,9 +4488,18 @@
    "aliases": [],
    "sex": "F",
    "summary": "",
-   "events": [],
+   "events": [
+    {
+     "type": "birth",
+     "date": "11 Apr 1798",
+     "place": "Weigheim, Württemberg, Germany (presumed)",
+     "status": "documented",
+     "source": "S172"
+    }
+   ],
    "sources": [
-    "S65"
+    "S65",
+    "S172"
    ]
   },
   {
@@ -5387,6 +5421,17 @@
    "events": [
     {
      "type": "residence",
+     "date": "Nov 1895",
+     "place": "Parco (Altofonte), Palermo, Sicily, Italy",
+     "status": "documented",
+     "source": "S171",
+     "geo": [
+      38.04,
+      13.3
+     ]
+    },
+    {
+     "type": "residence",
      "date": "5 Jun 1899",
      "place": "Parco (Altofonte), Palermo, Sicily, Italy",
      "status": "documented",
@@ -5414,7 +5459,8 @@
     "S77",
     "S78",
     "S76",
-    "S170"
+    "S170",
+    "S171"
    ]
   },
   {
@@ -7860,6 +7906,90 @@
     "S168",
     "S169"
    ]
+  },
+  {
+   "id": "josefHeld",
+   "name": "Josef Held",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Parent of Josepha Held, named in her 1819 Aixheim marriage. Shoemaker.",
+   "events": [
+    {
+     "type": "residence",
+     "date": "1819",
+     "place": "Weigheim, Württemberg, Germany",
+     "status": "strongly_supported",
+     "source": "S172"
+    }
+   ],
+   "sources": [
+    "S172"
+   ]
+  },
+  {
+   "id": "annaSchneiderHeld",
+   "name": "Anna Schneider",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Parent of Josepha Held, named in her 1819 Aixheim marriage. Given name Anna uncertain (Codex 72%).",
+   "events": [
+    {
+     "type": "residence",
+     "date": "1819",
+     "place": "Weigheim, Württemberg, Germany",
+     "status": "strongly_supported",
+     "source": "S172"
+    }
+   ],
+   "sources": [
+    "S172"
+   ]
+  },
+  {
+   "id": "aloysEffinger",
+   "name": "Aloys Effinger",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Parent of Anna Effinger (b. 1788), named in her 1810 Aixheim marriage. Weaver (Weber) in Aixheim, 1810.",
+   "events": [
+    {
+     "type": "residence",
+     "date": "1810",
+     "place": "Aixheim, Württemberg, Germany",
+     "status": "strongly_supported",
+     "source": "S174",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    }
+   ],
+   "sources": [
+    "S174"
+   ]
+  },
+  {
+   "id": "elisabethaEffinger",
+   "name": "Elisabetha (Bader?)",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Parent of Anna Effinger (b. 1788), named in her 1810 Aixheim marriage. Maiden name uncertain: Claude reads Bader, Codex Täuber (50%).",
+   "events": [
+    {
+     "type": "residence",
+     "date": "1810",
+     "place": "Aixheim, Württemberg, Germany",
+     "status": "strongly_supported",
+     "source": "S174",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    }
+   ],
+   "sources": [
+    "S174"
+   ]
   }
  ],
  "relationships": [
@@ -8857,33 +8987,33 @@
    "type": "parent",
    "parent": "georgPfriender1783",
    "child": "wilhelmPfriender",
-   "status": "likely",
-   "basis": "secondary_compilation",
-   "note": "1846 marriage index names parents Georg Pfriender and Anna Effinger."
+   "status": "documented",
+   "basis": "original_record",
+   "note": "Named as parent in the original 1846 Aixheim marriage entry (S173); blind Codex read agrees. Both parents dead by 1846 (\"weil.\")."
   },
   {
    "type": "parent",
    "parent": "annaEffinger",
    "child": "wilhelmPfriender",
-   "status": "likely",
-   "basis": "secondary_compilation",
-   "note": "1846 marriage index."
+   "status": "documented",
+   "basis": "original_record",
+   "note": "Named as mother in the 1846 marriage (S173), and as the bride in the 1810 marriage to his father (S174); Codex agrees."
   },
   {
    "type": "parent",
    "parent": "jakobPfriender1744",
    "child": "georgPfriender1783",
-   "status": "likely",
-   "basis": "secondary_compilation",
-   "note": "1783 baptism and 1810 marriage index name Jakob and Agnes."
+   "status": "documented",
+   "basis": "original_record",
+   "note": "Named as parent in the original 1810 Aixheim marriage entry (S174); blind Codex read agrees."
   },
   {
    "type": "parent",
    "parent": "agnesPfriender",
    "child": "georgPfriender1783",
-   "status": "likely",
-   "basis": "secondary_compilation",
-   "note": "1783 baptism and 1810 marriage index."
+   "status": "documented",
+   "basis": "original_record",
+   "note": "Named as parent in the original 1810 Aixheim marriage entry (S174); blind Codex read agrees."
   },
   {
    "type": "parent",
@@ -8921,33 +9051,33 @@
    "type": "parent",
    "parent": "dominikusGulden",
    "child": "mariaGulden",
-   "status": "likely",
-   "basis": "secondary_compilation",
-   "note": "1846 marriage index names Maria's parents."
+   "status": "documented",
+   "basis": "original_record",
+   "note": "Named as parent in the original 1846 Aixheim marriage entry (S173); blind Codex read agrees."
   },
   {
    "type": "parent",
    "parent": "josephaHeld",
    "child": "mariaGulden",
-   "status": "likely",
-   "basis": "secondary_compilation",
-   "note": "1846 marriage index."
+   "status": "documented",
+   "basis": "original_record",
+   "note": "Named as parent in the original 1846 Aixheim marriage entry (S173); blind Codex read agrees."
   },
   {
    "type": "parent",
    "parent": "jakobGulden",
    "child": "dominikusGulden",
-   "status": "likely",
-   "basis": "secondary_compilation",
-   "note": "1819 marriage index names Dominikus's parents."
+   "status": "documented",
+   "basis": "original_record",
+   "note": "Named as parent in the original 1819 Aixheim marriage entry (S172); blind Codex read agrees."
   },
   {
    "type": "parent",
    "parent": "mariaEffinger",
    "child": "dominikusGulden",
-   "status": "likely",
-   "basis": "secondary_compilation",
-   "note": "1819 marriage index."
+   "status": "documented",
+   "basis": "original_record",
+   "note": "Named as parent in the original 1819 Aixheim marriage entry (S172); blind Codex read agrees."
   },
   {
    "type": "parent",
@@ -10240,6 +10370,42 @@
    "status": "documented",
    "basis": "Named as her father in two original records read (S167 marriage, S168 her daughter's baptism), each with a blind second read.",
    "note": "C323"
+  },
+  {
+   "type": "parent",
+   "parent": "josefHeld",
+   "child": "josephaHeld",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Named as father in the 1819 marriage (S172); Codex agrees (95%)."
+  },
+  {
+   "type": "parent",
+   "parent": "annaSchneiderHeld",
+   "child": "josephaHeld",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Named as mother in the 1819 marriage (S172); given name uncertain."
+  },
+  {
+   "type": "parent",
+   "parent": "aloysEffinger",
+   "child": "annaEffinger",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Named as parent in the 1810 marriage (S174); Codex agrees on the name."
+  },
+  {
+   "type": "parent",
+   "parent": "elisabethaEffinger",
+   "child": "annaEffinger",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Named as parent in the 1810 marriage (S174); Codex agrees on the given name; surname uncertain."
   }
  ],
  "sources": [
@@ -11515,6 +11681,26 @@
    "id": "S170",
    "title": "Marriage, Vincenzo Scortino and Serafina Pileri, Parco (Altofonte), 5 Jun 1899, act 20",
    "year": 1899
+  },
+  {
+   "id": "S171",
+   "title": "Marriage, Salvatore Pileri and Maria Pagano, Parco (Altofonte), Nov 1895, act 39",
+   "year": 1895
+  },
+  {
+   "id": "S172",
+   "title": "Marriage, Dominikus Gulden and Josepha Held, Aixheim, July 1819 (entry 3)",
+   "year": 1819
+  },
+  {
+   "id": "S173",
+   "title": "Marriage, Wilhelm Pfriender and Maria Gulden, Aixheim, Oct 1846 (entry 6)",
+   "year": 1846
+  },
+  {
+   "id": "S174",
+   "title": "Marriage, Georg Pfriender and Anna Effinger, Aixheim, 18 Jun 1810 (entry 4)",
+   "year": 1810
   }
  ]
 }
