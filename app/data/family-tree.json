@@ -5075,6 +5075,16 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "burial",
+     "place": "Mount Hebron Cemetery, Flushing, Queens, NY (Block 22, Ref 25, N/O, Line 2, Grave 5)",
+     "status": "strongly_supported",
+     "source": "S152",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     }
    ],
    "sources": [
@@ -5145,6 +5155,27 @@
      "geo": [
       40.65,
       -73.95
+     ]
+    },
+    {
+     "type": "death",
+     "date": "18 Apr 1950",
+     "place": "New York (buried Mount Hebron Cemetery, Flushing, Queens)",
+     "status": "likely",
+     "source": "S152",
+     "geo": [
+      40.72,
+      -73.84
+     ]
+    },
+    {
+     "type": "burial",
+     "place": "Mount Hebron Cemetery, Flushing, Queens, NY (Block 22, Ref 25, N/O, Line 2, Grave 20)",
+     "status": "likely",
+     "source": "S152",
+     "geo": [
+      40.72,
+      -73.84
      ]
     }
    ],
@@ -11033,6 +11064,11 @@
    "id": "S151",
    "title": "Marriage, Charles Reismann and Anna (Peterle) Ehlert, Manhattan, 29 Mar 1873 (re-index gives 1874)",
    "year": 1873
+  },
+  {
+   "id": "S152",
+   "title": "Mount Hebron Cemetery interment index: Max Stone (d. 28 Apr 1938) and Annie Stone (d. 18 Apr 1950), Block 22, Ref 25, Sec N/O, Line 2, society plot \"SOCIAL W SOCIETY\"",
+   "year": 1938
   }
  ]
 }
