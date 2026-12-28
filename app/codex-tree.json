@@ -244,17 +244,17 @@
     "st": {
       "name": "Stephan Pfriender",
       "dates": "1854 – 1930",
-      "place": "New York",
+      "place": "Aixheim, Württemberg and New York",
       "parents": [
         {
           "id": "wp",
           "role": "Father",
-          "candidate": true
+          "candidate": false
         },
         {
           "id": "mg",
           "role": "Mother",
-          "candidate": true
+          "candidate": false
         }
       ],
       "records": [
@@ -268,7 +268,9 @@
         "2W21-4D3",
         "JHXY-X2X",
         "mm80",
-        "ds30"
+        "ds30",
+        "aixbirth",
+        "aix90"
       ]
     },
     "idp": {
@@ -342,7 +344,7 @@
     "wp": {
       "name": "Wilhelm Pfriender",
       "dates": "1821 – 1888",
-      "place": "",
+      "place": "Aixheim, Württemberg",
       "parents": [
         {
           "id": "gp",
@@ -362,44 +364,88 @@
         "JHXY-X2X",
         "mm80",
         "ds30",
+        "aixbirth",
+        "aix90",
         "D3LK-193Z",
-        "NXRD-JG8"
+        "NXRD-JG8",
+        "aix229"
       ]
     },
     "mg": {
       "name": "Maria Gulden",
-      "dates": "",
-      "place": "",
-      "parents": [],
+      "dates": "1824 – 1895",
+      "place": "Aixheim, Württemberg",
+      "parents": [
+        {
+          "id": "aixdom",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "aixjose",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
       "records": [
         "24SM-4FX",
         "2W21-4D3",
         "Q2CK-37ZZ",
         "JHXY-X2X",
         "mm80",
-        "ds30"
+        "ds30",
+        "aixbirth",
+        "aix90",
+        "aix126"
       ]
     },
     "gp": {
       "name": "Georg Pfriender",
-      "dates": "",
-      "place": "",
-      "parents": [],
+      "dates": "1783 – 1834",
+      "place": "Aixheim, Württemberg",
+      "parents": [
+        {
+          "id": "aixjak",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "aixagn",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
       "records": [
         "D3LK-193Z",
         "NXRD-JG8",
-        "JHXY-X2X"
+        "JHXY-X2X",
+        "aix90",
+        "aix229",
+        "aix221"
       ]
     },
     "ef": {
       "name": "Maria Anna Effinger",
-      "dates": "",
-      "place": "",
-      "parents": [],
+      "dates": "1788 – 1837",
+      "place": "Aixheim, Württemberg",
+      "parents": [
+        {
+          "id": "aixalo",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "aixeli",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
       "records": [
         "D3LK-193Z",
         "NXRD-JG8",
-        "JHXY-X2X"
+        "JHXY-X2X",
+        "aix90",
+        "aix229"
       ]
     },
     "ce": {
@@ -2342,6 +2388,180 @@
         "arg21b",
         "J6KQ-H4M"
       ]
+    },
+    "aixdom": {
+      "name": "Dominikus Gulden",
+      "dates": "b. 1793",
+      "place": "Aixheim, Württemberg",
+      "parents": [
+        {
+          "id": "aixjg",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "aixme",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "aix90",
+        "aix126"
+      ]
+    },
+    "aixjose": {
+      "name": "Josepha Held",
+      "dates": "1798 – 1884",
+      "place": "Aixheim, Württemberg",
+      "parents": [
+        {
+          "id": "aixjh",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "aixas",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "aix90",
+        "aix126"
+      ]
+    },
+    "aixjak": {
+      "name": "Jakob Pfriender",
+      "dates": "1744 – 1809",
+      "place": "Aixheim, Württemberg",
+      "parents": [
+        {
+          "id": "aixgeo",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "aixfr",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "aix229",
+        "aix221"
+      ]
+    },
+    "aixagn": {
+      "name": "Agnes Pfriender",
+      "dates": "1749 – 1808",
+      "place": "Aixheim, Württemberg",
+      "parents": [
+        {
+          "id": "aixkon",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "aixmar",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "aix229",
+        "aix221"
+      ]
+    },
+    "aixalo": {
+      "name": "Alois Effinger",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix229"
+      ]
+    },
+    "aixeli": {
+      "name": "Elisabeth Sauter (?)",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix229"
+      ]
+    },
+    "aixjg": {
+      "name": "Jakob Gulden",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix126"
+      ]
+    },
+    "aixme": {
+      "name": "Maria Effinger",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix126"
+      ]
+    },
+    "aixjh": {
+      "name": "Josef Held",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix126"
+      ]
+    },
+    "aixas": {
+      "name": "Anna Schneider (?)",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix126"
+      ]
+    },
+    "aixgeo": {
+      "name": "Georgius Pfriender",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix221"
+      ]
+    },
+    "aixfr": {
+      "name": "Franziska Schmid (?)",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix221"
+      ]
+    },
+    "aixkon": {
+      "name": "Konrad Pfriender",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix221"
+      ]
+    },
+    "aixmar": {
+      "name": "Maria (surname uncertain)",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix221"
+      ]
     }
   },
   "records": {
@@ -2610,6 +2830,16 @@
       "url": "https://a860-historicalvitalrecords.nyc.gov/view/6183015",
       "type": "City index and scan text"
     },
+    "aixbirth": {
+      "title": "Stephanus Pfriender, December 1854",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+003/?pg=102",
+      "type": "Original image"
+    },
+    "aix90": {
+      "title": "Wilhelm Pfriender and Maria Gulden, family 90",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+010/?pg=376",
+      "type": "Original image"
+    },
     "QP3C-BNYW": {
       "title": "Baden Catholic marriage 12, November 18, 1878",
       "url": "https://www.familysearch.org/ark:/61903/1:1:QP3C-BNYW",
@@ -2659,6 +2889,21 @@
       "title": "Aixheim baptism, May 29, 1821",
       "url": "https://www.familysearch.org/ark:/61903/1:1:NXRD-JG8",
       "type": "Record index"
+    },
+    "aix229": {
+      "title": "Georg Pfriender and Anna, family 229",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+010/?pg=230",
+      "type": "Original image"
+    },
+    "aix126": {
+      "title": "Maria Gulden and her parents, family 126",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+010/?pg=130",
+      "type": "Original image"
+    },
+    "aix221": {
+      "title": "Jakob Pfriender and Agnes, family 221",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+010/?pg=222",
+      "type": "Original image"
     },
     "QP36-W7PZ": {
       "title": "Baden Catholic marriages, 1839, entry 6",
