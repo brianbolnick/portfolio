@@ -863,6 +863,17 @@
       40.71,
       -74.0
      ]
+    },
+    {
+     "type": "birth",
+     "date": "abt 1867",
+     "place": "Zemplén county, Hungary",
+     "status": "likely",
+     "source": "S130",
+     "geo": [
+      47.2,
+      19.5
+     ]
     }
    ],
    "sources": [
@@ -1055,6 +1066,17 @@
      "place": "Czeke [Céke], Hungary",
      "status": "likely",
      "source": "S120",
+     "geo": [
+      47.2,
+      19.5
+     ]
+    },
+    {
+     "type": "birth",
+     "date": "abt 1871",
+     "place": "Czéke (Céke), Zemplén, Hungary (now Cejkov, Slovakia)",
+     "status": "likely",
+     "source": "S130",
      "geo": [
       47.2,
       19.5
@@ -2976,6 +2998,17 @@
    "sex": "F",
    "summary": "",
    "events": [
+    {
+     "type": "birth",
+     "date": "4 Oct 1901",
+     "place": "Czéke (Céke), Zemplén, Hungary (now Cejkov, Slovakia)",
+     "status": "likely",
+     "source": "S130",
+     "geo": [
+      47.2,
+      19.5
+     ]
+    },
     {
      "type": "birth",
      "date": "abt 1901",
@@ -10051,6 +10084,15 @@
    "source_grade": "original",
    "url": "https://www.ancestry.com/search/collections/7488/records/4002726882",
    "review": "Image read (C205), Codex blind read agrees: Chaje Bolnik, 20, married, last residence Wilna, joining husband R. Bolnik, 245 E 8th/2nd St, New York.",
+   "year": 1901
+  },
+  {
+   "id": "S130",
+   "title": "Czéke (Cejkov) civil birth register 1901, no. 72: Frida Grosz, b. 4 Oct 1901 (JewishGen Slovak Civil Birth Records; SSA Trebisov, Cejkov Births Vol.02, image 004)",
+   "type": "birth",
+   "source_grade": "index",
+   "url": "https://www.jewishgen.org/databases/",
+   "review": "Index read (C218): father Jakab Grosz, 34, b. Zemplén, mixed-goods merchant; mother Lina Bleier, 30, b. Czéke. Original image not online.",
    "year": 1901
   }
  ]
