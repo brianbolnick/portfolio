@@ -21,6 +21,7 @@
     "@tiptap/starter-kit": "^3.20.0",
     "@vercel/postgres": "^0.10.0",
     "clsx": "^2.1.1",
+    "d3-geo": "^3.1.2",
     "framer-motion": "^12.34.1",
     "isbot": "^5.1.31",
     "react": "^19.2.4",
@@ -28,14 +29,18 @@
     "react-markdown": "^10.1.0",
     "react-router": "7.12.0",
     "remark-frontmatter": "^5.0.0",
-    "remark-gfm": "^4.0.1"
+    "remark-gfm": "^4.0.1",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
   },
   "devDependencies": {
     "@react-router/dev": "7.12.0",
     "@tailwindcss/vite": "^4.1.13",
+    "@types/d3-geo": "^3.1.1",
     "@types/node": "^22",
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",
+    "@types/topojson-client": "^3.1.5",
     "tailwindcss": "^4.1.13",
     "typescript": "^5.9.2",
     "vite": "^7.1.7",

@@ -30,41 +30,65 @@
      "date": "23 Mar 1930",
      "place": "New York, USA",
      "status": "likely",
-     "source": "S006"
+     "source": "S006",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "residence",
      "date": "1935-1993",
      "place": "Tamarac, FL",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      26.17,
+      -80.22
+     ]
     },
     {
      "type": "residence",
      "date": "1 Apr 1940",
      "place": "New York, Kings, New York, United States",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1993",
      "place": "Lakewood, CO",
      "status": "likely",
-     "source": "S005"
+     "source": "S005",
+     "geo": [
+      39.7,
+      -105.08
+     ]
     },
     {
      "type": "death",
      "date": "18 Sep 2009",
      "place": "Fort Lauderdale, Broward, Florida, USA",
      "status": "likely",
-     "source": "S006"
+     "source": "S006",
+     "geo": [
+      26.17,
+      -80.22
+     ]
     },
     {
      "type": "burial",
      "place": "North Lauderdale, Broward County, Florida, USA",
      "status": "likely",
-     "source": "S006"
+     "source": "S006",
+     "geo": [
+      26.17,
+      -80.22
+     ]
     }
    ],
    "sources": [
@@ -96,7 +120,11 @@
      "date": "1917-1918",
      "place": "Manhattan, New York, New York",
      "status": "likely",
-     "source": "S023"
+     "source": "S023",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     },
     {
      "type": "residence",
@@ -109,7 +137,11 @@
      "date": "1 Apr 1940",
      "place": "New York, Kings, New York, USA",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
@@ -122,55 +154,87 @@
      "date": "30 Oct 1926",
      "place": "Manhattan, New York",
      "status": "documented",
-     "source": "S51"
+     "source": "S51",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     },
     {
      "type": "residence",
      "date": "1 Jan 1920",
      "place": "Manhattan (Assembly District 17, ED 1191), New York",
      "status": "documented",
-     "source": "S68"
+     "source": "S68",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     },
     {
      "type": "birth",
      "date": "4 Dec 1879",
      "place": "Wilna, Russia",
      "status": "strongly_supported",
-     "source": "S69"
+     "source": "S69",
+     "geo": [
+      54.69,
+      25.28
+     ]
     },
     {
      "type": "immigration",
      "date": "4 Dec 1900",
      "place": "New York, from Bremen",
      "status": "strongly_supported",
-     "source": "S72"
+     "source": "S72",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "naturalization",
      "date": "24 May 1906",
      "place": "New York",
      "status": "likely",
-     "source": "S73"
+     "source": "S73",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "residence",
      "date": "Apr 1942",
      "place": "1836 48th St, Brooklyn, New York",
      "status": "documented",
-     "source": "S69"
+     "source": "S69",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "death",
      "date": "8 Feb 1950",
      "place": "Brooklyn, New York",
      "status": "likely",
-     "source": "S70"
+     "source": "S70",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "burial",
      "place": "Mount Zion Cemetery, Maspeth, Queens, New York",
      "status": "likely",
-     "source": "S71"
+     "source": "S71",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     }
    ],
    "sources": [
@@ -214,20 +278,32 @@
      "date": "23 Aug 1923",
      "place": "1593 Madison Ave, Manhattan, New York",
      "status": "documented",
-     "source": "S42"
+     "source": "S42",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     },
     {
      "type": "residence",
      "date": "1 Jan 1920",
      "place": "Manhattan (Assembly District 17, ED 1191), New York",
      "status": "documented",
-     "source": "S68"
+     "source": "S68",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     },
     {
      "type": "burial",
      "place": "Mount Zion Cemetery, Maspeth, Queens, New York",
      "status": "documented",
-     "source": "S75"
+     "source": "S75",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     }
    ],
    "sources": [
@@ -254,28 +330,44 @@
      "date": "7 Jan 1904",
      "place": "Manhattan, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     },
     {
      "type": "residence",
      "date": "1920",
      "place": "Manhattan Assembly District 17, New York, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     },
     {
      "type": "death",
      "date": "28 Mar 1976",
      "place": "Dade, Florida, United States",
      "status": "likely",
-     "source": "S001"
+     "source": "S001",
+     "geo": [
+      25.76,
+      -80.19
+     ]
     },
     {
      "type": "birth",
      "date": "7 Jan 1904",
      "place": "Manhattan, New York, USA",
      "status": "likely",
-     "source": "S001"
+     "source": "S001",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     }
    ],
    "sources": [
@@ -296,41 +388,65 @@
      "date": "14 Jun 1909",
      "place": "New York",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "residence",
      "date": "1920",
      "place": "Manhattan Assembly District 17, New York, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     },
     {
      "type": "death",
      "date": "28 Jan 1981",
      "place": "Miami, Miami-dade, Florida, USA",
      "status": "likely",
-     "source": "S001"
+     "source": "S001",
+     "geo": [
+      25.76,
+      -80.19
+     ]
     },
     {
      "type": "birth",
      "date": "14 Jun 1909",
      "place": "New York County (Manhattan), New York, USA",
      "status": "likely",
-     "source": "S024"
+     "source": "S024",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     },
     {
      "type": "death",
      "date": "29 January 1981",
      "place": "Miami, Miami-dade, Florida, USA",
      "status": "likely",
-     "source": "S024"
+     "source": "S024",
+     "geo": [
+      25.76,
+      -80.19
+     ]
     },
     {
      "type": "burial",
      "place": "West Babylon, Suffolk County, New York, USA",
      "status": "likely",
-     "source": "S024"
+     "source": "S024",
+     "geo": [
+      40.72,
+      -73.36
+     ]
     }
    ],
    "sources": [
@@ -352,42 +468,66 @@
      "date": "1910",
      "place": "Brooklyn Ward 26, Kings, New York, USA",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1910",
      "place": "Brooklyn Ward 26, Kings, New York, USA",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1 June 1915",
      "place": "New York, Kings, New York, United States",
      "status": "likely",
-     "source": "S018"
+     "source": "S018",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1920",
      "place": "Brooklyn Assembly District 22, Kings, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1 June 1925",
      "place": "Brooklyn, Kings, New York, United States",
      "status": "likely",
-     "source": "S015"
+     "source": "S015",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1930",
      "place": "Brooklyn, Kings, New York",
      "status": "likely",
-     "source": "S016"
+     "source": "S016",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
@@ -400,35 +540,55 @@
      "date": "1 Apr 1940",
      "place": "New York, Kings, New York, United States",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "death",
      "date": "Jan 1996",
      "place": "Denver, Denver, Colorado, USA",
      "status": "likely",
-     "source": "S004"
+     "source": "S004",
+     "geo": [
+      39.74,
+      -104.99
+     ]
     },
     {
      "type": "birth",
      "date": "13 Dec 1904",
      "place": "334 E 11th St, Manhattan, New York",
      "status": "documented",
-     "source": "S44"
+     "source": "S44",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     },
     {
      "type": "birth",
      "date": "13 Dec 1904",
      "place": "NY, New York",
      "status": "likely",
-     "source": "S025"
+     "source": "S025",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "death",
      "date": "Jan 1996",
      "place": "Denver, Denver, Colorado, United States of America",
      "status": "likely",
-     "source": "S025"
+     "source": "S025",
+     "geo": [
+      39.74,
+      -104.99
+     ]
     }
    ],
    "sources": [
@@ -458,21 +618,33 @@
      "date": "abt 1906",
      "place": "New York",
      "status": "likely",
-     "source": "S001"
+     "source": "S001",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "birth",
      "date": "1906",
      "place": "New York",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "residence",
      "date": "1920",
      "place": "Manhattan Assembly District 17, New York, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     }
    ],
    "sources": [
@@ -498,54 +670,86 @@
      "date": "4 Sep 1928",
      "place": "Queens, New York",
      "status": "likely",
-     "source": "S032"
+     "source": "S032",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1935",
      "place": "New York, Queens, New York",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1940",
      "place": "New York, Queens, New York, USA",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1950",
      "place": "New York, Queens, New York, USA",
      "status": "likely",
-     "source": "S032"
+     "source": "S032",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1960",
      "place": "Jericho, NY",
      "status": "likely",
-     "source": "S005"
+     "source": "S005",
+     "geo": [
+      40.79,
+      -73.54
+     ]
     },
     {
      "type": "residence",
      "place": "Middlevillage, New York",
      "status": "likely",
-     "source": "S027"
+     "source": "S027",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "place": "New York, Queens, New York",
      "status": "likely",
-     "source": "S032"
+     "source": "S032",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "death",
      "date": "March 27, 2017",
      "place": "Jericho, Nassau, New York, USA",
      "status": "likely",
-     "source": "S001"
+     "source": "S001",
+     "geo": [
+      40.79,
+      -73.54
+     ]
     }
    ],
    "sources": [
@@ -574,42 +778,66 @@
      "date": "1910",
      "place": "Brooklyn Ward 26, Kings, New York, USA",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1910",
      "place": "Brooklyn Ward 26, Kings, New York, USA",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1 June 1915",
      "place": "New York, Kings, New York, United States",
      "status": "likely",
-     "source": "S018"
+     "source": "S018",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "birth",
      "date": "abt 1868",
      "place": "Hungary",
      "status": "strongly_supported",
-     "source": "S44"
+     "source": "S44",
+     "geo": [
+      47.2,
+      19.5
+     ]
     },
     {
      "type": "death",
      "date": "14 May 1941",
      "place": "Kings County Hospital, Brooklyn, New York",
      "status": "likely",
-     "source": "S55"
+     "source": "S55",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "birth",
      "date": "abt 1869",
      "place": "Hungary",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      47.2,
+      19.5
+     ]
     }
    ],
    "sources": [
@@ -639,84 +867,132 @@
      "date": "1910",
      "place": "Brooklyn Ward 26, Kings, New York, USA",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1910",
      "place": "Brooklyn Ward 26, Kings, New York, USA",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1 June 1915",
      "place": "New York, Kings, New York, United States",
      "status": "likely",
-     "source": "S018"
+     "source": "S018",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1920",
      "place": "Brooklyn Assembly District 22, Kings, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1920",
      "place": "Brooklyn Assembly District 22, Kings, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1 June 1925",
      "place": "Brooklyn, Kings, New York, United States",
      "status": "likely",
-     "source": "S015"
+     "source": "S015",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1930",
      "place": "Brooklyn, Kings, New York",
      "status": "likely",
-     "source": "S016"
+     "source": "S016",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1935",
      "place": "New York, Kings, New York",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1 Apr 1940",
      "place": "New York, Kings, New York, United States",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "birth",
      "date": "abt 1871",
      "place": "Hungary",
      "status": "likely",
-     "source": "S44"
+     "source": "S44",
+     "geo": [
+      47.2,
+      19.5
+     ]
     },
     {
      "type": "birth",
      "date": "abt 1872",
      "place": "Hungary",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      47.2,
+      19.5
+     ]
     },
     {
      "type": "residence",
      "date": "Apr 1950",
      "place": "Avenue J, Brooklyn, New York (with daughter Celia Fisher)",
      "status": "documented",
-     "source": "S81"
+     "source": "S81",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -749,42 +1025,66 @@
      "date": "1910",
      "place": "Brooklyn Ward 26, Kings, New York, USA",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1910",
      "place": "Brooklyn Ward 26, Kings, New York, USA",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1 June 1915",
      "place": "New York, Kings, New York, United States",
      "status": "likely",
-     "source": "S018"
+     "source": "S018",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1935",
      "place": "New York, Kings, New York",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1 Apr 1940",
      "place": "New York, Kings, New York, United States",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "birth",
      "date": "22 Oct 1893",
      "place": "228 Stanton St, Manhattan, New York",
      "status": "documented",
-     "source": "S54"
+     "source": "S54",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     }
    ],
    "sources": [
@@ -808,42 +1108,66 @@
      "date": "8 Feb 1895",
      "place": "Brooklyn, Kings, NY USA",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1910",
      "place": "Brooklyn Ward 26, Kings, New York, USA",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1910",
      "place": "Brooklyn Ward 26, Kings, New York, USA",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1 June 1915",
      "place": "New York, Kings, New York, United States",
      "status": "likely",
-     "source": "S018"
+     "source": "S018",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "death",
      "date": "27 Jun 1954",
      "place": "Brooklyn, Kings, NY USA",
      "status": "likely",
-     "source": "S001"
+     "source": "S001",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "birth",
      "date": "abt 1895",
      "place": "New York",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     }
    ],
    "sources": [
@@ -865,49 +1189,77 @@
      "date": "18 Aug 1898",
      "place": "Manhatton, NY USA",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     },
     {
      "type": "residence",
      "date": "1910",
      "place": "Brooklyn Ward 26, Kings, New York, USA",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1910",
      "place": "Brooklyn Ward 26, Kings, New York, USA",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1 June 1915",
      "place": "New York, Kings, New York, United States",
      "status": "likely",
-     "source": "S018"
+     "source": "S018",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1920",
      "place": "Brooklyn Assembly District 22, Kings, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "death",
      "date": "18 Jun 1929",
      "place": "Brooklyn, Kings, NY USA",
      "status": "likely",
-     "source": "S001"
+     "source": "S001",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "birth",
      "date": "abt 1899",
      "place": "New York",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     }
    ],
    "sources": [
@@ -930,28 +1282,44 @@
      "date": "abt 1908",
      "place": "Brooklyn Ward 26, Kings, New York",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1910",
      "place": "Brooklyn Ward 26, Kings, New York, USA",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1910",
      "place": "Brooklyn Ward 26, Kings, New York, USA",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "death",
      "date": "abt 1915",
      "place": "Brooklyn Ward 26, Kings, New York",
      "status": "likely",
-     "source": "S001"
+     "source": "S001",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -972,14 +1340,22 @@
      "date": "10 Sept 1896",
      "place": "Manhatton, New York, NY USA",
      "status": "likely",
-     "source": "S001"
+     "source": "S001",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     },
     {
      "type": "death",
      "date": "30 Apr 1898",
      "place": "Manhatton, New York, NY USA",
      "status": "likely",
-     "source": "S001"
+     "source": "S001",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     }
    ],
    "sources": [
@@ -999,56 +1375,88 @@
      "date": "abt 1907",
      "place": "Brooklyn Ward 26, Kings, New York",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1910",
      "place": "Brooklyn Ward 26, Kings, New York, USA",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1 June 1915",
      "place": "New York, Kings, New York, United States",
      "status": "likely",
-     "source": "S018"
+     "source": "S018",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1920",
      "place": "Brooklyn Assembly District 22, Kings, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1930",
      "place": "Brooklyn, Kings, New York",
      "status": "likely",
-     "source": "S016"
+     "source": "S016",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1935",
      "place": "New York, Kings, New York",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1 Apr 1940",
      "place": "New York, Kings, New York, United States",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "death",
      "date": "16 Nov 1994",
      "place": "Brooklyn Ward 26, Kings, New York",
      "status": "likely",
-     "source": "S001"
+     "source": "S001",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -1073,55 +1481,87 @@
      "date": "1920",
      "place": "Brooklyn Assembly District 19, Kings, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1 June 1925",
      "place": "New York, Queens, New York, United States",
      "status": "likely",
-     "source": "S015"
+     "source": "S015",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1935-1993",
      "place": "Jericho, NY",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.79,
+      -73.54
+     ]
     },
     {
      "type": "residence",
      "date": "1940",
      "place": "New York, Queens, New York, USA",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1950",
      "place": "New York, Queens, New York, USA",
      "status": "likely",
-     "source": "S032"
+     "source": "S032",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "death",
      "place": "New York, USA",
      "status": "likely",
-     "source": "S001"
+     "source": "S001",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "birth",
      "date": "15 Apr 1909",
      "place": "295 Troutman St, Brooklyn, New York",
      "status": "documented",
-     "source": "S45"
+     "source": "S45",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "marriage",
      "date": "19 Feb 1928",
      "place": "Church of the Holy Child Jesus, Queens, New York",
      "status": "documented",
-     "source": "S46"
+     "source": "S46",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     }
    ],
    "sources": [
@@ -1153,42 +1593,66 @@
      "date": "8 May 1909",
      "place": "New York",
      "status": "likely",
-     "source": "S032"
+     "source": "S032",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "residence",
      "date": "1935",
      "place": "New York, Queens, New York",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1940",
      "place": "New York, Queens, New York, USA",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1950",
      "place": "New York, Queens, New York, USA",
      "status": "likely",
-     "source": "S032"
+     "source": "S032",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "death",
      "date": "May 1987",
      "place": "Loch Sheldrake, Sullivan, New York, USA",
      "status": "likely",
-     "source": "S004"
+     "source": "S004",
+     "geo": [
+      41.77,
+      -74.66
+     ]
     },
     {
      "type": "marriage",
      "date": "19 Feb 1928",
      "place": "Queens, New York",
      "status": "documented",
-     "source": "S46"
+     "source": "S46",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     }
    ],
    "sources": [
@@ -1215,63 +1679,99 @@
      "date": "19 Jul 1887",
      "place": "New York City, New York",
      "status": "likely",
-     "source": "S032"
+     "source": "S032",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "residence",
      "date": "1920",
      "place": "Brooklyn Assembly District 19, Kings, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1 June 1925",
      "place": "New York, Queens, New York, United States",
      "status": "likely",
-     "source": "S015"
+     "source": "S015",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1930",
      "place": "Queens, Queens, New York",
      "status": "likely",
-     "source": "S016"
+     "source": "S016",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1935",
      "place": "New York, Queens, New York",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1940",
      "place": "New York, Queens, New York, USA",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1942",
      "place": "Queens, New York",
      "status": "likely",
-     "source": "S013"
+     "source": "S013",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1950",
      "place": "New York, Queens, New York, USA",
      "status": "likely",
-     "source": "S032"
+     "source": "S032",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "marriage",
      "date": "21 Nov 1908",
      "place": "Brooklyn, New York",
      "status": "documented",
-     "source": "S47"
+     "source": "S47",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -1301,63 +1801,99 @@
      "date": "1920",
      "place": "Brooklyn Assembly District 19, Kings, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1 June 1925",
      "place": "New York, Queens, New York, United States",
      "status": "likely",
-     "source": "S015"
+     "source": "S015",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1930",
      "place": "Queens, Queens, New York",
      "status": "likely",
-     "source": "S016"
+     "source": "S016",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1935",
      "place": "New York, Queens, New York",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1940",
      "place": "New York, Queens, New York, USA",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1950",
      "place": "New York, Queens, New York, USA",
      "status": "likely",
-     "source": "S032"
+     "source": "S032",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "birth",
      "date": "abt 1889",
      "place": "Grafenhausen, Baden, Germany",
      "status": "documented",
-     "source": "S47"
+     "source": "S47",
+     "geo": [
+      48.0,
+      8.2
+     ]
     },
     {
      "type": "immigration",
      "date": "23 Feb 1893",
      "place": "New York",
      "status": "documented",
-     "source": "S57"
+     "source": "S57",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "marriage",
      "date": "21 Nov 1908",
      "place": "St. Leonard's R.C. Church, Brooklyn, New York",
      "status": "documented",
-     "source": "S47"
+     "source": "S47",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -1387,28 +1923,44 @@
      "type": "residence",
      "place": "Crapani, Italy",
      "status": "likely",
-     "source": "S009"
+     "source": "S009",
+     "geo": [
+      38.02,
+      12.51
+     ]
     },
     {
      "type": "death",
      "date": "1993",
      "place": "New York",
      "status": "likely",
-     "source": "S001"
+     "source": "S001",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "birth",
      "date": "30 Jan 1909",
      "place": "Via Cavour, Campobello di Mazara, Trapani, Sicily",
      "status": "documented",
-     "source": "S58"
+     "source": "S58",
+     "geo": [
+      37.64,
+      12.75
+     ]
     },
     {
      "type": "immigration",
      "date": "13 May 1914",
      "place": "New York",
      "status": "documented",
-     "source": "S41"
+     "source": "S41",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     }
    ],
    "sources": [
@@ -1445,28 +1997,44 @@
      "date": "1920",
      "place": "Queens Assembly District 3, Queens, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1930",
      "place": "Queens, Queens, New York",
      "status": "likely",
-     "source": "S016"
+     "source": "S016",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1935",
      "place": "New York, Queens, New York",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1 Apr 1940",
      "place": "New York, Queens, New York, United States",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     }
    ],
    "sources": [
@@ -1488,35 +2056,55 @@
      "date": "abt 1886",
      "place": "New York",
      "status": "likely",
-     "source": "S016"
+     "source": "S016",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "residence",
      "date": "1920",
      "place": "Queens Assembly District 3, Queens, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1930",
      "place": "Queens, Queens, New York",
      "status": "likely",
-     "source": "S016"
+     "source": "S016",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1935",
      "place": "New York, Queens, New York",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1 Apr 1940",
      "place": "New York, Queens, New York, United States",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     }
    ],
    "sources": [
@@ -1538,14 +2126,22 @@
      "date": "abt 1905",
      "place": "New York",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "residence",
      "date": "1920",
      "place": "Queens Assembly District 3, Queens, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     }
    ],
    "sources": [
@@ -1565,14 +2161,22 @@
      "date": "abt 1908",
      "place": "New York",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "residence",
      "date": "1920",
      "place": "Queens Assembly District 3, Queens, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     }
    ],
    "sources": [
@@ -1592,21 +2196,33 @@
      "date": "abt 1908",
      "place": "England",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      52.5,
+      -1.5
+     ]
     },
     {
      "type": "residence",
      "date": "1935",
      "place": "New York, Queens, New York",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1 Apr 1940",
      "place": "New York, Queens, New York, United States",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     }
    ],
    "sources": [
@@ -1626,21 +2242,33 @@
      "date": "abt 1908",
      "place": "New York",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "residence",
      "date": "1935",
      "place": "New York, Queens, New York",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1 Apr 1940",
      "place": "New York, Queens, New York, United States",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     }
    ],
    "sources": [
@@ -1665,21 +2293,33 @@
      "date": "1900",
      "place": "New York",
      "status": "likely",
-     "source": "S016"
+     "source": "S016",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "residence",
      "date": "1920",
      "place": "Brooklyn Assembly District 6, Kings, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1930",
      "place": "Brooklyn, Kings, New York",
      "status": "likely",
-     "source": "S016"
+     "source": "S016",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -1712,7 +2352,11 @@
      "date": "1920",
      "place": "Brooklyn Assembly District 6, Kings, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -1732,14 +2376,22 @@
      "date": "1867",
      "place": "Hungary",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      47.2,
+      19.5
+     ]
     },
     {
      "type": "residence",
      "date": "1920",
      "place": "Brooklyn Assembly District 6, Kings, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -1759,14 +2411,22 @@
      "date": "1898",
      "place": "New York",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "residence",
      "date": "1920",
      "place": "Brooklyn Assembly District 6, Kings, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -1786,14 +2446,22 @@
      "date": "1904",
      "place": "New York",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "residence",
      "date": "1920",
      "place": "Brooklyn Assembly District 6, Kings, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -1813,14 +2481,22 @@
      "date": "1906",
      "place": "New York",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "residence",
      "date": "1920",
      "place": "Brooklyn Assembly District 6, Kings, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -1847,7 +2523,11 @@
      "date": "27 Oct 1991",
      "place": "Elmont, Nassau, New York, USA",
      "status": "likely",
-     "source": "S004"
+     "source": "S004",
+     "geo": [
+      40.7,
+      -73.71
+     ]
     },
     {
      "type": "birth",
@@ -1861,7 +2541,11 @@
      "date": "24 Jan 1921",
      "place": "New York",
      "status": "likely",
-     "source": "S63"
+     "source": "S63",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     }
    ],
    "sources": [
@@ -1890,14 +2574,22 @@
      "date": "5 Maggio 1888",
      "place": "Palermo, Palermo, Sicilia, Italia",
      "status": "likely",
-     "source": "S021"
+     "source": "S021",
+     "geo": [
+      38.12,
+      13.36
+     ]
     },
     {
      "type": "marriage",
      "date": "18 Novembre 1893",
      "place": "Palermo, Palermo, Sicilia, Italia",
      "status": "likely",
-     "source": "S021"
+     "source": "S021",
+     "geo": [
+      38.12,
+      13.36
+     ]
     }
    ],
    "sources": [
@@ -1928,7 +2620,11 @@
      "date": "18 Novembre 1893",
      "place": "Palermo, Palermo, Sicilia, Italia",
      "status": "likely",
-     "source": "S021"
+     "source": "S021",
+     "geo": [
+      38.12,
+      13.36
+     ]
     }
    ],
    "sources": [
@@ -1974,7 +2670,11 @@
      "date": "18 Novembre 1893",
      "place": "Palermo, Palermo, Sicilia, Italia",
      "status": "likely",
-     "source": "S021"
+     "source": "S021",
+     "geo": [
+      38.12,
+      13.36
+     ]
     }
    ],
    "sources": [
@@ -2023,21 +2723,33 @@
      "type": "residence",
      "place": "Palermo, Palermo, Sicilia, Italia",
      "status": "likely",
-     "source": "S022"
+     "source": "S022",
+     "geo": [
+      38.12,
+      13.36
+     ]
     },
     {
      "type": "birth",
      "date": "5 Feb 1880",
      "place": "Parco (now Altofonte), Palermo, Sicily",
      "status": "documented",
-     "source": "S40"
+     "source": "S40",
+     "geo": [
+      38.04,
+      13.3
+     ]
     },
     {
      "type": "immigration",
      "date": "18 Feb 1921",
      "place": "Philadelphia, Pennsylvania",
      "status": "strongly_supported",
-     "source": "S48"
+     "source": "S48",
+     "geo": [
+      39.95,
+      -75.17
+     ]
     }
    ],
    "sources": [
@@ -2068,7 +2780,11 @@
      "date": "10 Jul 1921",
      "place": "New York",
      "status": "documented",
-     "source": "S40"
+     "source": "S40",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     }
    ],
    "sources": [
@@ -2091,14 +2807,22 @@
      "date": "abt 1875",
      "place": "Campobello di Mazara, Trapani, Sicily",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
     },
     {
      "type": "immigration",
      "date": "13 May 1914",
      "place": "New York",
      "status": "documented",
-     "source": "S41"
+     "source": "S41",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     }
    ],
    "sources": [
@@ -2120,21 +2844,33 @@
      "date": "abt 1909",
      "place": "New York",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "residence",
      "date": "1935",
      "place": "New York, Kings, New York",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1 Apr 1940",
      "place": "New York, Kings, New York, USA",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -2164,27 +2900,43 @@
      "date": "9 Jan 1994",
      "place": "Denver, Denver, Colorado, United States of America",
      "status": "likely",
-     "source": "S024"
+     "source": "S024",
+     "geo": [
+      39.74,
+      -104.99
+     ]
     },
     {
      "type": "burial",
      "place": "North Lauderdale, Broward County, Florida, USA",
      "status": "likely",
-     "source": "S024"
+     "source": "S024",
+     "geo": [
+      26.17,
+      -80.22
+     ]
     },
     {
      "type": "birth",
      "date": "27 Dec 1902",
      "place": "53 Rutgers St, Manhattan, New York",
      "status": "documented",
-     "source": "S43"
+     "source": "S43",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     },
     {
      "type": "marriage",
      "date": "17 Jun 1928",
      "place": "Hotel St. George, Brooklyn, New York",
      "status": "documented",
-     "source": "S39"
+     "source": "S39",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -2208,21 +2960,33 @@
      "date": "abt 1901",
      "place": "Hungary",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      47.2,
+      19.5
+     ]
     },
     {
      "type": "residence",
      "date": "1910",
      "place": "Brooklyn Ward 26, Kings, New York, USA",
      "status": "likely",
-     "source": "S014"
+     "source": "S014",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1 June 1915",
      "place": "New York, Kings, New York, United States",
      "status": "likely",
-     "source": "S018"
+     "source": "S018",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -2260,21 +3024,33 @@
      "date": "6 Jul 1868",
      "place": "Campobello di Mazara, Trapani, Sicily",
      "status": "likely",
-     "source": "S67"
+     "source": "S67",
+     "geo": [
+      37.64,
+      12.75
+     ]
     },
     {
      "type": "marriage",
      "date": "29 May 1899",
      "place": "Campobello di Mazara, Trapani, Sicily",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
     },
     {
      "type": "immigration",
      "date": "13 May 1914",
      "place": "New York",
      "status": "documented",
-     "source": "S41"
+     "source": "S41",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     }
    ],
    "sources": [
@@ -2297,35 +3073,55 @@
      "date": "20 Nov 1932",
      "place": "Kings County (Brooklyn), New York, United States of America",
      "status": "likely",
-     "source": "S032"
+     "source": "S032",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1935",
      "place": "New York, Queens, New York",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1940",
      "place": "New York, Queens, New York, USA",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "residence",
      "date": "1950",
      "place": "New York, Queens, New York, USA",
      "status": "likely",
-     "source": "S032"
+     "source": "S032",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     },
     {
      "type": "death",
      "date": "13 Dec 1965",
      "place": "North Vancouver, British Columbia, Canada",
      "status": "likely",
-     "source": "S037"
+     "source": "S037",
+     "geo": [
+      49.32,
+      -123.07
+     ]
     }
    ],
    "sources": [
@@ -2348,21 +3144,33 @@
      "date": "1930",
      "place": "Brooklyn, Kings, New York, USA",
      "status": "likely",
-     "source": "S016"
+     "source": "S016",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1935",
      "place": "New York, Kings, New York",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1940",
      "place": "New York, Kings, New York, USA",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
@@ -2375,28 +3183,44 @@
      "date": "1950",
      "place": "New York, Kings, New York, USA",
      "status": "likely",
-     "source": "S032"
+     "source": "S032",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "birth",
      "date": "17 Jan 1902",
      "place": "19 Boerum St, Brooklyn, New York",
      "status": "strongly_supported",
-     "source": "S52"
+     "source": "S52",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "marriage",
      "date": "5 Jan 1927",
      "place": "Brooklyn, New York",
      "status": "documented",
-     "source": "S38"
+     "source": "S38",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "death",
      "date": "Jul 1977",
      "place": "Brooklyn, Kings, New York, USA",
      "status": "likely",
-     "source": "S80"
+     "source": "S80",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -2426,28 +3250,44 @@
      "date": "abt 1929",
      "place": "New York",
      "status": "likely",
-     "source": "S025"
+     "source": "S025",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "residence",
      "date": "1930",
      "place": "Brooklyn, Kings, New York, USA",
      "status": "likely",
-     "source": "S016"
+     "source": "S016",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1935",
      "place": "New York, Kings, New York",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1940",
      "place": "New York, Kings, New York, USA",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "death",
@@ -2475,56 +3315,88 @@
      "date": "1920",
      "place": "Brooklyn Assembly District 6, Kings, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1925",
      "place": "Brooklyn, Kings",
      "status": "likely",
-     "source": "S015"
+     "source": "S015",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1930",
      "place": "Brooklyn, Kings, New York, USA",
      "status": "likely",
-     "source": "S016"
+     "source": "S016",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1935",
      "place": "New York, Kings, New York",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1940",
      "place": "New York, Kings, New York, USA",
      "status": "likely",
-     "source": "S002"
+     "source": "S002",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1950",
      "place": "New York, Kings, New York, USA",
      "status": "likely",
-     "source": "S032"
+     "source": "S032",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "birth",
      "date": "abt 1903",
      "place": "Brooklyn, New York",
      "status": "documented",
-     "source": "S38"
+     "source": "S38",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "marriage",
      "date": "5 Jan 1927",
      "place": "Brooklyn, New York",
      "status": "documented",
-     "source": "S38"
+     "source": "S38",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -2560,14 +3432,22 @@
      "date": "1925",
      "place": "Brooklyn, Kings",
      "status": "likely",
-     "source": "S015"
+     "source": "S015",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "marriage",
      "date": "6 Feb 1927",
      "place": "790 Broadway, Brooklyn, New York",
      "status": "documented",
-     "source": "S79"
+     "source": "S79",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -2591,14 +3471,22 @@
      "date": "1920",
      "place": "Brooklyn Assembly District 6, Kings, New York, USA",
      "status": "likely",
-     "source": "S007"
+     "source": "S007",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
      "date": "1925",
      "place": "Brooklyn, Kings",
      "status": "likely",
-     "source": "S015"
+     "source": "S015",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -2673,14 +3561,22 @@
      "date": "19 Dec 1854",
      "place": "Aixheim, Wuerttemberg, Germany",
      "status": "likely",
-     "source": "S64"
+     "source": "S64",
+     "geo": [
+      48.1,
+      8.73
+     ]
     },
     {
      "type": "marriage",
      "date": "Aug 1880",
      "place": "Manhattan, New York",
      "status": "documented",
-     "source": "S49"
+     "source": "S49",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     }
    ],
    "sources": [
@@ -2706,14 +3602,22 @@
      "date": "18 Jan 1860",
      "place": "New York",
      "status": "likely",
-     "source": "S50"
+     "source": "S50",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "death",
      "date": "28 Apr 1928",
      "place": "18 Bleecker St, Brooklyn, New York",
      "status": "documented",
-     "source": "S50"
+     "source": "S50",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -2736,14 +3640,22 @@
      "date": "29 Mar 1821",
      "place": "Aixheim, Wuerttemberg, Germany",
      "status": "likely",
-     "source": "S65"
+     "source": "S65",
+     "geo": [
+      48.1,
+      8.73
+     ]
     },
     {
      "type": "marriage",
      "date": "20 Oct 1846",
      "place": "Aixheim, Wuerttemberg, Germany",
      "status": "likely",
-     "source": "S65"
+     "source": "S65",
+     "geo": [
+      48.1,
+      8.73
+     ]
     }
    ],
    "sources": [
@@ -2763,7 +3675,11 @@
      "date": "13 Jun 1824",
      "place": "Aixheim, Wuerttemberg, Germany",
      "status": "likely",
-     "source": "S65"
+     "source": "S65",
+     "geo": [
+      48.1,
+      8.73
+     ]
     }
    ],
    "sources": [
@@ -2785,14 +3701,22 @@
      "date": "5 Mar 1783",
      "place": "Aixheim, Wuerttemberg, Germany",
      "status": "likely",
-     "source": "S64"
+     "source": "S64",
+     "geo": [
+      48.1,
+      8.73
+     ]
     },
     {
      "type": "marriage",
      "date": "18 Jun 1810",
      "place": "Aixheim, Wuerttemberg, Germany",
      "status": "likely",
-     "source": "S65"
+     "source": "S65",
+     "geo": [
+      48.1,
+      8.73
+     ]
     }
    ],
    "sources": [
@@ -2825,14 +3749,22 @@
      "date": "24 Jul 1744",
      "place": "Aixheim, Wuerttemberg, Germany",
      "status": "likely",
-     "source": "S64"
+     "source": "S64",
+     "geo": [
+      48.1,
+      8.73
+     ]
     },
     {
      "type": "marriage",
      "date": "30 May 1768",
      "place": "Aixheim, Wuerttemberg, Germany",
      "status": "likely",
-     "source": "S65"
+     "source": "S65",
+     "geo": [
+      48.1,
+      8.73
+     ]
     }
    ],
    "sources": [
@@ -2865,14 +3797,22 @@
      "date": "27 Mar 1709",
      "place": "Aixheim, Wuerttemberg, Germany",
      "status": "candidate",
-     "source": "S64"
+     "source": "S64",
+     "geo": [
+      48.1,
+      8.73
+     ]
     },
     {
      "type": "marriage",
      "date": "24 Nov 1736",
      "place": "Aixheim, Wuerttemberg, Germany",
      "status": "likely",
-     "source": "S65"
+     "source": "S65",
+     "geo": [
+      48.1,
+      8.73
+     ]
     }
    ],
    "sources": [
@@ -2926,14 +3866,22 @@
      "date": "15 Aug 1793",
      "place": "Aixheim, Wuerttemberg, Germany",
      "status": "likely",
-     "source": "S65"
+     "source": "S65",
+     "geo": [
+      48.1,
+      8.73
+     ]
     },
     {
      "type": "marriage",
      "date": "20 Jul 1819",
      "place": "Aixheim, Wuerttemberg, Germany",
      "status": "likely",
-     "source": "S65"
+     "source": "S65",
+     "geo": [
+      48.1,
+      8.73
+     ]
     }
    ],
    "sources": [
@@ -3013,28 +3961,44 @@
      "date": "17 Aug 1849",
      "place": "Grafenhausen, Baden, Germany",
      "status": "likely",
-     "source": "S64"
+     "source": "S64",
+     "geo": [
+      48.0,
+      8.2
+     ]
     },
     {
      "type": "marriage",
      "date": "18 Nov 1878",
      "place": "Grafenhausen, Baden, Germany",
      "status": "likely",
-     "source": "S65"
+     "source": "S65",
+     "geo": [
+      48.0,
+      8.2
+     ]
     },
     {
      "type": "immigration",
      "date": "23 Feb 1893",
      "place": "New York",
      "status": "documented",
-     "source": "S57"
+     "source": "S57",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "death",
      "date": "3 Sep 1899",
      "place": "175 Montrose Ave, Brooklyn, New York",
      "status": "documented",
-     "source": "S56"
+     "source": "S56",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -3060,7 +4024,11 @@
      "date": "18 Jul 1853",
      "place": "Grafenhausen, Baden, Germany",
      "status": "likely",
-     "source": "S64"
+     "source": "S64",
+     "geo": [
+      48.0,
+      8.2
+     ]
     }
    ],
    "sources": [
@@ -3084,14 +4052,22 @@
      "date": "31 Mar 1815",
      "place": "Grafenhausen, Baden, Germany",
      "status": "likely",
-     "source": "S64"
+     "source": "S64",
+     "geo": [
+      48.0,
+      8.2
+     ]
     },
     {
      "type": "marriage",
      "date": "3 Jun 1839",
      "place": "Grafenhausen, Baden, Germany",
      "status": "likely",
-     "source": "S65"
+     "source": "S65",
+     "geo": [
+      48.0,
+      8.2
+     ]
     }
    ],
    "sources": [
@@ -3112,7 +4088,11 @@
      "date": "8 Feb 1819",
      "place": "Grafenhausen, Baden, Germany",
      "status": "likely",
-     "source": "S64"
+     "source": "S64",
+     "geo": [
+      48.0,
+      8.2
+     ]
     }
    ],
    "sources": [
@@ -3132,14 +4112,22 @@
      "date": "20 Dec 1786",
      "place": "Grafenhausen, Baden, Germany",
      "status": "likely",
-     "source": "S64"
+     "source": "S64",
+     "geo": [
+      48.0,
+      8.2
+     ]
     },
     {
      "type": "marriage",
      "date": "2 Feb 1812",
      "place": "Grafenhausen, Baden, Germany",
      "status": "likely",
-     "source": "S65"
+     "source": "S65",
+     "geo": [
+      48.0,
+      8.2
+     ]
     }
    ],
    "sources": [
@@ -3174,14 +4162,22 @@
      "date": "21 Mar 1745",
      "place": "Grafenhausen, Baden, Germany",
      "status": "likely",
-     "source": "S64"
+     "source": "S64",
+     "geo": [
+      48.0,
+      8.2
+     ]
     },
     {
      "type": "marriage",
      "date": "28 Jan 1771",
      "place": "Grafenhausen, Baden, Germany",
      "status": "likely",
-     "source": "S65"
+     "source": "S65",
+     "geo": [
+      48.0,
+      8.2
+     ]
     }
    ],
    "sources": [
@@ -3212,14 +4208,22 @@
      "date": "25 Sep 1710",
      "place": "Grafenhausen, Baden, Germany",
      "status": "candidate",
-     "source": "S64"
+     "source": "S64",
+     "geo": [
+      48.0,
+      8.2
+     ]
     },
     {
      "type": "marriage",
      "date": "19 Aug 1737",
      "place": "Grafenhausen, Baden, Germany",
      "status": "likely",
-     "source": "S65"
+     "source": "S65",
+     "geo": [
+      48.0,
+      8.2
+     ]
     }
    ],
    "sources": [
@@ -3254,7 +4258,11 @@
      "date": "5 Sep 1707",
      "place": "Grafenhausen, Baden, Germany",
      "status": "likely",
-     "source": "S65"
+     "source": "S65",
+     "geo": [
+      48.0,
+      8.2
+     ]
     }
    ],
    "sources": [
@@ -3478,7 +4486,11 @@
      "date": "1 Sep 1895",
      "place": "Brooklyn, New York",
      "status": "documented",
-     "source": "S53"
+     "source": "S53",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -3583,14 +4595,22 @@
      "date": "3 Sep 1826",
      "place": "Campobello di Mazara, Trapani, Sicily",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
     },
     {
      "type": "death",
      "date": "30 Mar 1905",
      "place": "Campobello di Mazara, Trapani, Sicily",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
     }
    ],
    "sources": [
@@ -3612,14 +4632,22 @@
      "date": "abt 1842",
      "place": "Castelvetrano, Trapani, Sicily",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      37.68,
+      12.79
+     ]
     },
     {
      "type": "death",
      "date": "5 May 1920",
      "place": "Trapani province, Sicily (index place may be the registration district)",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      38.02,
+      12.51
+     ]
     }
    ],
    "sources": [
@@ -3641,14 +4669,22 @@
      "date": "abt 1793",
      "place": "Castelvetrano, Trapani, Sicily",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      37.68,
+      12.79
+     ]
     },
     {
      "type": "death",
      "date": "14 Mar 1855",
      "place": "Campobello di Mazara, Trapani, Sicily",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
     }
    ],
    "sources": [
@@ -3670,14 +4706,22 @@
      "date": "abt 1791",
      "place": "Campobello di Mazara, Trapani, Sicily",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
     },
     {
      "type": "death",
      "date": "9 Nov 1837",
      "place": "Campobello di Mazara, Trapani, Sicily",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
     }
    ],
    "sources": [
@@ -3742,14 +4786,22 @@
      "date": "abt 1814",
      "place": "Castelvetrano, Trapani, Sicily",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      37.68,
+      12.79
+     ]
     },
     {
      "type": "death",
      "date": "21 Dec 1864",
      "place": "Castelvetrano, Trapani, Sicily",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      37.68,
+      12.79
+     ]
     }
    ],
    "sources": [
@@ -3768,14 +4820,22 @@
      "date": "abt 1821",
      "place": "Castelvetrano, Trapani, Sicily",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      37.68,
+      12.79
+     ]
     },
     {
      "type": "death",
      "date": "6 Aug 1891",
      "place": "Castelvetrano, Trapani, Sicily",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      37.68,
+      12.79
+     ]
     }
    ],
    "sources": [
@@ -3840,14 +4900,22 @@
      "date": "abt 1843",
      "place": "Campobello di Mazara, Trapani, Sicily",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
     },
     {
      "type": "death",
      "date": "8 May 1905",
      "place": "Campobello di Mazara, Trapani, Sicily",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
     }
    ],
    "sources": [
@@ -3877,14 +4945,22 @@
      "date": "abt 1810",
      "place": "Campobello di Mazara, Trapani, Sicily",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
     },
     {
      "type": "death",
      "date": "18 Jul 1860",
      "place": "Campobello di Mazara, Trapani, Sicily",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
     }
    ],
    "sources": [
@@ -3903,14 +4979,22 @@
      "date": "abt 1810",
      "place": "Campobello di Mazara, Trapani, Sicily",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
     },
     {
      "type": "death",
      "date": "20 Jan 1875",
      "place": "Campobello di Mazara, Trapani, Sicily",
      "status": "likely",
-     "source": "S66"
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
     }
    ],
    "sources": [
@@ -3985,21 +5069,33 @@
      "date": "16 Nov 1872",
      "place": "Parco (now Altofonte), Palermo, Sicily",
      "status": "likely",
-     "source": "S77"
+     "source": "S77",
+     "geo": [
+      38.04,
+      13.3
+     ]
     },
     {
      "type": "marriage",
      "date": "1 Jul 1917",
      "place": "Manhattan, New York",
      "status": "likely",
-     "source": "S78"
+     "source": "S78",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     },
     {
      "type": "death",
      "date": "5 Apr 1948",
      "place": "Brooklyn, New York",
      "status": "likely",
-     "source": "S78"
+     "source": "S78",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [

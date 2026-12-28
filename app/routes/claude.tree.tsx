@@ -1,451 +1,437 @@
 import { Link, useSearchParams } from "react-router";
-import data from "~/data/family-tree.json";
+import { FanChart } from "~/components/family/FanChart";
+import { Lifespans } from "~/components/family/Lifespans";
+import { MigrationMap } from "~/components/family/MigrationMap";
+import {
+  ahnentafel,
+  byId,
+  childrenOf,
+  EXPORTED,
+  isSolid,
+  LINES,
+  lineOfPerson,
+  parentsOf,
+  people,
+  ROOT,
+  ROOT_SLOTS,
+  sourceById,
+  spousesOf,
+  STATUS,
+  statusKey,
+  yearsLabel,
+  type LineKey,
+  type Person,
+  type Rel,
+  type StatusKey,
+} from "~/components/family/model";
 
-type Event = { type: string; date?: string; place?: string; status?: string; source?: string };
-type Person = {
-  id: string;
-  name: string;
-  living?: boolean;
-  aliases?: string[];
-  sex?: string;
-  summary?: string;
-  events?: Event[];
-  sources?: string[];
-};
-type Rel = {
-  type: string;
-  parent?: string;
-  child?: string;
-  person1?: string;
-  person2?: string;
-  status?: string;
-  basis?: string;
-  note?: string;
-};
-type Source = { id: string; title?: string; type?: string; source_grade?: string; url?: string; review?: string };
+const VIEWS = [
+  { key: "fan", label: "Fan" },
+  { key: "tree", label: "Tree" },
+  { key: "lifespans", label: "Lifespans" },
+  { key: "map", label: "Map" },
+] as const;
+type View = (typeof VIEWS)[number]["key"];
 
-const people = data.people as Person[];
-const rels = data.relationships as Rel[];
-const sources = data.sources as Source[];
-const byId = new Map(people.map((p) => [p.id, p]));
-const sourceById = new Map(sources.map((s) => [s.id, s]));
-
-const parentsOf = new Map<string, Rel[]>();
-const childrenOf = new Map<string, Rel[]>();
-const spousesOf = new Map<string, Rel[]>();
-const push = (m: Map<string, Rel[]>, k: string | undefined, r: Rel) => {
-  if (!k) return;
-  if (!m.has(k)) m.set(k, []);
-  m.get(k)!.push(r);
-};
-for (const r of rels) {
-  if (r.type === "parent") {
-    push(parentsOf, r.child, r);
-    push(childrenOf, r.parent, r);
-  } else {
-    push(spousesOf, r.person1, r);
-    push(spousesOf, r.person2, r);
-  }
-}
-
-const STATUS: Record<string, { label: string; cls: string; help: string }> = {
-  documented: {
-    label: "Documented",
-    cls: "bg-emerald-100 text-emerald-900 border-emerald-300",
-    help: "An original record we read names this relationship.",
-  },
-  strongly_supported: {
-    label: "Strongly supported",
-    cls: "bg-sky-100 text-sky-900 border-sky-300",
-    help: "Several records agree, but no single record proves it outright.",
-  },
-  likely: {
-    label: "Likely",
-    cls: "bg-amber-50 text-amber-900 border-amber-300",
-    help: "Supported by indexes or indirect records; original not yet read.",
-  },
-  unverified: {
-    label: "Unverified",
-    cls: "bg-orange-50 text-orange-900 border-orange-300",
-    help: "Comes from the old family tree or another person's tree. Not yet checked against records.",
-  },
-  candidate: {
-    label: "Doubtful",
-    cls: "bg-zinc-100 text-zinc-600 border-zinc-300 line-through",
-    help: "A lead only, or found to be wrong. Kept so it is not re-added by mistake.",
-  },
-};
-
-function statusKey(r?: Rel) {
-  if (!r?.status) return "unverified";
-  if (r.status === "likely" && (r.basis === "family_memory" || r.basis === "secondary_compilation")) return "unverified";
-  return STATUS[r.status] ? r.status : "unverified";
-}
-
-function Badge({ rel }: { rel?: Rel }) {
-  const s = STATUS[statusKey(rel)];
-  return (
-    <span title={s.help} className={`ml-2 inline-block rounded border px-1.5 py-0.5 text-[11px] font-medium no-underline ${s.cls}`}>
-      {s.label}
-    </span>
-  );
-}
-
-function yearsOf(p?: Person) {
-  if (!p || p.living) return "";
-  const find = (t: string) => {
-    const e = p.events?.find((e) => e.type === t && e.date);
-    const m = e?.date?.match(/\b(1\d{3}|20\d{2})\b/);
-    return m?.[1] ?? "";
-  };
-  const b = find("birth") || find("baptism");
-  const d = find("death") || find("burial");
-  if (!b && !d) return "";
-  return `${b || "?"}–${d || "?"}`;
-}
-
-let currentSearch = "";
-const withParam = (k: string, v: string) => {
-  const q = new URLSearchParams(currentSearch);
-  q.set(k, v);
-  return `?${q.toString()}`;
-};
-
-function PersonLink({ id }: { id?: string }) {
-  const p = id ? byId.get(id) : undefined;
-  if (!p) return <span>Unknown</span>;
-  return (
-    <Link to={withParam("p", p.id)} preventScrollReset className="text-blue-700 underline-offset-2 hover:underline">
-      {p.name}
-      {yearsOf(p) && <span className="ml-1 text-zinc-500">({yearsOf(p)})</span>}
-    </Link>
-  );
-}
-
-// Ancestors of the root, by generation. A person reached twice keeps the nearest generation.
-function generations(root: string) {
-  const gen = new Map<string, number>([[root, 0]]);
-  const queue = [root];
-  while (queue.length) {
-    const id = queue.shift()!;
-    for (const r of parentsOf.get(id) ?? []) {
-      if (r.parent && !gen.has(r.parent)) {
-        gen.set(r.parent, gen.get(id)! + 1);
-        queue.push(r.parent);
-      }
-    }
-  }
-  const out: string[][] = [];
-  for (const [id, g] of gen) (out[g] ??= []).push(id);
-  return out;
-}
-
-
-// ---------- Pedigree chart ----------
-const COL_W = 230;
-const CARD_W = 200;
-const CARD_H = 46;
-const LEAF_H = 54;
-
-const STATUS_STROKE: Record<string, string> = {
-  documented: "#059669",
-  strongly_supported: "#0284c7",
-  likely: "#d97706",
-  unverified: "#fb923c",
-  candidate: "#a1a1aa",
-};
-
-const rank = (r: Rel) => ({ documented: 0, strongly_supported: 1, likely: 2, candidate: 4 } as Record<string, number>)[r.status ?? ""] ?? 3;
-
-// Father in the top slot, mother in the bottom slot; the best-supported link wins each slot.
-function parentPair(id: string): [Rel | undefined, Rel | undefined] {
-  const ps = [...(parentsOf.get(id) ?? [])].sort((a, b) => rank(a) - rank(b));
-  let father: Rel | undefined;
-  let mother: Rel | undefined;
-  for (const r of ps) {
-    const sex = byId.get(r.parent ?? "")?.sex;
-    if (sex === "F") mother ??= r;
-    else if (sex === "M") father ??= r;
-  }
-  for (const r of ps) {
-    if (r === father || r === mother) continue;
-    if (!father && byId.get(r.parent ?? "")?.sex !== "F") father = r;
-    else if (!mother && byId.get(r.parent ?? "")?.sex !== "M") mother = r;
-  }
-  return [father, mother];
-}
-
-type Slot = { g: number; i: number; id?: string; rel?: Rel; childSlot?: number };
-
-function pedigreeSlots(root: string, depth: number) {
-  const slots: Slot[][] = [[{ g: 0, i: 0, id: root }]];
-  for (let g = 1; g < depth; g++) {
-    const row: Slot[] = [];
-    for (const child of slots[g - 1]) {
-      const [f, m] = child.id ? parentPair(child.id) : [undefined, undefined];
-      row.push({ g, i: child.i * 2, id: f?.parent, rel: f, childSlot: child.i });
-      row.push({ g, i: child.i * 2 + 1, id: m?.parent, rel: m, childSlot: child.i });
-    }
-    slots.push(row);
-  }
-  return slots;
-}
-
-function Pedigree({ root, depth, selected, href }: { root: string; depth: number; selected: string; href: (p: Record<string, string>) => string }) {
-  const slots = pedigreeSlots(root, depth);
-  // Drop trailing generations that are entirely unknown.
-  while (slots.length > 1 && slots[slots.length - 1].every((s) => !s.id)) slots.pop();
-  const G = slots.length;
-  const leaves = 2 ** (G - 1);
-  const height = leaves * LEAF_H;
-  const width = (G - 1) * COL_W + CARD_W + 8;
-  const cy = (g: number, i: number) => ((i + 0.5) * height) / 2 ** g;
-
-  return (
-    <div className="overflow-x-auto rounded-lg border border-zinc-200 bg-zinc-50 p-3">
-      <div className="relative" style={{ width, height }}>
-        <svg className="absolute inset-0" width={width} height={height}>
-          {slots.slice(1).flat().map((s) => {
-            const x1 = (s.g - 1) * COL_W + CARD_W;
-            const y1 = cy(s.g - 1, s.childSlot!);
-            const x2 = s.g * COL_W;
-            const y2 = cy(s.g, s.i);
-            const mid = x1 + (x2 - x1) / 2;
-            const k = s.id ? statusKey(s.rel) : "candidate";
-            const parentKnown = slots[s.g - 1].find((c) => c.i === s.childSlot)?.id;
-            if (!parentKnown) return null;
-            return (
-              <path
-                key={`${s.g}-${s.i}`}
-                d={`M${x1},${y1} H${mid} V${y2} H${x2}`}
-                fill="none"
-                stroke={STATUS_STROKE[k]}
-                strokeWidth={s.id ? 2 : 1}
-                strokeDasharray={!s.id || k === "candidate" || k === "unverified" ? "4 3" : undefined}
-              />
-            );
-          })}
-        </svg>
-        {slots.flat().map((s) => {
-          const childKnown = s.g === 0 || slots[s.g - 1].find((c) => c.i === s.childSlot)?.id;
-          if (!childKnown) return null;
-          const top = cy(s.g, s.i) - CARD_H / 2;
-          const left = s.g * COL_W;
-          const p = s.id ? byId.get(s.id) : undefined;
-          if (!p)
-            return (
-              <div
-                key={`${s.g}-${s.i}`}
-                className="absolute flex items-center rounded border border-dashed border-zinc-300 px-2 text-xs text-zinc-400"
-                style={{ top, left, width: CARD_W, height: CARD_H }}
-              >
-                {s.i % 2 === 0 ? "Father" : "Mother"} not yet found
-              </div>
-            );
-          const k = s.g === 0 ? "documented" : statusKey(s.rel);
-          return (
-            <Link
-              key={`${s.g}-${s.i}`}
-              to={href({ p: p.id })}
-              preventScrollReset
-              title={s.g > 0 ? `Link to child: ${STATUS[k].label}` : undefined}
-              className={`absolute flex flex-col justify-center overflow-hidden rounded border bg-white px-2 leading-tight shadow-sm hover:border-blue-500 ${
-                p.id === selected ? "border-blue-600 ring-2 ring-blue-200" : "border-zinc-300"
-              } ${s.g > 0 && k === "candidate" ? "opacity-60" : ""}`}
-              style={{ top, left, width: CARD_W, height: CARD_H, borderLeft: `4px solid ${s.g > 0 ? STATUS_STROKE[k] : "#3f3f46"}` }}
-            >
-              <span className="truncate text-[13px] font-medium">{p.name}</span>
-              <span className="text-[11px] text-zinc-500">{p.living ? "Living" : yearsOf(p) || " "}</span>
-            </Link>
-          );
-        })}
-      </div>
-    </div>
-  );
-}
-
-const GEN_NAMES = ["You", "Parents", "Grandparents", "Great-grandparents"];
-const genName = (g: number) => GEN_NAMES[g] ?? `${g - 2}x great-grandparents`;
+const INK = "#2B2722";
+const MUTED = "#6B6358";
 
 export default function ClaudeTree() {
   const [params] = useSearchParams();
-  const selected = byId.get(params.get("p") ?? "") ?? byId.get(data.root)!;
-  const chartRoot = byId.get(params.get("root") ?? "")?.id ?? data.root;
-  const depth = Math.min(8, Math.max(3, Number(params.get("g")) || 5));
+  const view = (VIEWS.find((v) => v.key === params.get("view"))?.key ?? "fan") as View;
+  const selected = byId.get(params.get("p") ?? "") ?? byId.get(ROOT)!;
+  const chartRoot = byId.get(params.get("root") ?? "")?.id ?? ROOT;
+  const depth = Math.min(9, Math.max(4, Number(params.get("g")) || (view === "fan" ? 7 : 5)));
   const href = (over: Record<string, string>) => {
     const q = new URLSearchParams(params);
     for (const [k, v] of Object.entries(over)) q.set(k, v);
     return `?${q.toString()}`;
   };
-  currentSearch = params.toString();
-  const gens = generations(data.root);
-  const reached = new Set(gens.flat());
-  const others = people.filter((p) => !reached.has(p.id)).sort((a, b) => a.name.localeCompare(b.name));
+  const hrefFor = (id: string) => href({ p: id });
+
+  const ancestors = [...ROOT_SLOTS.values()].filter((s) => s.n > 1 && s.id);
+  const proven = ancestors.filter((s) => isSolid(statusKey(s.rel))).length;
+  const deepest = Math.max(...ancestors.map((s) => Math.floor(Math.log2(s.n))));
 
   return (
-    <main className="mx-auto max-w-6xl bg-white px-4 py-8 font-sans text-[15px] text-zinc-900">
+    <div className="min-h-screen w-full bg-[#F5F0E6] font-display" style={{ color: INK }}>
       <meta name="robots" content="noindex, nofollow" />
-      <title>Family tree (work in progress)</title>
+      <title>Bolnick family tree (work in progress)</title>
 
-      <h1 className="text-2xl font-semibold">Bolnick family tree</h1>
-      <p className="mt-2 max-w-3xl text-zinc-700">
-        This is a work in progress. Every parent–child link is being checked against original records (births,
-        marriages, deaths, censuses, passenger lists), and each link shows how far that check has got. Living
-        relatives are listed by name only. Last updated {data.exported}.
-      </p>
-
-      <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
-        {Object.entries(STATUS).map(([k, s]) => (
-          <div key={k} className="flex items-center">
-            <span className={`rounded border px-1.5 py-0.5 text-[11px] font-medium ${s.cls}`}>{s.label}</span>
-            <span className="ml-2 text-zinc-600">{s.help}</span>
+      <main className="mx-auto max-w-7xl px-4 pb-16 pt-10 sm:px-6">
+        <header className="flex flex-wrap items-end justify-between gap-6 border-b border-[#D9D0C0] pb-6">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-[0.18em]" style={{ color: MUTED }}>
+              Work in progress · updated {EXPORTED}
+            </p>
+            <h1 className="mt-1 font-hero text-5xl leading-none sm:text-6xl">The Bolnick family tree</h1>
+            <p className="mt-3 max-w-2xl text-[15px] leading-relaxed" style={{ color: MUTED }}>
+              Every parent link is being checked against original records: births, marriages, deaths, censuses and
+              passenger lists. Striped boxes are links we haven't proven yet. Living relatives are shown by name only.
+            </p>
           </div>
-        ))}
-      </div>
+          <dl className="flex gap-8 text-right">
+            <Stat label="Ancestors found" value={ancestors.length} />
+            <Stat label="Links backed by records" value={proven} />
+            <Stat label="Generations" value={deepest + 1} />
+          </dl>
+        </header>
 
-      <section className="mt-8">
-        <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
-          <h2 className="text-lg font-semibold">Tree of {byId.get(chartRoot)?.name}</h2>
-          <span className="text-sm text-zinc-600">Generations:</span>
-          {[4, 5, 6, 7, 8].map((n) => (
-            <Link key={n} to={href({ g: String(n) })} preventScrollReset className={`text-sm ${n === depth ? "font-semibold text-zinc-900" : "text-blue-700 hover:underline"}`}>
-              {n}
+        <nav className="mt-6 flex flex-wrap items-center gap-2">
+          {VIEWS.map((v) => (
+            <Link
+              key={v.key}
+              to={href({ view: v.key })}
+              preventScrollReset
+              className={`rounded-full border px-4 py-1.5 text-sm font-medium ${
+                v.key === view ? "border-[#2B2722] bg-[#2B2722] text-[#F5F0E6]" : "border-[#CFC6B6] hover:border-[#2B2722]"
+              }`}
+            >
+              {v.label}
             </Link>
           ))}
-          {chartRoot !== data.root && (
-            <Link to={href({ root: data.root, p: data.root })} preventScrollReset className="text-sm text-blue-700 hover:underline">
-              Back to {byId.get(data.root)?.name}
+          {(view === "fan" || view === "tree") && (
+            <span className="ml-3 flex items-center gap-2 text-sm" style={{ color: MUTED }}>
+              Generations
+              {[4, 5, 6, 7, 8, 9].map((n) => (
+                <Link key={n} to={href({ g: String(n) })} preventScrollReset className={n === depth ? "font-bold text-[#2B2722]" : "hover:text-[#2B2722]"}>
+                  {n}
+                </Link>
+              ))}
+            </span>
+          )}
+          {chartRoot !== ROOT && (view === "fan" || view === "tree") && (
+            <Link to={href({ root: ROOT, p: ROOT })} preventScrollReset className="ml-3 text-sm underline">
+              Back to {byId.get(ROOT)?.name.split(" ")[0]}
             </Link>
           )}
+        </nav>
+
+        <Legend />
+
+        <div className="mt-6 grid gap-8 lg:grid-cols-[minmax(0,1fr)_360px]">
+          <section className="min-w-0">
+            {view === "fan" && <FanChart root={chartRoot} depth={depth} selected={selected.id} hrefFor={hrefFor} />}
+            {view === "tree" && <Pedigree root={chartRoot} depth={depth} selected={selected.id} hrefFor={hrefFor} />}
+            {view === "lifespans" && <Lifespans selected={selected.id} hrefFor={hrefFor} />}
+            {view === "map" && <MigrationMap selected={selected.id} hrefFor={hrefFor} />}
+          </section>
+          <aside className="lg:sticky lg:top-6 lg:self-start">
+            <PersonPanel
+              p={selected}
+              hrefFor={hrefFor}
+              centerHref={selected.id !== chartRoot && !selected.living ? href({ root: selected.id, p: selected.id }) : undefined}
+            />
+          </aside>
         </div>
-        <p className="mt-1 text-sm text-zinc-600">
-          Click a person for details. Line colours match the labels above; dashed lines are unverified or doubtful.
-        </p>
-        <div className="mt-3">
-          <Pedigree root={chartRoot} depth={depth} selected={selected.id} href={href} />
-        </div>
-      </section>
 
-      <div className="mt-8 grid gap-8 lg:grid-cols-[1fr_380px]">
-        <section>
-          <h2 className="text-lg font-semibold">Ancestors</h2>
-          {gens.map((ids, g) => (
-            <div key={g} className="mt-4">
-              <h3 className="text-sm font-semibold uppercase tracking-wide text-zinc-500">
-                {genName(g)} <span className="font-normal normal-case">({ids.length})</span>
-              </h3>
-              <ul className="mt-1 grid gap-1 sm:grid-cols-2">
-                {ids.map((id) => {
-                  const childLinks = (childrenOf.get(id) ?? []).filter((r) => r.child && reached.has(r.child));
-                  return (
-                    <li key={id} className={`rounded px-2 py-1 ${id === selected.id ? "bg-blue-50" : ""}`}>
-                      <PersonLink id={id} />
-                      {g > 0 && childLinks.slice(0, 1).map((r, i) => <Badge key={i} rel={r} />)}
-                    </li>
-                  );
-                })}
-              </ul>
-            </div>
-          ))}
-
-          {others.length > 0 && (
-            <div className="mt-8">
-              <h2 className="text-lg font-semibold">Other relatives</h2>
-              <p className="text-sm text-zinc-600">Siblings, spouses, and people not on a direct line.</p>
-              <ul className="mt-2 grid gap-1 sm:grid-cols-2">
-                {others.map((p) => (
-                  <li key={p.id} className={`rounded px-2 py-1 ${p.id === selected.id ? "bg-blue-50" : ""}`}>
-                    <PersonLink id={p.id} />
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-        </section>
-
-        <aside className="lg:sticky lg:top-4 lg:self-start">
-          <PersonDetail p={selected} centerHref={selected.id !== chartRoot ? href({ root: selected.id, p: selected.id }) : undefined} />
-        </aside>
-      </div>
-    </main>
+        <Everyone selected={selected.id} hrefFor={hrefFor} />
+      </main>
+    </div>
   );
 }
 
-function PersonDetail({ p, centerHref }: { p: Person; centerHref?: string }) {
-  const parents = parentsOf.get(p.id) ?? [];
-  const children = childrenOf.get(p.id) ?? [];
-  const spouses = spousesOf.get(p.id) ?? [];
+function Stat({ label, value }: { label: string; value: number }) {
+  return (
+    <div>
+      <dd className="font-hero text-4xl leading-none">{value}</dd>
+      <dt className="mt-1 text-xs uppercase tracking-wide" style={{ color: MUTED }}>
+        {label}
+      </dt>
+    </div>
+  );
+}
+
+function Swatch({ status, line = "pileri" }: { status: StatusKey; line?: LineKey }) {
+  const L = LINES[line];
+  const style =
+    status === "candidate"
+      ? { background: "repeating-linear-gradient(45deg,#CFC8BC 0 1.5px,#FBF8F2 1.5px 5px)", borderColor: "#B9B0A2" }
+      : status === "unverified"
+        ? { background: `repeating-linear-gradient(45deg,${L.tint} 0 3px,#FBF8F2 3px 6px)`, borderColor: L.color }
+        : { background: L.tint, borderColor: L.color };
+  return <span className="inline-block h-3.5 w-5 rounded-sm border" style={style} />;
+}
+
+function Legend() {
+  return (
+    <div className="mt-5 flex flex-wrap gap-x-8 gap-y-3 text-sm">
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+        {(["bolnick", "stone", "pfriender", "pileri"] as LineKey[]).map((k) => (
+          <span key={k} className="flex items-center gap-1.5">
+            <span className="inline-block h-3 w-3 rounded-full" style={{ background: LINES[k].color }} />
+            {LINES[k].label}
+          </span>
+        ))}
+      </div>
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-2" style={{ color: MUTED }}>
+        <span className="flex items-center gap-1.5" title={STATUS.documented.help}>
+          <Swatch status="documented" /> Backed by records
+        </span>
+        <span className="flex items-center gap-1.5" title={STATUS.unverified.help}>
+          <Swatch status="unverified" /> Not yet checked
+        </span>
+        <span className="flex items-center gap-1.5" title={STATUS.candidate.help}>
+          <Swatch status="candidate" /> Doubtful
+        </span>
+      </div>
+    </div>
+  );
+}
+
+// ---------- Tree (horizontal pedigree) ----------
+const COL_W = 220;
+const CARD_W = 196;
+const CARD_H = 48;
+const LEAF_H = 56;
+
+function Pedigree({ root, depth, selected, hrefFor }: { root: string; depth: number; selected: string; hrefFor: (id: string) => string }) {
+  const slots = ahnentafel(root, depth);
+  let G = depth;
+  while (G > 1 && ![...slots.keys()].some((n) => n >= 2 ** (G - 1) && n < 2 ** G)) G--;
+  const leaves = 2 ** (G - 1);
+  const height = leaves * LEAF_H;
+  const width = (G - 1) * COL_W + CARD_W + 8;
+  const cy = (n: number) => {
+    const g = Math.floor(Math.log2(n));
+    const i = n - 2 ** g;
+    return ((i + 0.5) * height) / 2 ** g;
+  };
+  const fromRoot = root === ROOT;
+  const cells = [];
+  for (let n = 1; n < 2 ** G; n++) {
+    const g = Math.floor(Math.log2(n));
+    if (n > 1 && !slots.get(Math.floor(n / 2))?.id) continue;
+    const s = slots.get(n);
+    const top = cy(n) - CARD_H / 2;
+    const left = g * COL_W;
+    const line: LineKey = fromRoot ? (n < 4 ? "self" : (lineOfPerson.get(s?.id ?? "") ?? "self")) : "self";
+    if (n > 1) {
+      const x1 = (g - 1) * COL_W + CARD_W;
+      const y1 = cy(Math.floor(n / 2));
+      const mid = x1 + (left - x1) / 2;
+      const k = s?.id ? statusKey(s.rel) : "candidate";
+      cells.push(
+        <path
+          key={`l${n}`}
+          d={`M${x1},${y1} H${mid} V${cy(n)} H${left}`}
+          fill="none"
+          stroke={s?.id ? LINES[line].color : "#B9B0A2"}
+          strokeOpacity={s?.id && isSolid(k) ? 0.9 : 0.5}
+          strokeWidth={s?.id ? 1.75 : 1}
+          strokeDasharray={!s?.id || !isSolid(k) ? "4 3" : undefined}
+        />,
+      );
+    }
+    if (!s?.id) {
+      cells.push(
+        <foreignObject key={n} x={left} y={top} width={CARD_W} height={CARD_H}>
+          <div className="flex h-full items-center rounded border border-dashed border-[#B9B0A2] px-2 text-xs" style={{ color: "#9A9083" }}>
+            {n % 2 === 0 ? "Father" : "Mother"} not yet found
+          </div>
+        </foreignObject>,
+      );
+      continue;
+    }
+    const p = byId.get(s.id)!;
+    const k = n === 1 ? "documented" : statusKey(s.rel);
+    const L = LINES[line];
+    const bg =
+      k === "candidate"
+        ? "repeating-linear-gradient(45deg,#E5E0D6 0 1.5px,#FBF8F2 1.5px 6px)"
+        : k === "unverified"
+          ? `repeating-linear-gradient(45deg,${L.tint} 0 4px,#FBF8F2 4px 8px)`
+          : "#FBF8F2";
+    cells.push(
+      <foreignObject key={n} x={left} y={top} width={CARD_W} height={CARD_H}>
+        <Link
+          to={hrefFor(p.id)}
+          preventScrollReset
+          title={n > 1 ? `Link to child: ${STATUS[k].label}` : undefined}
+          className={`flex h-full flex-col justify-center overflow-hidden rounded px-2.5 leading-tight shadow-[0_1px_0_rgba(0,0,0,0.06)] hover:brightness-95 ${
+            p.id === selected ? "ring-2 ring-[#2B2722]" : ""
+          }`}
+          style={{ background: bg, border: `1px solid ${L.color}55`, borderLeft: `4px solid ${L.color}`, opacity: k === "candidate" ? 0.65 : 1 }}
+        >
+          <span className="truncate text-[13px] font-semibold">{p.name}</span>
+          <span className="text-[11px]" style={{ color: MUTED }}>
+            {yearsLabel(p) || " "}
+          </span>
+        </Link>
+      </foreignObject>,
+    );
+  }
+  return (
+    <div className="overflow-x-auto">
+      <svg width={width} height={height} role="img" aria-label="Pedigree chart">
+        {cells}
+      </svg>
+    </div>
+  );
+}
+
+// ---------- Person panel ----------
+function isPublicRecordUrl(url?: string) {
+  return !!url && !url.includes("/search") && /nyc\.gov|familysearch\.org\/ark|antenati|findagrave|jewishgen/.test(url);
+}
+
+function PersonPanel({ p, hrefFor, centerHref }: { p: Person; hrefFor: (id: string) => string; centerHref?: string }) {
+  const line = LINES[lineOfPerson.get(p.id) ?? "self"];
   const srcIds = Array.from(new Set([...(p.sources ?? []), ...(p.events ?? []).map((e) => e.source).filter(Boolean)])) as string[];
+  const srcs = srcIds.map((id) => sourceById.get(id)).filter((s) => s && s.id !== "S001");
 
   return (
-    <div className="rounded-lg border border-zinc-200 p-4">
-      <h2 className="text-xl font-semibold">{p.name}</h2>
+    <div className="rounded-xl border border-[#D9D0C0] bg-[#FBF8F2] p-5" style={{ borderTop: `5px solid ${line.color}` }}>
+      {line.label && (
+        <p className="text-[11px] font-semibold uppercase tracking-[0.16em]" style={{ color: line.color }}>
+          {line.label} line
+        </p>
+      )}
+      <h2 className="mt-1 font-hero text-3xl leading-tight">{p.name}</h2>
+      <div className="text-sm" style={{ color: MUTED }}>
+        {yearsLabel(p)}
+      </div>
       {centerHref && (
-        <Link to={centerHref} preventScrollReset className="text-sm text-blue-700 hover:underline">
-          Show {p.name.split(" ")[0]}'s tree
+        <Link to={centerHref} preventScrollReset className="mt-1 inline-block text-sm underline">
+          Show {p.name.split(" ")[0]}'s ancestors
         </Link>
       )}
-      {yearsOf(p) && <div className="text-zinc-600">{yearsOf(p)}</div>}
-      {p.living && <p className="mt-2 text-sm text-zinc-600">Living. Details are kept private.</p>}
+      {p.living && <p className="mt-3 text-sm" style={{ color: MUTED }}>Living. Details are kept private.</p>}
       {p.aliases && p.aliases.length > 0 && (
-        <div className="mt-1 text-sm text-zinc-600">Also recorded as: {p.aliases.join(", ")}</div>
+        <p className="mt-2 text-sm" style={{ color: MUTED }}>
+          Also recorded as {p.aliases.join(", ")}
+        </p>
       )}
-      {p.summary && <p className="mt-3 text-sm leading-relaxed text-zinc-800">{p.summary}</p>}
+      {p.summary && <p className="mt-3 text-[14px] leading-relaxed">{p.summary}</p>}
 
-      <RelList title="Parents" rels={parents} other={(r) => r.parent} />
-      <RelList title="Spouses" rels={spouses} other={(r) => (r.person1 === p.id ? r.person2 : r.person1)} />
-      <RelList title="Children" rels={children} other={(r) => r.child} />
+      <Rels title="Parents" rels={parentsOf.get(p.id) ?? []} other={(r) => r.parent} hrefFor={hrefFor} />
+      <Rels title="Spouses" rels={spousesOf.get(p.id) ?? []} other={(r) => (r.person1 === p.id ? r.person2 : r.person1)} hrefFor={hrefFor} />
+      <Rels title="Children" rels={childrenOf.get(p.id) ?? []} other={(r) => r.child} hrefFor={hrefFor} />
 
       {p.events && p.events.length > 0 && (
-        <div className="mt-4">
-          <h3 className="text-sm font-semibold uppercase tracking-wide text-zinc-500">Events</h3>
-          <ul className="mt-1 space-y-1 text-sm">
+        <PanelSection title="Life events">
+          <ol className="space-y-1.5 text-[13px]">
             {p.events.map((e, i) => (
-              <li key={i}>
-                <span className="font-medium capitalize">{e.type}</span>
-                {e.date && <span> {e.date}</span>}
-                {e.place && <span className="text-zinc-600">, {e.place}</span>}
+              <li key={i} className="grid grid-cols-[88px_1fr] gap-2">
+                <span style={{ color: MUTED }}>{e.date || "—"}</span>
+                <span>
+                  <span className="font-medium capitalize">{e.type}</span>
+                  {e.place && <span style={{ color: MUTED }}> · {e.place}</span>}
+                </span>
+              </li>
+            ))}
+          </ol>
+        </PanelSection>
+      )}
+
+      {srcs.length > 0 && (
+        <PanelSection title="Records">
+          <ul className="space-y-3 text-[13px]">
+            {srcs.map((s) => (
+              <li key={s!.id}>
+                <div className="font-medium">
+                  {isPublicRecordUrl(s!.url) ? (
+                    <a href={s!.url} target="_blank" rel="noreferrer" className="underline decoration-[#CFC6B6] underline-offset-2 hover:decoration-[#2B2722]">
+                      {s!.title}
+                    </a>
+                  ) : (
+                    s!.title
+                  )}
+                </div>
+                {s!.review && <div className="mt-0.5" style={{ color: MUTED }}>{s!.review}</div>}
               </li>
             ))}
           </ul>
-        </div>
-      )}
-
-      {srcIds.length > 0 && (
-        <div className="mt-4">
-          <h3 className="text-sm font-semibold uppercase tracking-wide text-zinc-500">Sources</h3>
-          <ul className="mt-1 space-y-2 text-sm">
-            {srcIds.map((id) => {
-              const s = sourceById.get(id);
-              if (!s) return null;
-              return (
-                <li key={id}>
-                  <div className="font-medium">{s.title}</div>
-                  {s.review && <div className="text-zinc-600">{s.review}</div>}
-                </li>
-              );
-            })}
-          </ul>
-        </div>
+        </PanelSection>
       )}
     </div>
   );
 }
 
-function RelList({ title, rels, other }: { title: string; rels: Rel[]; other: (r: Rel) => string | undefined }) {
+function PanelSection({ title, children }: { title: string; children: React.ReactNode }) {
+  return (
+    <div className="mt-5 border-t border-[#E4DCCD] pt-3">
+      <h3 className="mb-2 text-[11px] font-semibold uppercase tracking-[0.16em]" style={{ color: MUTED }}>
+        {title}
+      </h3>
+      {children}
+    </div>
+  );
+}
+
+function Rels({ title, rels, other, hrefFor }: { title: string; rels: Rel[]; other: (r: Rel) => string | undefined; hrefFor: (id: string) => string }) {
   if (!rels.length) return null;
   return (
-    <div className="mt-4">
-      <h3 className="text-sm font-semibold uppercase tracking-wide text-zinc-500">{title}</h3>
-      <ul className="mt-1 space-y-1 text-sm">
-        {rels.map((r, i) => (
-          <li key={i}>
-            <PersonLink id={other(r)} />
-            <Badge rel={r} />
-            {r.note && <div className="text-xs text-zinc-500">{r.note}</div>}
-          </li>
-        ))}
+    <PanelSection title={title}>
+      <ul className="space-y-2 text-[14px]">
+        {rels.map((r, i) => {
+          const o = byId.get(other(r) ?? "");
+          const k = statusKey(r);
+          return (
+            <li key={i}>
+              <div className="flex items-center gap-2">
+                <Swatch status={k} line={lineOfPerson.get(o?.id ?? "") ?? "self"} />
+                {o ? (
+                  <Link to={hrefFor(o.id)} preventScrollReset className="underline decoration-[#CFC6B6] underline-offset-2 hover:decoration-[#2B2722]">
+                    {o.name}
+                  </Link>
+                ) : (
+                  "Unknown"
+                )}
+                <span className="text-xs" style={{ color: MUTED }}>
+                  {yearsLabel(o)}
+                </span>
+              </div>
+              <div className="ml-7 text-xs" style={{ color: MUTED }}>
+                {STATUS[k].label}
+                {r.note ? ` · ${r.note}` : ""}
+              </div>
+            </li>
+          );
+        })}
       </ul>
-    </div>
+    </PanelSection>
+  );
+}
+
+// ---------- Everyone ----------
+function Everyone({ selected, hrefFor }: { selected: string; hrefFor: (id: string) => string }) {
+  const groups = new Map<LineKey, Person[]>();
+  for (const p of people) {
+    const k = lineOfPerson.get(p.id) ?? "self";
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k)!.push(p);
+  }
+  const order: LineKey[] = ["bolnick", "stone", "pfriender", "pileri", "self"];
+  return (
+    <section className="mt-16 border-t border-[#D9D0C0] pt-8">
+      <h2 className="font-hero text-3xl">Everyone in the tree</h2>
+      <div className="mt-4 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        {order
+          .filter((k) => groups.get(k)?.length)
+          .map((k) => (
+            <div key={k}>
+              <h3 className="text-[11px] font-semibold uppercase tracking-[0.16em]" style={{ color: LINES[k].color }}>
+                {LINES[k].label || "Other"}
+              </h3>
+              <ul className="mt-2 space-y-1 text-[14px]">
+                {groups
+                  .get(k)!
+                  .sort((a, b) => a.name.localeCompare(b.name))
+                  .map((p) => (
+                    <li key={p.id}>
+                      <Link to={hrefFor(p.id)} className={`hover:underline ${p.id === selected ? "font-semibold" : ""}`}>
+                        {p.name}
+                      </Link>{" "}
+                      <span className="text-xs" style={{ color: MUTED }}>
+                        {yearsLabel(p)}
+                      </span>
+                    </li>
+                  ))}
+              </ul>
+            </div>
+          ))}
+      </div>
+    </section>
   );
 }
