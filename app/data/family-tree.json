@@ -6476,13 +6476,25 @@
       48.0,
       8.2
      ]
+    },
+    {
+     "type": "baptism",
+     "date": "17 Feb 1857 (birth)",
+     "place": "Waldkirch, Baden, Germany",
+     "status": "likely",
+     "source": "S147",
+     "geo": [
+      48.0,
+      8.2
+     ]
     }
    ],
    "sources": [
     "S113",
     "S117",
     "S96",
-    "S137"
+    "S137",
+    "S147"
    ]
   },
   {
@@ -7185,20 +7197,50 @@
    "aliases": [],
    "sex": "M",
    "summary": "Father of the groom on the 1885 marriage return of Johann Weinmann and Minnie Brenneis. Presumably of Baden; nothing else known.",
-   "events": [],
+   "events": [
+    {
+     "type": "residence",
+     "date": "1854-1873",
+     "place": "Waldkirch, Baden, Germany",
+     "status": "likely",
+     "source": "S147",
+     "geo": [
+      48.0,
+      8.2
+     ]
+    }
+   ],
    "sources": [
-    "S137"
+    "S137",
+    "S147"
    ]
   },
   {
    "id": "gertrudeGaupp",
    "name": "Gertrude Gaupp",
-   "aliases": [],
+   "aliases": [
+    "Gertrud Gampp",
+    "Gertrud Gapp",
+    "Gertrud Ganz"
+   ],
    "sex": "F",
    "summary": "Mother of the groom (maiden name) on the 1885 marriage return; Codex reads 'Gaupp' at 85%.",
-   "events": [],
+   "events": [
+    {
+     "type": "residence",
+     "date": "1854-1873",
+     "place": "Waldkirch, Baden, Germany",
+     "status": "likely",
+     "source": "S147",
+     "geo": [
+      48.0,
+      8.2
+     ]
+    }
+   ],
    "sources": [
-    "S137"
+    "S137",
+    "S147"
    ]
   },
   {
@@ -10752,6 +10794,11 @@
    "id": "S146",
    "title": "Naturalization index card, Max Stone, County Court, Kings County, N.Y., 15 May 1897, vol. 281 p. 22",
    "year": 1897
+  },
+  {
+   "id": "S147",
+   "title": "Weinmann-Gampp family, Waldkirch (Baden) Catholic parish: baptisms, burials and marriages 1854-1894 (FamilySearch index, Deutschland, Baden, Erzbistum Freiburg, katholische Kirchenbuecher 1463-1931)",
+   "year": 1463
   }
  ]
 }
