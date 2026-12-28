@@ -1,7 +1,7 @@
 import { Link } from "react-router";
 import { byId, eventYear, generationOf, LINES, lifeYears, lineOfSlot, ROOT_SLOTS, type LineKey } from "./model";
 
-const Y0 = 1740;
+const Y0 = 1690;
 const Y1 = 2030;
 const ROW = 22;
 const LEFT = 190;
@@ -42,7 +42,7 @@ export function Lifespans({ selected, hrefFor }: { selected?: string; hrefFor: (
   });
   const height = (rows.length + h) * ROW + 60;
   const decades = [];
-  for (let y = 1750; y <= 2020; y += 25) decades.push(y);
+  for (let y = 1700; y <= 2025; y += 25) decades.push(y);
 
   let prevLine: LineKey | undefined;
   return (
