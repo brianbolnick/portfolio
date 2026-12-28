@@ -4587,7 +4587,7 @@
    "name": "William Reissman",
    "aliases": [],
    "sex": "M",
-   "summary": "",
+   "summary": " C157 lead: Genevieve is in the 1920 Bronx household of Arthur Reissmann (b. ~1883 NY) and Jennie; an Arthur R. Reissman with wife Jennie is in Queens in 1930 and 1940, and a Jennie Reissman, widow of Arthur, died in Queens in 1945. Whether William (1928 marriage) and Arthur are one man is unproven.",
    "events": [],
    "sources": [
     "S46"
@@ -4599,9 +4599,22 @@
    "aliases": [],
    "sex": "F",
    "summary": "",
-   "events": [],
+   "events": [
+    {
+     "type": "death",
+     "date": "12 Aug 1945",
+     "place": "Queens General Hospital, Queens, New York",
+     "status": "candidate",
+     "source": "S96",
+     "geo": [
+      40.72,
+      -73.84
+     ]
+    }
+   ],
    "sources": [
-    "S46"
+    "S46",
+    "S96"
    ]
   },
   {
@@ -8400,6 +8413,15 @@
    "url": "https://www.familysearch.org/ark:/61903/1:1:M5Q8-S1Q",
    "review": "Image read (C155), blind read agrees. Surname and given name reversed by the enumerator. Head 42, M1 25 yrs, Russia Yiddish, naturalized(?), tailor, clothing; Annie 4?, M1 25 yrs, 10 children born, 6 living; Jennie 16, Sam 14, Rose 10, Flora 7, Morris 5 (next page).",
    "year": 1910
+  },
+  {
+   "id": "S96",
+   "title": "NYC Municipal Deaths index: Jennie Reissman, d. 12 Aug 1945 Queens, cert. 6340",
+   "type": "index",
+   "source_grade": "derivative",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:2WGK-64H",
+   "review": "Index only, image unavailable on FamilySearch (C157). Age 61, b. 18 Oct 1883 New York, widowed, helper in a box factory, died Queens General Hospital, buried 16 Aug 1945; father John 'Finmann' b. Germany, mother Josephine Breineis b. Germany; spouse Arthur Reissman. Identity with Jennie Weinman (Genevieve's mother, C10) is a candidate: Finmann may be an indexing error for Weinmann.",
+   "year": 1945
   }
  ]
 }
