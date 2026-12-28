@@ -3818,7 +3818,7 @@
     "Hill Hyman"
    ],
    "sex": "M",
-   "summary": "Father of Rose and Murray Herman. His son Murray's 1927 marriage certificate names him Chiel (a Yiddish form of Yechiel, often shortened to Hil), with mother Anna and the family address 3064 E. 6th St. Anna was a widow by 1920, so he died before then. The old tree's 1858 Warsaw birth and 1910 census came from a different family (Solomon Berman) and are not his. His 1919 estate file (S138) names his widow Annie Herman of 118 Siegel St as executrix, and Sam, Morris L., Jennie, Rosie and Flora Herman and Rachel Finkelstein as interested parties. The probate petition says he lived and died at 2599 Atlantic Ave (his death certificate gives Methodist Episcopal Hospital as the place of death). His will was dated 27 Apr 1918, with a codicil of 18 Oct 1919 witnessed by, among others, Joseph Finkelstein, Beny Herman and Joe Herman; the codicil names his brother Baruch Herman.",
+   "summary": "Father of Rose and Murray Herman. His son Murray's 1927 marriage certificate names him Chiel (a Yiddish form of Yechiel, often shortened to Hil), with mother Anna and the family address 3064 E. 6th St. Anna was a widow by 1920, so he died before then. The old tree's 1858 Warsaw birth and 1910 census came from a different family (Solomon Berman) and are not his. His 1919 estate file (S138) names his widow Annie Herman of 118 Siegel St as executrix, and Sam, Morris L., Jennie, Rosie and Flora Herman and Rachel Finkelstein as interested parties. The probate petition says he lived and died at 2599 Atlantic Ave (his death certificate gives Methodist Episcopal Hospital as the place of death). His will was dated 27 Apr 1918, with a codicil of 18 Oct 1919 witnessed by, among others, Joseph Finkelstein, Beny Herman and Joe Herman; the codicil names his brother Baruch Herman. The probate petition names two brothers, Benjamin M. Herman of 214 Meserole St, Brooklyn, and Joseph H. Herman of West 33rd St, Coney Island (the codicil's 'Baruch' is probably Benjamin's Hebrew name; 'Beny Herman' and 'Joe Herman' witnessed the codicil).",
    "events": [
     {
      "type": "death",
@@ -6146,7 +6146,7 @@
     "Benjamin Pterman"
    ],
    "sex": "M",
-   "summary": "Son, 11, in Anne Herman's 1920 household (indexed Pterman) with Rose.",
+   "summary": "Son, 11, in Anne Herman's 1920 household (indexed Pterman) with Rose. Conflict: not named among Hill Herman's heirs in the Dec 1919 probate petition; the petition's only Benjamin is Hill's brother Benjamin M. Herman.",
    "events": [
     {
      "type": "birth",
@@ -8897,18 +8897,18 @@
    "parent": "hilHerman",
    "child": "benjaminHerman",
    "parent_kind": "biological",
-   "status": "likely",
+   "status": "possible",
    "basis": "original_record",
-   "note": "Son, 11, in Anne Herman's 1920 household (indexed Pterman) with Rose. Not named in the 1919 estate file (S138), which lists Sam, Morris, Jennie, Rosie and Flora; recheck."
+   "note": "Son, 11, in Anne Herman's 1920 household (indexed Pterman) with Rose. Not named in the 1919 estate file (S138), which lists Sam, Morris, Jennie, Rosie and Flora; recheck. C254: Hill Herman's 1919 probate petition (S138, images 86-87; blind Codex read agrees) lists every heir and next of kin: widow Annie; sons Morris L. and Samuel; daughters Rachel (Ray) Finkelstein, Jennie, Rosie and Flora; and BROTHERS Benjamin M. Herman (214 Meserole St) and Joseph H. Herman (Coney Island). No minor son Benjamin is named, though a son of about 10 would be an heir. The 1920 'Benjamin, 11, son' (S007, indexed Pterman) is therefore in conflict; possibly a mis-indexed entry or a relative. Downgraded to possible."
   },
   {
    "type": "parent",
    "parent": "annaHerman",
    "child": "benjaminHerman",
    "parent_kind": "biological",
-   "status": "likely",
+   "status": "possible",
    "basis": "original_record",
-   "note": "Son, 11, in Anne Herman's 1920 household (indexed Pterman) with Rose."
+   "note": "Son, 11, in Anne Herman's 1920 household (indexed Pterman) with Rose. C254: Hill Herman's 1919 probate petition (S138, images 86-87; blind Codex read agrees) lists every heir and next of kin: widow Annie; sons Morris L. and Samuel; daughters Rachel (Ray) Finkelstein, Jennie, Rosie and Flora; and BROTHERS Benjamin M. Herman (214 Meserole St) and Joseph H. Herman (Coney Island). No minor son Benjamin is named, though a son of about 10 would be an heir. The 1920 'Benjamin, 11, son' (S007, indexed Pterman) is therefore in conflict; possibly a mis-indexed entry or a relative. Downgraded to possible."
   },
   {
    "type": "parent",
