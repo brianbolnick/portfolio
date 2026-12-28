@@ -17,6 +17,7 @@ export default [
   route("thoughts", "routes/thoughts.tsx"),
   route("thoughts/:slug", "routes/thoughts.$slug.tsx"),
   route("agy/tree", "routes/agy.tree.tsx"),
+  route("family/tree", "routes/family.tree.tsx"),
 
   // Admin routes
   route("admin/login", "routes/admin.login.tsx"),
