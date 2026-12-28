@@ -2464,17 +2464,18 @@
         {
           "id": "aixkon",
           "role": "Father",
-          "candidate": true
+          "candidate": false
         },
         {
           "id": "aixmar",
           "role": "Mother",
-          "candidate": true
+          "candidate": false
         }
       ],
       "records": [
         "aix229",
-        "aix221"
+        "aix221",
+        "aix49"
       ]
     },
     "aixalo": {
@@ -2587,7 +2588,8 @@
       "place": "",
       "parents": [],
       "records": [
-        "aix221"
+        "aix221",
+        "aix49"
       ]
     },
     "aixmar": {
@@ -2596,7 +2598,8 @@
       "place": "",
       "parents": [],
       "records": [
-        "aix221"
+        "aix221",
+        "aix49"
       ]
     },
     "aixphil": {
@@ -3519,6 +3522,11 @@
     "aix44": {
       "title": "Jacobus Pfriender, July 24, 1744",
       "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+001/?pg=49",
+      "type": "Original image"
+    },
+    "aix49": {
+      "title": "Agnes Pfriender, January 14, 1749",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+001/?pg=56",
       "type": "Original image"
     },
     "aix58": {
