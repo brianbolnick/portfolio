@@ -4315,8 +4315,8 @@
      "type": "baptism",
      "date": "27 Mar 1709",
      "place": "Aixheim, Wuerttemberg, Germany",
-     "status": "candidate",
-     "source": "S64",
+     "status": "likely",
+     "source": "S157",
      "geo": [
       48.1,
       8.73
@@ -4326,8 +4326,8 @@
      "type": "marriage",
      "date": "24 Nov 1736",
      "place": "Aixheim, Wuerttemberg, Germany",
-     "status": "likely",
-     "source": "S65",
+     "status": "documented",
+     "source": "S158",
      "geo": [
       48.1,
       8.73
@@ -4335,6 +4335,8 @@
     }
    ],
    "sources": [
+    "S157",
+    "S158",
     "S64",
     "S65"
    ]
@@ -4359,6 +4361,7 @@
    "summary": "Earliest Pfriender reached. Named only as father in Georg's 1709 baptism index.",
    "events": [],
    "sources": [
+    "S157",
     "S64"
    ]
   },
@@ -4370,6 +4373,7 @@
    "summary": "",
    "events": [],
    "sources": [
+    "S157",
     "S64"
    ]
   },
@@ -8681,17 +8685,17 @@
    "type": "parent",
    "parent": "matthiasPfriender",
    "child": "georgPfriender1709",
-   "status": "candidate",
-   "basis": "secondary_compilation",
-   "note": "1709 baptism index; identity with the 1736 groom by name and age only."
+   "status": "likely",
+   "basis": "original_record",
+   "note": "1709 baptism original read (C310). Identity of the baby with the 1736 groom: only Georg Pfriender baptized 1708-Jan 1716 (C312), bachelor at marriage, age 27; marriage names no parents."
   },
   {
    "type": "parent",
    "parent": "mariaSchneckenburger",
    "child": "georgPfriender1709",
-   "status": "candidate",
-   "basis": "secondary_compilation",
-   "note": "1709 baptism index."
+   "status": "likely",
+   "basis": "original_record",
+   "note": "1709 baptism original read (C310). Identity of the baby with the 1736 groom: only Georg Pfriender baptized 1708-Jan 1716 (C312), bachelor at marriage, age 27; marriage names no parents."
   },
   {
    "type": "parent",
@@ -11180,6 +11184,16 @@
    "id": "S156",
    "title": "Vilna Jewish metrical book, marriages 1882, part II, no. 141: Borukh Leibovich Gopshtein of Mikhalishki and the divorcee Freyda-Gitlya [Ionovna?] Tapuakh of Podberezhe, 'by her first husband Bolnik'",
    "year": 1882
+  },
+  {
+   "id": "S157",
+   "title": "Aixheim Catholic parish register M 0523 B 001 (baptisms 1708-1809), image 7: baptism 27 Mar 1709 of Georgius, legitimate son of Matthias Pfriender and Maria Schneckenburgerin; godparents Joannes Strom and Catharina Gaissin",
+   "year": 1708
+  },
+  {
+   "id": "S158",
+   "title": "Aixheim Catholic parish register M 0523 B 001 (marriages 1708-1809), image 130: marriage 24 Nov 1736 of H.J. Georgius Pfriender and Francisca Schneiderin; witness Martinus Pfriender",
+   "year": 1708
   }
  ]
 }
