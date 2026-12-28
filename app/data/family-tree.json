@@ -246,6 +246,17 @@
       54.69,
       25.28
      ]
+    },
+    {
+     "type": "marriage",
+     "date": "21 Mar 1900",
+     "place": "Vilna (Vilnius), Vilna gubernia",
+     "status": "strongly_supported",
+     "source": "S154",
+     "geo": [
+      54.69,
+      25.28
+     ]
     }
    ],
    "sources": [
@@ -273,10 +284,12 @@
    "aliases": [
     "Ida Strashunsky",
     "Chaya Gitel bat Eliyahu",
-    "Chaje Bolnik"
+    "Chaje Bolnik",
+    "Khaya Stripunskaya",
+    "Khaia Stripunsky"
    ],
    "sex": "F",
-   "summary": "Maiden surname: Strashunsky is the preferred but unresolved reading of the 1923 certificate (Claude; FamilySearch's index of the same certificate agrees; the blind reader read Anoshinsky). Other spellings: Strass (1928), Stra-/Stwa-linski (1902). Hebrew name Chaya Gitel, daughter of Eliyahu (headstone).",
+   "summary": "Maiden surname: Strashunsky is the preferred but unresolved reading of the 1923 certificate (Claude; FamilySearch's index of the same certificate agrees; the blind reader read Anoshinsky). Other spellings: Strass (1928), Stra-/Stwa-linski (1902). Hebrew name Chaya Gitel, daughter of Eliyahu (headstone). Married Rubin Bolnick in Vilna on 21 Mar 1900 as Khaya Eliyashevna Stripunskaya (original register read, C289), which gives a fourth surname form.",
    "events": [
     {
      "type": "birth",
@@ -327,6 +340,17 @@
       40.71,
       -74.0
      ]
+    },
+    {
+     "type": "marriage",
+     "date": "21 Mar 1900",
+     "place": "Vilna (Vilnius), Vilna gubernia",
+     "status": "strongly_supported",
+     "source": "S154",
+     "geo": [
+      54.69,
+      25.28
+     ]
     }
    ],
    "sources": [
@@ -339,7 +363,8 @@
     "S68",
     "S74",
     "S75",
-    "S129"
+    "S129",
+    "S154"
    ]
   },
   {
@@ -5022,7 +5047,8 @@
    "name": "Eli Strashunsky",
    "aliases": [
     "Eli Anoshinsky",
-    "Eliyahu"
+    "Eliyahu",
+    "Eliyash Stripunsky"
    ],
    "sex": "M",
    "summary": "Ida's father. 'Eli' on her death certificate (surname read Strashunsky or Anoshinsky; FamilySearch's index of the same certificate gives Strashunsky); 'Eliyahu' on her headstone. Surname unresolved.",
@@ -8290,8 +8316,8 @@
    "type": "spouse",
    "person1": "rubinBolnick",
    "person2": "idaBolnick",
-   "status": "likely",
-   "basis": "family_memory"
+   "status": "strongly_supported",
+   "note": "1900 Vilna marriage register (original read plus blind read): Ruvim son of Shmuyla Bolnik of Gelvan married Khaya daughter of Eliyash Stripunskaya. Both fathers' names match the US records and Ida's headstone."
   },
   {
    "type": "parent",
@@ -11115,6 +11141,11 @@
    "id": "S153",
    "title": "Gelvonai Jewish metrical book, births 1878, part I (male), entry 3: Ruvin, son of Shmuila Bolnik and Freyda Gutla",
    "year": 1878
+  },
+  {
+   "id": "S154",
+   "title": "Vilna Jewish metrical book, marriages 1900, part II, no. 158: Ruvim son of Shmuyla Bolnik of Gelvan and Khaya daughter of Eliyash Stripunskaya of Vilna",
+   "year": 1900
   }
  ]
 }
