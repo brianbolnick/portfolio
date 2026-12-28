@@ -5040,6 +5040,17 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "residence",
+     "date": "8 Apr 1950",
+     "place": "Brooklyn, Kings, New York, USA",
+     "status": "strongly_supported",
+     "source": "S131",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -6823,6 +6834,17 @@
      "place": "Brooklyn AD 21, Kings, New York",
      "status": "documented",
      "source": "S128",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "residence",
+     "date": "8 Apr 1950",
+     "place": "Brooklyn, Kings, New York, USA",
+     "status": "strongly_supported",
+     "source": "S131",
      "geo": [
       40.65,
       -73.95
@@ -10094,6 +10116,15 @@
    "url": "https://www.jewishgen.org/databases/",
    "review": "Index read (C218): father Jakab Grosz, 34, b. Zemplén, mixed-goods merchant; mother Lina Bleier, 30, b. Czéke. Original image not online.",
    "year": 1901
+  },
+  {
+   "id": "S131",
+   "title": "1950 US census, Brooklyn (Kings), ED 24-2952, sheet 7, lines 18-22 (Berman household)",
+   "type": "census",
+   "source_grade": "original",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6X5H-MQST",
+   "review": "Image read (C223), Codex blind read agrees: Edward Berman 44, Gussie 42, Harvey 20, Elaine 16; Annie Stone, mother-in-law, 75, widowed, b. Russia.",
+   "year": 1950
   }
  ]
 }
