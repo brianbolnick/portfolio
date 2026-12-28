@@ -4298,10 +4298,25 @@
    "name": "Agnes Pfriender",
    "aliases": [],
    "sex": "F",
-   "summary": "Indexed maiden surname Pfriender; may be an extraction default.",
-   "events": [],
+   "summary": "Wife of Jakob Pfriender (m. 1768). Pfrienderin is her own surname: she was born a Pfriender, daughter of Conrad Pfriender and Maria Schneckenburger (likely, by elimination, C317).",
+   "events": [
+    {
+     "type": "baptism",
+     "date": "14 Jan 1749",
+     "place": "Aixheim, Wuerttemberg, Germany",
+     "status": "likely",
+     "source": "S163",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    }
+   ],
    "sources": [
     "S162",
+    "S163",
+    "S164",
+    "S165",
     "S65"
    ]
   },
@@ -7671,6 +7686,46 @@
    "sources": [
     "S151"
    ]
+  },
+  {
+   "id": "conradPfriender",
+   "name": "Conrad Pfriender",
+   "aliases": [
+    "Conradus Pfriender"
+   ],
+   "sex": "M",
+   "summary": "Father of Agnes (bapt. 1749). Relationship to Matthias Pfriender not yet known.",
+   "events": [
+    {
+     "type": "marriage",
+     "date": "4 Nov 1736",
+     "place": "Aixheim, Wuerttemberg, Germany",
+     "status": "likely",
+     "source": "S158",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    }
+   ],
+   "sources": [
+    "S158",
+    "S163"
+   ]
+  },
+  {
+   "id": "mariaSchneckenburger1736",
+   "name": "Maria Schneckenburger",
+   "aliases": [
+    "Maria Schneckenburgerin"
+   ],
+   "sex": "F",
+   "summary": "Wife of Conrad Pfriender (m. 1736). A different woman from Matthias Pfriender's wife of the same name, who was buried 1738. Probably the 1768 wedding witness.",
+   "events": [],
+   "sources": [
+    "S158",
+    "S163"
+   ]
   }
  ],
  "relationships": [
@@ -10010,6 +10065,22 @@
    "status": "possible",
    "basis": "index",
    "note": "Named as Anna's parents in the 1873 marriage index (C280)."
+  },
+  {
+   "type": "parent",
+   "parent": "conradPfriender",
+   "child": "agnesPfriender",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "1749 baptism original (C317). Link by elimination: only two Aixheim Agnes Pfrienders baptized 1735-62 (index control); both were married in 1774 (image 83), the other to Laurentius Häusler, who named a son Carolus after the 1740 Agnes's father; Jakob's Agnes had a child in 1791, ruling out the 1740-born one. 1768 witness Maria Schneckenburgerin fits. Cross on 1749 entry unexplained."
+  },
+  {
+   "type": "parent",
+   "parent": "mariaSchneckenburger1736",
+   "child": "agnesPfriender",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "1749 baptism original (C317). Link by elimination: only two Aixheim Agnes Pfrienders baptized 1735-62 (index control); both were married in 1774 (image 83), the other to Laurentius Häusler, who named a son Carolus after the 1740 Agnes's father; Jakob's Agnes had a child in 1791, ruling out the 1740-born one. 1768 witness Maria Schneckenburgerin fits. Cross on 1749 entry unexplained."
   }
  ],
  "sources": [
@@ -11245,6 +11316,21 @@
    "id": "S162",
    "title": "Aixheim Catholic parish register M 0523 B 001 (marriages), image 143: honestus juvenis Jacobus Pfriender and pudica virgo Agnes Pfrienderin; sponsalia 14 May, banns 16, 24, 30 [May] 1768; priest Franciscus Mayer; witnesses Matthaeus Pfriender and Maria Schneckenburgerin",
    "year": 1768
+  },
+  {
+   "id": "S163",
+   "title": "Aixheim baptisms, image 56: 14 Jan 1749 Agnes, legitimate daughter of Conradus Pfriender and Maria Schneckenburgerin; godparents Felix Gulden and Brigitta Gruler[in]; a cross before 'filia legitima'",
+   "year": 1749
+  },
+  {
+   "id": "S164",
+   "title": "Aixheim baptisms, image 83: 11 Apr 1774 Marcus, son of Laurentius Häusler and Agnes Pfrienderin; 2 May 1774 Joannes Nep., son of Jacobus Pfriender and Agnes Pfrienderin",
+   "year": 1774
+  },
+  {
+   "id": "S165",
+   "title": "Aixheim baptisms, image 93: 20 Jan 1791 Agnes, legitimate daughter of Jacobus Pfriender and Agnes Pfrienderin; godparents Matthaeus Danegger and Maria Anna Effingerin",
+   "year": 1791
   }
  ]
 }
