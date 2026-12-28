@@ -1,5 +1,6 @@
 import {
   isRouteErrorResponse,
+  useMatches,
   Links,
   Meta,
   Outlet,
@@ -40,22 +41,29 @@ const themeScript = `
 `;
 
 export function Layout({ children }: { children: React.ReactNode }) {
+  const customHead = useMatches().some((match) =>
+    (match.handle as { customHead?: boolean } | undefined)?.customHead
+  );
   return (
     <html lang="en" className="antialiased">
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta
-          name="description"
-          content="Brian Bolnick — Co-Founder & CPO at Veras. Builder, tinkerer, and engineer turned product leader."
-        />
-        <meta property="og:title" content="Brian Bolnick" />
-        <meta
-          property="og:description"
-          content="Co-Founder & CPO at Veras. Builder, tinkerer, and engineer turned product leader."
-        />
-        <meta property="og:type" content="website" />
-        <title>Brian Bolnick | Co-Founder &amp; CPO</title>
+        {!customHead && (
+          <>
+            <meta
+              name="description"
+              content="Brian Bolnick — Co-Founder & CPO at Veras. Builder, tinkerer, and engineer turned product leader."
+            />
+            <meta property="og:title" content="Brian Bolnick" />
+            <meta
+              property="og:description"
+              content="Co-Founder & CPO at Veras. Builder, tinkerer, and engineer turned product leader."
+            />
+            <meta property="og:type" content="website" />
+            <title>Brian Bolnick | Co-Founder &amp; CPO</title>
+          </>
+        )}
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <Meta />
         <Links />

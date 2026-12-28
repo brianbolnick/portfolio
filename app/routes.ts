@@ -7,6 +7,7 @@ import {
 
 export default [
   index("routes/home.tsx"),
+  route("codex/tree", "routes/codex-tree.tsx"),
   route("v1", "routes/v1.tsx"),
   route("v2", "routes/v2.tsx"),
   route("v3", "routes/v3.tsx"),
