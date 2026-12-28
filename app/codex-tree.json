@@ -215,6 +215,7 @@
         "m08",
         "Q2CK-37ZZ",
         "cert9303",
+        "pf1905",
         "mm80",
         "di28"
       ]
@@ -261,6 +262,9 @@
         }
       ],
       "records": [
+        "pf1905",
+        "locJuly19",
+        "locJuly21",
         "baker",
         "fixtures",
         "Q2CK-37ZZ",
@@ -287,7 +291,8 @@
         "2WZY-C94",
         "cert9303",
         "mm80",
-        "di28"
+        "di28",
+        "pf1905"
       ]
     },
     "ru": {
@@ -3141,6 +3146,11 @@
       "url": "https://a860-historicalvitalrecords.nyc.gov/view/8515184",
       "type": "Original image"
     },
+    "pf1905": {
+      "title": "Joseph and his family in Brooklyn, 1905",
+      "url": "https://www.ancestry.com/imageviewer/collections/7364/images/004296327_00273?pid=936424",
+      "type": "Original image"
+    },
     "mm80": {
       "title": "Stephan Pfriender and Ida Juick, August 28, 1880",
       "url": "https://a860-historicalvitalrecords.nyc.gov/view/7768792",
@@ -3155,6 +3165,16 @@
       "title": "Anna Holler’s marriage entry, 1908",
       "url": "https://www.familysearch.org/ark:/61903/1:1:Q2CK-378D",
       "type": "Record index"
+    },
+    "locJuly19": {
+      "title": "Pfriender at 735 Metropolitan Avenue, July 19, 1904",
+      "url": "https://www.loc.gov/resource/sn83030214/1904-07-19/ed-1/?sp=8",
+      "type": "Original image"
+    },
+    "locJuly21": {
+      "title": "Pfriender at 735 Metropolitan Avenue, July 21, 1904",
+      "url": "https://www.loc.gov/resource/sn83030214/1904-07-21/ed-1/?sp=11",
+      "type": "Original image"
     },
     "baker": {
       "title": "A baker on Third Avenue",

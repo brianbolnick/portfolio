@@ -110,8 +110,8 @@ export const notes: Record<string, [string, string]> = {
     "Rubin gave Wilna and December 4, 1879 on his draft card. A birth register from Gelvonai records a Ruvin Bolnik in March 1878. The similar names make the entry worth checking. They may be different men.",
   ],
   st: [
-    "The baker on Third Avenue",
-    "A Brooklyn directory lists Stephen Pfriender as a baker at 560 Third Avenue. A trade notice lists bakery fixtures under S. Pfriender at the same address.",
+    "A baker and an electrician in Brooklyn",
+    "In July 1904, a young married man advertised for work helping a baker. Two days later, a second ad offered to learn a trade. Both gave the name Pfriender and the address 735 Metropolitan Avenue. The next June, the census listed Stephen, a baker, and his son Joseph, an electrician, at that address. Neither ad gives a first name.",
   ],
   jw: [
     "Three generations in Queens",
