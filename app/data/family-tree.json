@@ -4983,11 +4983,24 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "residence",
+     "date": "1 Apr 1940",
+     "place": "Brooklyn AD 21, Kings, New York",
+     "status": "strongly_supported",
+     "source": "S128",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
     "S123",
     "S124",
+    "S127",
+    "S128",
     "S38",
     "S52",
     "S53",
@@ -6712,6 +6725,103 @@
     "S120",
     "S121",
     "S122"
+   ]
+  },
+  {
+   "id": "gussieStone",
+   "name": "Augusta (Gussie) Stone",
+   "aliases": [
+    "Gussie Stone",
+    "Gussie Berman",
+    "Augusta Stone"
+   ],
+   "sex": "F",
+   "summary": "Youngest child of Max and Annie (Cohen) Stone. Her 1928 marriage names her parents; her widowed mother lived with her in 1940.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1907",
+     "place": "Brooklyn, Kings, New York",
+     "status": "likely",
+     "source": "S127",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "residence",
+     "date": "1 Jun 1915",
+     "place": "Brooklyn, Kings, New York",
+     "status": "documented",
+     "source": "S124",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "marriage",
+     "date": "3 Nov 1928",
+     "place": "428 Hopkinson Ave, Brooklyn, Kings, New York",
+     "status": "documented",
+     "source": "S127",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "residence",
+     "date": "1 Apr 1940",
+     "place": "Brooklyn AD 21, Kings, New York",
+     "status": "documented",
+     "source": "S128",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    }
+   ],
+   "sources": [
+    "S124",
+    "S127",
+    "S128"
+   ]
+  },
+  {
+   "id": "edwardBerman",
+   "name": "Edward Berman",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Husband of Gussie Stone. Father Louis, mother Lena Schackman[?] (1928 marriage).",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1906",
+     "place": "New York City",
+     "status": "likely",
+     "source": "S127",
+     "geo": [
+      40.71,
+      -74.0
+     ]
+    },
+    {
+     "type": "residence",
+     "date": "1 Apr 1940",
+     "place": "Brooklyn AD 21, Kings, New York",
+     "status": "documented",
+     "source": "S128",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    }
+   ],
+   "sources": [
+    "S127",
+    "S128"
    ]
   }
  ],
@@ -8879,6 +8989,31 @@
    "parent_kind": "biological",
    "status": "likely",
    "note": "Listed as Jacob's son in 1905 (b. ~1892); death certificate names father 'John Gross'. Could be a stepson (C189, C191)."
+  },
+  {
+   "type": "parent",
+   "parent": "maxStone",
+   "child": "gussieStone",
+   "parent_kind": "biological",
+   "status": "documented",
+   "basis": "certificate",
+   "note": "1928 marriage names father Max, mother Anna Cohen (Codex agrees); 1915 household; 1940 Annie Stone is her mother-in-law in the Berman household (C198)."
+  },
+  {
+   "type": "parent",
+   "parent": "annieCohn",
+   "child": "gussieStone",
+   "parent_kind": "biological",
+   "status": "documented",
+   "basis": "certificate",
+   "note": "1928 marriage names father Max, mother Anna Cohen (Codex agrees); 1915 household; 1940 Annie Stone is her mother-in-law in the Berman household (C198)."
+  },
+  {
+   "type": "spouse",
+   "person1": "edwardBerman",
+   "person2": "gussieStone",
+   "status": "documented",
+   "basis": "certificate"
   }
  ],
  "sources": [
@@ -9877,6 +10012,24 @@
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/9147209",
    "review": "Image read (C196). Civil ceremony, Municipal Building. Bride Frieda Gross, 20, b. NYC, father Jacob, mother Lena Blau[?]; groom Martin Bock, 24, salesman, father Henry, mother Helen Friedman.",
    "year": 1922
+  },
+  {
+   "id": "S127",
+   "title": "Marriage certificate M-K-1928-0015202, Edward Berman and Gussie Stone, Brooklyn, 3 Nov 1928",
+   "type": "marriage_certificate",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/9396047",
+   "review": "Image read (C198); Codex blind read agrees (father Max 95%, mother Anna Cohen 97%). Bride Gussie Stone, 21, b. Brooklyn, 684 Ralph Ave; groom Edward Berman, 22, father Louis, mother Lena Schackman[?].",
+   "year": 1928
+  },
+  {
+   "id": "S128",
+   "title": "1940 US census, Brooklyn AD 21, ED 24-2528, sheet 7A, lines 29-33 (Berman household)",
+   "type": "census",
+   "source_grade": "original",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:KQRY-B16",
+   "review": "Image read (C198). Edward Berman 35, Gussie 32, two children; Annie Stone, mother-in-law, 65, widowed, b. Russia.",
+   "year": 1940
   }
  ]
 }
