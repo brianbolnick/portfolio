@@ -394,9 +394,11 @@ export function FanChart({
             }
             const canShowRadialSpineLabel = !canShowTangentLabel && radialPx >= MIN_PX;
             const lines = canShowTangentLabel ? nameLines : radialLines;
+            const yearsPx = (canShowTangentLabel ? tangentPx : radialPx) * 0.72;
+            const yearsLen = (spanYears || "").length * yearsPx * 0.55;
             const showYears = canShowTangentLabel
-              ? !!spanYears && pxRadial >= tangentPx * 1.2 * (lines.length + 1)
-              : !!spanYears && pxTangential >= radialPx * 1.2 * (lines.length + 1);
+              ? !!spanYears && pxRadial >= tangentPx * 1.2 * (lines.length + 1) && yearsLen <= pxTangential * 0.9
+              : !!spanYears && pxTangential >= radialPx * 1.2 * (lines.length + 1) && yearsLen <= pxRadial * 0.9;
 
             // Tangent text rotation (aligned to chord of arc, always upright)
             const tangentRot = midA > 92 || midA < -92 ? midA + 180 : midA;

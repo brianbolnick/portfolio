@@ -23,7 +23,7 @@ type Slot = { person: Person | null; ahn: number; depth: number; x: number; y: n
 function useDepth() {
   const [depth, setDepth] = useState(4);
   useEffect(() => {
-    const pick = () => setDepth(window.innerWidth < 640 ? 3 : window.innerWidth < 1280 ? 4 : 5);
+    const pick = () => setDepth(window.innerWidth < 640 ? 3 : 4);
     pick();
     window.addEventListener("resize", pick);
     return () => window.removeEventListener("resize", pick);
