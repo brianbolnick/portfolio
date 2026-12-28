@@ -5383,14 +5383,38 @@
    "name": "Andrea Pileri",
    "aliases": [],
    "sex": "M",
-   "summary": "Father of Giuseppe (Parco 1880 index) and, with Concetta Terranova, of Salvatore (1872), Giuseppa (1875) and Serafina (~1864) per the Parco indexes. Marriage date unknown (not found in 1855; Parco marriages 1846-1854 are not online); a marriage before ~1855 is suggested only by a Serafina b. ~1855 whose identity is uncertain. A witness of the same name, farmer of Parco, in Jan 1904 (age unreadable) is a lead only.",
-   "events": [],
+   "summary": "Father of Giuseppe (Parco 1880 index) and, with Concetta Terranova, of Salvatore (1872), Giuseppa (1875) and Serafina (~1864) per the Parco indexes. Marriage date unknown (not found in 1855; Parco marriages 1846-1854 are not online); a marriage before ~1855 is suggested only by a Serafina b. ~1855 whose identity is uncertain. A witness of the same name, farmer of Parco, in Jan 1904 (age unreadable) is a lead only. Alive in Parco on 5 Jun 1899 (daughter Serafina's marriage, C329); dead by 19 Apr 1906; not in the 1902 Parco death index, so he died about 1903-1906.",
+   "events": [
+    {
+     "type": "residence",
+     "date": "5 Jun 1899",
+     "place": "Parco (Altofonte), Palermo, Sicily, Italy",
+     "status": "documented",
+     "source": "S170",
+     "geo": [
+      38.04,
+      13.3
+     ]
+    },
+    {
+     "type": "birth",
+     "date": "abt 1831-1839",
+     "place": "Parco, Palermo, Sicily, Italy (presumed)",
+     "status": "possible",
+     "source": "S170",
+     "geo": [
+      38.04,
+      13.3
+     ]
+    }
+   ],
    "sources": [
     "S59",
     "S60",
     "S77",
     "S78",
-    "S76"
+    "S76",
+    "S170"
    ]
   },
   {
@@ -11486,6 +11510,11 @@
    "id": "S169",
    "title": "Reinstädt/Geunitz Lutheran burials 1821, church-book duplicate, no. 3: Johann Heinrich Weise, resident (Einwohner) of Reinstädt, died 17 March [1821] at midnight, buried 20 March in the local churchyard in the afternoon, quietly; aged 79 years 3 months 2 weeks 1 day; cause: weakness of old age and [shortness of breath]",
    "year": 1821
+  },
+  {
+   "id": "S170",
+   "title": "Marriage, Vincenzo Scortino and Serafina Pileri, Parco (Altofonte), 5 Jun 1899, act 20",
+   "year": 1899
   }
  ]
 }
