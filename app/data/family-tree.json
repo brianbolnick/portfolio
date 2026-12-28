@@ -1429,112 +1429,6 @@
    ]
   },
   {
-   "id": "friedaGross",
-   "name": "Frieda Gross",
-   "aliases": [],
-   "sex": "F",
-   "summary": "",
-   "events": [
-    {
-     "type": "birth",
-     "date": "abt 1907",
-     "place": "Brooklyn Ward 26, Kings, New York",
-     "status": "likely",
-     "source": "S014",
-     "geo": [
-      40.65,
-      -73.95
-     ]
-    },
-    {
-     "type": "residence",
-     "date": "1910",
-     "place": "Brooklyn Ward 26, Kings, New York, USA",
-     "status": "likely",
-     "source": "S014",
-     "geo": [
-      40.65,
-      -73.95
-     ]
-    },
-    {
-     "type": "residence",
-     "date": "1 June 1915",
-     "place": "New York, Kings, New York, United States",
-     "status": "likely",
-     "source": "S018",
-     "geo": [
-      40.65,
-      -73.95
-     ]
-    },
-    {
-     "type": "residence",
-     "date": "1920",
-     "place": "Brooklyn Assembly District 22, Kings, New York, USA",
-     "status": "likely",
-     "source": "S007",
-     "geo": [
-      40.65,
-      -73.95
-     ]
-    },
-    {
-     "type": "residence",
-     "date": "1930",
-     "place": "Brooklyn, Kings, New York",
-     "status": "likely",
-     "source": "S016",
-     "geo": [
-      40.65,
-      -73.95
-     ]
-    },
-    {
-     "type": "residence",
-     "date": "1935",
-     "place": "New York, Kings, New York",
-     "status": "likely",
-     "source": "S002",
-     "geo": [
-      40.65,
-      -73.95
-     ]
-    },
-    {
-     "type": "residence",
-     "date": "1 Apr 1940",
-     "place": "New York, Kings, New York, United States",
-     "status": "likely",
-     "source": "S002",
-     "geo": [
-      40.65,
-      -73.95
-     ]
-    },
-    {
-     "type": "death",
-     "date": "16 Nov 1994",
-     "place": "Brooklyn Ward 26, Kings, New York",
-     "status": "likely",
-     "source": "S001",
-     "geo": [
-      40.65,
-      -73.95
-     ]
-    }
-   ],
-   "sources": [
-    "S001",
-    "S008",
-    "S002",
-    "S018",
-    "S007",
-    "S016",
-    "S014"
-   ]
-  },
-  {
    "id": "andrewNPfriender",
    "name": "Andrew N Pfriender",
    "aliases": [],
@@ -3060,7 +2954,12 @@
   {
    "id": "fredaGross",
    "name": "Freda Gross",
-   "aliases": [],
+   "aliases": [
+    "Frida Gross",
+    "Frieda Bock",
+    "Frieda Gross",
+    "Frieder Gross"
+   ],
    "sex": "F",
    "summary": "",
    "events": [
@@ -3107,15 +3006,98 @@
       40.71,
       -74.0
      ]
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Brooklyn Assembly District 22, Kings, New York, USA",
+     "status": "likely",
+     "source": "S007",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "residence",
+     "date": "1930",
+     "place": "Brooklyn, Kings, New York",
+     "status": "likely",
+     "source": "S016",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "residence",
+     "date": "1935",
+     "place": "New York, Kings, New York",
+     "status": "likely",
+     "source": "S002",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "residence",
+     "date": "1 Apr 1940",
+     "place": "New York, Kings, New York, United States",
+     "status": "likely",
+     "source": "S002",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "death",
+     "date": "16 Nov 1994",
+     "place": "Brooklyn Ward 26, Kings, New York",
+     "status": "likely",
+     "source": "S001",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "marriage",
+     "date": "1 Jul 1923",
+     "place": "254 Throop Ave, Brooklyn, Kings, New York",
+     "status": "documented",
+     "source": "S125",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "marriage",
+     "date": "21 Sep 1922",
+     "place": "Municipal Building, Manhattan, New York",
+     "status": "documented",
+     "source": "S126",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     }
    ],
    "sources": [
     "S001",
+    "S002",
+    "S007",
+    "S008",
     "S014",
+    "S016",
     "S018",
     "S119",
     "S120",
-    "S122"
+    "S122",
+    "S125",
+    "S126"
    ]
   },
   {
@@ -6737,9 +6719,10 @@
   {
    "type": "spouse",
    "person1": "martinBock",
-   "person2": "friedaGross",
-   "status": "likely",
-   "basis": "family_memory"
+   "person2": "fredaGross",
+   "status": "documented",
+   "basis": "certificate",
+   "note": "1923 marriage certificate (C196)."
   },
   {
    "type": "parent",
@@ -6751,7 +6734,7 @@
   },
   {
    "type": "parent",
-   "parent": "friedaGross",
+   "parent": "fredaGross",
    "child": "henryBock",
    "parent_kind": "biological",
    "status": "likely",
@@ -7310,24 +7293,6 @@
   {
    "type": "parent",
    "parent": "jacobGross",
-   "child": "friedaGross",
-   "parent_kind": "biological",
-   "status": "likely",
-   "basis": "family_memory",
-   "note": "Imported from GEDCOM; verify against primary civil/parish records."
-  },
-  {
-   "type": "parent",
-   "parent": "lenaBleierOr",
-   "child": "friedaGross",
-   "parent_kind": "biological",
-   "status": "likely",
-   "basis": "family_memory",
-   "note": "Imported from GEDCOM; verify against primary civil/parish records."
-  },
-  {
-   "type": "parent",
-   "parent": "jacobGross",
    "child": "hattieGross",
    "parent_kind": "biological",
    "status": "likely",
@@ -7435,18 +7400,18 @@
    "parent": "jacobGross",
    "child": "fredaGross",
    "parent_kind": "biological",
-   "status": "likely",
-   "basis": "family_memory",
-   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+   "status": "documented",
+   "basis": "certificate",
+   "note": "Named as parents on her 1923 marriage (father Jacob, mother Lena Plair[?]); household 1905, 1910 (C187, C191, C196)."
   },
   {
    "type": "parent",
    "parent": "lenaBleierOr",
    "child": "fredaGross",
    "parent_kind": "biological",
-   "status": "likely",
-   "basis": "family_memory",
-   "note": "Imported from GEDCOM; verify against primary civil/parish records."
+   "status": "documented",
+   "basis": "certificate",
+   "note": "Named as parents on her 1923 marriage (father Jacob, mother Lena Plair[?]); household 1905, 1910 (C187, C191, C196)."
   },
   {
    "type": "spouse",
@@ -9894,6 +9859,24 @@
    "url": "https://www.ancestry.com/search/collections/2703/records/5691075",
    "review": "Image read (C195). Max 42 waiter, Russian Poland, 25 yrs US; Annie 42, 23 yrs US; Margaret 18, Benjamin 15, Joseph 13, Augusta 8.",
    "year": 1915
+  },
+  {
+   "id": "S125",
+   "title": "Marriage certificate M-K-1923-0009154, Martin Bock and Freda Gross, Brooklyn, 1 Jul 1923",
+   "type": "marriage_certificate",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/9680978",
+   "review": "Image read (C196); Codex blind read agrees (father Jacob 98%; mother 'Lina Plain' 75% / Blain 20%). Bride Freda Gross, 20, b. N.Y. City; groom Martin Bock, 24, salesman, father Harry.",
+   "year": 1923
+  },
+  {
+   "id": "S126",
+   "title": "Marriage certificate M-M-1922-0032920, Martin Bock and Frieda Gross, Manhattan, 21 Sep 1922 (civil)",
+   "type": "marriage_certificate",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/9147209",
+   "review": "Image read (C196). Civil ceremony, Municipal Building. Bride Frieda Gross, 20, b. NYC, father Jacob, mother Lena Blau[?]; groom Martin Bock, 24, salesman, father Henry, mother Helen Friedman.",
+   "year": 1922
   }
  ]
 }
