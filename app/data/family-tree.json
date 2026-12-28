@@ -235,6 +235,17 @@
       40.72,
       -73.84
      ]
+    },
+    {
+     "type": "birth",
+     "date": "7 Mar 1878",
+     "place": "Gelvonai, Vilnius uyezd, Vilna gubernia (Lithuania)",
+     "status": "likely",
+     "source": "S153",
+     "geo": [
+      54.69,
+      25.28
+     ]
     }
    ],
    "sources": [
@@ -4959,21 +4970,51 @@
    ],
    "sex": "M",
    "summary": "Rubin's father: Samuel on Rubin's 1926 marriage; Shmuel on Rubin's gravestone as transcribed by Find a Grave and JOWBR. Rubin reported birth in Wilna; Samuel's own place is not established.",
-   "events": [],
+   "events": [
+    {
+     "type": "residence",
+     "date": "Mar 1878",
+     "place": "Gelvonai, Vilnius uyezd, Vilna gubernia (Lithuania)",
+     "status": "strongly_supported",
+     "source": "S153",
+     "geo": [
+      54.69,
+      25.28
+     ]
+    }
+   ],
    "sources": [
     "S51",
-    "S71"
+    "S71",
+    "S153"
    ]
   },
   {
    "id": "gitelBolnick",
    "name": "Gitel",
-   "aliases": [],
+   "aliases": [
+    "Freyda Gutla",
+    "Freyda Gutla Bolnik",
+    "Gutla"
+   ],
    "sex": "F",
    "summary": "Rubin's mother; maiden surname not given.",
-   "events": [],
+   "events": [
+    {
+     "type": "residence",
+     "date": "Mar 1878",
+     "place": "Gelvonai, Vilnius uyezd, Vilna gubernia (Lithuania)",
+     "status": "strongly_supported",
+     "source": "S153",
+     "geo": [
+      54.69,
+      25.28
+     ]
+    }
+   ],
    "sources": [
-    "S51"
+    "S51",
+    "S153"
    ]
   },
   {
@@ -11069,6 +11110,11 @@
    "id": "S152",
    "title": "Mount Hebron Cemetery interment index: Max Stone (d. 28 Apr 1938) and Annie Stone (d. 18 Apr 1950), Block 22, Ref 25, Sec N/O, Line 2, society plot \"SOCIAL W SOCIETY\"",
    "year": 1938
+  },
+  {
+   "id": "S153",
+   "title": "Gelvonai Jewish metrical book, births 1878, part I (male), entry 3: Ruvin, son of Shmuila Bolnik and Freyda Gutla",
+   "year": 1878
   }
  ]
 }
