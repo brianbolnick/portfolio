@@ -3397,18 +3397,30 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "residence",
+     "date": "1930",
+     "place": "Brooklyn, Kings, New York (ED 1911), next door to her brother Murray Herman",
+     "status": "documented",
+     "source": "S87",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
     "S001",
     "S002",
-    "S015",
     "S007",
+    "S015",
     "S016",
     "S025",
     "S029",
     "S032",
-    "S38"
+    "S38",
+    "S87"
    ]
   },
   {
@@ -3452,13 +3464,25 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "residence",
+     "date": "1930",
+     "place": "Brooklyn, Kings, New York (ED 1911), next door to his sister Rose Stone",
+     "status": "documented",
+     "source": "S87",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
     "S001",
     "S015",
     "S79",
-    "S85"
+    "S85",
+    "S87"
    ]
   },
   {
@@ -7782,6 +7806,15 @@
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/5273055",
    "review": "Image read (C142) with blind second read, which agrees on every key field. Hill Herman, married, 52, merchant, b. Russia, 35 years in the US; father Hyman Herman, mother Florence; 2599 Atlantic Ave; died Methodist Episcopal Hospital, Brooklyn; buried Bayside Cemetery. Candidate for Chiel (Hil) Herman: name and timing fit, but no record yet ties him to Anna or the children.",
    "year": 1919
+  },
+  {
+   "id": "S87",
+   "title": "1930 US census, Brooklyn, Kings, NY, ED 1911, sheet 12A, dwellings 227 and 229",
+   "type": "census image",
+   "source_grade": "original",
+   "url": "https://www.ancestry.com/search/collections/6224/records/39665780",
+   "review": "Image read (C145). Dwelling 227: Murray Herman 25, married at 22, born NY, parents born Russia, chauffeur; wife Rebecca 25; son Milton R. Dwelling 229: Joseph Stone 28, Rose 26, Estelle 1. Street in the margin reads East [9th?]. Anna Herman is not in either household.",
+   "year": 1911
   }
  ]
 }
