@@ -593,17 +593,18 @@
    ],
    "sources": [
     "S001",
-    "S008",
     "S002",
-    "S018",
-    "S015",
     "S004",
     "S007",
-    "S016",
+    "S008",
     "S014",
-    "S44",
+    "S015",
+    "S016",
+    "S018",
+    "S025",
+    "S122",
     "S39",
-    "S025"
+    "S44"
    ]
   },
   {
@@ -859,6 +860,7 @@
     "S025",
     "S119",
     "S120",
+    "S122",
     "S44",
     "S54",
     "S55"
@@ -868,6 +870,7 @@
    "id": "lenaBleierOr",
    "name": "Lena Bleier",
    "aliases": [
+    "Leana Gross",
     "Lena Blair",
     "Lena Brull",
     "Lena Gross",
@@ -1059,6 +1062,7 @@
     "S119",
     "S120",
     "S121",
+    "S122",
     "S44",
     "S54",
     "S55",
@@ -1071,7 +1075,9 @@
    "id": "ceciliaGross",
    "name": "Cecilia Gross",
    "aliases": [
-    "Celia Gross"
+    "Celia Gross",
+    "Cilla Gross",
+    "Tillie Gross"
    ],
    "sex": "F",
    "summary": "",
@@ -1145,10 +1151,11 @@
    ],
    "sources": [
     "S001",
-    "S008",
     "S002",
-    "S018",
+    "S008",
     "S014",
+    "S018",
+    "S122",
     "S54"
    ]
   },
@@ -1229,8 +1236,9 @@
    "sources": [
     "S001",
     "S008",
+    "S014",
     "S018",
-    "S014"
+    "S122"
    ]
   },
   {
@@ -1320,10 +1328,11 @@
    ],
    "sources": [
     "S001",
-    "S008",
-    "S018",
     "S007",
-    "S014"
+    "S008",
+    "S014",
+    "S018",
+    "S122"
    ]
   },
   {
@@ -3105,7 +3114,8 @@
     "S014",
     "S018",
     "S119",
-    "S120"
+    "S120",
+    "S122"
    ]
   },
   {
@@ -6625,7 +6635,7 @@
    "events": [
     {
      "type": "birth",
-     "date": "abt 1890-1892",
+     "date": "abt 1892",
      "place": "New York",
      "status": "likely",
      "source": "S121",
@@ -6659,7 +6669,8 @@
    ],
    "sources": [
     "S120",
-    "S121"
+    "S121",
+    "S122"
    ]
   }
  ],
@@ -8842,8 +8853,8 @@
    "parent": "jacobGross",
    "child": "benjaminGross",
    "parent_kind": "biological",
-   "status": "candidate",
-   "note": "Certificate names father 'John Gross'; Jacob may be his stepfather (C189)."
+   "status": "likely",
+   "note": "Listed as Jacob's son in 1905 (b. ~1892); death certificate names father 'John Gross'. Could be a stepson (C189, C191)."
   }
  ],
  "sources": [
@@ -9786,7 +9797,7 @@
    "type": "passenger_list",
    "source_grade": "original",
    "url": "https://www.familysearch.org/ark:/61903/1:1:JFYG-3PT",
-   "review": "Image read (C188). Lina Gross 31, married, last residence Czeke [Hungary], in US 1890-1902; Benjamin 9, Cilla 8, Samuel 6, Carles 5, Frida 2; joining husband James Gross c/o Luxenberg & Nadel, 239 Centre St, New York.",
+   "review": "Image read (C188). Lina Gross 31, married, last residence Czeke [Hungary], in US 1890-1902; Benjamin 9, Cilla 8, Samuel 6, Carles 5, Frida 2; joining husband James Gross c/o Luxenberg & Nadel, 239 Centre St, New York. Codex blind read agrees on surname, Benjamin, Samuel, Frida, Czeke (70%), 1890/1902 and James Gross at 239 Centre St; differs on the mother's given name (Hana 85% vs Lina) and the second child (Alta vs Cilla).",
    "year": 1903
   },
   {
@@ -9797,6 +9808,15 @@
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/4255324",
    "review": "Image read (C189). 17, clerk, b. US; father John Gross; mother Lena Bleier; 1106 Blake Ave; buried Mount Zion Cemetery.",
    "year": 1909
+  },
+  {
+   "id": "S122",
+   "title": "1905 New York State census, Manhattan, AD 14, ED 16, Jacob Gross household",
+   "type": "census",
+   "source_grade": "original",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:SPX2-D26",
+   "review": "Image read (C191). Jacob 37 polisher, Leana 32, Benjamin 13, Tillie 12, Samuel 11, Charles 7, Frieder 4 (b. Hungary), Flora 0.",
+   "year": 1905
   }
  ]
 }
