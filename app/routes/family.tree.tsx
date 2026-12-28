@@ -18,6 +18,7 @@ import { PedigreeGraph } from "~/components/family-tree/PedigreeGraph";
 import { PersonDrawer } from "~/components/family-tree/PersonDrawer";
 import { SummaryBookView } from "~/components/family-tree/SummaryBookView";
 import { TimelineView } from "~/components/family-tree/TimelineView";
+import { TreeChart } from "~/components/family-tree/TreeChart";
 import type { FamilyDataset } from "~/components/family-tree/types";
 
 export const meta: MetaFunction = () => [
@@ -32,7 +33,7 @@ export default function FamilyTreeRoute() {
   const [mode, setMode] = useState<Mode>("tree");
 
   // Sub-modes matching Tyler Beauchamp's top-center / bottom-right contextual pills
-  const [treeDisplay, setTreeDisplay] = useState<"fan" | "generations">("fan");
+  const [treeDisplay, setTreeDisplay] = useState<"fan" | "chart" | "generations">("fan");
   const [artifactsSubMode, setArtifactsSubMode] = useState<"gallery" | "index">("gallery");
   const [timelineSubMode, setTimelineSubMode] = useState<"stories" | "events">("stories");
 
@@ -288,6 +289,8 @@ export default function FamilyTreeRoute() {
               zoomStepNonce={zoomStepNonce}
               onSelectPerson={setSelectedId}
             />
+          ) : treeDisplay === "chart" ? (
+            <TreeChart data={data} selectedId={selectedId} onSelectPerson={setSelectedId} />
           ) : (
             <PedigreeGraph
               data={data}
@@ -421,7 +424,7 @@ export default function FamilyTreeRoute() {
               className="inline-flex items-center gap-2 rounded-full border border-black/[0.08] bg-white/92 px-3.5 py-2 text-xs font-medium text-[#1D1C1A] shadow-[0_8px_28px_rgba(24,22,18,0.08)] backdrop-blur-md hover:bg-white"
             >
               <FanIcon className="h-3.5 w-3.5 text-[#6B675E]" />
-              <span>{treeDisplay === "fan" ? "Fan chart" : "By generation"}</span>
+              <span>{treeDisplay === "fan" ? "Fan chart" : treeDisplay === "chart" ? "Tree chart" : "By generation"}</span>
               <ChevronDown className="h-3.5 w-3.5 text-[#6B675E]" />
             </button>
             {chartMenuOpen && (
@@ -429,6 +432,7 @@ export default function FamilyTreeRoute() {
                 {(
                   [
                     ["fan", "Fan chart"],
+                    ["chart", "Tree chart"],
                     ["generations", "By generation"],
                   ] as const
                 ).map(([k, label]) => (

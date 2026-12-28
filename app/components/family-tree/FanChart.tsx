@@ -361,23 +361,42 @@ export function FanChart({
             const fitPx = (text: string, along: number, across: number, lines: number) =>
               Math.min(basePx, (along * 0.9) / Math.max(1, text.length * SERIF_EM), (across * 0.8) / (lines * 1.15));
 
-            let displayName = w.person.name;
-            let tangentPx = fitPx(displayName, pxTangential, pxRadial, spanYears && pxRadial >= 34 ? 2 : 1);
-            if (tangentPx < MIN_PX && w.gen <= 4) {
-              const parts = w.person.name.split(" ");
-              const short = parts.length > 1 ? `${parts[0][0]}. ${parts.slice(-1)[0]}` : parts[0];
+            const parts = w.person.name.split(" ");
+            const twoLine = parts.length > 1 ? [parts.slice(0, -1).join(" "), parts[parts.length - 1]] : [w.person.name];
+            const longest = (ls: string[]) => ls.reduce((a, b) => (b.length > a.length ? b : a), "");
+            const yearLine = spanYears && pxRadial >= 34 ? 1 : 0;
+            let nameLines = [w.person.name];
+            let tangentPx = fitPx(w.person.name, pxTangential, pxRadial, 1 + yearLine);
+            if (tangentPx < MIN_PX + 2 && twoLine.length === 2) {
+              const twoPx = fitPx(longest(twoLine), pxTangential, pxRadial, 2 + yearLine);
+              if (twoPx > tangentPx) {
+                nameLines = twoLine;
+                tangentPx = twoPx;
+              }
+            }
+            if (tangentPx < MIN_PX && w.gen <= 4 && parts.length > 1) {
+              const short = `${parts[0][0]}. ${parts[parts.length - 1]}`;
               const shortPx = fitPx(short, pxTangential, pxRadial, 1);
               if (shortPx >= MIN_PX) {
-                displayName = short;
+                nameLines = [short];
                 tangentPx = shortPx;
               }
             }
-            const canShowTangentLabel = w.gen <= 4 && tangentPx >= MIN_PX;
-            const radialPx = fitPx(w.person.name, pxRadial, pxTangential, spanYears && pxTangential >= 30 ? 2 : 1);
+            const canShowTangentLabel = w.gen <= 5 && tangentPx >= MIN_PX;
+            let radialLines = [w.person.name];
+            let radialPx = fitPx(w.person.name, pxRadial, pxTangential, 1);
+            if (radialPx < MIN_PX + 2 && twoLine.length === 2) {
+              const twoPx = fitPx(longest(twoLine), pxRadial, pxTangential, 2);
+              if (twoPx > radialPx) {
+                radialLines = twoLine;
+                radialPx = twoPx;
+              }
+            }
             const canShowRadialSpineLabel = !canShowTangentLabel && radialPx >= MIN_PX;
+            const lines = canShowTangentLabel ? nameLines : radialLines;
             const showYears = canShowTangentLabel
-              ? !!spanYears && pxRadial >= tangentPx * 2.6
-              : !!spanYears && pxTangential >= radialPx * 2.6;
+              ? !!spanYears && pxRadial >= tangentPx * 1.2 * (lines.length + 1)
+              : !!spanYears && pxTangential >= radialPx * 1.2 * (lines.length + 1);
 
             // Tangent text rotation (aligned to chord of arc, always upright)
             const tangentRot = midA > 92 || midA < -92 ? midA + 180 : midA;
@@ -415,16 +434,19 @@ export function FanChart({
                     transform={`translate(${pos.x.toFixed(2)}, ${pos.y.toFixed(2)}) rotate(${(canShowTangentLabel ? tangentRot : radialRot).toFixed(2)})`}
                     pointerEvents="none"
                   >
-                    <text
-                      textAnchor="middle"
-                      dominantBaseline="central"
-                      fill={w.ink}
-                      style={{ fontFamily: "'Instrument Serif', Georgia, serif" }}
-                      fontSize={nameWorld}
-                      y={showYears ? -yearWorld * 0.7 : 0}
-                    >
-                      {canShowTangentLabel ? displayName : w.person.name}
-                    </text>
+                    {lines.map((line, i) => (
+                      <text
+                        key={i}
+                        textAnchor="middle"
+                        dominantBaseline="central"
+                        fill={w.ink}
+                        style={{ fontFamily: "'Instrument Serif', Georgia, serif" }}
+                        fontSize={nameWorld}
+                        y={(i - (lines.length - 1) / 2) * nameWorld * 1.08 - (showYears ? yearWorld * 0.7 : 0)}
+                      >
+                        {line}
+                      </text>
+                    ))}
                     {showYears && (
                       <text
                         textAnchor="middle"
@@ -433,7 +455,7 @@ export function FanChart({
                         fillOpacity={0.68}
                         style={{ fontFamily: "'Inter', system-ui, sans-serif" }}
                         fontSize={yearWorld}
-                        y={nameWorld * 0.7}
+                        y={((lines.length - 1) / 2) * nameWorld * 1.08 + nameWorld * 0.7}
                       >
                         {spanYears}
                       </text>
