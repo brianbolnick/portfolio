@@ -5034,10 +5034,14 @@
     },
     {
      "type": "immigration",
-     "date": "abt 1891",
-     "place": "United States",
+     "date": "10 Jul 1889",
+     "place": "New York, New York",
      "status": "likely",
-     "source": "S123"
+     "source": "S146",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     },
     {
      "type": "death",
@@ -5060,6 +5064,17 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "naturalization",
+     "date": "15 May 1897",
+     "place": "County Court, Kings County, New York",
+     "status": "likely",
+     "source": "S146",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -5067,7 +5082,8 @@
     "S124",
     "S52",
     "S53",
-    "S61"
+    "S61",
+    "S146"
    ]
   },
   {
@@ -10731,6 +10747,11 @@
    "review": "Image read by Claude; Codex blind read agrees (C266). FS index 1:1:2WD2-LQF gives burial 10 Nov 1909.",
    "year": 1909,
    "transcription": "[?] marks uncertain handwriting. Spelling is preserved.\n\n| Field | Transcription |\n|---|---|\n| Certificate number | **5578** |\n| Full name | **Anna Maria Reissman** — A-n-n-a / M-a-r-i-a / R-e-i-s-s-m-a-n |\n| Sex | Female |\n| Color | White |\n| Age | 65 Yrs.; 11 Mos.; — Days |\n| Marital status | Married |\n| Occupation | Housewife |\n| Birthplace | Switzerland |\n| Years in U.S. | 43 yrs. |\n| Years in New York City | 43 yrs. |\n| Place of death | 920 Forest Ave. |\n| Character of premises | Tenement |\n| Father’s name | **Peterli [?]** — P-e-t-e[?]-r-l-i. Alternative: **Petarli [?]**, if the second rounded vowel is “a.” No separate given name appears. |\n| Father’s birthplace | Switzerland |\n| Mother’s maiden name | — *(dash; a blue X also appears in this field)* |\n| Mother’s birthplace | Switzerland |\n| Dates attended | November 1st, **1907 [?]**, to November 7th, **1909** |\n| Last seen alive | 7 day of November 1909 |\n| Date of death | 7th day of November 1909 |\n| Time of death | About 11 o’clock P.M. *(printed “A.M.” is crossed out)* |\n| Cause of death | **Diabetus Mellitus** |\n| Physician’s name | **Carl Wurm [?]** |\n| Physician’s address | **606 East 169[?] St.** |\n| Date signed | 9th day of November 1909 |\n\nThe attendance start year’s final digit resembles **7**; I have not changed it to match the other dates."
+  },
+  {
+   "id": "S146",
+   "title": "Naturalization index card, Max Stone, County Court, Kings County, N.Y., 15 May 1897, vol. 281 p. 22",
+   "year": 1897
   }
  ]
 }
