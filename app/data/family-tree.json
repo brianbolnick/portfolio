@@ -4908,8 +4908,8 @@
    "events": [
     {
      "type": "birth",
-     "date": "abt 1871",
-     "place": "Russia",
+     "date": "Apr 1871",
+     "place": "Russian Poland",
      "status": "documented",
      "source": "S53"
     },
@@ -4923,11 +4923,30 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "immigration",
+     "date": "abt 1891",
+     "place": "United States",
+     "status": "likely",
+     "source": "S123"
+    },
+    {
+     "type": "death",
+     "date": "28 Apr 1938",
+     "place": "376 Legion St, Brooklyn, Kings, New York",
+     "status": "strongly_supported",
+     "source": "S123",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
-    "S53",
+    "S123",
     "S52",
+    "S53",
     "S61"
    ]
   },
@@ -4970,7 +4989,10 @@
   {
    "id": "esterCitrenberg",
    "name": "Ester Citrenberg",
-   "aliases": [],
+   "aliases": [
+    "Esher Liteman [?]",
+    "Esther Sitroman [?]"
+   ],
    "sex": "F",
    "summary": "",
    "events": [],
@@ -9817,6 +9839,15 @@
    "url": "https://www.familysearch.org/ark:/61903/1:1:SPX2-D26",
    "review": "Image read (C191). Jacob 37 polisher, Leana 32, Benjamin 13, Tillie 12, Samuel 11, Charles 7, Frieder 4 (b. Hungary), Flora 0.",
    "year": 1905
+  },
+  {
+   "id": "S123",
+   "title": "Death certificate D-K-1938-0009150, Max Stone, Brooklyn, 28 Apr 1938",
+   "type": "death_certificate",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/6729356",
+   "review": "Image read (C193); Codex blind read agrees on all fields except the mother's surname (Claude Sitroman[?], Codex Liteman 70%). Husband of Annie; b. Apr 1871 Poland; waiter; 47 yrs in US; father Solomon; buried Mount Hebron.",
+   "year": 1938
   }
  ]
 }
