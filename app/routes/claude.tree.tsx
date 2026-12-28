@@ -166,7 +166,7 @@ function Legend() {
       </div>
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2" style={{ color: MUTED }}>
         <span className="flex items-center gap-1.5" title={STATUS.documented.help}>
-          <Swatch status="documented" /> Backed by records
+          <Swatch status="documented" /> Backed by records or confirmed by family
         </span>
         <span className="flex items-center gap-1.5" title={STATUS.unverified.help}>
           <Swatch status="unverified" /> Not yet checked

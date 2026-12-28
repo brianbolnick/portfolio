@@ -64,9 +64,10 @@ for (const r of rels) {
 }
 
 // ---------- Evidence status ----------
-export type StatusKey = "documented" | "strongly_supported" | "likely" | "unverified" | "candidate";
+export type StatusKey = "confirmed" | "documented" | "strongly_supported" | "likely" | "unverified" | "candidate";
 
 export const STATUS: Record<StatusKey, { label: string; help: string }> = {
+  confirmed: { label: "Confirmed by family", help: "Confirmed by Brian from personal knowledge." },
   documented: { label: "Documented", help: "An original record we read names this relationship." },
   strongly_supported: { label: "Strongly supported", help: "Several records agree; no single record proves it outright." },
   likely: { label: "Likely", help: "Indexes or indirect records support it; the original isn't read yet." },
@@ -75,11 +76,12 @@ export const STATUS: Record<StatusKey, { label: string; help: string }> = {
 };
 
 export function statusKey(r?: Rel): StatusKey {
+  if (r?.basis === "owner_confirmed") return "confirmed";
   if (!r?.status) return "unverified";
   if (r.status === "likely" && (r.basis === "family_memory" || r.basis === "secondary_compilation")) return "unverified";
   return (r.status in STATUS ? r.status : "unverified") as StatusKey;
 }
-export const isSolid = (k: StatusKey) => k === "documented" || k === "strongly_supported" || k === "likely";
+export const isSolid = (k: StatusKey) => k === "confirmed" || k === "documented" || k === "strongly_supported" || k === "likely";
 
 // ---------- Years ----------
 const yearIn = (s?: string) => {

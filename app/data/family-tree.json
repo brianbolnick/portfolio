@@ -5133,24 +5133,24 @@
    "type": "spouse",
    "person1": "lawrenceHowardBolnick",
    "person2": "joanneElizabethPfriender",
-   "status": "likely",
-   "basis": "family_memory"
+   "status": "strongly_supported",
+   "basis": "owner_confirmed"
   },
   {
    "type": "parent",
    "parent": "lawrenceHowardBolnick",
    "child": "brianJonathanBolnick",
    "parent_kind": "biological",
-   "status": "likely",
-   "basis": "family_memory"
+   "status": "strongly_supported",
+   "basis": "owner_confirmed"
   },
   {
    "type": "parent",
    "parent": "joanneElizabethPfriender",
    "child": "brianJonathanBolnick",
    "parent_kind": "biological",
-   "status": "likely",
-   "basis": "family_memory"
+   "status": "strongly_supported",
+   "basis": "owner_confirmed"
   },
   {
    "type": "parent",
@@ -5251,8 +5251,8 @@
    "type": "spouse",
    "person1": "johnAPfriender",
    "person2": "ninaPfriender",
-   "status": "likely",
-   "basis": "family_memory"
+   "status": "strongly_supported",
+   "basis": "owner_confirmed"
   },
   {
    "type": "parent",
@@ -5291,16 +5291,16 @@
    "parent": "johnAPfriender",
    "child": "joanneElizabethPfriender",
    "parent_kind": "biological",
-   "status": "likely",
-   "basis": "family_memory"
+   "status": "strongly_supported",
+   "basis": "owner_confirmed"
   },
   {
    "type": "parent",
    "parent": "ninaPfriender",
    "child": "joanneElizabethPfriender",
    "parent_kind": "biological",
-   "status": "likely",
-   "basis": "family_memory"
+   "status": "strongly_supported",
+   "basis": "owner_confirmed"
   },
   {
    "type": "parent",
@@ -5368,16 +5368,16 @@
    "type": "spouse",
    "person1": "brianJonathanBolnick",
    "person2": "ashleyNicoleHolmes",
-   "status": "likely",
-   "basis": "family_memory"
+   "status": "strongly_supported",
+   "basis": "owner_confirmed"
   },
   {
    "type": "parent",
    "parent": "brianJonathanBolnick",
    "child": "oliverJonathanBolnick",
    "parent_kind": "biological",
-   "status": "likely",
-   "basis": "family_memory"
+   "status": "strongly_supported",
+   "basis": "owner_confirmed"
   },
   {
    "type": "parent",
@@ -5392,8 +5392,8 @@
    "parent": "brianJonathanBolnick",
    "child": "adelineGraceBolnick",
    "parent_kind": "biological",
-   "status": "likely",
-   "basis": "family_memory"
+   "status": "strongly_supported",
+   "basis": "owner_confirmed"
   },
   {
    "type": "parent",
@@ -5408,8 +5408,8 @@
    "parent": "brianJonathanBolnick",
    "child": "eleanorJaneBolnick",
    "parent_kind": "biological",
-   "status": "likely",
-   "basis": "family_memory"
+   "status": "strongly_supported",
+   "basis": "owner_confirmed"
   },
   {
    "type": "parent",
@@ -5424,8 +5424,8 @@
    "parent": "brianJonathanBolnick",
    "child": "islaNicoleBolnick",
    "parent_kind": "biological",
-   "status": "likely",
-   "basis": "family_memory"
+   "status": "strongly_supported",
+   "basis": "owner_confirmed"
   },
   {
    "type": "parent",
@@ -5766,24 +5766,24 @@
    "type": "spouse",
    "person1": "charlesBolnick",
    "person2": "beverlyStone",
-   "status": "likely",
-   "basis": "family_memory"
+   "status": "strongly_supported",
+   "basis": "owner_confirmed"
   },
   {
    "type": "parent",
    "parent": "charlesBolnick",
    "child": "lawrenceHowardBolnick",
    "parent_kind": "biological",
-   "status": "likely",
-   "basis": "family_memory"
+   "status": "strongly_supported",
+   "basis": "owner_confirmed"
   },
   {
    "type": "parent",
    "parent": "beverlyStone",
    "child": "lawrenceHowardBolnick",
    "parent_kind": "biological",
-   "status": "likely",
-   "basis": "family_memory"
+   "status": "strongly_supported",
+   "basis": "owner_confirmed"
   },
   {
    "type": "parent",
