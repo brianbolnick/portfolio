@@ -3408,6 +3408,28 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "residence",
+     "date": "1 Jun 1915",
+     "place": "115 Siegel St, Brooklyn",
+     "status": "likely",
+     "source": "S92",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "birth",
+     "date": "12 Nov 1899",
+     "place": "New York City",
+     "status": "likely",
+     "source": "S93",
+     "geo": [
+      40.71,
+      -74.0
+     ]
     }
    ],
    "sources": [
@@ -3420,7 +3442,9 @@
     "S029",
     "S032",
     "S38",
-    "S87"
+    "S87",
+    "S92",
+    "S93"
    ]
   },
   {
@@ -3476,6 +3500,17 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "residence",
+     "date": "1 Jun 1915",
+     "place": "115 Siegel St, Brooklyn",
+     "status": "likely",
+     "source": "S92",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -3483,7 +3518,8 @@
     "S015",
     "S79",
     "S85",
-    "S87"
+    "S87",
+    "S92"
    ]
   },
   {
@@ -3531,6 +3567,28 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "residence",
+     "date": "1 Jun 1900",
+     "place": "146 Gwinnett St, Brooklyn",
+     "status": "likely",
+     "source": "S91",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "residence",
+     "date": "1 Jun 1915",
+     "place": "115 Siegel St, Brooklyn",
+     "status": "likely",
+     "source": "S92",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -3538,7 +3596,9 @@
     "S007",
     "S015",
     "S38",
-    "S89"
+    "S89",
+    "S91",
+    "S92"
    ]
   },
   {
@@ -3583,11 +3643,40 @@
      ]
     },
     {
-     "type": "naturalization",
-     "date": "5 May 1902",
-     "place": "US District Court, Brooklyn, Kings, New York",
-     "status": "candidate",
-     "source": "S90",
+     "type": "birth",
+     "date": "May 1867",
+     "place": "Russian Poland",
+     "status": "likely",
+     "source": "S91"
+    },
+    {
+     "type": "immigration",
+     "date": "1886",
+     "place": "New York",
+     "status": "likely",
+     "source": "S91",
+     "geo": [
+      40.71,
+      -74.0
+     ]
+    },
+    {
+     "type": "residence",
+     "date": "1 Jun 1900",
+     "place": "146 Gwinnett St, Brooklyn",
+     "status": "likely",
+     "source": "S91",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "residence",
+     "date": "1 Jun 1915",
+     "place": "115 Siegel St, Brooklyn",
+     "status": "likely",
+     "source": "S92",
      "geo": [
       40.65,
       -73.95
@@ -3598,7 +3687,9 @@
     "S001",
     "S79",
     "S86",
-    "S89"
+    "S89",
+    "S91",
+    "S92"
    ]
   },
   {
@@ -5446,9 +5537,9 @@
    "events": [
     {
      "type": "birth",
-     "date": "abt 1896",
+     "date": "Feb 1896",
      "place": "New York City",
-     "status": "candidate",
+     "status": "likely",
      "source": "S88",
      "geo": [
       40.71,
@@ -5476,11 +5567,23 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "residence",
+     "date": "1 Jun 1915",
+     "place": "115 Siegel St, Brooklyn",
+     "status": "likely",
+     "source": "S92",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
     "S88",
-    "S89"
+    "S89",
+    "S92"
    ]
   },
   {
@@ -5494,7 +5597,7 @@
    "events": [
     {
      "type": "birth",
-     "date": "abt 1887",
+     "date": "May 1886",
      "place": "Russia",
      "status": "likely",
      "source": "S89"
@@ -5516,7 +5619,7 @@
    "events": [
     {
      "type": "birth",
-     "date": "abt 1894",
+     "date": "Jan 1894",
      "place": "New York",
      "status": "likely",
      "source": "S89",
@@ -5524,11 +5627,23 @@
       40.71,
       -74.0
      ]
+    },
+    {
+     "type": "residence",
+     "date": "1 Jun 1915",
+     "place": "115 Siegel St, Brooklyn",
+     "status": "likely",
+     "source": "S92",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
+    "S015",
     "S89",
-    "S015"
+    "S92"
    ]
   },
   {
@@ -5551,11 +5666,23 @@
       40.71,
       -74.0
      ]
+    },
+    {
+     "type": "residence",
+     "date": "1 Jun 1915",
+     "place": "115 Siegel St, Brooklyn",
+     "status": "likely",
+     "source": "S92",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
+    "S015",
     "S89",
-    "S015"
+    "S92"
    ]
   },
   {
@@ -5581,6 +5708,44 @@
    ],
    "sources": [
     "S007"
+   ]
+  },
+  {
+   "id": "benjaminHyman1899",
+   "name": "Benjamin Hyman",
+   "aliases": [
+    "Bennie Herman",
+    "Bernard Hyman"
+   ],
+   "sex": "M",
+   "summary": "Twin of Rose; died at 8 months.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "12 Nov 1899",
+     "place": "New York City",
+     "status": "likely",
+     "source": "S93",
+     "geo": [
+      40.71,
+      -74.0
+     ]
+    },
+    {
+     "type": "death",
+     "date": "17 Jul 1900",
+     "place": "106 Varet St, Brooklyn",
+     "status": "documented",
+     "source": "S93",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    }
+   ],
+   "sources": [
+    "S93",
+    "S91"
    ]
   }
  ],
@@ -6464,7 +6629,7 @@
    "parent": "annaHerman",
    "child": "roseHerman",
    "parent_kind": "biological",
-   "status": "strongly_supported",
+   "status": "likely",
    "note": "1927 marriage names mother Anna Finkelstein; address matches the 1925 Anna Herman household."
   },
   {
@@ -7185,7 +7350,7 @@
    "parent": "hilHerman",
    "child": "roseHerman",
    "parent_kind": "biological",
-   "status": "strongly_supported",
+   "status": "likely",
    "note": "Rose's own 1927 certificate gives a father's name beginning with H, partly illegible. Her brother Murray, at the same address a month later, names their father Chiel (Hil)."
   },
   {
@@ -7399,6 +7564,24 @@
    "status": "likely",
    "basis": "original_record",
    "note": "Son, 11, in Anne Herman's 1920 household (indexed Pterman) with Rose."
+  },
+  {
+   "type": "parent",
+   "parent": "hilHerman",
+   "child": "benjaminHyman1899",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Death certificate names Hill and Hannah Hyman; 1900 census son Bernard."
+  },
+  {
+   "type": "parent",
+   "parent": "annaHerman",
+   "child": "benjaminHyman1899",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Death certificate names Hill and Hannah Hyman; 1900 census son Bernard."
   }
  ],
  "sources": [
@@ -8084,13 +8267,31 @@
    "year": 1905
   },
   {
-   "id": "S90",
-   "title": "Index to Petitions for Naturalization filed in New York City: Hill Herman, US District Court Brooklyn, 5 May 1902, vol. 27, rec. 430",
-   "type": "index card image",
-   "source_grade": "derivative",
-   "url": "https://www.ancestry.com/search/collections/7733/records/671636",
-   "review": "Card read (C150), typed. 88 Graham Ave, Brooklyn; tailor; born Apr 1863; Russian; arrived New York 15 May 1896; witness George Friedman, 88 Graham Ave, cloak mfr. Not tied to our Hill: occupation and neighborhood fit (tailor on the 1904 Morris birth; Graham Ave is a block from Humboldt St), but arrival 1896 conflicts with US-born Jennetta ~1894 and 17 years in US in 1905.",
-   "year": 1902
+   "id": "S91",
+   "title": "1900 US census, Brooklyn Ward 19, ED 295, sheet 7, 146 Gwinnett St: household of Hill Hyman",
+   "type": "census image",
+   "source_grade": "original",
+   "url": "https://www.ancestry.com/search/collections/7602/records/48704617",
+   "review": "Image read (C152), blind read agrees on children (head/wife names under Ancestry highlight). Hill b. May 1867 Russian Poland, imm. 1886, naturalized, clothing store, married 15 yrs; Annie b. Jan 186?, 5 children 5 living; Rachel May 1886 Russia; Jennie Jan 1894 NY; Samuel Feb 1896 NY; Beckie and Bernard Jan 1900 NY (twins).",
+   "year": 1900
+  },
+  {
+   "id": "S92",
+   "title": "1915 NY state census, Brooklyn A.D. 21, p. 35, 115 Siegel St: household of Hill Hyman",
+   "type": "census image",
+   "source_grade": "original",
+   "url": "https://www.ancestry.com/search/collections/2703/records/11714184",
+   "review": "Image read (C151), blind read agrees. Hill 48 Russian Poland 28 yrs cit. cloak store; Annie 48; Jennie 21 corset examiner; Samuel 18 cloak store salesman; Rose 15 high school; Flora 12; Morris 10.",
+   "year": 1915
+  },
+  {
+   "id": "S93",
+   "title": "Brooklyn death certificate D-K-1900-0013703, Benjamin Hyman, 17 Jul 1900",
+   "type": "death certificate image",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/3861038",
+   "review": "Image read (C153), blind read agrees. Age 8 months 5 days (b. ~12 Nov 1899), born US; father Hill Hyman, Russia; mother Hannah Hyman, Russia; 106 Varet St; pneumonia; buried Bay Side 17 Jul 1900.",
+   "year": 1900
   }
  ]
 }
