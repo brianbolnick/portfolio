@@ -3415,6 +3415,7 @@
    "id": "murayHerman",
    "name": "Murray Herman",
    "aliases": [
+    "Morris Herman",
     "Muray Herman"
    ],
    "sex": "M",
@@ -3422,10 +3423,14 @@
    "events": [
     {
      "type": "birth",
-     "date": "abt 1904",
-     "place": "USA",
+     "date": "26 Sep 1904",
+     "place": "Brooklyn, Kings, New York",
      "status": "likely",
-     "source": "S015"
+     "source": "S85",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     },
     {
      "type": "residence",
@@ -3453,7 +3458,8 @@
    "sources": [
     "S001",
     "S015",
-    "S79"
+    "S79",
+    "S85"
    ]
   },
   {
@@ -3461,11 +3467,19 @@
    "name": "Anna Finkelstein",
    "aliases": [
     "Anna Herman",
-    "Anne Herman"
+    "Anne Herman",
+    "Annie Chericho"
    ],
    "sex": "F",
-   "summary": "Birth in Warsaw and 1910 residence came from Solomon Berman's census entry (wrong family); removed.",
+   "summary": "Birth in Warsaw and 1910 residence came from Solomon Berman's census entry (wrong family); removed. Her maiden name may be Chericho: a 1904 Brooklyn birth index for Morris Herman, who fits her son Murray, names the parents Heal Herman and Annie Chericho, both born in Russia. Index only; the spelling is probably garbled.",
    "events": [
+    {
+     "type": "birth",
+     "date": "abt 1870",
+     "place": "Russia",
+     "status": "likely",
+     "source": "S85"
+    },
     {
      "type": "residence",
      "date": "1920",
@@ -3491,21 +3505,30 @@
    ],
    "sources": [
     "S001",
-    "S015",
     "S007",
-    "S38"
+    "S015",
+    "S38",
+    "S85"
    ]
   },
   {
    "id": "hilHerman",
    "name": "Chiel (Hil) Herman",
    "aliases": [
-    "Hil Herman",
-    "Chiel Herman"
+    "Chiel Herman",
+    "Heal Herman",
+    "Hil Herman"
    ],
    "sex": "M",
    "summary": "Father of Rose and Murray Herman. His son Murray's 1927 marriage certificate names him Chiel (a Yiddish form of Yechiel, often shortened to Hil), with mother Anna and the family address 3064 E. 6th St. Anna was a widow by 1920, so he died before then. The old tree's 1858 Warsaw birth and 1910 census came from a different family (Solomon Berman) and are not his.",
    "events": [
+    {
+     "type": "birth",
+     "date": "abt 1864",
+     "place": "Russia",
+     "status": "likely",
+     "source": "S85"
+    },
     {
      "type": "death",
      "date": "before 1920",
@@ -3515,7 +3538,8 @@
    ],
    "sources": [
     "S001",
-    "S79"
+    "S79",
+    "S85"
    ]
   },
   {
@@ -7747,6 +7771,15 @@
    "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1392136/02OJMWn",
    "review": "Image read (C135); blind second read agrees on name, age, parents. 4 Jan 1856, Andrea Accardo, 50, farm worker, born in Campobello, Via San Michele; husband of Anna Gentile (second reader unsure of the surname); son of the late Antonino and the late Laura Giorgio.",
    "year": 1856
+  },
+  {
+   "id": "S85",
+   "title": "New York City Births index: Morris Herman, 26 Sep 1904, Brooklyn",
+   "type": "index",
+   "source_grade": "secondary",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:2WHT-5FL",
+   "review": "Index only (C139). Parents Heal Herman, 40, b. Russia, and Annie Chericho, 34, b. Russia. Image not read; certificate number not shown in the index.",
+   "year": 1904
   }
  ]
 }
