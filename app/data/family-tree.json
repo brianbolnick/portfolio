@@ -4655,10 +4655,10 @@
    "events": [
     {
      "type": "birth",
-     "date": "abt 5 Jan 1884",
-     "place": "Brooklyn, New York",
-     "status": "likely",
-     "source": "S114",
+     "date": "13 Jan 1884",
+     "place": "17[?] Graham Ave, 16th Ward, Brooklyn, New York",
+     "status": "strongly_supported",
+     "source": "S115",
      "geo": [
       40.65,
       -73.95
@@ -4691,6 +4691,8 @@
     "S112",
     "S113",
     "S114",
+    "S115",
+    "S118",
     "S46"
    ]
   },
@@ -6443,12 +6445,12 @@
    "name": "William Bering",
    "aliases": [],
    "sex": "M",
-   "summary": "Father of William Bering (b. abt 1884), per his son's 1908 marriage.",
+   "summary": "William Bering, b. Jan 1850 at Benrath, Prussia, son of Theodor Bering; came to the US 1881; brewer in Brooklyn and Queens; married Anna Strecker 23 Jun 1883. Father of William Bering (1884-1910) and of Charles, Annie, Fredie and Jessie.",
    "events": [
     {
      "type": "birth",
-     "date": "abt 1850",
-     "place": "Prussia",
+     "date": "Jan 1850",
+     "place": "Benrath, Prussia (now Düsseldorf, Germany)",
      "status": "likely",
      "source": "S116"
     },
@@ -6456,19 +6458,27 @@
      "type": "marriage",
      "date": "23 Jun 1883",
      "place": "Church of the Annunciation, Brooklyn, New York",
-     "status": "strongly_supported",
+     "status": "documented",
      "source": "S116",
      "geo": [
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "immigration",
+     "date": "1881",
+     "place": "United States",
+     "status": "likely",
+     "source": "S118"
     }
    ],
    "sources": [
     "S113",
     "S114",
     "S115",
-    "S116"
+    "S116",
+    "S118"
    ]
   },
   {
@@ -6488,13 +6498,21 @@
      "place": "Bavaria, Germany",
      "status": "likely",
      "source": "S116"
+    },
+    {
+     "type": "immigration",
+     "date": "1881",
+     "place": "United States",
+     "status": "likely",
+     "source": "S118"
     }
    ],
    "sources": [
     "S113",
     "S114",
     "S115",
-    "S116"
+    "S116",
+    "S118"
    ]
   },
   {
@@ -6510,10 +6528,13 @@
   },
   {
    "id": "christineMuller",
-   "name": "Christine Müller",
-   "aliases": [],
+   "name": "Christine Mühlen",
+   "aliases": [
+    "Christine Müller",
+    "Christine Mühler"
+   ],
    "sex": "F",
-   "summary": "Mother of William Bering (b. abt 1850), per the 1883 marriage; surname reading uncertain.",
+   "summary": "Mother of William Bering (b. abt 1850, Benrath, Prussia), per the 1883 marriage; surname reading uncertain (Mühlen 70%, alt. Müller, Mühler).",
    "events": [],
    "sources": [
     "S116"
@@ -6532,10 +6553,13 @@
   },
   {
    "id": "barbaraHofner",
-   "name": "Barbara Hofner",
-   "aliases": [],
+   "name": "Barbara Häfner",
+   "aliases": [
+    "Barbara Höfner",
+    "Barbara Hafner"
+   ],
    "sex": "F",
-   "summary": "Mother of Anna Strecker, per the 1883 marriage; surname reading uncertain.",
+   "summary": "Mother of Anna Strecker, per the 1883 marriage; surname reading uncertain (Häfner 80%, alt. Höfner, Hafner).",
    "events": [],
    "sources": [
     "S116"
@@ -8638,7 +8662,7 @@
    "type": "parent",
    "parent": "williamBeringSr",
    "child": "williamReissman",
-   "status": "strongly_supported",
+   "status": "documented",
    "basis": "certificate",
    "note": "Named on his 1908 marriage (C177) and his 1910 death (C178); two independent records."
   },
@@ -8646,7 +8670,7 @@
    "type": "parent",
    "parent": "annaStrecker",
    "child": "williamReissman",
-   "status": "strongly_supported",
+   "status": "documented",
    "basis": "certificate",
    "note": "Named on his 1908 marriage (C177) and his 1910 death (C178); two independent records."
   },
@@ -8654,7 +8678,7 @@
    "type": "spouse",
    "person1": "williamBeringSr",
    "person2": "annaStrecker",
-   "status": "strongly_supported"
+   "status": "documented"
   },
   {
    "type": "spouse",
@@ -8670,7 +8694,7 @@
    "child": "williamBeringSr",
    "status": "likely",
    "basis": "certificate",
-   "note": "1883 marriage (C179b); single document, Codex pending; the marriage-to-family link is itself LIKELY."
+   "note": "1883 marriage (C179b); Claude and Codex agree on the fathers' names; mothers' surnames uncertain. The marriage-to-family link is LIKELY."
   },
   {
    "type": "parent",
@@ -8678,7 +8702,7 @@
    "child": "williamBeringSr",
    "status": "likely",
    "basis": "certificate",
-   "note": "1883 marriage (C179b); single document, Codex pending; the marriage-to-family link is itself LIKELY."
+   "note": "1883 marriage (C179b); Claude and Codex agree on the fathers' names; mothers' surnames uncertain. The marriage-to-family link is LIKELY."
   },
   {
    "type": "parent",
@@ -8686,7 +8710,7 @@
    "child": "annaStrecker",
    "status": "likely",
    "basis": "certificate",
-   "note": "1883 marriage (C179b); single document, Codex pending; the marriage-to-family link is itself LIKELY."
+   "note": "1883 marriage (C179b); Claude and Codex agree on the fathers' names; mothers' surnames uncertain. The marriage-to-family link is LIKELY."
   },
   {
    "type": "parent",
@@ -8694,7 +8718,7 @@
    "child": "annaStrecker",
    "status": "likely",
    "basis": "certificate",
-   "note": "1883 marriage (C179b); single document, Codex pending; the marriage-to-family link is itself LIKELY."
+   "note": "1883 marriage (C179b); Claude and Codex agree on the fathers' names; mothers' surnames uncertain. The marriage-to-family link is LIKELY."
   },
   {
    "type": "spouse",
@@ -9604,7 +9628,7 @@
    "type": "civil_birth",
    "source_grade": "original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/2544",
-   "review": "Image read (C179a). Born Jan 13[?] 1884, 7 am, 17[?] Graham Ave, 16th Ward; first child; mother Annie Bering (née Stricker/Strecker), 23, b. Germany; father William Bering, 35, b. Germany. Child unnamed.",
+   "review": "Image read (C179a). Born Jan 13[?] 1884, 7 am, 17[?] Graham Ave, 16th Ward; first child; mother Annie Bering (née Stricker/Strecker), 23, b. Germany; father William Bering, 35, b. Germany. Child unnamed. Strongly supported as William Jr's birth record by the 1900 census (C183).",
    "year": 1884
   },
   {
@@ -9613,7 +9637,7 @@
    "type": "civil_marriage",
    "source_grade": "original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/7671979",
-   "review": "Image read (C179b). Church of the Annunciation, Brooklyn. Groom 33, b. Prussia, son of Theodor Bering and Christine M[ül]ler. Bride 22, b. Bavaria, daughter of Michael Strecker and Barbara H[o]fner. Codex blind read pending.",
+   "review": "Image read (C179b). Church of the Annunciation, Brooklyn. Groom 33, b. Prussia, son of Theodor Bering and Christine M[ül]ler. Bride 22, b. Bavaria, daughter of Michael Strecker and Barbara H[o]fner. Codex blind read agrees on names; refines groom birthplace to Benrath, Prussia (95%), mothers Christine Mühlen (70%) and Barbara Häfner (80%).",
    "year": 1883
   },
   {
@@ -9624,6 +9648,15 @@
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/160709",
    "review": "Image read (C181). Born 20 Oct 1883 at 21 Forsyth St; father John Weiman, b. Germany, 26, laborer; mother Minnie Weiman née Brennes, b. Germany, 24; second child, one living.",
    "year": 1883
+  },
+  {
+   "id": "S118",
+   "title": "1900 US census, Queens, NY, ED 641, sheet 6, lines 61-67, William Bering household",
+   "type": "census",
+   "source_grade": "original",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:MSLF-PJZ",
+   "review": "Image read (C183). William Bering b. Jan 1850 Germany, imm. 1881, naturalized, brewer, married 17 yrs; Annie b. 1861 Germany, 6 children 5 living; children William (Jan 1884), Charles (Dec 1885), Annie (Oct 1888), Fredie (Feb 1894), Jessie (May 1898), all b. New York.",
+   "year": 1900
   }
  ]
 }
