@@ -4508,7 +4508,41 @@
    "aliases": [],
    "sex": "M",
    "summary": "",
-   "events": [],
+   "events": [
+    {
+     "type": "birth",
+     "date": "25 Jul 1758",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S176",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    },
+    {
+     "type": "marriage",
+     "date": "26 Apr 1785",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S176",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    },
+    {
+     "type": "death",
+     "date": "26 Feb 1836",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S176",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    }
+   ],
    "sources": [
     "S65"
    ]
@@ -4519,7 +4553,30 @@
    "aliases": [],
    "sex": "F",
    "summary": "",
-   "events": [],
+   "events": [
+    {
+     "type": "birth",
+     "date": "2 Jan 1766",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S176",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    },
+    {
+     "type": "death",
+     "date": "20 Dec 1836",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S176",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    }
+   ],
    "sources": [
     "S65"
    ]
@@ -7920,6 +7977,20 @@
      "place": "Weigheim, Württemberg, Germany",
      "status": "strongly_supported",
      "source": "S172"
+    },
+    {
+     "type": "birth",
+     "date": "15 May 1747",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S178"
+    },
+    {
+     "type": "death",
+     "date": "31 Dec 1823",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S178"
     }
    ],
    "sources": [
@@ -7928,10 +7999,12 @@
   },
   {
    "id": "annaSchneiderHeld",
-   "name": "Anna Schneider",
-   "aliases": [],
+   "name": "Anna Bertsche",
+   "aliases": [
+    "Anna Schneider"
+   ],
    "sex": "F",
-   "summary": "Parent of Josepha Held, named in her 1819 Aixheim marriage. Given name Anna uncertain (Codex 72%).",
+   "summary": "Josef Held's second wife (m. 26 Apr 1785). 'Anna Schneider' in the 1819 marriage and the Aixheim register is her father's trade: the Weigheim register names her father Johann Bertsche, Schneider (C335).",
    "events": [
     {
      "type": "residence",
@@ -7939,6 +8012,20 @@
      "place": "Weigheim, Württemberg, Germany",
      "status": "strongly_supported",
      "source": "S172"
+    },
+    {
+     "type": "birth",
+     "date": "30 Oct 1762",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S178"
+    },
+    {
+     "type": "death",
+     "date": "21 Dec 1823",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S178"
     }
    ],
    "sources": [
@@ -7962,6 +8049,28 @@
       48.1,
       8.73
      ]
+    },
+    {
+     "type": "birth",
+     "date": "9 Oct 1758",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S175",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    },
+    {
+     "type": "marriage",
+     "date": "13 Jan 1783",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S175",
+     "geo": [
+      48.1,
+      8.73
+     ]
     }
    ],
    "sources": [
@@ -7970,8 +8079,10 @@
   },
   {
    "id": "elisabethaEffinger",
-   "name": "Elisabetha (Bader?)",
-   "aliases": [],
+   "name": "Elisabetha Sauter",
+   "aliases": [
+    "Elisabetha (Bader?)"
+   ],
    "sex": "F",
    "summary": "Parent of Anna Effinger (b. 1788), named in her 1810 Aixheim marriage. Maiden name uncertain: Claude reads Bader, Codex Täuber (50%).",
    "events": [
@@ -7985,11 +8096,190 @@
       48.1,
       8.73
      ]
+    },
+    {
+     "type": "birth",
+     "date": "6 Jun 1759",
+     "place": "Dotternhausen, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S175"
+    },
+    {
+     "type": "death",
+     "date": "12 Nov 1812",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S175",
+     "geo": [
+      48.1,
+      8.73
+     ]
     }
    ],
    "sources": [
     "S174"
    ]
+  },
+  {
+   "id": "philippGulden",
+   "name": "Philipp Gulden",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Farmer in Aixheim; father of Jakob Gulden (register fol. 125; dates from a pencil note).",
+   "events": [
+    {
+     "type": "birth",
+     "date": "29 Apr 1717",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "likely",
+     "source": "S176",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    },
+    {
+     "type": "marriage",
+     "date": "26 May 1743",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "likely",
+     "source": "S176",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "mariaEffingerGulden",
+   "name": "Maria Effinger",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Wife of Philipp Gulden; mother of Jakob Gulden (register fol. 125).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "georgEffinger",
+   "name": "Georg Effinger",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Farmer in Aixheim; father of Maria Effinger, wife of Jakob Gulden (fol. 125).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "mariaHuber",
+   "name": "Maria Huber",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Maria Effinger, wife of Jakob Gulden (fol. 125).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "josephEffinger",
+   "name": "Joseph Effinger",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Weaver in Aixheim; father of Aloys Effinger (fol. 19).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "annaHoll",
+   "name": "Anna Holl",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Aloys Effinger (fol. 19, geb. Hollin).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "johannSauter",
+   "name": "Johann Sauter",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Of Dotternhausen; father of Elisabetha Sauter (fol. 19).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "annaSengle",
+   "name": "Anna Sengle",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Elisabetha Sauter (fol. 19, geb. Senglen[?]).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "michaelHeld",
+   "name": "Michael Held",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Carpenter in Weigheim; father of Joseph Held (fol. 165; dates from pencil notes).",
+   "events": [
+    {
+     "type": "birth",
+     "date": "29 Sep 1717",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "likely",
+     "source": "S178"
+    },
+    {
+     "type": "marriage",
+     "date": "31 May 1745",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "likely",
+     "source": "S178"
+    },
+    {
+     "type": "death",
+     "date": "3 Nov 1781",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "likely",
+     "source": "S178"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "katharinaSchnee",
+   "name": "Katharina Schnee",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Joseph Held; written 'Maria' in ink, 'Katharina' added later (fol. 165).",
+   "events": [
+    {
+     "type": "death",
+     "date": "30 Nov 1782",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "likely",
+     "source": "S178"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "johannBertsche",
+   "name": "Johann Bertsche",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Tailor (Schneider) in Weigheim; father of Anna Bertsche (fol. 165).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "magdalenaBuehler",
+   "name": "Magdalena Buehler",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Anna Bertsche (fol. 165).",
+   "events": [],
+   "sources": []
   }
  ],
  "relationships": [
@@ -10376,36 +10666,144 @@
    "parent": "josefHeld",
    "child": "josephaHeld",
    "parent_kind": "biological",
-   "status": "strongly_supported",
+   "status": "documented",
    "basis": "original_record",
-   "note": "Named as father in the 1819 marriage (S172); Codex agrees (95%)."
+   "note": "1819 marriage (S172); Aixheim register fol. 126; Weigheim register fol. 166 lists Josepha b. 11 Apr 1798, married in Aixheim, child of the second marriage (C335)."
   },
   {
    "type": "parent",
    "parent": "annaSchneiderHeld",
    "child": "josephaHeld",
    "parent_kind": "biological",
-   "status": "strongly_supported",
+   "status": "documented",
    "basis": "original_record",
-   "note": "Named as mother in the 1819 marriage (S172); given name uncertain."
+   "note": "1819 marriage (S172); Aixheim register fol. 126; Weigheim register fol. 166 lists Josepha b. 11 Apr 1798, married in Aixheim, child of the second marriage (C335)."
   },
   {
    "type": "parent",
    "parent": "aloysEffinger",
    "child": "annaEffinger",
    "parent_kind": "biological",
-   "status": "strongly_supported",
+   "status": "documented",
    "basis": "original_record",
-   "note": "Named as parent in the 1810 marriage (S174); Codex agrees on the name."
+   "note": "1810 marriage (S174) and Familienregister fol. 19 (C335). Surname read Bader in 1810; Sauter per the register."
   },
   {
    "type": "parent",
    "parent": "elisabethaEffinger",
    "child": "annaEffinger",
    "parent_kind": "biological",
+   "status": "documented",
+   "basis": "original_record",
+   "note": "1810 marriage (S174) and Familienregister fol. 19 (C335). Surname read Bader in 1810; Sauter per the register."
+  },
+  {
+   "type": "parent",
+   "parent": "philippGulden",
+   "child": "jakobGulden",
+   "parent_kind": "biological",
    "status": "strongly_supported",
    "basis": "original_record",
-   "note": "Named as parent in the 1810 marriage (S174); Codex agrees on the given name; surname uncertain."
+   "note": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+  },
+  {
+   "type": "parent",
+   "parent": "mariaEffingerGulden",
+   "child": "jakobGulden",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+  },
+  {
+   "type": "parent",
+   "parent": "georgEffinger",
+   "child": "mariaEffinger",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+  },
+  {
+   "type": "parent",
+   "parent": "mariaHuber",
+   "child": "mariaEffinger",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+  },
+  {
+   "type": "parent",
+   "parent": "josephEffinger",
+   "child": "aloysEffinger",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+  },
+  {
+   "type": "parent",
+   "parent": "annaHoll",
+   "child": "aloysEffinger",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+  },
+  {
+   "type": "parent",
+   "parent": "johannSauter",
+   "child": "elisabethaEffinger",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+  },
+  {
+   "type": "parent",
+   "parent": "annaSengle",
+   "child": "elisabethaEffinger",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+  },
+  {
+   "type": "parent",
+   "parent": "michaelHeld",
+   "child": "josefHeld",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+  },
+  {
+   "type": "parent",
+   "parent": "katharinaSchnee",
+   "child": "josefHeld",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+  },
+  {
+   "type": "parent",
+   "parent": "johannBertsche",
+   "child": "annaSchneiderHeld",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+  },
+  {
+   "type": "parent",
+   "parent": "magdalenaBuehler",
+   "child": "annaSchneiderHeld",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
   }
  ],
  "sources": [
@@ -11701,6 +12099,18 @@
    "id": "S174",
    "title": "Marriage, Georg Pfriender and Anna Effinger, Aixheim, 18 Jun 1810 (entry 4)",
    "year": 1810
+  },
+  {
+   "id": "S175",
+   "title": "Familienregister I fol. 19, Aloys Effinger and Elisabeth Sauter, Aixheim"
+  },
+  {
+   "id": "S176",
+   "title": "Familienregister I fol. 125, Jakob Gulden and Maria Effinger, Aixheim"
+  },
+  {
+   "id": "S178",
+   "title": "Familienregister I fol. 165-166, Joseph Held, Maria N. and Anna Bertsche, Weigheim"
   }
  ]
 }
