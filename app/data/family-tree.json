@@ -907,6 +907,17 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "burial",
+     "date": "20 Nov 1917",
+     "place": "Mount Carmel Cemetery, Glendale, Queens, New York",
+     "status": "strongly_supported",
+     "source": "S141",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     }
    ],
    "sources": [
@@ -1115,6 +1126,28 @@
       47.2,
       19.5
      ]
+    },
+    {
+     "type": "death",
+     "date": "6 Feb 1951",
+     "place": "New York City (probably Brooklyn)",
+     "status": "possible",
+     "source": "S143",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "burial",
+     "date": "Feb 1951",
+     "place": "Mount Carmel Cemetery, Glendale, Queens, New York (1-D-11-6-5, New York Lodge #40)",
+     "status": "possible",
+     "source": "S143",
+     "geo": [
+      40.72,
+      -73.84
+     ]
     }
    ],
    "sources": [
@@ -1136,7 +1169,8 @@
     "S54",
     "S81",
     "S98",
-    "S99"
+    "S99",
+    "S143"
    ]
   },
   {
@@ -10508,6 +10542,14 @@
    "review": "Image read by Claude (C261); Codex blind read agrees (witness Adolf Blau). Polisher; 850 Myrtle Ave; b. Austria 23 Nov 1868; arr. NY 19 Jul 1890; witness Adolf Blau, 308 Atlantic Ave, storekeeper, known 15 yrs.",
    "year": 1906,
    "transcription": "`[?]` marks an uncertain reading.\n\n| Field | Transcription |\n|---|---|\n| Number at upper right | **43** |\n| Petitioner’s name, heading | **Jacob Gross** |\n| Petitioner’s name, lower affidavit | **Jacob Gross** |\n| Petitioner’s signature, upper petition | **Jakob Gross** |\n| Petitioner’s signature, bottom affidavit | **Jakob Gross** |\n| Occupation, heading and witness’s statement | **Polisher** |\n| Date filed | **SEPTEMBER 26[?], 1906** — the stamped day is blurred |\n| Date sworn, upper petition | **21 September 1906** |\n| Date sworn, witness’s affidavit | **21 September 1906** |\n| Date sworn, petitioner’s bottom affidavit | **21 September 1906** |\n| Witness’s name, written in body | **Adolf Blau** |\n| Witness’s name, signature | **Adolf Blau[?]** |\n| Witness’s surname, letter by letter | Body: **B-l-a-u**. Signature: **B-l-a-u[?]**; the final letter is less distinct |\n| Witness’s address | **308 Atlantic Av.**, Brooklyn, City of New York |\n| Witness’s occupation | **Store-keeper** |\n| Years witness has known petitioner | **15** |\n| Petitioner’s residence, witness’s statement | **850 Myrtle Av.**, Brooklyn, City of New York |\n| Petitioner’s residence, own affidavit | **850 Myrtle Av.**, Brooklyn, City of New York |\n| Country of birth | **Austria** |\n| Day and month of birth | **23 November** |\n| Birth year | **“sixty eight”**, completing the printed “one thousand eight hundred and”: **1868** |\n| Port of arrival | **New York** |\n| State of arrival | **New York** |\n| Date of arrival | **19 July 1890** |\n| U.S. residence since, witness’s statement | **1891**; month/day space contains a dash |\n| New York State residence since, witness’s statement | **1891**; month/day space contains a dash |\n| U.S. residence since, petitioner’s statement | **July 1890** |\n| Place entered after that residence date | **Brooklyn Borough** |\n| New York State residence since, petitioner’s statement | **July 1890** |\n| Notary/commissioner signatures at the three oaths | **[illegible][?]** |\n\nThe residence dates differ on the page: the witness gives **1891**, while the petitioner gives **July 1890**."
+  },
+  {
+   "id": "S143",
+   "title": "Mount Carmel Cemetery (Glendale, Queens) interment search: Lena Gross, d. 6 Feb 1951, 1-D-11-6-5, New York Lodge #40",
+   "type": "cemetery_index",
+   "url": "https://www.mountcarmelcemetery.com/interment/?id=6318904",
+   "review": "Cemetery's own online index (C263). Adjacent grave 1-D-11-6-4: Jacob Gross, same society, date not shown. Find a Grave 96002511 copies this entry. Index only, no image.",
+   "year": 1951
   }
  ]
 }
