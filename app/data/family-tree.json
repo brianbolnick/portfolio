@@ -4871,14 +4871,14 @@
    "name": "Vito Scirica",
    "aliases": [],
    "sex": "M",
-   "summary": "Died in Castelvetrano in 1840, about 70. His death index names his parents and his wife Rosa.",
+   "summary": "Died at home on Via San Leonardo, Castelvetrano, on 12 Dec 1840, aged 70.",
    "events": [
     {
      "type": "birth",
      "date": "abt 1770",
      "place": "Castelvetrano, Trapani, Sicily",
-     "status": "likely",
-     "source": "S66",
+     "status": "documented",
+     "source": "S82",
      "geo": [
       37.68,
       12.79
@@ -4888,8 +4888,8 @@
      "type": "death",
      "date": "12 Dec 1840",
      "place": "Castelvetrano, Trapani, Sicily",
-     "status": "likely",
-     "source": "S66",
+     "status": "documented",
+     "source": "S82",
      "geo": [
       37.68,
       12.79
@@ -4897,7 +4897,8 @@
     }
    ],
    "sources": [
-    "S66"
+    "S66",
+    "S82"
    ]
   },
   {
@@ -4908,25 +4909,21 @@
     "Rosa Turturici"
    ],
    "sex": "F",
-   "summary": "Died in Castelvetrano in 1842, about 64, widow of Vito Scirica. Her surname is written Tortorici in most records.",
+   "summary": "Born in Menfi about 1778. Widow of Vito Scirica; died on Via San Leonardo, Castelvetrano, on 12 Jul 1842, aged 64.",
    "events": [
     {
      "type": "birth",
      "date": "abt 1778",
-     "place": "Castelvetrano, Trapani, Sicily",
-     "status": "likely",
-     "source": "S66",
-     "geo": [
-      37.68,
-      12.79
-     ]
+     "place": "Menfi, Agrigento, Sicily",
+     "status": "documented",
+     "source": "S83"
     },
     {
      "type": "death",
      "date": "12 Jul 1842",
      "place": "Castelvetrano, Trapani, Sicily",
-     "status": "likely",
-     "source": "S66",
+     "status": "documented",
+     "source": "S83",
      "geo": [
       37.68,
       12.79
@@ -4934,7 +4931,8 @@
     }
    ],
    "sources": [
-    "S66"
+    "S66",
+    "S83"
    ]
   },
   {
@@ -5161,7 +5159,8 @@
    "summary": "",
    "events": [],
    "sources": [
-    "S66"
+    "S66",
+    "S82"
    ]
   },
   {
@@ -5169,10 +5168,11 @@
    "name": "Anna Cragara",
    "aliases": [],
    "sex": "F",
-   "summary": "",
+   "summary": "Dead by 1840. Her surname is hard to read in the act (Cragara or Fragara).",
    "events": [],
    "sources": [
-    "S66"
+    "S66",
+    "S82"
    ]
   },
   {
@@ -5180,10 +5180,11 @@
    "name": "Antonino Tortorici",
    "aliases": [],
    "sex": "M",
-   "summary": "",
+   "summary": "Farmer of Menfi; dead by 1842.",
    "events": [],
    "sources": [
-    "S66"
+    "S66",
+    "S83"
    ]
   },
   {
@@ -5194,7 +5195,8 @@
    "summary": "",
    "events": [],
    "sources": [
-    "S66"
+    "S66",
+    "S83"
    ]
   }
  ],
@@ -6824,33 +6826,33 @@
    "type": "parent",
    "parent": "giuseppeScirica",
    "child": "vitoScirica",
-   "status": "likely",
-   "basis": "secondary_compilation",
-   "note": "Named as parent in the child's death index (C131)."
+   "status": "documented",
+   "basis": "original_record",
+   "note": "Named in his own 1840 death act, image read with a blind second read (C132)."
   },
   {
    "type": "parent",
    "parent": "annaCragara",
    "child": "vitoScirica",
-   "status": "likely",
-   "basis": "secondary_compilation",
-   "note": "Named as parent in the child's death index (C131)."
+   "status": "documented",
+   "basis": "original_record",
+   "note": "Named in his own 1840 death act, image read with a blind second read (C132)."
   },
   {
    "type": "parent",
    "parent": "antoninoTortorici",
    "child": "rosaZurturrici",
-   "status": "likely",
-   "basis": "secondary_compilation",
-   "note": "Named as parent in the child's death index (C131)."
+   "status": "documented",
+   "basis": "original_record",
+   "note": "Named in her own 1842 death act, image read with a blind second read (C132)."
   },
   {
    "type": "parent",
    "parent": "catarinaVivona",
    "child": "rosaZurturrici",
-   "status": "likely",
-   "basis": "secondary_compilation",
-   "note": "Named as parent in the child's death index (C131)."
+   "status": "documented",
+   "basis": "original_record",
+   "note": "Named in her own 1842 death act, image read with a blind second read (C132)."
   },
   {
    "type": "spouse",
@@ -7476,6 +7478,24 @@
    "url": "https://www.ancestry.com/search/collections/62308/",
    "review": "Image read (C122); blind second read agrees. Lena Gross, mother-in-law, 72, widowed, b. Hungary, naturalized.",
    "year": 1950
+  },
+  {
+   "id": "S82",
+   "title": "Castelvetrano civil death register 1840, act 556: Vito Scirica",
+   "type": "civil registration image",
+   "source_grade": "original",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1422812/0A7EpOm",
+   "review": "Image read (C132); blind second read agrees. 12 Dec 1840, Vito Scirica, 70, died in his house, Via San Leonardo; husband of Rosa Turturici; son of the late Giuseppe and the late Anna (surname read Cragara/Fragara; second reader unsure).",
+   "year": 1840
+  },
+  {
+   "id": "S83",
+   "title": "Castelvetrano civil death register 1842, act 194: Rosa Tortorici",
+   "type": "civil registration image",
+   "source_grade": "original",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1422817/5GV2WP2",
+   "review": "Image read (C132); blind second read agrees. 12 Jul 1842, Rosa Tortorici, 64, widow of Vito Scirica, born in Menfi, Via San Leonardo; daughter of the late Antonino, farmer of Menfi, and the late Catarina Vivona.",
+   "year": 1842
   }
  ]
 }
