@@ -3581,6 +3581,17 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "naturalization",
+     "date": "5 May 1902",
+     "place": "US District Court, Brooklyn, Kings, New York",
+     "status": "candidate",
+     "source": "S90",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
@@ -8071,6 +8082,15 @@
    "url": "https://www.familysearch.org/ark:/61903/1:1:MKSX-MB8",
    "review": "Image read (C149), blind second read agrees. House 42, street Humboldt St in the margin. Hill Hyman (Heyman possible) head, ~40, Russia, 17 years in US, citizen, clothing store; Annie wife ~40, Russia, 17 years; Rachel 18 Russia; Jennetta 11, Samuel 7-9, Rose 5, Florence 2, Leo (infant, months), all US-born. Same address as Morris Herman's 1904 birth (S85, born at 42 Humboldt St to Heal and Annie Herman).",
    "year": 1905
+  },
+  {
+   "id": "S90",
+   "title": "Index to Petitions for Naturalization filed in New York City: Hill Herman, US District Court Brooklyn, 5 May 1902, vol. 27, rec. 430",
+   "type": "index card image",
+   "source_grade": "derivative",
+   "url": "https://www.ancestry.com/search/collections/7733/records/671636",
+   "review": "Card read (C150), typed. 88 Graham Ave, Brooklyn; tailor; born Apr 1863; Russian; arrived New York 15 May 1896; witness George Friedman, 88 Graham Ave, cloak mfr. Not tied to our Hill: occupation and neighborhood fit (tailor on the 1904 Morris birth; Graham Ave is a block from Humboldt St), but arrival 1896 conflicts with US-born Jennetta ~1894 and 17 years in US in 1905.",
+   "year": 1902
   }
  ]
 }
