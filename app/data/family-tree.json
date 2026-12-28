@@ -7212,7 +7212,7 @@
     {
      "type": "birth",
      "date": "8 Oct 1825",
-     "status": "possible",
+     "status": "likely",
      "source": "S148"
     },
     {
@@ -7225,12 +7225,24 @@
       48.0,
       8.2
      ]
+    },
+    {
+     "type": "baptism",
+     "date": "9 Oct 1825",
+     "place": "Freiburg im Breisgau, Baden, Germany",
+     "status": "likely",
+     "source": "S149",
+     "geo": [
+      48.0,
+      8.2
+     ]
     }
    ],
    "sources": [
     "S137",
     "S147",
-    "S148"
+    "S148",
+    "S149"
    ]
   },
   {
@@ -7258,7 +7270,7 @@
     {
      "type": "birth",
      "date": "22 Oct 1828",
-     "status": "possible",
+     "status": "likely",
      "source": "S148"
     },
     {
@@ -7271,12 +7283,24 @@
       48.0,
       8.2
      ]
+    },
+    {
+     "type": "baptism",
+     "date": "22 Oct 1828",
+     "place": "Freiburg im Breisgau, Baden, Germany",
+     "status": "likely",
+     "source": "S150",
+     "geo": [
+      48.0,
+      8.2
+     ]
     }
    ],
    "sources": [
     "S137",
     "S147",
-    "S148"
+    "S148",
+    "S150"
    ]
   },
   {
@@ -7420,7 +7444,9 @@
   {
    "id": "mariaAnnaGung",
    "name": "Maria Anna Gung",
-   "aliases": [],
+   "aliases": [
+    "M. Anna Geng"
+   ],
    "sex": "F",
    "summary": "Named as a parent in the 1854 Waldkirch marriage index (S148). Index only; image restricted; graded possible (C276).",
    "events": [],
@@ -7442,7 +7468,9 @@
   {
    "id": "kreszentiaHilpert",
    "name": "Kreszentia Hilpert",
-   "aliases": [],
+   "aliases": [
+    "Crescentia Paul [?]"
+   ],
    "sex": "F",
    "summary": "Named as a parent in the 1854 Waldkirch marriage index (S148). Index only; image restricted; graded possible (C276).",
    "events": [],
@@ -9725,27 +9753,27 @@
    "parent": "josephWeinmann",
    "child": "johannWeinmannSr",
    "parent_kind": "biological",
-   "status": "possible",
+   "status": "likely",
    "basis": "church_index",
-   "note": "Index only (1854 Waldkirch marriage, S148); image restricted at FamilySearch. Possible until the register image is read."
+   "note": "Two independent index entries agree: the 1854 marriage (S148) and the 1825 Freiburg baptism (S149). Images restricted."
   },
   {
    "type": "parent",
    "parent": "mariaAnnaGung",
    "child": "johannWeinmannSr",
    "parent_kind": "biological",
-   "status": "possible",
+   "status": "likely",
    "basis": "church_index",
-   "note": "Index only (1854 Waldkirch marriage, S148); image restricted at FamilySearch. Possible until the register image is read."
+   "note": "Two independent index entries agree: the 1854 marriage (S148) and the 1825 Freiburg baptism (S149). Images restricted."
   },
   {
    "type": "parent",
    "parent": "ulrichGampp",
    "child": "gertrudeGaupp",
    "parent_kind": "biological",
-   "status": "possible",
+   "status": "likely",
    "basis": "church_index",
-   "note": "Index only (1854 Waldkirch marriage, S148); image restricted at FamilySearch. Possible until the register image is read."
+   "note": "Two index entries agree on the father: the 1854 marriage (S148) and the 1828 Freiburg baptism (S150)."
   },
   {
    "type": "parent",
@@ -9754,13 +9782,13 @@
    "parent_kind": "biological",
    "status": "possible",
    "basis": "church_index",
-   "note": "Index only (1854 Waldkirch marriage, S148); image restricted at FamilySearch. Possible until the register image is read."
+   "note": "Mother named Kreszentia in both indexes; her surname is Hilpert (1854 marriage) vs Paul (1828 baptism). Unresolved: kept possible."
   },
   {
    "type": "spouse",
    "person1": "josephWeinmann",
    "person2": "mariaAnnaGung",
-   "status": "possible",
+   "status": "likely",
    "basis": "church_index",
    "note": "Index only (1854 Waldkirch marriage, S148); image restricted at FamilySearch. Possible until the register image is read."
   },
@@ -10936,6 +10964,16 @@
    "id": "S148",
    "title": "Marriage, Johann Weinmann (b. 8 Oct 1825) and Gertrud Gampp (b. 22 Oct 1828), Waldkirch (Baden) Catholic parish, 13 Feb 1854, entry no. 3",
    "year": 1825
+  },
+  {
+   "id": "S149",
+   "title": "Baptism, Johan Weinmann, Freiburg (Baden) Catholic, 9 Oct 1825; parents Joseph Weinmann, M. Anna Geng",
+   "year": 1825
+  },
+  {
+   "id": "S150",
+   "title": "Baptism, Gertrud Gampp, Freiburg (Baden) Catholic, 22 Oct 1828; parents Ulrich Gampp, Crescentia Paul",
+   "year": 1828
   }
  ]
 }
