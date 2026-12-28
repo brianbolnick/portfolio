@@ -15,7 +15,19 @@ export const branches = new Map([
 export const notes: Record<string, [string, string]> = {
   flb: [
     "The Gross sisters in Brooklyn",
-    "Flora and Freda lived together in 1910, 1915 and 1920. Their father Jacob polished jewelry for goldsmiths. Their brother Samuel worked as an office boy in the same trade. By 1920 their mother Lena was widowed. We still need a record connecting this Flora to the Florence who married Max.",
+    "Flora and Freda lived together in 1910, 1915 and 1920. Their father Jacob polished jewelry for goldsmiths. Their brother Samuel worked as an office boy in the same trade. By 1920 their mother Lena was widowed. Flora’s Manhattan birth certificate and Florence Bolnick’s federal record give the same birthday, December 13, 1904. Both name Jacob Gross. Their spellings of Lena’s surname differ.",
+  ],
+  andreap: [
+    "A birthday in New York Harbor",
+    "Andrea Pileri arrived aboard the Argentina on January 24, 1921, his seventeenth birthday. Line 25 names his father Giuseppe in Palermo. Across the page, Andrea says he was joining his uncle Salvatore in New York.",
+  ],
+  jwei: [
+    "A birthday in Baden",
+    "John and Minnie both gave Baden as their birthplace in the 1920 census. A Waldkirch baptism lists a Johann Weimann born on John’s exact birthday, February 17, 1857. We still need a record connecting that child to Queens.",
+  ],
+  mtam: [
+    "Two records in Campobello",
+    "Marianna’s 1837 death index names Gioachino La Rosa as her husband. The 1855 entry for a man of that name lists Marianna Tumborello as his wife. Each entry also names a pair of parents. The spellings vary, and we still need to check the original pages.",
   ],
   jg: [
     "The family trade",

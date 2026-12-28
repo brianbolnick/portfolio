@@ -788,19 +788,19 @@
       ]
     },
     "flb": {
-      "name": "Flora Bolnick",
-      "dates": "b. c. 1902",
+      "name": "Florence “Flora” Gross Bolnick",
+      "dates": "1904 – 1996",
       "place": "",
       "parents": [
         {
           "id": "jg",
           "role": "Father",
-          "candidate": true
+          "candidate": false
         },
         {
           "id": "lb",
           "role": "Mother",
-          "candidate": true
+          "candidate": false
         }
       ],
       "records": [
@@ -817,7 +817,15 @@
         "gross10",
         "K9JR-TYG",
         "gross20",
-        "Q2C2-YP5H"
+        "Q2C2-YP5H",
+        "flora04",
+        "6KMN-Y65P",
+        "gross05",
+        "662N-NTDV",
+        "2WZV-59M",
+        "2WNC-W18",
+        "2WWQ-LRZ",
+        "2W2Y-4ZC"
       ]
     },
     "wr": {
@@ -1094,11 +1102,19 @@
         "gross10",
         "K9JR-TYG",
         "gross20",
-        "Q2C2-YP5H"
+        "Q2C2-YP5H",
+        "flora04",
+        "6KMN-Y65P",
+        "gross05",
+        "662N-NTDV",
+        "2WZV-59M",
+        "2WNC-W18",
+        "2WWQ-LRZ",
+        "2W2Y-4ZC"
       ]
     },
     "lb": {
-      "name": "Lena Blau",
+      "name": "Lena Bleier",
       "dates": "",
       "place": "",
       "parents": [],
@@ -1112,7 +1128,15 @@
         "gross10",
         "K9JR-TYG",
         "gross20",
-        "Q2C2-YP5H"
+        "Q2C2-YP5H",
+        "flora04",
+        "6KMN-Y65P",
+        "gross05",
+        "662N-NTDV",
+        "2WZV-59M",
+        "2WNC-W18",
+        "2WWQ-LRZ",
+        "2W2Y-4ZC"
       ]
     },
     "juls": {
@@ -1372,22 +1396,48 @@
       "name": "John Weinmann",
       "dates": "1857 – 1924",
       "place": "",
-      "parents": [],
+      "parents": [
+        {
+          "id": "jweisr",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "gganz",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
       "records": [
         "Q2CK-SQDG",
         "K9GN-WY2",
-        "2WGK-64H"
+        "2WGK-64H",
+        "wein24",
+        "wein20",
+        "2W2L-SPB",
+        "QP3D-3FDD"
       ]
     },
     "min": {
       "name": "Minnie Beneis",
       "dates": "b. c. 1859",
       "place": "",
-      "parents": [],
+      "parents": [
+        {
+          "id": "jbren",
+          "role": "Father",
+          "candidate": true
+        }
+      ],
       "records": [
         "Q2CK-SQDG",
         "K9GN-WY2",
-        "2WGK-64H"
+        "2WGK-64H",
+        "wein20",
+        "min32",
+        "2WKZ-GP5",
+        "2WDC-B4F",
+        "2W3V-BCK"
       ]
     },
     "wb": {
@@ -1443,12 +1493,21 @@
     "andreap": {
       "name": "Andrew Pileri",
       "dates": "b. 1904",
-      "place": "Italy and Brooklyn",
-      "parents": [],
+      "place": "Ravenna, Palermo and Brooklyn",
+      "parents": [
+        {
+          "id": "gipil",
+          "role": "Father",
+          "candidate": false
+        }
+      ],
       "records": [
         "decFr",
         "6B6G-SG2V",
-        "W4MF-L3ZM"
+        "W4MF-L3ZM",
+        "arg21",
+        "arg21b",
+        "J6KQ-H4M"
       ]
     },
     "giolar": {
@@ -1521,6 +1580,7 @@
         }
       ],
       "records": [
+        "2WHH-Y1J",
         "shop42",
         "KQG3-8MG",
         "6X5D-6FYN",
@@ -1974,22 +2034,46 @@
     },
     "gioold": {
       "name": "Gioacchino La Rosa",
-      "dates": "",
+      "dates": "Possibly c. 1793 – 1855",
       "place": "Campobello di Mazara, Sicily",
-      "parents": [],
+      "parents": [
+        {
+          "id": "gaslar",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "ecorsa",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
       "records": [
         "6NC1-T17K",
-        "XQFR-ZLY3"
+        "XQFR-ZLY3",
+        "XQXL-QFMB"
       ]
     },
     "mtam": {
       "name": "Marianna Tamburello",
-      "dates": "",
+      "dates": "Possibly c. 1791 – 1837",
       "place": "Campobello di Mazara, Sicily",
-      "parents": [],
+      "parents": [
+        {
+          "id": "atamb",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "vstall",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
       "records": [
         "6NC1-T17K",
-        "XQFR-ZLY3"
+        "XQFR-ZLY3",
+        "XQFR-DQN2"
       ]
     },
     "vag": {
@@ -2106,6 +2190,94 @@
       "records": [
         "XQ6P-918N",
         "XQ6T-M9DP"
+      ]
+    },
+    "jweisr": {
+      "name": "Johann Weimann",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "wein24",
+        "wein20",
+        "2W2L-SPB",
+        "QP3D-3FDD"
+      ]
+    },
+    "gganz": {
+      "name": "Gertrud Ganz",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "wein24",
+        "wein20",
+        "2W2L-SPB",
+        "QP3D-3FDD"
+      ]
+    },
+    "jbren": {
+      "name": "John Brenners",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "wein20",
+        "min32",
+        "2WKZ-GP5",
+        "2WDC-B4F",
+        "2W3V-BCK"
+      ]
+    },
+    "atamb": {
+      "name": "Antonino Tamborello",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "XQFR-DQN2",
+        "6NC1-T17K"
+      ]
+    },
+    "vstall": {
+      "name": "Vita Stallone",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "XQFR-DQN2",
+        "6NC1-T17K"
+      ]
+    },
+    "gaslar": {
+      "name": "Gaspare La Rosa",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "XQXL-QFMB",
+        "6NC1-T17K"
+      ]
+    },
+    "ecorsa": {
+      "name": "Epifania Corsa",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "XQXL-QFMB",
+        "6NC1-T17K"
+      ]
+    },
+    "gipil": {
+      "name": "Giuseppe Pileri",
+      "dates": "",
+      "place": "Palermo, Sicily",
+      "parents": [],
+      "records": [
+        "arg21",
+        "arg21b",
+        "J6KQ-H4M"
       ]
     }
   },
@@ -2550,6 +2722,46 @@
       "url": "https://www.familysearch.org/ark:/61903/1:1:Q2C2-YP5H",
       "type": "Record index"
     },
+    "flora04": {
+      "title": "Flora Gross, Manhattan birth, 1904",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/1559052",
+      "type": "Original image"
+    },
+    "6KMN-Y65P": {
+      "title": "Florence Bolnick, federal Social Security index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6KMN-Y65P",
+      "type": "Record index"
+    },
+    "gross05": {
+      "title": "Gross household in Manhattan, 1905",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:9Q97-YSR9-YQR",
+      "type": "Original image"
+    },
+    "662N-NTDV": {
+      "title": "Florence Bolnick burial index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:662N-NTDV",
+      "type": "Record index"
+    },
+    "2WZV-59M": {
+      "title": "Hattie Gross, Brooklyn birth, 1908",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2WZV-59M",
+      "type": "Record index"
+    },
+    "2WNC-W18": {
+      "title": "Hattie Gross, death, 1913",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2WNC-W18",
+      "type": "Record index"
+    },
+    "2WWQ-LRZ": {
+      "title": "Charley Gross, parental names",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2WWQ-LRZ",
+      "type": "Record index"
+    },
+    "2W2Y-4ZC": {
+      "title": "Charles Gross, parental names",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2W2Y-4ZC",
+      "type": "Record index"
+    },
     "MSLF-PJZ": {
       "title": "1900 census, Queens",
       "url": "https://www.familysearch.org/ark:/61903/1:1:MSLF-PJZ",
@@ -2660,10 +2872,65 @@
       "url": "https://www.familysearch.org/ark:/61903/1:1:WXPX-PGN2",
       "type": "Record index"
     },
+    "wein24": {
+      "title": "John Weinmann, Queens death certificate, 1924",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/10844874",
+      "type": "City index and scan text"
+    },
+    "wein20": {
+      "title": "John and Minnie Weinmann in Queens, 1920",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRXQ-J4B",
+      "type": "Original image"
+    },
+    "2W2L-SPB": {
+      "title": "Queens death, August 1, 1924",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2W2L-SPB",
+      "type": "Record index"
+    },
+    "QP3D-3FDD": {
+      "title": "Johann Weimann, Waldkirch baptism register",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QP3D-3FDD",
+      "type": "Record index"
+    },
+    "min32": {
+      "title": "Minna Weinmann, Brooklyn certificate, 1932",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/6196550",
+      "type": "City index and scan text"
+    },
+    "2WKZ-GP5": {
+      "title": "Minna Weinmann, Brooklyn death index, 1932",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2WKZ-GP5",
+      "type": "Record index"
+    },
+    "2WDC-B4F": {
+      "title": "Jennie Weiman, Manhattan birth, 1883",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2WDC-B4F",
+      "type": "Record index"
+    },
+    "2W3V-BCK": {
+      "title": "Minnie Weimann, parental names",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2W3V-BCK",
+      "type": "Record index"
+    },
     "ber83": {
       "title": "William Bering and Annie Strecker, Brooklyn, June 23, 1883",
       "url": "https://a860-historicalvitalrecords.nyc.gov/view/7671979",
       "type": "Original image"
+    },
+    "arg21": {
+      "title": "Argentina, Palermo to New York, 1921",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C955-P76Q-S",
+      "type": "Original image"
+    },
+    "arg21b": {
+      "title": "Argentina, destination and birthplace, 1921",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C955-P7V3-P",
+      "type": "Original image"
+    },
+    "J6KQ-H4M": {
+      "title": "Andrea Pileri, passenger index, 1921",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:J6KQ-H4M",
+      "type": "Record index"
     },
     "XQXH-6HFB": {
       "title": "Domenica Indelicato, March 16, 1875",
@@ -2678,6 +2945,11 @@
     "XQX2-MZLK": {
       "title": "Domenica Indelicato, December 5, 1878",
       "url": "https://www.familysearch.org/ark:/61903/1:1:XQX2-MZLK",
+      "type": "Record index"
+    },
+    "2WHH-Y1J": {
+      "title": "Joseph Stone, 1902 birth index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2WHH-Y1J",
       "type": "Record index"
     },
     "Q2C6-F3MJ": {
@@ -2753,6 +3025,16 @@
     "XQFD-ZNR9": {
       "title": "Domenica Guccione, January 20, 1875",
       "url": "https://www.familysearch.org/ark:/61903/1:1:XQFD-ZNR9",
+      "type": "Record index"
+    },
+    "XQXL-QFMB": {
+      "title": "Maestro Gioachino La Rosa, Campobello, 1855",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQXL-QFMB",
+      "type": "Record index"
+    },
+    "XQFR-DQN2": {
+      "title": "Marianna Tamborello, Campobello, 1837",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQFR-DQN2",
       "type": "Record index"
     },
     "XQKP-1328": {

@@ -19,12 +19,17 @@ const places: [string, number, number, string][] = [
     "c john a g jh an st idp f andreap maxb flb jg lb reb ids jstone rstone mxst acst",
   ],
   ["South Florida", -80.14, 26.1, "c maxb flb"],
-  ["Baden", 7.8, 48.3, "an ap ki sf ru mk ce ch vh eu lk ben bo sh"],
+  [
+    "Baden",
+    7.8,
+    48.3,
+    "an ap ki sf ru mk ce ch vh eu lk ben bo sh jwei min jweisr gganz",
+  ],
   [
     "Western Sicily",
     12.8,
     37.6,
-    "f giolar domlar giovsr giusag pietind macc vind dguc pietold ftam gguc amoc gioold mtam vag fsci dag gfer vsci rzur gsci acra",
+    "f giolar domlar giovsr giusag pietind macc vind dguc pietold ftam gguc amoc gioold mtam vag fsci dag gfer vsci rzur gsci acra andreap gipil",
   ],
   ["Vilnius", 25.28, 54.68, "reb ids"],
 ];
@@ -37,8 +42,14 @@ const abstracts: Record<string, string> = {
     "The birth index gives January 30, 1909, the date Francesca later gave in Brooklyn. It names Gioacchino La Rosa and Domenica Indelicato.",
   "XQFR-ZLY3":
     "The Campobello marriage index names both sets of parents. The bride’s age conflicts with the passenger list. Her exact birth date remains open.",
+  arg21:
+    "On line 25, Andrea names his father Giuseppe in Palermo. The next page names his uncle in New York.",
+  arg21b:
+    "The birthplace columns at the far right both read Ravenna. Parco was his last residence.",
+  flora04:
+    "Flora was the sixth living child. Her parents Jakob and Lina were both born in Hungary. Lina’s birth surname reads Bleier.",
   gross10:
-    "Jacob and Lena reported eight children, six living. Their daughter Flora was six. Her connection to the adult Florence Gross remains tentative.",
+    "Jacob and Lena reported eight children, six living. Their daughter Flora was six.",
   gross20:
     "Lena appears as a widow with Charles, Freda and Flora. The children’s entries give Hungary for both parents’ birthplaces.",
   "QKBT-3RDS":
