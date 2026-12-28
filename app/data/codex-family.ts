@@ -1,0 +1,107 @@
+import snapshot from "../codex-tree.json";
+type Person = (typeof snapshot.people)[keyof typeof snapshot.people];
+export type Edge = Person["parents"][number];
+export const people: Record<string, Person> = snapshot.people;
+export const records: Record<
+  string,
+  (typeof snapshot.records)[keyof typeof snapshot.records]
+> = snapshot.records;
+export const branches = new Map([
+  ["c", "Bolnick"],
+  ["stone", "Stone"],
+  ["john", "Pfriender"],
+  ["pileri", "Pileri & La Rosa"],
+]);
+export const notes: Record<string, [string, string]> = {
+  flb: [
+    "The Gross sisters in Brooklyn",
+    "Flora and Freda lived together in 1910, 1915 and 1920. Their father Jacob polished jewelry for goldsmiths. Their brother Samuel worked as an office boy in the same trade. By 1920 their mother Lena was widowed. We still need a record connecting this Flora to the Florence who married Max.",
+  ],
+  jg: [
+    "The family trade",
+    "The 1910 Brooklyn census lists Jacob as a polisher for goldsmiths and his son Samuel as an office boy. Jacob and Lena reported 18 years of marriage. The 1920 household gives Hungary as both parents’ birthplace.",
+  ],
+  rstone: [
+    "Rose’s signature",
+    "A city index spells her surname Heiman. Rose signed her name Herman. The January and April 1927 marriage records agree on her mother’s name, Anna Finkelstein.",
+  ],
+  ap: [
+    "The two towns called Grafenhausen",
+    "One marriage index points to Bonndorf. The 1819 birth entry for Apollonia belongs to volume 1380, a register for the other Grafenhausen, near Ettenheim. It names Sebastian Fleig and M. Anna Kienz.",
+  ],
+  ki: [
+    "Kierz, Kuenz or Kienz",
+    "Apollonia’s mother appears under three spellings. The 1814 wedding and 1819 birth indexes agree on Kienz. A record naming the same couple and grandparents is dated 1811, three years before the wedding.",
+  ],
+  giolar: [
+    "Father and son",
+    "We first read the passenger’s name as Giovanni. Francesca’s birth index and a closer look at the passenger list identify him as Gioacchino. The 1899 wedding names Giovanni as the groom’s father.",
+  ],
+  domlar: [
+    "Which Domenica?",
+    "A bride aged 24 in 1899 fits a March 1875 birth. But a child with the same name and parents died that September. A December 1878 entry fits her age on the passenger list and gives a different spelling for her mother. Her birthday remains open.",
+  ],
+  giusag: [
+    "A name repeated four times",
+    "On the passenger list Gioacchino identified Giuseppa as his mother. The next line calls her Domenica’s mother-in-law. The two girls below list her as their grandmother. A possible 1920 death record points to Castelvetrano.",
+  ],
+  vsci: [
+    "A surname in several hands",
+    "Vito’s possible 1840 death entry gives his wife’s name as Rosa Turtturico. Francesca’s death index reads Zurturrici. The two families could be the same, but the original entries need a closer look.",
+  ],
+  c: [
+    "A boy in Brooklyn",
+    "The 1940 census lists a ten-year-old Charles in Max and Flora’s household. His age fits the Charles who later lived in Florida. We still need a record naming the adult Charles’s parents to connect the two.",
+  ],
+  stone: [
+    "The family candy store",
+    "The family remembered a candy shop somewhere in New York. In 1940 Joseph hauled candy for wages. Two years later he wrote “Self” and “Candy Store” on his draft card at 7017 18th Avenue, Brooklyn. A note in the margin leads to Joseph and Rose’s 1950 home. We’re still checking whether this is our Stone family.",
+  ],
+  john: [
+    "Three generations in Queens",
+    "In 1950 three generations shared John’s home in Queens. The census names him as Andrew’s son. It lists Genevieve as Andrew’s wife, leaving her relationship to John to be confirmed.",
+  ],
+  pileri: [
+    "From Sicily to Brooklyn",
+    "Francesca La Rosa crossed the Atlantic as a child in 1914. Her family sailed from Palermo aboard the Hamburg. On the facing page of the passenger list, one Brooklyn contact appears as brother, brother-in-law and uncle.",
+  ],
+  reb: [
+    "Two birthdays",
+    "Rubin gave Wilna and December 4, 1879 on his draft card. A birth register from Gelvonai records a Ruvin Bolnik in March 1878. The similar names make the entry worth checking. They may be different men.",
+  ],
+  st: [
+    "The baker on Third Avenue",
+    "A Brooklyn directory lists Stephen Pfriender as a baker at 560 Third Avenue. A trade notice lists bakery fixtures under S. Pfriender at the same address.",
+  ],
+  g: [
+    "Two names, one birthday",
+    "Genevieve Reissman and Genevieve Bering share a birth date. Census records suggest a change of surname during childhood. The reason remains open.",
+  ],
+  an: [
+    "A birthplace on a wedding record",
+    "At her wedding in Brooklyn in 1908, Anna named Grafenhausen as her birthplace. Her parents’ records point to the town near Ettenheim in Baden.",
+  ],
+  lk: [
+    "A possible baptism in 1685",
+    "A Baden baptism names Landelinus Kölble and his parents. The father’s name also appears on a 1717 marriage record. Several links between this household and the family in Queens remain open.",
+  ],
+  f: [
+    "A signature in Brooklyn",
+    "Her January 30, 1909 birth index names Gioacchino La Rosa and Domenica Indelicato. In 1936 Francesca named Campobello di Mazara as her birthplace. Her naturalization papers include a signed portrait. She later signed as Frances Pileri.",
+  ],
+  jstone: [
+    "From a candy shop to a taxi",
+    "Joseph’s 1942 draft card lists his candy store. By the 1950 census, he drove a taxi and reported a 60-hour workweek.",
+  ],
+};
+export const paths = new Map<string, string[]>();
+function trace(id: string, path: string[]) {
+  if (paths.has(id)) throw Error("Review duplicate ancestry path");
+  const next = [...path, id];
+  paths.set(id, next);
+  for (const parent of people[id].parents) trace(parent.id, next);
+}
+for (const id of branches.keys()) trace(id, []);
+export const href = (id: string) => "?person=" + encodeURIComponent(id);
+export const fold = (s: string) =>
+  s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
