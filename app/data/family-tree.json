@@ -3818,7 +3818,7 @@
     "Hill Hyman"
    ],
    "sex": "M",
-   "summary": "Father of Rose and Murray Herman. His son Murray's 1927 marriage certificate names him Chiel (a Yiddish form of Yechiel, often shortened to Hil), with mother Anna and the family address 3064 E. 6th St. Anna was a widow by 1920, so he died before then. The old tree's 1858 Warsaw birth and 1910 census came from a different family (Solomon Berman) and are not his. His 1919 estate file (S138) names his widow Annie Herman of 118 Siegel St as executrix, and Sam, Morris L., Jennie, Rosie and Flora Herman and Rachel Finkelstein as interested parties.",
+   "summary": "Father of Rose and Murray Herman. His son Murray's 1927 marriage certificate names him Chiel (a Yiddish form of Yechiel, often shortened to Hil), with mother Anna and the family address 3064 E. 6th St. Anna was a widow by 1920, so he died before then. The old tree's 1858 Warsaw birth and 1910 census came from a different family (Solomon Berman) and are not his. His 1919 estate file (S138) names his widow Annie Herman of 118 Siegel St as executrix, and Sam, Morris L., Jennie, Rosie and Flora Herman and Rachel Finkelstein as interested parties. The probate petition says he lived and died at 2599 Atlantic Ave (his death certificate gives Methodist Episcopal Hospital as the place of death). His will was dated 27 Apr 1918, with a codicil of 18 Oct 1919 witnessed by, among others, Joseph Finkelstein, Beny Herman and Joe Herman; the codicil names his brother Baruch Herman.",
    "events": [
     {
      "type": "death",
@@ -6006,10 +6006,12 @@
    "id": "rachelHerman",
    "name": "Rachel Herman",
    "aliases": [
-    "Rachel Hyman"
+    "Rachel Hyman",
+    "Rachel Finkelstein",
+    "Ray Finkelstein"
    ],
    "sex": "F",
-   "summary": "Daughter in the 1905 household, 18, born Russia, 17 years in US.",
+   "summary": "Daughter in the 1905 household, 18, born Russia, 17 years in US. Married name Finkelstein by 1919: her father Hill Herman's probate petition names 'Rachel Finkelstein, also called Ray Finkelstein, a daughter', of 815 Lafayette Ave, Brooklyn.",
    "events": [
     {
      "type": "birth",
@@ -6017,9 +6019,21 @@
      "place": "Russia",
      "status": "likely",
      "source": "S89"
+    },
+    {
+     "type": "residence",
+     "date": "Dec 1919",
+     "place": "815 Lafayette Ave, Brooklyn, New York",
+     "status": "strongly_supported",
+     "source": "S138",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
+    "S138",
     "S89"
    ]
   },
@@ -8829,9 +8843,9 @@
    "parent": "hilHerman",
    "child": "rachelHerman",
    "parent_kind": "biological",
-   "status": "likely",
+   "status": "strongly_supported",
    "basis": "original_record",
-   "note": "Daughter in the 1905 household, 18, born Russia, 17 years in US. The 1919 estate file (S138) names a Rachel Finkelstein of 815 Lafayette St among the interested parties; she may be this daughter, married. Not confirmed."
+   "note": "Daughter in the 1905 household, 18, born Russia, 17 years in US. The 1919 estate file (S138) names a Rachel Finkelstein of 815 Lafayette St among the interested parties; she may be this daughter, married. Not confirmed. Confirmed C253: the probate petition (image read; blind Codex read agrees) names her as a daughter of the deceased."
   },
   {
    "type": "parent",
