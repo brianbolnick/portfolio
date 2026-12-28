@@ -2551,7 +2551,7 @@
     },
     {
      "type": "birth",
-     "date": "Jan 1904",
+     "date": "23 Jan 1904",
      "place": "San Biagio (Sobborgo Saffi), Ravenna, Italy",
      "status": "strongly_supported",
      "source": "S108"
@@ -2572,6 +2572,7 @@
     "S001",
     "S004",
     "S108",
+    "S110",
     "S40",
     "S62",
     "S63"
@@ -6333,6 +6334,24 @@
    "sources": [
     "S107"
    ]
+  },
+  {
+   "id": "ernestaBaroncelli",
+   "name": "Ernesta Baroncelli",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Sister of Giuseppina (Giuseppa) Baroncelli. Witness to her nephew Andrea's 1904 birth act as 'Baroncelli Ernesta di Gaetano', casalinga.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "3 Jan 1881",
+     "place": "Ravenna, Italy",
+     "status": "likely"
+    }
+   ],
+   "sources": [
+    "S110"
+   ]
   }
  ],
  "relationships": [
@@ -6440,7 +6459,7 @@
    "parent": "giuseppinaPileri",
    "child": "andrewPileri",
    "parent_kind": "biological",
-   "status": "strongly_supported",
+   "status": "documented",
    "note": "Petition names wife Giuseppina and only son Andrea. Andrea b. Jan 1904 'Ravena' (his naturalization index); his Ravenna birth is not indexed under Pileri or Baroncelli. UPDATE C170: born 21 Jan 1904 as natural son of Giuseppa Baroncelli; Giuseppe Pileri declared himself the father and recognized him in the 1906 marriage act (legitimation)."
   },
   {
@@ -8183,9 +8202,9 @@
    "parent": "arthurReissman",
    "child": "genevieveReissman",
    "parent_kind": "unknown",
-   "status": "likely",
+   "status": "candidate",
    "basis": "index",
-   "note": "Arthur heads Genevieve's household as her father in 1920 (Bronx) and 1925 (Queens, 110-93 85th Ave, 'Dau', 16), and 110-93 85th Ave is the bride's address on her 1928 marriage, which names the father 'William'. Jennie's 1945 death names Genevieve her daughter. Arthur was single in the 1910 census, after Genevieve's May 1909 birth, so he may be a stepfather. Biological vs step still open."
+   "note": "1925 Queens census (C172) lists Genevieve, 16, at 110-93 85th Ave (the 1928 bride's address) as Arthur's NIECE, not daughter (Codex 70%, Claude re-read agrees). 1920 Bronx relationship is index-only. Supports the 1928 certificate's father William, with Genevieve living with Arthur and Jennie. Jennie's 1945 death names Genevieve her daughter (index). Arthur likely an uncle or stepfather, not the father. 1920 image (C174) reads 'Daughter'; evidence conflicts."
   },
   {
    "type": "parent",
@@ -8411,6 +8430,20 @@
    "person2": "luigiaZanotti",
    "status": "likely",
    "basis": "original_record"
+  },
+  {
+   "type": "parent",
+   "parent": "gaetanoBaroncelli",
+   "child": "ernestaBaroncelli",
+   "status": "likely",
+   "note": "Index of her 1881 birth (parents Gaetano + Giulia 'Cerrocchi') and 'di Gaetano' on the 1904 act (C173, C175)."
+  },
+  {
+   "type": "parent",
+   "parent": "giuliaVernocchi",
+   "child": "ernestaBaroncelli",
+   "status": "likely",
+   "note": "Index of her 1881 birth (parents Gaetano + Giulia 'Cerrocchi') and 'di Gaetano' on the 1904 act (C173, C175)."
   }
  ],
  "sources": [
@@ -9263,8 +9296,17 @@
    "type": "census",
    "source_grade": "original",
    "url": "https://www.ancestry.com/search/collections/2704/records/21597278",
-   "review": "Image read (C172). Arthur Reissman, head, 42, b. US, manufacturing paper boxes; Jennie, wife, 41; Genevieve, daughter, 16, clerk.",
+   "review": "Image read (C172). Arthur Reissman, head, 42, b. US, manufacturing paper bags/boxes; Jennie, wife, 41; Genevieve, NIECE, 16, machine work. Relationship first misread by Claude as 'Dau'; Codex 'Niece' (70%) and Claude's enlarged re-read agree.",
    "year": 1925
+  },
+  {
+   "id": "S110",
+   "title": "Ravenna (Tribunale) births 1904, act 46, part I, office I: Andrea Baroncelli, with 1906 legitimation note (FamilySearch coll. 1947700, Nati 1903-1906, image 171)",
+   "type": "civil_birth",
+   "source_grade": "original",
+   "url": "https://www.familysearch.org/search/collection/1947700/browse",
+   "review": "Image read (C173). Born 23 Jan 1904, 1 pm, Via Sabbionara, S. Biagio (Sobborgo Saffi), Ravenna; declared 27 Jan 1904 by his mother Giuseppa Baroncelli di Gaetano, 19. Margin: legitimated by the 19 Apr 1906 marriage of Giuseppe Pileri and Giuseppa Baroncelli (act 156).",
+   "year": 1903
   }
  ]
 }
