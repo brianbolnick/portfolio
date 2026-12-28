@@ -4963,6 +4963,17 @@
       37.64,
       12.75
      ]
+    },
+    {
+     "type": "marriage",
+     "date": "21 Nov 1865",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
     }
    ],
    "sources": [
@@ -4972,10 +4983,24 @@
   {
    "id": "mariaAccardo",
    "name": "Maria Accardo",
-   "aliases": [],
+   "aliases": [
+    "Maria Accardi"
+   ],
    "sex": "F",
-   "summary": "No principal record indexed; parents unknown.",
-   "events": [],
+   "summary": "Married Pietro Indelicato in Campobello on 21 Nov 1865, aged 21.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1844",
+     "place": "Campobello di Mazara, Trapani, Sicily",
+     "status": "likely",
+     "source": "S66",
+     "geo": [
+      37.64,
+      12.75
+     ]
+    }
+   ],
    "sources": [
     "S66"
    ]
@@ -5197,6 +5222,30 @@
    "sources": [
     "S66",
     "S83"
+   ]
+  },
+  {
+   "id": "andreaAccardo",
+   "name": "Andrea Accardo",
+   "aliases": [
+    "Andrea Accardi"
+   ],
+   "sex": "M",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "annaGentile",
+   "name": "Anna Gentile",
+   "aliases": [],
+   "sex": "F",
+   "summary": "",
+   "events": [],
+   "sources": [
+    "S66"
    ]
   }
  ],
@@ -6867,6 +6916,37 @@
    "person2": "catarinaVivona",
    "status": "likely",
    "basis": "secondary_compilation"
+  },
+  {
+   "type": "parent",
+   "parent": "andreaAccardo",
+   "child": "mariaAccardo",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "Named as the bride's parents in the 1865 marriage index, act 53 (C134)."
+  },
+  {
+   "type": "parent",
+   "parent": "annaGentile",
+   "child": "mariaAccardo",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "Named as the bride's parents in the 1865 marriage index, act 53 (C134)."
+  },
+  {
+   "type": "spouse",
+   "person1": "andreaAccardo",
+   "person2": "annaGentile",
+   "status": "likely",
+   "basis": "secondary_compilation"
+  },
+  {
+   "type": "spouse",
+   "person1": "pietroIndelicato",
+   "person2": "mariaAccardo",
+   "status": "likely",
+   "basis": "secondary_compilation",
+   "note": "Marriage index, Campobello, 21 Nov 1865 (C134)."
   }
  ],
  "sources": [
