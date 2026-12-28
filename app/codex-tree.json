@@ -875,7 +875,9 @@
         "rubScan",
         "rubCen",
         "alexWitness",
-        "rubDraft"
+        "rubDraft",
+        "bol05",
+        "bol09"
       ]
     },
     "flb": {
@@ -1150,6 +1152,8 @@
         "maxBorn",
         "idaScan",
         "alexWitness",
+        "bol05",
+        "bol09",
         "gelBirth",
         "vilWed"
       ]
@@ -1181,6 +1185,8 @@
         "rubCen",
         "alexWitness",
         "rubDraft",
+        "bol05",
+        "bol09",
         "vilWed",
         "gelOrig",
         "vilOrig"
@@ -1281,7 +1287,9 @@
         "QP3C-5C7J",
         "QP3V-W82Z",
         "QP3Z-W3PK",
-        "J4TF-TYT"
+        "J4TF-TYT",
+        "ku83",
+        "grafcat"
       ]
     },
     "ag": {
@@ -1314,22 +1322,52 @@
       "name": "Johann Kurz",
       "dates": "",
       "place": "",
-      "parents": [],
+      "parents": [
+        {
+          "id": "jgku",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "amlud",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
       "records": [
         "QP3Z-W3PK",
         "J4TF-TYT",
-        "QKBT-3LYX"
+        "QKBT-3LYX",
+        "ku83",
+        "grafcat",
+        "ku73",
+        "ku47",
+        "ku37"
       ]
     },
     "catk": {
       "name": "Catharina Richter",
       "dates": "",
       "place": "",
-      "parents": [],
+      "parents": [
+        {
+          "id": "jori",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "balud",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
       "records": [
         "QP3Z-W3PK",
         "J4TF-TYT",
-        "QKBT-3LYX"
+        "QKBT-3LYX",
+        "ku83",
+        "grafcat",
+        "ri73"
       ]
     },
     "bew": {
@@ -2808,6 +2846,58 @@
         "parco22",
         "rav156"
       ]
+    },
+    "jgku": {
+      "name": "Johann Georg Kurtz",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "ku73",
+        "ku47",
+        "ku37",
+        "ku83",
+        "grafcat",
+        "QP3Z-W3PK"
+      ]
+    },
+    "amlud": {
+      "name": "Anna Maria Ludihauser",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "ku73",
+        "ku47",
+        "ku37",
+        "ku83",
+        "grafcat",
+        "QP3Z-W3PK"
+      ]
+    },
+    "jori": {
+      "name": "Joseph Richter",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "ri73",
+        "ku83",
+        "grafcat",
+        "QP3Z-W3PK"
+      ]
+    },
+    "balud": {
+      "name": "Barbara Ludwig",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "ri73",
+        "ku83",
+        "grafcat",
+        "QP3Z-W3PK"
+      ]
     }
   },
   "records": {
@@ -3321,6 +3411,16 @@
       "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DZTW-LYX",
       "type": "Original image"
     },
+    "bol05": {
+      "title": "Rachel Bolnik, August 11, 1905",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/1634235",
+      "type": "Original image"
+    },
+    "bol09": {
+      "title": "Charles Bolnich, June 14, 1909",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/2154797",
+      "type": "Original image"
+    },
     "Q2C6-LX37": {
       "title": "Florence Gross, Brooklyn marriage, June 17, 1928",
       "url": "https://www.familysearch.org/ark:/61903/1:1:Q2C6-LX37",
@@ -3506,6 +3606,16 @@
       "url": "https://www.familysearch.org/ark:/61903/1:1:J4TF-TYT",
       "type": "Record index"
     },
+    "ku83": {
+      "title": "Jacobus Kurtz, July 17, 1783",
+      "url": "https://www.ancestry.com/search/collections/9866/records/24470761",
+      "type": "Record index"
+    },
+    "grafcat": {
+      "title": "Grafenhausen parish registers, Ettenheim",
+      "url": "https://www.familysearch.org/en/search/catalog/koha:253779",
+      "type": "Archive catalog"
+    },
     "WXPN-TKZM": {
       "title": "Kürzell baptism, February 4, 1784",
       "url": "https://www.familysearch.org/ark:/61903/1:1:WXPN-TKZM",
@@ -3514,6 +3624,26 @@
     "QK9B-NBSC": {
       "title": "Grafenhausen death, March 30, 1858",
       "url": "https://www.familysearch.org/ark:/61903/1:1:QK9B-NBSC",
+      "type": "Record index"
+    },
+    "ku73": {
+      "title": "Joannes Kurtz, October 18, 1773",
+      "url": "https://www.ancestry.com/search/collections/9870/records/15406067",
+      "type": "Record index"
+    },
+    "ku47": {
+      "title": "Joannes Kurtz, July 13, 1747",
+      "url": "https://www.ancestry.com/search/collections/9866/records/106230094",
+      "type": "Record index"
+    },
+    "ku37": {
+      "title": "Kurtz and Ludehuserin, July 29, 1737",
+      "url": "https://www.ancestry.com/search/collections/9870/records/10664798",
+      "type": "Record index"
+    },
+    "ri73": {
+      "title": "Catharina Richter, October 18, 1773",
+      "url": "https://www.ancestry.com/search/collections/9870/records/15406066",
       "type": "Record index"
     },
     "WXP6-XG6Z": {
