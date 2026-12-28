@@ -180,6 +180,7 @@
         }
       ],
       "records": [
+        "bk28b",
         "heyPhoto",
         "JJ36-LN1",
         "destinationFr",
@@ -1565,11 +1566,17 @@
       "parents": [
         {
           "id": "gipil",
-          "role": "Father",
+          "role": "Legal father",
+          "candidate": false
+        },
+        {
+          "id": "giubaron",
+          "role": "Mother",
           "candidate": false
         }
       ],
       "records": [
+        "bk28g",
         "troutPhoto",
         "decFr",
         "6B6G-SG2V",
@@ -1577,7 +1584,8 @@
         "arg21",
         "JJ36-LN1",
         "arg21b",
-        "J6KQ-H4M"
+        "J6KQ-H4M",
+        "rav46"
       ]
     },
     "giolar": {
@@ -2386,7 +2394,8 @@
       "records": [
         "arg21",
         "arg21b",
-        "J6KQ-H4M"
+        "J6KQ-H4M",
+        "rav46"
       ]
     },
     "aixdom": {
@@ -2641,6 +2650,32 @@
         "aix66",
         "aix125"
       ]
+    },
+    "giubaron": {
+      "name": "Giuseppa Baroncelli",
+      "dates": "b. c. 1884–85",
+      "place": "San Biagio, Ravenna",
+      "parents": [
+        {
+          "id": "gaebaron",
+          "role": "Father",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "rav46",
+        "arg21",
+        "arg21b"
+      ]
+    },
+    "gaebaron": {
+      "name": "Gaetano Baroncelli",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "rav46"
+      ]
     }
   },
   "records": {
@@ -2848,6 +2883,11 @@
       "title": "Brooklyn death, June 16, 1910",
       "url": "https://www.familysearch.org/ark:/61903/1:1:2WN9-W6B",
       "type": "Record index"
+    },
+    "bk28b": {
+      "title": "Frances La Rosa in the 1928 Brooklyn marriage license index",
+      "url": "https://archive.org/details/NYC_Marriage_Index_Brooklyn_1928/page/n672/mode/1up",
+      "type": "Original image"
     },
     "heyPhoto": {
       "title": "A fire escape on Heyward Street",
@@ -3349,6 +3389,11 @@
       "url": "https://a860-historicalvitalrecords.nyc.gov/view/7671979",
       "type": "Original image"
     },
+    "bk28g": {
+      "title": "Andrew Pileri in the 1928 Brooklyn marriage license index",
+      "url": "https://archive.org/details/NYC_Marriage_Index_Brooklyn_1928/page/n881/mode/1up",
+      "type": "Original image"
+    },
     "troutPhoto": {
       "title": "One doorway over on Troutman Street",
       "url": "https://1940s.nyc/map/photo/nynyma_rec0040_3_03175_0042",
@@ -3363,6 +3408,11 @@
       "title": "Andrea Pileri, passenger index, 1921",
       "url": "https://www.familysearch.org/ark:/61903/1:1:J6KQ-H4M",
       "type": "Record index"
+    },
+    "rav46": {
+      "title": "Andrea Baroncelli, Ravenna birth act 46 and 1906 marriage annotation",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-G5J9-969Z",
+      "type": "Original image"
     },
     "XQXH-6HFB": {
       "title": "Domenica Indelicato, March 16, 1875",

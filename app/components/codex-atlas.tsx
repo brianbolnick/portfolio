@@ -393,7 +393,7 @@ export default function Atlas() {
               preventScrollReset
             >
               {people[p.id].name}
-              <span>{p.candidate ? "Candidate" : "Supported"}</span>
+              <span>{p.role === "Legal father" ? p.role : p.candidate ? "Candidate" : "Supported"}</span>
             </Link>
           ))}
           {path.length > 1 && (

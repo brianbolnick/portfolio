@@ -18,8 +18,16 @@ export const notes: Record<string, [string, string]> = {
     "Flora and Freda lived together in 1910, 1915 and 1920. Their father Jacob polished jewelry for goldsmiths. Their brother Samuel worked as an office boy in the same trade. By 1920 their mother Lena was widowed. Flora’s Manhattan birth certificate and Florence Bolnick’s federal record give the same birthday, December 13, 1904. Both name Jacob Gross. Their spellings of Lena’s surname differ.",
   ],
   andreap: [
-    "A birthday in New York Harbor",
-    "Andrea Pileri arrived aboard the Argentina on January 24, 1921, his seventeenth birthday. Line 25 names his father Giuseppe in Palermo. Across the page, Andrea says he was joining his uncle Salvatore in New York.",
+    "Andrea’s two surnames",
+    "Ravenna recorded Andrea’s birth on January 23, 1904 under his mother’s surname, Baroncelli. A note in the margin identifies Giuseppe Pileri as his legal father through marriage. Biological paternity remains open. Andrea arrived in New York on January 24, 1921. His later declaration gives January 24 as his birthday.",
+  ],
+  giubaron: [
+    "Giuseppa registered her son",
+    "On January 27, 1904, Giuseppa Baroncelli of San Biagio reported the birth of her son four days earlier. The clerk identified her as Gaetano’s daughter. We infer his surname from hers. A later note records her marriage to Giuseppe Pileri on April 19, 1906.",
+  ],
+  gipil: [
+    "The father in Palermo",
+    "Andrea’s passenger list names Giuseppe as his father in Palermo. The Ravenna birth register documents legal fatherhood through marriage. It leaves biological paternity open.",
   ],
   jwei: [
     "A birthday in Baden",
