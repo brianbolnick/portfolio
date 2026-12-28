@@ -3781,12 +3781,24 @@
       40.78,
       -73.97
      ]
+    },
+    {
+     "type": "residence",
+     "date": "Dec 1919",
+     "place": "118 Siegel St, Brooklyn, New York",
+     "status": "strongly_supported",
+     "source": "S138",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
     "S001",
     "S007",
     "S015",
+    "S138",
     "S38",
     "S89",
     "S91",
@@ -3806,7 +3818,7 @@
     "Hill Hyman"
    ],
    "sex": "M",
-   "summary": "Father of Rose and Murray Herman. His son Murray's 1927 marriage certificate names him Chiel (a Yiddish form of Yechiel, often shortened to Hil), with mother Anna and the family address 3064 E. 6th St. Anna was a widow by 1920, so he died before then. The old tree's 1858 Warsaw birth and 1910 census came from a different family (Solomon Berman) and are not his.",
+   "summary": "Father of Rose and Murray Herman. His son Murray's 1927 marriage certificate names him Chiel (a Yiddish form of Yechiel, often shortened to Hil), with mother Anna and the family address 3064 E. 6th St. Anna was a widow by 1920, so he died before then. The old tree's 1858 Warsaw birth and 1910 census came from a different family (Solomon Berman) and are not his. His 1919 estate file (S138) names his widow Annie Herman of 118 Siegel St as executrix, and Sam, Morris L., Jennie, Rosie and Flora Herman and Rachel Finkelstein as interested parties.",
    "events": [
     {
      "type": "death",
@@ -3818,7 +3830,7 @@
      "type": "death",
      "date": "26 Oct 1919",
      "place": "Methodist Episcopal Hospital, Brooklyn, New York",
-     "status": "likely",
+     "status": "strongly_supported",
      "source": "S86",
      "geo": [
       40.65,
@@ -3886,10 +3898,22 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "probate",
+     "date": "8 Dec 1919",
+     "place": "Kings County Surrogate's Court, Brooklyn, New York",
+     "status": "strongly_supported",
+     "source": "S138",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
     "S001",
+    "S138",
     "S79",
     "S86",
     "S89",
@@ -7928,8 +7952,8 @@
    "person1": "hilHerman",
    "person2": "annaHerman",
    "status": "strongly_supported",
-   "basis": "indirect_records",
-   "note": "Murray's 1927 marriage names his parents Chiel and Anna; Anna was widowed by 1920."
+   "basis": "original_record",
+   "note": "Murray's 1927 marriage names his parents Chiel and Anna; Anna was widowed by 1920. Confirmed: she petitioned as his widow to prove his will (S138)."
   },
   {
    "type": "parent",
@@ -8650,7 +8674,7 @@
    "child": "murayHerman",
    "parent_kind": "biological",
    "status": "documented",
-   "note": "1927 marriage certificate (image read, blind second read agrees) names father Chiel."
+   "note": "1927 marriage certificate (image read, blind second read agrees) names father Chiel. Also named (Morris L.; Rosie, a minor) in his 1919 estate file (S138)."
   },
   {
    "type": "parent",
@@ -8658,7 +8682,7 @@
    "child": "roseHerman",
    "parent_kind": "biological",
    "status": "documented",
-   "note": "1899 birth certificate (Beckie, amended ROSE 1966) names Hill and Annie Herman; she is in their household 1900, 1905, 1910, 1915; 1927 marriage names parents Chiel and Anna."
+   "note": "1899 birth certificate (Beckie, amended ROSE 1966) names Hill and Annie Herman; she is in their household 1900, 1905, 1910, 1915; 1927 marriage names parents Chiel and Anna. Also named (Morris L.; Rosie, a minor) in his 1919 estate file (S138)."
   },
   {
    "type": "parent",
@@ -8789,8 +8813,8 @@
    "parent": "hilHerman",
    "child": "samHerman",
    "parent_kind": "biological",
-   "status": "likely",
-   "note": "1923 marriage names parents Hill and Anna Chernik; 1905 census has son Samuel in Hill and Annie's household at 42 Humboldt St (C149)."
+   "status": "strongly_supported",
+   "note": "1923 marriage names parents Hill and Anna Chernik; 1905 census has son Samuel in Hill and Annie's household at 42 Humboldt St (C149). Named in his 1919 estate file (S138) at the family address, 118 Siegel St."
   },
   {
    "type": "parent",
@@ -8807,7 +8831,7 @@
    "parent_kind": "biological",
    "status": "likely",
    "basis": "original_record",
-   "note": "Daughter in the 1905 household, 18, born Russia, 17 years in US."
+   "note": "Daughter in the 1905 household, 18, born Russia, 17 years in US. The 1919 estate file (S138) names a Rachel Finkelstein of 815 Lafayette St among the interested parties; she may be this daughter, married. Not confirmed."
   },
   {
    "type": "parent",
@@ -8823,9 +8847,9 @@
    "parent": "hilHerman",
    "child": "jeanHerman",
    "parent_kind": "biological",
-   "status": "likely",
+   "status": "strongly_supported",
    "basis": "original_record",
-   "note": "Jennetta, 11, in the 1905 household; Jean, 24, in Anna Herman's 1925 household (ages of the daughters run younger in 1925)."
+   "note": "Jennetta, 11, in the 1905 household; Jean, 24, in Anna Herman's 1925 household (ages of the daughters run younger in 1925). Named in his 1919 estate file (S138) at the family address, 118 Siegel St."
   },
   {
    "type": "parent",
@@ -8841,9 +8865,9 @@
    "parent": "hilHerman",
    "child": "florenceHerman",
    "parent_kind": "biological",
-   "status": "likely",
+   "status": "strongly_supported",
    "basis": "original_record",
-   "note": "Florence, 2, in the 1905 household; Flo, 18, in Anna Herman's 1925 household."
+   "note": "Florence, 2, in the 1905 household; Flo, 18, in Anna Herman's 1925 household. Named in his 1919 estate file (S138) at the family address, 118 Siegel St."
   },
   {
    "type": "parent",
@@ -8861,7 +8885,7 @@
    "parent_kind": "biological",
    "status": "likely",
    "basis": "original_record",
-   "note": "Son, 11, in Anne Herman's 1920 household (indexed Pterman) with Rose."
+   "note": "Son, 11, in Anne Herman's 1920 household (indexed Pterman) with Rose. Not named in the 1919 estate file (S138), which lists Sam, Morris, Jennie, Rosie and Flora; recheck."
   },
   {
    "type": "parent",
@@ -10408,6 +10432,15 @@
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/8019898",
    "review": "Image read (C244), Codex blind read agrees on every field except the bride's mother's surname (Claude Link/Lisk, Codex Fink 95%). Groom Johann Weinmann, 188 Forsyth St, 28 next birthday on Feb 17, machinist, b. Sch[we]tzingen, Baden, son of Johann Weinmann and Gertrude Gaupp, first marriage. Bride Minnie Brenneis, 188 Forsyth St, 26 next birthday on Jan 28, b. Wagenschwend, Baden, daughter of Andreas Brenneis and Catharine Fink [or Link], first marriage. Minister Chas. E. F. Berger, 314 6th St; witnesses Joseph Wurm, Eva Berger.",
    "year": 1885
+  },
+  {
+   "id": "S138",
+   "title": "Kings County Surrogate's Court estate file of Hill Herman, deceased, 1919 (petition of Annie Herman for probate and for construction of the will and codicil; admitted 8 Dec 1919, Liber 514 p. 302)",
+   "type": "probate",
+   "source_grade": "original",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:N7P9-XY7",
+   "review": "Image read by Claude (images 73-75 of 445); blind Codex second read agrees on the list of parties (research/second-readings/Kings-probate-1919_hill-herman.codex.md). Crop: documents/evidence/herman/Kings-probate-1919_hill-herman_parties.png",
+   "year": 1919
   }
  ]
 }
