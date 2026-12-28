@@ -6472,16 +6472,26 @@
   {
    "id": "charlesReissman",
    "name": "Charles Reissman",
-   "aliases": [],
+   "aliases": [
+    "Carl Reismann",
+    "Christian Carl Rink"
+   ],
    "sex": "M",
    "summary": "Arthur Reissman's father per Arthur's 1941 death certificate. Paper box manufacturer, widower, d. 14 May 1914 Bronx (C265); his trade matches Arthur's paperbox-factory work and the 1910 Bronx household.",
    "events": [
     {
+     "type": "baptism",
+     "date": "8 May 1842",
+     "place": "Kahla, Sachsen-Altenburg, Germany",
+     "status": "strongly_supported",
+     "source": "S166"
+    },
+    {
      "type": "birth",
      "date": "5 May 1842",
      "place": "Germany",
-     "status": "likely",
-     "source": "S144"
+     "status": "strongly_supported",
+     "source": "S166"
     },
     {
      "type": "immigration",
@@ -6525,9 +6535,10 @@
     }
    ],
    "sources": [
-    "S97",
     "S144",
-    "S151"
+    "S151",
+    "S166",
+    "S97"
    ]
   },
   {
@@ -7568,7 +7579,7 @@
     "Carl Reismann"
    ],
    "sex": "M",
-   "summary": "Father of Charles Reissman. Given name CONFLICTS: Jacob on Charles's 1914 death certificate (informant unknown, C265); Carl on the 1873 marriage index, where Charles himself was likely the informant (C280).",
+   "summary": "Named as Charles's father on his 1914 death certificate (Jacob) and in the 1873 marriage index (Carl). The 1842 baptism names no father; the Reissmann name may come through Charles's grandmother Sophie Magdalene, divorced Reißmann (C319). Unproven.",
    "events": [
     {
      "type": "birth",
@@ -7584,13 +7595,14 @@
   },
   {
    "id": "maryRink",
-   "name": "Mary Rink",
+   "name": "Charlotte Marie Rink",
    "aliases": [
+    "Maria Rink",
     "Mary Bink",
-    "Maria Rink"
+    "Mary Rink"
    ],
    "sex": "F",
-   "summary": "Mother of Charles Reissman, per his 1914 death certificate (C265). Surname read Rink by both readers; Bink is possible. Confirmed as Maria Rink on the 1873 marriage index (C280).",
+   "summary": "Unmarried mother of Christian Carl (Charles Reissman), b. 1842 Kahla. Herself the illegitimate daughter of Sophie Magdalene, divorced Reißmann (C319).",
    "events": [
     {
      "type": "birth",
@@ -7601,7 +7613,8 @@
    ],
    "sources": [
     "S144",
-    "S151"
+    "S151",
+    "S166"
    ]
   },
   {
@@ -7725,6 +7738,19 @@
    "sources": [
     "S158",
     "S163"
+   ]
+  },
+  {
+   "id": "sophieMagdaleneReissmann",
+   "name": "Sophie Magdalene (divorced Reißmann)",
+   "aliases": [
+    "Sophie Magdalene Reißmann"
+   ],
+   "sex": "F",
+   "summary": "Of Kahla; mother of Charlotte Marie Rink (illegitimate), grandmother of Charles Reissman. Maiden name not stated; 'Reißmann' read at 65% by the blind read (C319).",
+   "events": [],
+   "sources": [
+    "S166"
    ]
   }
  ],
@@ -9967,18 +9993,18 @@
    "parent": "jacobReissmanSr",
    "child": "charlesReissman",
    "parent_kind": "biological",
-   "status": "likely",
+   "status": "possible",
    "basis": "certificate",
-   "note": "Charles's 1914 death certificate; single document, Codex blind read agrees (C265). The 1873 marriage index names the father Carl: given name in conflict (C280)."
+   "note": "Charles's 1914 death certificate; single document, Codex blind read agrees (C265). The 1873 marriage index names the father Carl: given name in conflict (C280). DOWNGRADED (C319): the 1842 baptism names no father; Charles was born illegitimate, and the Reissmann name is attached to his grandmother. Jacob/Carl may be a stepfather, a later legitimating father, or the grandmother's husband."
   },
   {
    "type": "parent",
    "parent": "maryRink",
    "child": "charlesReissman",
    "parent_kind": "biological",
-   "status": "strongly_supported",
-   "basis": "certificate",
-   "note": "Charles's 1914 death certificate; single document, Codex blind read agrees (C265). Agrees with the 1873 marriage index (C280)."
+   "status": "documented",
+   "basis": "original_record",
+   "note": "1842 Kahla baptism names Charlotte Marie Rink as mother of Christian Carl, b. 5 May 1842 (C319); agrees with the 1914 death certificate and 1873 marriage index."
   },
   {
    "type": "spouse",
@@ -10081,6 +10107,15 @@
    "status": "likely",
    "basis": "original_record",
    "note": "1749 baptism original (C317). Link by elimination: only two Aixheim Agnes Pfrienders baptized 1735-62 (index control); both were married in 1774 (image 83), the other to Laurentius Häusler, who named a son Carolus after the 1740 Agnes's father; Jakob's Agnes had a child in 1791, ruling out the 1740-born one. 1768 witness Maria Schneckenburgerin fits. Cross on 1749 entry unexplained."
+  },
+  {
+   "type": "parent",
+   "parent": "sophieMagdaleneReissmann",
+   "child": "maryRink",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Stated in her son's 1842 baptism entry (C319); one document."
   }
  ],
  "sources": [
@@ -11331,6 +11366,11 @@
    "id": "S165",
    "title": "Aixheim baptisms, image 93: 20 Jan 1791 Agnes, legitimate daughter of Jacobus Pfriender and Agnes Pfrienderin; godparents Matthaeus Danegger and Maria Anna Effingerin",
    "year": 1791
+  },
+  {
+   "id": "S166",
+   "title": "Kahla (Sachsen-Altenburg) Lutheran baptisms 1842, church-book duplicate, no. 19: Christian Carl, illegitimate, born 5 May 1842 5 a.m., baptized 8 May 1842 by Diac. Seidel; mother Charlotte Marie Rink, illegitimate daughter of Fr. Sophie Magdalene, divorced Reißmann, of Kahla; her first illegitimate child; father column blank",
+   "year": 1842
   }
  ]
 }
