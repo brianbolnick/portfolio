@@ -7597,24 +7597,34 @@
    "id": "maryRink",
    "name": "Charlotte Marie Rink",
    "aliases": [
+    "Charlotte Marie Linck",
     "Maria Rink",
     "Mary Bink",
     "Mary Rink"
    ],
    "sex": "F",
-   "summary": "Unmarried mother of Christian Carl (Charles Reissman), b. 1842 Kahla. Herself the illegitimate daughter of Sophie Magdalene, divorced Reißmann (C319).",
+   "summary": "Born illegitimate 17 May 1820 at Reinstädt near Kahla (S168): mother Sophie Magdalene Dorothee Weise, named father Johann Andreas Linck, a servant in Rudolstadt. Her mother married J. A. T. Reißmann of Kahla six months later (S167) and later divorced him. As Charlotte Marie Rink she had three illegitimate children in Kahla, 1842-1850; the first, Christian Carl (S166), is Charles Reissman. The later Rink spelling probably comes from the named father, Linck.",
    "events": [
     {
      "type": "birth",
-     "place": "Germany",
-     "status": "likely",
-     "source": "S144"
+     "date": "1820-05-17",
+     "place": "Reinstädt, Sachsen-Altenburg (Thuringia), Germany",
+     "status": "strongly_supported",
+     "source": "S168"
+    },
+    {
+     "type": "baptism",
+     "date": "1820-05-21",
+     "place": "Reinstädt",
+     "status": "strongly_supported",
+     "source": "S168"
     }
    ],
    "sources": [
     "S144",
     "S151",
-    "S166"
+    "S166",
+    "S168"
    ]
   },
   {
@@ -7742,17 +7752,74 @@
   },
   {
    "id": "sophieMagdaleneReissmann",
-   "name": "Sophie Magdalene (divorced Reißmann)",
+   "name": "Sophie Magdalene Dorothee Weise",
    "aliases": [
-    "Sophie Magdalene Dorothee Weise (probable)",
+    "Sophie Magdalene (divorced Reißmann)",
+    "Sophie Magdalene Dorothee Reißmann",
     "Sophie Magdalene Reißmann"
    ],
    "sex": "F",
-   "summary": "Of Kahla; mother of Charlotte Marie Rink (illegitimate), grandmother of Charles Reissman. Maiden name not stated; 'Reißmann' read at 65% by the blind read (C319). Probably Sophie Magdalene Dorothee Weise of Reinstädt, who married Johann August Theodor Reißmann of Kahla on 28 Nov 1820 (S167); he had a new wife by 1838, fitting a divorce. Not yet proven; Charlotte's own baptism not found (C321).",
-   "events": [],
+   "summary": "Fifth child and third daughter of Johann Heinrich Weise of Reinstädt. Mother of the illegitimate Charlotte Marie (b. 17 May 1820, S168). Married Johann August Theodor Reißmann, a fancy-goods dealer of Kahla, on 28 Nov 1820 (S167), with children 1822-25; divorced by 1842, when the Kahla register called her 'divorced Reißmann' (S166).",
+   "events": [
+    {
+     "type": "marriage",
+     "date": "1820-11-28",
+     "place": "Reinstädt",
+     "status": "documented",
+     "source": "S167"
+    }
+   ],
    "sources": [
     "S166",
-    "S167"
+    "S167",
+    "S168"
+   ]
+  },
+  {
+   "id": "johannAndreasLinck",
+   "name": "Johann Andreas Linck",
+   "aliases": [
+    "Johann Andreas Rinck (possible spelling)"
+   ],
+   "sex": "M",
+   "summary": "Named as father of the illegitimate Charlotte Marie in the Reinstädt baptism of 1820 (S168): a servant to the court marshal von Wurmb in Rudolstadt. The register reads Linck (Codex 97% L); his daughter later used Rink.",
+   "events": [
+    {
+     "type": "residence",
+     "date": "1820",
+     "place": "Rudolstadt",
+     "status": "documented",
+     "source": "S168"
+    }
+   ],
+   "sources": [
+    "S168"
+   ]
+  },
+  {
+   "id": "johannHeinrichWeise",
+   "name": "Johann Heinrich Weise",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Resident (Einwohner) of Reinstädt. Father of Sophie Magdalene Dorothee Weise, his fifth child and third daughter (S167, S168). Possibly the Johann Heinrich Weise buried 17 May 1821, aged about 79 (index only).",
+   "events": [
+    {
+     "type": "residence",
+     "date": "1820",
+     "place": "Reinstädt",
+     "status": "documented",
+     "source": "S167"
+    },
+    {
+     "type": "burial",
+     "date": "1821-05-17",
+     "place": "Reinstädt (Geunitz parish)",
+     "status": "candidate"
+    }
+   ],
+   "sources": [
+    "S167",
+    "S168"
    ]
   }
  ],
@@ -10115,9 +10182,25 @@
    "parent": "sophieMagdaleneReissmann",
    "child": "maryRink",
    "parent_kind": "biological",
-   "status": "likely",
-   "basis": "original_record",
+   "status": "strongly_supported",
+   "basis": "Mother named in Charlotte's own 1820 baptism (S168), and again in her son's 1842 baptism as 'divorced Reißmann' (S166); the 1820 marriage (S167) ties the Weise and Reißmann names to the same woman (same father, same birth-order description).",
    "note": "Stated in her son's 1842 baptism entry (C319); one document."
+  },
+  {
+   "type": "parent",
+   "parent": "johannAndreasLinck",
+   "child": "maryRink",
+   "status": "likely",
+   "basis": "Named as father in the baptism register (S168); paternity of an illegitimate child rests on the register's statement alone.",
+   "note": "C323"
+  },
+  {
+   "type": "parent",
+   "parent": "johannHeinrichWeise",
+   "child": "sophieMagdaleneReissmann",
+   "status": "documented",
+   "basis": "Named as her father in two original records read (S167 marriage, S168 her daughter's baptism), each with a blind second read.",
+   "note": "C323"
   }
  ],
  "sources": [
@@ -11377,6 +11460,11 @@
   {
    "id": "S167",
    "title": "Geunitz/Reinstädt (Pfarrei Könitz) Lutheran marriages 1820, church-book duplicate, no. 7: 28 Nov 1820, Reinstädt, Johann August Theodor Reißmann, citizen and Galanteriehändler (fancy-goods dealer) in Kahla, son of Mstr. Johann Heinrich Adolph Reißmann, citizen of Kahla, x Sophie Magdalene Dorothee Weise, 5th child and 3rd daughter of Johann Heinrich Weise of Reinstädt",
+   "year": 1820
+  },
+  {
+   "id": "S168",
+   "title": "Reinstädt/Geunitz Lutheran baptisms 1820, church-book duplicate, p. 68 no. 5: Charlotte Marie, illegitimate, born 17 May 1820 2 a.m., baptized 21 May 1820 at Reinstädt by the pastor. Father named: Johann Andreas Linck, servant (Bedienter) to the court marshal von Wurmb in Rudolstadt. Mother: Sophie Magdalene Dorothee Weise, legitimate 5th child and 3rd daughter of Johann Heinrich Weise, resident of Reinstädt. Godmother Anne Marie Köhler, wife of Johann Andreas(?) Köhler of Reinstädt.",
    "year": 1820
   }
  ]
