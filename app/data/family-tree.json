@@ -4267,8 +4267,8 @@
      "type": "baptism",
      "date": "24 Jul 1744",
      "place": "Aixheim, Wuerttemberg, Germany",
-     "status": "likely",
-     "source": "S64",
+     "status": "documented",
+     "source": "S161",
      "geo": [
       48.1,
       8.73
@@ -4278,8 +4278,8 @@
      "type": "marriage",
      "date": "30 May 1768",
      "place": "Aixheim, Wuerttemberg, Germany",
-     "status": "likely",
-     "source": "S65",
+     "status": "documented",
+     "source": "S162",
      "geo": [
       48.1,
       8.73
@@ -4287,6 +4287,8 @@
     }
    ],
    "sources": [
+    "S161",
+    "S162",
     "S64",
     "S65"
    ]
@@ -4299,6 +4301,7 @@
    "summary": "Indexed maiden surname Pfriender; may be an extraction default.",
    "events": [],
    "sources": [
+    "S162",
     "S65"
    ]
   },
@@ -4337,6 +4340,7 @@
    "sources": [
     "S157",
     "S158",
+    "S161",
     "S64",
     "S65"
    ]
@@ -4349,6 +4353,7 @@
    "summary": "",
    "events": [],
    "sources": [
+    "S161",
     "S64",
     "S65"
    ]
@@ -8695,17 +8700,17 @@
    "type": "parent",
    "parent": "georgPfriender1709",
    "child": "jakobPfriender1744",
-   "status": "likely",
-   "basis": "secondary_compilation",
-   "note": "1744 baptism index names Georg Pfriender and Francisca Schneider; only Jakob baptism in Aixheim 1730-1750."
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "1744 baptism original read (C316); only Jakob Pfriender in the Aixheim index 1735-52; marriage 1768 names no parents."
   },
   {
    "type": "parent",
    "parent": "franciscaSchneider",
    "child": "jakobPfriender1744",
-   "status": "likely",
-   "basis": "secondary_compilation",
-   "note": "1744 baptism index."
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "1744 baptism original read (C316); only Jakob Pfriender in the Aixheim index 1735-52; marriage 1768 names no parents."
   },
   {
    "type": "parent",
@@ -11230,6 +11235,16 @@
    "id": "S160",
    "title": "Aixheim Catholic parish register M 0523 B 001, burials ('Liber eorum qui ... dormierunt', from 14 Jan 1749), image 164: 'Mathias Pfriender pater Georgii Pfriender', [16 or 26] January 1751; note above: 'Maria Schneckenburger[in], Agatha Lehmann[in]'",
    "year": 1749
+  },
+  {
+   "id": "S161",
+   "title": "Aixheim Catholic parish register M 0523 B 001 (baptisms), image 49: 24 Jul 1744 Jacobus, legitimate son of Georgius Pfriender and Francisca Schneiderin; godparents Joannes Effinger and Margaretha Liebermännin",
+   "year": 1744
+  },
+  {
+   "id": "S162",
+   "title": "Aixheim Catholic parish register M 0523 B 001 (marriages), image 143: honestus juvenis Jacobus Pfriender and pudica virgo Agnes Pfrienderin; sponsalia 14 May, banns 16, 24, 30 [May] 1768; priest Franciscus Mayer; witnesses Matthaeus Pfriender and Maria Schneckenburgerin",
+   "year": 1768
   }
  ]
 }
