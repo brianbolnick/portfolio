@@ -8339,6 +8339,17 @@
       48.1,
       8.73
      ]
+    },
+    {
+     "type": "marriage",
+     "date": "26 May 1743",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "documented",
+     "source": "S200",
+     "geo": [
+      48.1,
+      8.73
+     ]
     }
    ],
    "sources": []
@@ -8349,7 +8360,19 @@
    "aliases": [],
    "sex": "F",
    "summary": "Wife of Philipp Gulden; mother of Jakob Gulden (register fol. 125).",
-   "events": [],
+   "events": [
+    {
+     "type": "marriage",
+     "date": "26 May 1743",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "documented",
+     "source": "S200",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    }
+   ],
    "sources": []
   },
   {
@@ -8376,7 +8399,19 @@
    "aliases": [],
    "sex": "M",
    "summary": "Weaver in Aixheim; father of Aloys Effinger (fol. 19).",
-   "events": [],
+   "events": [
+    {
+     "type": "marriage",
+     "date": "16 Jul 1747",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "documented",
+     "source": "S201",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    }
+   ],
    "sources": []
   },
   {
@@ -8385,7 +8420,19 @@
    "aliases": [],
    "sex": "F",
    "summary": "Mother of Aloys Effinger (fol. 19, geb. Hollin).",
-   "events": [],
+   "events": [
+    {
+     "type": "marriage",
+     "date": "16 Jul 1747",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "documented",
+     "source": "S201",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    }
+   ],
    "sources": []
   },
   {
@@ -8408,6 +8455,13 @@
      "place": "Dotternhausen, Wuerttemberg",
      "status": "likely",
      "source": "S186"
+    },
+    {
+     "type": "marriage",
+     "date": "23 Apr 1747",
+     "place": "Dotternhausen, Wuerttemberg",
+     "status": "likely",
+     "source": "S193"
     }
    ],
    "sources": []
@@ -8427,6 +8481,13 @@
      "place": "Dotternhausen, Wuerttemberg",
      "status": "likely",
      "source": "S187"
+    },
+    {
+     "type": "marriage",
+     "date": "23 Apr 1747",
+     "place": "Dotternhausen, Wuerttemberg",
+     "status": "likely",
+     "source": "S193"
     }
    ],
    "sources": []
@@ -8465,6 +8526,13 @@
      "place": "Weigheim, Wuerttemberg",
      "status": "likely",
      "source": "S184"
+    },
+    {
+     "type": "marriage",
+     "date": "31 May 1745",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "documented",
+     "source": "S203"
     }
    ],
    "sources": []
@@ -8482,6 +8550,13 @@
      "place": "Weigheim, Wuerttemberg",
      "status": "likely",
      "source": "S178"
+    },
+    {
+     "type": "marriage",
+     "date": "31 May 1745",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "documented",
+     "source": "S203"
     }
    ],
    "sources": []
@@ -8604,6 +8679,13 @@
      "place": "Weigheim, Wuerttemberg",
      "status": "likely",
      "source": "S183"
+    },
+    {
+     "type": "baptism",
+     "date": "18 Jan 1692",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "documented",
+     "source": "S204"
     }
    ],
    "sources": []
@@ -8649,7 +8731,15 @@
    "aliases": [],
    "sex": "M",
    "summary": "Father of Michael Held (bapt. 29 Sep 1717, Weigheim; C340).",
-   "events": [],
+   "events": [
+    {
+     "type": "marriage",
+     "date": "11 Nov 1714",
+     "place": "Dauchingen (betrothal), entered at Weigheim",
+     "status": "documented",
+     "source": "S202"
+    }
+   ],
    "sources": []
   },
   {
@@ -8657,8 +8747,16 @@
    "name": "Anna Lauffer",
    "aliases": [],
    "sex": "F",
-   "summary": "Mother of Michael Held (bapt. 1717; C340).",
-   "events": [],
+   "summary": "Mother of Michael Held (bapt. 1717; C340). Of Dauchingen (1714 marriage, C349).",
+   "events": [
+    {
+     "type": "marriage",
+     "date": "11 Nov 1714",
+     "place": "Dauchingen (betrothal), entered at Weigheim",
+     "status": "documented",
+     "source": "S202"
+    }
+   ],
    "sources": []
   },
   {
@@ -8667,7 +8765,22 @@
    "aliases": [],
    "sex": "M",
    "summary": "Father of Joannes Sauter (bapt. 2 Feb 1719, Dotternhausen; C341).",
-   "events": [],
+   "events": [
+    {
+     "type": "baptism",
+     "date": "17 Mar 1681",
+     "place": "Dotternhausen, Wuerttemberg",
+     "status": "likely",
+     "source": "S194"
+    },
+    {
+     "type": "marriage",
+     "date": "5 Jul 1705",
+     "place": "Dotternhausen, Wuerttemberg",
+     "status": "likely",
+     "source": "S195"
+    }
+   ],
    "sources": []
   },
   {
@@ -8676,7 +8789,22 @@
    "aliases": [],
    "sex": "F",
    "summary": "Mother of Joannes Sauter (bapt. 1719; C341).",
-   "events": [],
+   "events": [
+    {
+     "type": "baptism",
+     "date": "4 Mar 1685",
+     "place": "Dotternhausen, Wuerttemberg",
+     "status": "likely",
+     "source": "S196"
+    },
+    {
+     "type": "marriage",
+     "date": "5 Jul 1705",
+     "place": "Dotternhausen, Wuerttemberg",
+     "status": "likely",
+     "source": "S195"
+    }
+   ],
    "sources": []
   },
   {
@@ -8685,7 +8813,15 @@
    "aliases": [],
    "sex": "M",
    "summary": "Father of Anna Sengle (bapt. 17 Feb 1722, Dotternhausen; C341).",
-   "events": [],
+   "events": [
+    {
+     "type": "marriage",
+     "date": "21 Nov 1707",
+     "place": "Dotternhausen, Wuerttemberg",
+     "status": "likely",
+     "source": "S198"
+    }
+   ],
    "sources": []
   },
   {
@@ -8693,8 +8829,23 @@
    "name": "Regina Effinger",
    "aliases": [],
    "sex": "F",
-   "summary": "Mother of Anna Sengle (bapt. 1722; C341). Surname read Efingerin by Claude, Feigerin by Codex (C345).",
-   "events": [],
+   "summary": "Mother of Anna Sengle (bapt. 1722). Married Christian Singlin 21 Nov 1707 as \"Regina Evingerin\", which settles the surname (C347).",
+   "events": [
+    {
+     "type": "baptism",
+     "date": "15 Dec 1688",
+     "place": "Dotternhausen, Wuerttemberg",
+     "status": "likely",
+     "source": "S197"
+    },
+    {
+     "type": "marriage",
+     "date": "21 Nov 1707",
+     "place": "Dotternhausen, Wuerttemberg",
+     "status": "likely",
+     "source": "S198"
+    }
+   ],
    "sources": []
   },
   {
@@ -8748,6 +8899,135 @@
    "aliases": [],
    "sex": "F",
    "summary": "Mother of Victoria Hofstetter (C344).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "melchiorSauter",
+   "name": "Melchior Sauter",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Of Dotternhausen; father of Josephus (bapt. 1681; C346).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "annaBayer",
+   "name": "Anna Bayer",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Josephus Sauter (bapt. 1681; \"Bayrin\"; C346).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "michaelKleiber",
+   "name": "Michael Kleiber",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Of Dotternhausen; father of Regina (bapt. 1685; C346).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "annaWeinmann",
+   "name": "Anna Weinmann",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Regina Kleiber (bapt. 1685; \"Weinmännin\"; C346).",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "gallusEffinger",
+   "name": "Gallus Effinger",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Of Dotternhausen; married Anna Moser 1669; father of the twins Anna and Regina (1688; C347).",
+   "events": [
+    {
+     "type": "marriage",
+     "date": "22 Nov 1669",
+     "place": "Dotternhausen, Wuerttemberg",
+     "status": "likely",
+     "source": "S199"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "annaMoser",
+   "name": "Anna Moser",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Wife of Gallus Effinger (m. 1669); mother of Regina (1688; C347).",
+   "events": [
+    {
+     "type": "marriage",
+     "date": "22 Nov 1669",
+     "place": "Dotternhausen, Wuerttemberg",
+     "status": "likely",
+     "source": "S199"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "paulusBertsche",
+   "name": "Paulus Bertsche",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Of Weigheim; bapt. 8 Jan 1661; married Anna Häusser 18 Nov 1685; father of Franz (1692). C350.",
+   "events": [
+    {
+     "type": "baptism",
+     "date": "8 Jan 1661",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "likely",
+     "source": "S206"
+    },
+    {
+     "type": "marriage",
+     "date": "18 Nov 1685",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "documented",
+     "source": "S205"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "annaHaeusser",
+   "name": "Anna Häusser",
+   "aliases": [],
+   "sex": "F",
+   "summary": "From Hofen[?]; married Paulus Bertsche 1685; mother of Franz (1692). C350.",
+   "events": [
+    {
+     "type": "marriage",
+     "date": "18 Nov 1685",
+     "place": "Weigheim, Wuerttemberg",
+     "status": "documented",
+     "source": "S205"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "joannesBertsche1661",
+   "name": "Joannes Bertsche",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of Paulus Bertsche (bapt. 1661). C350.",
+   "events": [],
+   "sources": []
+  },
+  {
+   "id": "mariaBurkhart",
+   "name": "Maria Burkhart",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Paulus Bertsche (bapt. 1661). C350.",
    "events": [],
    "sources": []
   }
@@ -11352,18 +11632,18 @@
    "parent": "joannesHeld",
    "child": "michaelHeld",
    "parent_kind": "biological",
-   "status": "likely",
+   "status": "strongly_supported",
    "basis": "original_record",
-   "note": "1717 baptism; date matches fol. 165 pencil note; unexplained cross under the name (C340)."
+   "note": "1717 baptism, register pencil birth date, Joannes Held witness at the 1745 wedding (C340, C349)."
   },
   {
    "type": "parent",
    "parent": "annaLauffer",
    "child": "michaelHeld",
    "parent_kind": "biological",
-   "status": "likely",
+   "status": "strongly_supported",
    "basis": "original_record",
-   "note": "Same as father (C340)."
+   "note": "1717 baptism, register pencil birth date, Joannes Held witness at the 1745 wedding (C340, C349)."
   },
   {
    "type": "parent",
@@ -11454,6 +11734,96 @@
    "status": "likely",
    "basis": "index",
    "note": "Baptism and marriage indexes agree (C344)."
+  },
+  {
+   "type": "parent",
+   "parent": "melchiorSauter",
+   "child": "josephSauter",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Baptism read; identity with the 1705 bride/groom by name, parish and age (C346)."
+  },
+  {
+   "type": "parent",
+   "parent": "annaBayer",
+   "child": "josephSauter",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Baptism read; identity with the 1705 bride/groom by name, parish and age (C346)."
+  },
+  {
+   "type": "parent",
+   "parent": "michaelKleiber",
+   "child": "reginaKleiber",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Baptism read; identity with the 1705 bride/groom by name, parish and age (C346)."
+  },
+  {
+   "type": "parent",
+   "parent": "annaWeinmann",
+   "child": "reginaKleiber",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Baptism read; identity with the 1705 bride/groom by name, parish and age (C346)."
+  },
+  {
+   "type": "parent",
+   "parent": "gallusEffinger",
+   "child": "reginaEffinger",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "1688 baptism read; identity with the 1707 bride by name, parish and age (C347)."
+  },
+  {
+   "type": "parent",
+   "parent": "annaMoser",
+   "child": "reginaEffinger",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "1688 baptism read; identity with the 1707 bride by name, parish and age (C347)."
+  },
+  {
+   "type": "parent",
+   "parent": "paulusBertsche",
+   "child": "franzBertsche",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "1692 baptism matches register birth date (C350)."
+  },
+  {
+   "type": "parent",
+   "parent": "annaHaeusser",
+   "child": "franzBertsche",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "1692 baptism matches register birth date (C350)."
+  },
+  {
+   "type": "parent",
+   "parent": "joannesBertsche1661",
+   "child": "paulusBertsche",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "1661 baptism; identity with the 1685 groom by name, parish and age (C350)."
+  },
+  {
+   "type": "parent",
+   "parent": "mariaBurkhart",
+   "child": "paulusBertsche",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "1661 baptism; identity with the 1685 groom by name, parish and age (C350)."
   }
  ],
  "sources": [
@@ -12829,6 +13199,76 @@
    "id": "S192",
    "title": "FamilySearch index: marriage, Sebastian Fleig and Maria Anna Kienz, Grafenhausen, 11 Jul 1814",
    "year": 1814
+  },
+  {
+   "id": "S193",
+   "title": "Marriage, Joannes Sauter (widower) and Anna Singlin, Dotternhausen, 23 Apr 1747",
+   "year": 1747
+  },
+  {
+   "id": "S194",
+   "title": "Baptism, Josephus Sauter, Dotternhausen, 17 Mar 1681",
+   "year": 1681
+  },
+  {
+   "id": "S195",
+   "title": "Marriage, Josephus Sauter and Regina Klaiberin, Dotternhausen, 5 Jul 1705",
+   "year": 1705
+  },
+  {
+   "id": "S196",
+   "title": "Baptism, Regina Klaiber, Dotternhausen, 4 Mar 1685",
+   "year": 1685
+  },
+  {
+   "id": "S197",
+   "title": "Baptism, twins Anna and Regina Effinger, Dotternhausen, 15 Dec 1688",
+   "year": 1688
+  },
+  {
+   "id": "S198",
+   "title": "Marriage, Christianus Singlin and Regina Evingerin, Dotternhausen, 21 Nov 1707",
+   "year": 1707
+  },
+  {
+   "id": "S199",
+   "title": "Marriage, Gallus Effinger and Anna Moserin, Dotternhausen, 22 Nov 1669",
+   "year": 1669
+  },
+  {
+   "id": "S200",
+   "title": "Marriage, Philippus Guldin and Maria Efingerin, Aixheim, 26 May 1743",
+   "year": 1743
+  },
+  {
+   "id": "S201",
+   "title": "Marriage, Josephus Efinger and Anna Hollin, Aixheim, 16 Jul 1747",
+   "year": 1747
+  },
+  {
+   "id": "S202",
+   "title": "Marriage, Joannes Held and Anna Laufferin of Dauchingen, 11 Nov 1714",
+   "year": 1714
+  },
+  {
+   "id": "S203",
+   "title": "Marriage, Michael Held and Catharina Sne[e]rin, Weigheim, 31 May 1745",
+   "year": 1745
+  },
+  {
+   "id": "S204",
+   "title": "Baptism, Franciscus Antonius Bertschi, Weigheim, 18 Jan 1692",
+   "year": 1692
+  },
+  {
+   "id": "S205",
+   "title": "Marriage, Paulus Bertsche and Anna Häusserin, Weigheim, 18 Nov 1685",
+   "year": 1685
+  },
+  {
+   "id": "S206",
+   "title": "Baptism, Paulus Bertsche, Weigheim, 8 Jan 1661",
+   "year": 1661
   }
  ]
 }
