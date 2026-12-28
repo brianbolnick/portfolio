@@ -1,353 +1,546 @@
-import { useMemo, useState } from "react";
-import type { FamilyDataset, ParentLink, Person } from "./types";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import {
+  BRANCH_PALETTES,
+  formatLifeSpan,
+  getBranchPalette,
+  initialsOf,
+  primaryPortraitOf,
+  relationshipToRoot,
+} from "./helpers";
+import type { Confidence, FamilyDataset, Person } from "./types";
+
+export interface FanFocusRequest {
+  personId: string;
+  nonce: number;
+}
 
 interface FanChartProps {
   data: FamilyDataset;
   selectedId: string | null;
+  maxGenLimit: number;
+  branchFilter: string | null;
+  focusRequest: FanFocusRequest | null;
+  zoomPct: number;
+  onZoomPctChange: (pct: number) => void;
+  fitNonce: number;
+  zoomStepNonce: { delta: number; nonce: number } | null;
   onSelectPerson: (id: string) => void;
-  onSelectEmptySlot: (ahnentafel: number, child: Person, role: "father" | "mother") => void;
 }
 
-const BRANCH_COLORS: Record<string, { base: string; soft: string; stroke: string }> = {
-  root: { base: "#fef3c7", soft: "#fde68a", stroke: "#f59e0b" },
-  bolnick: { base: "#3b82f6", soft: "#1d4ed8", stroke: "#93c5fd" },
-  stone: { base: "#10b981", soft: "#047857", stroke: "#6ee7b7" },
-  pfriender: { base: "#f59e0b", soft: "#b45309", stroke: "#fcd34d" },
-  "larosa-pileri": { base: "#ec4899", soft: "#be185d", stroke: "#f9a8d4" },
-};
-
-function branchForAhn(n: number): string {
-  if (n === 1) return "root";
-  let cur = n;
-  while (cur > 7) cur = Math.floor(cur / 2);
-  if (cur === 2 || cur === 4) return "bolnick";
-  if (cur === 5) return "stone";
-  if (cur === 3 || cur === 6) return "pfriender";
-  if (cur === 7) return "larosa-pileri";
-  return "root";
+interface WedgeItem {
+  ahn: number;
+  gen: number;
+  a0: number; // degrees from 12 o'clock (-105..+105)
+  a1: number;
+  r0: number;
+  r1: number;
+  person: Person;
+  conf: Confidence;
+  fill: string;
+  fillHover: string;
+  ink: string;
 }
 
-function polarToCartesian(cx: number, cy: number, r: number, angleDeg: number) {
-  const rad = ((angleDeg - 90) * Math.PI) / 180;
+const START_ANGLE = -102;
+const END_ANGLE = 102;
+const TOTAL_SPAN = END_ANGLE - START_ANGLE; // 204 deg crisp museum fan
+
+function ringBounds(gen: number): [number, number] {
+  // Gen 2 starts right outside center medallion (r=64)
+  if (gen === 2) return [66, 134];
+  if (gen === 3) return [136, 212];
+  if (gen === 4) return [214, 298];
+  const base = 300 + (gen - 5) * 90;
+  return [base, base + 88];
+}
+
+function polar(cx: number, cy: number, r: number, angleDegFromTop: number) {
+  const rad = ((angleDegFromTop - 90) * Math.PI) / 180;
   return { x: cx + r * Math.cos(rad), y: cy + r * Math.sin(rad) };
 }
 
-function arcPath(cx: number, cy: number, rInner: number, rOuter: number, startAngle: number, endAngle: number) {
-  const p1 = polarToCartesian(cx, cy, rOuter, startAngle);
-  const p2 = polarToCartesian(cx, cy, rOuter, endAngle);
-  const p3 = polarToCartesian(cx, cy, rInner, endAngle);
-  const p4 = polarToCartesian(cx, cy, rInner, startAngle);
-  const large = endAngle - startAngle > 180 ? 1 : 0;
+function describeArcWedge(cx: number, cy: number, r0: number, r1: number, a0: number, a1: number): string {
+  const p0 = polar(cx, cy, r1, a0);
+  const p1 = polar(cx, cy, r1, a1);
+  const p2 = polar(cx, cy, r0, a1);
+  const p3 = polar(cx, cy, r0, a0);
+  const large = a1 - a0 > 180 ? 1 : 0;
   return [
-    `M ${p1.x.toFixed(2)} ${p1.y.toFixed(2)}`,
-    `A ${rOuter} ${rOuter} 0 ${large} 1 ${p2.x.toFixed(2)} ${p2.y.toFixed(2)}`,
-    `L ${p3.x.toFixed(2)} ${p3.y.toFixed(2)}`,
-    `A ${rInner} ${rInner} 0 ${large} 0 ${p4.x.toFixed(2)} ${p4.y.toFixed(2)}`,
+    `M ${p0.x.toFixed(2)} ${p0.y.toFixed(2)}`,
+    `A ${r1} ${r1} 0 ${large} 1 ${p1.x.toFixed(2)} ${p1.y.toFixed(2)}`,
+    `L ${p2.x.toFixed(2)} ${p2.y.toFixed(2)}`,
+    `A ${r0} ${r0} 0 ${large} 0 ${p3.x.toFixed(2)} ${p3.y.toFixed(2)}`,
     "Z",
   ].join(" ");
 }
 
-function yearSpan(p: Person): string {
-  const b = p.birth?.date?.match(/\d{4}/)?.[0];
-  const d = p.death?.date?.match(/\d{4}/)?.[0];
-  if (p.living) return "living";
-  if (b && d) return `${b}–${d}`;
-  if (b) return `b. ${b}`;
-  if (d) return `d. ${d}`;
-  return "";
-}
+export function FanChart({
+  data,
+  selectedId,
+  maxGenLimit,
+  branchFilter,
+  focusRequest,
+  onZoomPctChange,
+  fitNonce,
+  zoomStepNonce,
+  onSelectPerson,
+}: FanChartProps) {
+  const containerRef = useRef<HTMLDivElement | null>(null);
+  const [transform, setTransform] = useState({ x: 0, y: 0, k: 0.48 });
+  const [isAnimating, setIsAnimating] = useState(false);
+  const [hovered, setHovered] = useState<{
+    person: Person;
+    clientX: number;
+    clientY: number;
+  } | null>(null);
 
-export function FanChart({ data, selectedId, onSelectPerson, onSelectEmptySlot }: FanChartProps) {
-  const maxAvailableGen = useMemo(() => {
-    const gens = Object.values(data.people).map((p) => p.generation || 1);
-    return Math.max(4, Math.min(15, Math.max(...gens)));
-  }, [data.people]);
+  const dragRef = useRef<{
+    dragging: boolean;
+    moved: boolean;
+    startX: number;
+    startY: number;
+    origX: number;
+    origY: number;
+  }>({ dragging: false, moved: false, startX: 0, startY: 0, origX: 0, origY: 0 });
 
-  const [maxGen, setMaxGen] = useState<number>(Math.min(9, maxAvailableGen));
-  const [hovered, setHovered] = useState<{ label: string; sub: string; conf?: string } | null>(null);
-
-  const byAhn = useMemo(() => {
-    const m = new Map<number, Person>();
+  const { wedges, byIdWedge, maxPopulatedGen } = useMemo(() => {
+    const byAhn = new Map<number, Person>();
+    let maxG = 1;
     for (const p of Object.values(data.people)) {
-      if (p.ahnentafel) m.set(p.ahnentafel, p);
+      if (p.ahnentafel && p.ahnentafel >= 1) {
+        byAhn.set(p.ahnentafel, p);
+        if (p.generation > maxG) maxG = p.generation;
+      }
     }
-    return m;
-  }, [data.people]);
 
-  const linkToParent = useMemo(() => {
-    const m = new Map<string, ParentLink>();
+    const linkByParent = new Map<string, Confidence>();
     for (const l of data.links) {
-      if (l.confidence !== "disproven") m.set(l.parent_id, l);
-    }
-    return m;
-  }, [data.links]);
-
-  const cx = 500;
-  const cy = 530;
-  const totalSpanDeg = 230;
-  const startBaseDeg = -totalSpanDeg / 2;
-
-  const ringRadii = useMemo(() => {
-    const radii: Array<[number, number]> = [[0, 48]];
-    let r = 51;
-    const totalAvail = 435;
-    const count = Math.max(1, maxGen - 1);
-    const weights = Array.from({ length: count }, (_, i) => Math.max(0.55, 1.35 - i * 0.08));
-    const sumW = weights.reduce((a, b) => a + b, 0);
-    for (let i = 0; i < count; i++) {
-      const w = (weights[i] / sumW) * totalAvail;
-      radii.push([r, r + Math.max(14, w - 2.2)]);
-      r += w;
-    }
-    return radii;
-  }, [maxGen]);
-
-  const wedges = useMemo(() => {
-    const out: Array<{
-      ahn: number;
-      gen: number;
-      person: Person | null;
-      child: Person | null;
-      role: "father" | "mother";
-      branch: string;
-      rIn: number;
-      rOut: number;
-      a0: number;
-      a1: number;
-      conf: string;
-    }> = [];
-
-    for (let g = 2; g <= maxGen; g++) {
-      const count = 1 << (g - 1);
-      const step = totalSpanDeg / count;
-      const [rIn, rOut] = ringRadii[g - 1];
-      const slotSet = new Set<number>();
-      for (const ahn of byAhn.keys()) {
-        const genOf = Math.floor(Math.log2(ahn)) + 1;
-        if (genOf === g) slotSet.add(ahn);
-        if (genOf === g - 1) {
-          slotSet.add(ahn * 2);
-          slotSet.add(ahn * 2 + 1);
-        }
-      }
-      const sortedSlots = Array.from(slotSet).sort((a, b) => a - b);
-      for (const ahn of sortedSlots) {
-        const i = ahn - count;
-        const person = byAhn.get(ahn) ?? null;
-        const child = byAhn.get(Math.floor(ahn / 2)) ?? null;
-        if (!person && !child) continue;
-        const pad = Math.min(0.35, step * 0.08);
-        const a0 = startBaseDeg + i * step + pad;
-        const a1 = startBaseDeg + (i + 1) * step - pad;
-        const branch = person?.branch && person.branch !== "root" ? person.branch : branchForAhn(ahn);
-        const link = person ? linkToParent.get(person.id) : undefined;
-        out.push({
-          ahn,
-          gen: g,
-          person,
-          child,
-          role: ahn % 2 === 0 ? "father" : "mother",
-          branch,
-          rIn,
-          rOut,
-          a0,
-          a1,
-          conf: link?.confidence ?? (person ? "lead" : "missing"),
-        });
+      if (l.confidence !== "disproven") {
+        linkByParent.set(l.parent_id, l.confidence);
       }
     }
-    return out;
-  }, [maxGen, ringRadii, byAhn, linkToParent]);
 
-  const rootPerson = byAhn.get(1);
+    const list: WedgeItem[] = [];
+    const byId = new Map<string, WedgeItem>();
+
+    for (const [ahn, person] of byAhn.entries()) {
+      if (ahn === 1) continue;
+      const gen = person.generation;
+      if (gen > maxGenLimit) continue;
+      if (branchFilter && person.branch !== branchFilter && gen >= 3) continue;
+
+      const slots = Math.pow(2, gen - 1);
+      const idx = ahn - slots;
+      if (idx < 0 || idx >= slots) continue;
+
+      const step = TOTAL_SPAN / slots;
+      const a0 = START_ANGLE + idx * step;
+      const a1 = a0 + step;
+      const [r0, r1] = ringBounds(gen);
+
+      const pal = getBranchPalette(person);
+      // Subtle lightening in deeper rings so outer generations feel airy like parchment strata
+      const item: WedgeItem = {
+        ahn,
+        gen,
+        a0,
+        a1,
+        r0,
+        r1,
+        person,
+        conf: linkByParent.get(person.id) ?? "proven",
+        fill: gen >= 7 ? pal.fillSoft : pal.fill,
+        fillHover: pal.fillHover,
+        ink: pal.ink,
+      };
+      list.push(item);
+      byId.set(person.id, item);
+    }
+
+    list.sort((a, b) => a.gen - b.gen || a.ahn - b.ahn);
+    return { wedges: list, byIdWedge: byId, maxPopulatedGen: Math.min(maxG, maxGenLimit) };
+  }, [data.people, data.links, maxGenLimit, branchFilter]);
+
+  const fitCanvas = useCallback(
+    (animate = true) => {
+      const el = containerRef.current;
+      if (!el) return;
+      const rect = el.getBoundingClientRect();
+      const [, outerR] = ringBounds(Math.max(4, maxPopulatedGen));
+      // Fan extends left/right by outerR * sin(102°) ≈ outerR, up by outerR, down by outerR * cos(102°) + hub ≈ 180
+      const contentW = outerR * 2.04;
+      const contentH = outerR * 1.24 + 90;
+      const padX = rect.width * 0.88;
+      const padY = (rect.height - 110) * 0.9;
+      const k = Math.max(0.18, Math.min(1.25, Math.min(padX / contentW, padY / contentH)));
+      // Place hub (0,0) in lower-middle of screen so the 204° upward fan centers harmoniously
+      const cx = rect.width / 2;
+      const cy = rect.height * 0.5 + outerR * k * 0.34;
+      if (animate) {
+        setIsAnimating(true);
+        window.setTimeout(() => setIsAnimating(false), 380);
+      }
+      setTransform({ x: cx, y: cy, k });
+    },
+    [maxPopulatedGen]
+  );
+
+  useEffect(() => {
+    fitCanvas(false);
+    const onResize = () => fitCanvas(false);
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
+  }, [fitCanvas]);
+
+  useEffect(() => {
+    if (fitNonce > 0) fitCanvas(true);
+  }, [fitNonce, fitCanvas]);
+
+  useEffect(() => {
+    onZoomPctChange(Math.round(transform.k * 100));
+  }, [transform.k, onZoomPctChange]);
+
+  useEffect(() => {
+    if (!zoomStepNonce) return;
+    const el = containerRef.current;
+    if (!el) return;
+    const rect = el.getBoundingClientRect();
+    const anchorX = rect.width / 2;
+    const anchorY = rect.height / 2;
+    setIsAnimating(true);
+    window.setTimeout(() => setIsAnimating(false), 240);
+    setTransform((prev) => {
+      const factor = zoomStepNonce.delta > 0 ? 1.28 : 1 / 1.28;
+      const nextK = Math.max(0.15, Math.min(6.0, prev.k * factor));
+      const wx = (anchorX - prev.x) / prev.k;
+      const wy = (anchorY - prev.y) / prev.k;
+      return {
+        k: nextK,
+        x: anchorX - wx * nextK,
+        y: anchorY - wy * nextK,
+      };
+    });
+  }, [zoomStepNonce]);
+
+  // Smoothly focus onto a specific wedge when "Show in tree" is clicked
+  useEffect(() => {
+    if (!focusRequest) return;
+    const el = containerRef.current;
+    if (!el) return;
+    const rect = el.getBoundingClientRect();
+    // Shift slightly left of center if right card drawer is open on desktop
+    const targetScreenX = rect.width > 900 ? (rect.width - 430) * 0.52 : rect.width * 0.5;
+    const targetScreenY = rect.height * 0.48;
+
+    if (focusRequest.personId === "A-1") {
+      setIsAnimating(true);
+      window.setTimeout(() => setIsAnimating(false), 450);
+      setTransform({ x: targetScreenX, y: targetScreenY + 60, k: 0.95 });
+      return;
+    }
+
+    const w = byIdWedge.get(focusRequest.personId);
+    if (!w) return;
+    const midA = (w.a0 + w.a1) / 2;
+    const midR = (w.r0 + w.r1) / 2;
+    const pt = polar(0, 0, midR, midA);
+
+    // Choose zoom so even a Gen 12–13 thin wedge opens up wide enough to read clearly
+    const arcSpanRad = ((w.a1 - w.a0) * Math.PI) / 180;
+    const worldArcWidth = midR * arcSpanRad;
+    const desiredScreenWidth = Math.max(64, Math.min(150, worldArcWidth * 1.4));
+    const targetK = Math.max(0.75, Math.min(5.2, desiredScreenWidth / Math.max(6, worldArcWidth)));
+
+    setIsAnimating(true);
+    window.setTimeout(() => setIsAnimating(false), 460);
+    setTransform({
+      k: targetK,
+      x: targetScreenX - pt.x * targetK,
+      y: targetScreenY - pt.y * targetK,
+    });
+  }, [focusRequest, byIdWedge]);
+
+  // Native non-passive wheel listener for buttery cursor-centered trackpad & mouse zoom
+  useEffect(() => {
+    const el = containerRef.current;
+    if (!el) return;
+    const onWheel = (e: WheelEvent) => {
+      e.preventDefault();
+      const rect = el.getBoundingClientRect();
+      const mx = e.clientX - rect.left;
+      const my = e.clientY - rect.top;
+
+      // Trackpad two-finger pan vs pinch/scroll zoom
+      if (!e.ctrlKey && Math.abs(e.deltaX) > Math.abs(e.deltaY) * 0.8 && Math.abs(e.deltaX) > 2) {
+        setTransform((prev) => ({ ...prev, x: prev.x - e.deltaX, y: prev.y - e.deltaY }));
+        return;
+      }
+
+      const zoomIntensity = e.ctrlKey ? 0.011 : 0.0022;
+      const factor = Math.exp(-e.deltaY * zoomIntensity);
+      setTransform((prev) => {
+        const nextK = Math.max(0.15, Math.min(6.5, prev.k * factor));
+        const wx = (mx - prev.x) / prev.k;
+        const wy = (my - prev.y) / prev.k;
+        return {
+          k: nextK,
+          x: mx - wx * nextK,
+          y: my - wy * nextK,
+        };
+      });
+    };
+    el.addEventListener("wheel", onWheel, { passive: false });
+    return () => el.removeEventListener("wheel", onWheel);
+  }, []);
+
+  const rootPerson = data.people["A-1"];
+  const rootPortrait = rootPerson ? primaryPortraitOf(rootPerson) : null;
 
   return (
-    <div className="relative flex flex-col items-center">
-      <div className="mb-3 flex w-full flex-wrap items-center justify-between gap-3">
-        <div className="flex flex-wrap items-center gap-3 text-xs text-slate-300">
-          {Object.entries(data.branches).map(([key, b]) => (
-            <span key={key} className="inline-flex items-center gap-1.5">
-              <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: b.color }} />
-              {b.label.split("(")[0].trim()}
-            </span>
-          ))}
-          <span className="mx-1 text-slate-600">|</span>
-          <span className="inline-flex items-center gap-1.5 text-slate-400">
-            <span className="h-2.5 w-4 rounded-sm bg-slate-400/70" /> Proven
-          </span>
-          <span className="inline-flex items-center gap-1.5 text-slate-400">
-            <span
-              className="h-2.5 w-4 rounded-sm border border-slate-400/60"
-              style={{
-                backgroundImage:
-                  "repeating-linear-gradient(45deg, rgba(255,255,255,0.28) 0 2px, transparent 2px 5px)",
-              }}
-            />{" "}
-            Probable
-          </span>
-          <span className="inline-flex items-center gap-1.5 text-slate-400">
-            <span className="h-2.5 w-4 rounded-sm border border-dashed border-slate-500" /> Open slot
-          </span>
-        </div>
-
-        <div className="flex items-center gap-1.5 text-xs">
-          <span className="text-slate-400">Generations:</span>
-          {Array.from(new Set([5, 7, 9, 11, maxAvailableGen]))
-            .filter((g) => g <= Math.max(9, maxAvailableGen))
-            .sort((a, b) => a - b)
-            .map((g) => (
-              <button
-                key={g}
-                onClick={() => setMaxGen(g)}
-                className={`rounded-md px-2 py-1 font-medium transition ${
-                  maxGen === g
-                    ? "bg-slate-200 text-slate-900"
-                    : "bg-slate-800/80 text-slate-300 hover:bg-slate-700"
-                }`}
-              >
-                {g}
-              </button>
-            ))}
-        </div>
-      </div>
-
-      <div className="relative w-full overflow-hidden rounded-2xl border border-slate-800 bg-[#0a0d14] p-2">
-        {hovered && (
-          <div className="pointer-events-none absolute left-4 top-4 z-10 rounded-lg border border-slate-700/80 bg-slate-900/95 px-3 py-2 text-xs shadow-xl backdrop-blur">
-            <div className="font-semibold text-white">{hovered.label}</div>
-            <div className="text-slate-400">{hovered.sub}</div>
-            {hovered.conf && (
-              <div className="mt-0.5 text-[11px] uppercase tracking-wider text-amber-300">
-                Confidence: {hovered.conf}
-              </div>
-            )}
-          </div>
-        )}
-
-        <svg viewBox="0 0 1000 660" className="mx-auto h-auto max-h-[72vh] w-full select-none">
-          <defs>
-            <pattern id="agy-uncertain-stripes" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-              <rect width="8" height="8" fill="rgba(12,14,19,0.28)" />
-              <line x1="0" y1="0" x2="0" y2="8" stroke="rgba(255,255,255,0.22)" strokeWidth="3" />
-            </pattern>
-          </defs>
-
+    <div
+      ref={containerRef}
+      className="relative h-full w-full select-none overflow-hidden bg-[#FAF9F5] cursor-grab active:cursor-grabbing"
+      onPointerDown={(e) => {
+        if (e.button !== 0) return;
+        dragRef.current = {
+          dragging: true,
+          moved: false,
+          startX: e.clientX,
+          startY: e.clientY,
+          origX: transform.x,
+          origY: transform.y,
+        };
+      }}
+      onPointerMove={(e) => {
+        if (!dragRef.current.dragging) return;
+        const dx = e.clientX - dragRef.current.startX;
+        const dy = e.clientY - dragRef.current.startY;
+        if (Math.hypot(dx, dy) > 4) dragRef.current.moved = true;
+        setTransform((prev) => ({
+          ...prev,
+          x: dragRef.current.origX + dx,
+          y: dragRef.current.origY + dy,
+        }));
+      }}
+      onPointerUp={() => {
+        dragRef.current.dragging = false;
+      }}
+      onPointerLeave={() => {
+        dragRef.current.dragging = false;
+        setHovered(null);
+      }}
+    >
+      <svg className="h-full w-full">
+        <g
+          style={{
+            transform: `translate(${transform.x}px, ${transform.y}px) scale(${transform.k})`,
+            transition: isAnimating ? "transform 420ms cubic-bezier(0.22, 1, 0.36, 1)" : "none",
+          }}
+        >
           {wedges.map((w) => {
-            const d = arcPath(cx, cy, w.rIn, w.rOut, w.a0, w.a1);
+            const d = describeArcWedge(0, 0, w.r0, w.r1, w.a0, w.a1);
+            const isSel = selectedId === w.person.id;
+            const isHov = hovered?.person.id === w.person.id;
             const midA = (w.a0 + w.a1) / 2;
-            const midR = (w.rIn + w.rOut) / 2;
-            const pos = polarToCartesian(cx, cy, midR, midA);
-            const pal = BRANCH_COLORS[w.branch] ?? BRANCH_COLORS.root;
-            const isSel = w.person && selectedId === w.person.id;
-
-            if (!w.person) {
-              return (
-                <g
-                  key={w.ahn}
-                  className="cursor-pointer opacity-60 transition hover:opacity-100"
-                  onMouseEnter={() =>
-                    setHovered({
-                      label: `Unknown ${w.role} of ${w.child?.name ?? `A-${Math.floor(w.ahn / 2)}`}`,
-                      sub: `Slot A-${w.ahn} (Gen ${w.gen})`,
-                    })
-                  }
-                  onMouseLeave={() => setHovered(null)}
-                  onClick={() => w.child && onSelectEmptySlot(w.ahn, w.child, w.role)}
-                >
-                  <path d={d} fill="rgba(30,41,59,0.22)" stroke="#475569" strokeWidth="1.2" strokeDasharray="4 4" />
-                  {w.gen <= 5 && (
-                    <text x={pos.x} y={pos.y} textAnchor="middle" dominantBaseline="central" fill="#64748b" fontSize="10">
-                      ?
-                    </text>
-                  )}
-                </g>
-              );
-            }
-
-            const opacity = Math.max(0.45, 0.92 - (w.gen - 2) * 0.08);
+            const midR = (w.r0 + w.r1) / 2;
             const spanDeg = w.a1 - w.a0;
-            const showLabel = spanDeg >= 8;
-            const shortName =
-              w.gen >= 5
-                ? w.person.name.split(" ").slice(-1)[0]
-                : w.person.name.length > 20
-                ? w.person.name.slice(0, 18) + "…"
+            const spanRad = (spanDeg * Math.PI) / 180;
+
+            // Apparent pixel dimensions at current zoom level!
+            const pxTangential = midR * spanRad * transform.k;
+            const pxRadial = (w.r1 - w.r0) * transform.k;
+
+            // Show label only when wedge is wide enough on screen to read cleanly without overlap
+            const canShowTangentLabel = w.gen <= 3 || (pxTangential >= 46 && pxRadial >= 22);
+            const canShowRadialSpineLabel = !canShowTangentLabel && pxTangential >= 13 && pxRadial >= 50;
+
+            const pos = polar(0, 0, midR, midA);
+            const spanYears = formatLifeSpan(w.person);
+            const displayName =
+              w.gen <= 3 && transform.k < 0.62
+                ? w.person.name.split(" ")[0]
+                : w.person.name.length > 22 && pxTangential < 95 && canShowTangentLabel
+                ? `${w.person.name.split(" ")[0][0]}. ${w.person.name.split(" ").slice(-1)[0]}`
                 : w.person.name;
-            const ys = yearSpan(w.person);
-            const textRot = midA > 90 || midA < -90 ? midA + 180 : midA;
+
+            // Tangent text rotation (aligned to chord of arc, always upright)
+            const tangentRot = midA > 92 || midA < -92 ? midA + 180 : midA;
+            // Radial text rotation (pointing outward along radius, always upright)
+            const radialAngleFromX = midA - 90;
+            const radialRot =
+              radialAngleFromX > 90 || radialAngleFromX < -90 ? radialAngleFromX + 180 : radialAngleFromX;
+
+            const worldFontName = Math.min(13.5, Math.max(2.2, 12.2 / Math.max(0.45, Math.min(2.6, transform.k))));
+            const worldFontYear = worldFontName * 0.76;
 
             return (
               <g
                 key={w.ahn}
-                className="cursor-pointer transition-opacity hover:opacity-100"
-                onMouseEnter={() =>
-                  setHovered({
-                    label: `${w.person!.name} (A-${w.ahn})`,
-                    sub: w.person!.living
-                      ? "Living relative"
-                      : [ys, w.person!.birth?.place || w.person!.death?.place].filter(Boolean).join(" — ") || "Dates pending",
-                    conf: w.conf,
-                  })
-                }
-                onMouseLeave={() => setHovered(null)}
-                onClick={() => onSelectPerson(w.person!.id)}
+                className="cursor-pointer"
+                onPointerEnter={(e) => setHovered({ person: w.person, clientX: e.clientX, clientY: e.clientY })}
+                onPointerMove={(e) => setHovered({ person: w.person, clientX: e.clientX, clientY: e.clientY })}
+                onPointerLeave={() => setHovered(null)}
+                onClick={(e) => {
+                  e.stopPropagation();
+                  if (dragRef.current.moved) return;
+                  onSelectPerson(w.person.id);
+                }}
               >
                 <path
                   d={d}
-                  fill={pal.base}
-                  fillOpacity={opacity}
-                  stroke={isSel ? "#ffffff" : "#0c0e13"}
-                  strokeWidth={isSel ? 3 : 1.5}
+                  fill={isHov || isSel ? w.fillHover : w.fill}
+                  stroke={isSel ? "#1D1C1A" : "#FAF9F5"}
+                  strokeWidth={isSel ? 2.2 / transform.k : Math.max(0.45, 1.15 / transform.k)}
                 />
-                {w.conf !== "proven" && <path d={d} fill="url(#agy-uncertain-stripes)" pointerEvents="none" />}
-                {showLabel && (
-                  <g transform={`translate(${pos.x.toFixed(1)}, ${pos.y.toFixed(1)}) rotate(${textRot.toFixed(1)})`}>
+
+                {canShowTangentLabel && (
+                  <g
+                    transform={`translate(${pos.x.toFixed(2)}, ${pos.y.toFixed(2)}) rotate(${tangentRot.toFixed(2)})`}
+                    pointerEvents="none"
+                  >
                     <text
                       textAnchor="middle"
                       dominantBaseline="central"
-                      fill="#0b0f17"
-                      fontWeight="700"
-                      fontSize={w.gen <= 3 ? "11.5" : w.gen === 4 ? "10" : "8.5"}
-                      y={ys && w.gen <= 4 ? -5 : 0}
+                      fill={w.ink}
+                      style={{ fontFamily: "'Instrument Serif', Georgia, serif" }}
+                      fontSize={w.gen <= 3 && transform.k < 0.65 ? 15 / Math.max(0.45, transform.k) : worldFontName * 1.12}
+                      y={spanYears && pxRadial >= 34 ? -worldFontYear * 0.72 : 0}
                     >
-                      {shortName}
+                      {displayName}
                     </text>
-                    {ys && w.gen <= 4 && (
-                      <text textAnchor="middle" dominantBaseline="central" fill="#0f172a" fontWeight="500" fontSize="9" y={8}>
-                        {ys}
+                    {spanYears && pxRadial >= 34 && (
+                      <text
+                        textAnchor="middle"
+                        dominantBaseline="central"
+                        fill={w.ink}
+                        fillOpacity={0.68}
+                        style={{ fontFamily: "'Inter', system-ui, sans-serif" }}
+                        fontSize={worldFontYear * 0.88}
+                        y={worldFontName * 0.68}
+                      >
+                        {spanYears}
                       </text>
                     )}
+                  </g>
+                )}
+
+                {canShowRadialSpineLabel && (
+                  <g
+                    transform={`translate(${pos.x.toFixed(2)}, ${pos.y.toFixed(2)}) rotate(${radialRot.toFixed(2)})`}
+                    pointerEvents="none"
+                  >
+                    <text
+                      textAnchor="middle"
+                      dominantBaseline="central"
+                      fill={w.ink}
+                      style={{ fontFamily: "'Instrument Serif', Georgia, serif" }}
+                      fontSize={Math.min(11, Math.max(1.8, 10.5 / transform.k))}
+                    >
+                      {w.person.name.length > 20 ? `${w.person.name.slice(0, 19)}…` : w.person.name}
+                    </text>
                   </g>
                 )}
               </g>
             );
           })}
 
+          {/* Center Proband Medallion */}
           {rootPerson && (
             <g
               className="cursor-pointer"
-              onClick={() => onSelectPerson(rootPerson.id)}
-              onMouseEnter={() => setHovered({ label: rootPerson.name, sub: "Gen 1 (A-1)" })}
-              onMouseLeave={() => setHovered(null)}
+              onClick={(e) => {
+                e.stopPropagation();
+                if (dragRef.current.moved) return;
+                onSelectPerson(rootPerson.id);
+              }}
+              onPointerEnter={(e) => setHovered({ person: rootPerson, clientX: e.clientX, clientY: e.clientY })}
+              onPointerLeave={() => setHovered(null)}
             >
               <circle
-                cx={cx}
-                cy={cy}
-                r={47}
-                fill="#fef3c7"
-                stroke={selectedId === rootPerson.id ? "#ffffff" : "#f59e0b"}
-                strokeWidth={selectedId === rootPerson.id ? 4 : 2.5}
+                cx={0}
+                cy={0}
+                r={62}
+                fill="#FAF9F5"
+                stroke={selectedId === rootPerson.id ? "#1D1C1A" : "rgba(29,28,26,0.12)"}
+                strokeWidth={selectedId === rootPerson.id ? 2.5 / transform.k : 1 / transform.k}
               />
-              <text x={cx} y={cy - 4} textAnchor="middle" fill="#1e293b" fontWeight="800" fontSize="13">
-                {rootPerson.name.split(" ")[0]}
+              {rootPortrait ? (
+                <image href={rootPortrait} x={-22} y={-34} width={44} height={44} preserveAspectRatio="xMidYMid slice" />
+              ) : (
+                <g transform="translate(0, -14)">
+                  <rect
+                    x={-20}
+                    y={-20}
+                    width={40}
+                    height={40}
+                    rx={10}
+                    fill="#EDEAE2"
+                    stroke="rgba(29,28,26,0.1)"
+                    strokeWidth={1}
+                  />
+                  <text
+                    x={0}
+                    y={2}
+                    textAnchor="middle"
+                    dominantBaseline="central"
+                    fill="#3B3833"
+                    style={{ fontFamily: "'Instrument Serif', Georgia, serif" }}
+                    fontSize="18"
+                  >
+                    {initialsOf(rootPerson.name)}
+                  </text>
+                </g>
+              )}
+              <text
+                x={0}
+                y={22}
+                textAnchor="middle"
+                fill="#1D1C1A"
+                style={{ fontFamily: "'Inter', system-ui, sans-serif" }}
+                fontWeight="600"
+                fontSize="10.5"
+              >
+                {rootPerson.name}
               </text>
-              <text x={cx} y={cy + 13} textAnchor="middle" fill="#334155" fontWeight="600" fontSize="11">
-                {rootPerson.name.split(" ").slice(1).join(" ")}
+              <text
+                x={0}
+                y={35}
+                textAnchor="middle"
+                fill="#7A756C"
+                style={{ fontFamily: "'Inter', system-ui, sans-serif" }}
+                fontSize="8.5"
+              >
+                Gen 1
               </text>
             </g>
           )}
-        </svg>
-      </div>
+        </g>
+      </svg>
+
+      {/* Dark Pill Hover Tooltip (matches Tyler Beauchamp cursor pill) */}
+      {hovered && !dragRef.current.dragging && (
+        <div
+          className="pointer-events-none fixed z-30 -translate-x-1/2 -translate-y-[135%] rounded-full bg-[#242320] px-3.5 py-1.5 text-xs font-medium text-[#FAF9F5] shadow-lg"
+          style={{ left: hovered.clientX, top: hovered.clientY }}
+        >
+          <span>{hovered.person.name}</span>
+          {!hovered.person.living && formatLifeSpan(hovered.person) && (
+            <span className="ml-2 text-[#B8B3A8]">{formatLifeSpan(hovered.person)}</span>
+          )}
+        </div>
+      )}
+
+      {/* Subtle bottom-center branch color legend when zoomed out */}
+      {transform.k <= 0.62 && (
+        <div className="pointer-events-none absolute bottom-20 left-1/2 hidden -translate-x-1/2 items-center gap-4 rounded-full border border-black/[0.06] bg-white/75 px-4 py-1.5 text-[11px] text-[#5C584F] backdrop-blur-md md:flex">
+          {Object.values(BRANCH_PALETTES).map((b) => (
+            <span key={b.key} className="inline-flex items-center gap-1.5">
+              <span className="h-2.5 w-2.5 rounded-full border border-black/10" style={{ backgroundColor: b.fill }} />
+              {b.shortLabel}
+            </span>
+          ))}
+        </div>
+      )}
     </div>
   );
 }

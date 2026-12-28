@@ -1,25 +1,18 @@
 export type Confidence = "proven" | "probable" | "lead" | "disputed" | "disproven";
 
-export interface VitalEvent {
-  date: string | null;
-  place: string | null;
+export interface FactEvent {
+  date?: string | null;
+  place?: string | null;
   lat?: number | null;
   lng?: number | null;
   sources?: string[];
-}
-
-export interface Residence {
-  date: string | null;
-  place: string;
-  lat?: number | null;
-  lng?: number | null;
-  sources?: string[];
+  notes?: string;
 }
 
 export interface MediaItem {
   file: string;
   caption: string;
-  type: "portrait" | "census" | "vital" | "newspaper" | "headstone" | "immigration" | "military" | "crop";
+  type: string;
   source_id?: string;
   transcription?: string;
   translation?: string;
@@ -27,25 +20,23 @@ export interface MediaItem {
 
 export interface Person {
   id: string;
-  ahnentafel: number | null;
+  ahnentafel?: number | null;
   generation: number;
-  branch: "root" | "bolnick" | "stone" | "pfriender" | "larosa-pileri";
+  branch: string;
   name: string;
   variants?: string[];
-  sex?: "M" | "F" | "U";
-  living?: boolean | null;
-  status?: string;
-  birth?: VitalEvent | null;
-  death?: VitalEvent | null;
-  burial?: VitalEvent | null;
+  sex: "M" | "F" | "U";
+  living: boolean;
+  status: string;
+  birth?: FactEvent | null;
+  death?: FactEvent | null;
+  burial?: FactEvent | null;
   occupation?: string | null;
   military?: string | null;
-  residences?: Residence[];
-  siblings_for_disambiguation?: string[];
+  residences?: FactEvent[];
   media?: MediaItem[];
-  notes?: string;
   biography?: string;
-  research_stage?: string;
+  notes?: string;
 }
 
 export interface ParentLink {
@@ -64,15 +55,12 @@ export interface SourceRecord {
   id: string;
   title: string;
   type: string;
-  independence_group: string;
-  repository: string;
-  date_recorded?: string;
-  url?: string | null;
-  local_file?: string | null;
+  independence_group?: string;
+  repository?: string;
   citation: string;
-  verbatim?: string | null;
-  translation?: string | null;
-  quality?: string;
+  url?: string;
+  local_file?: string;
+  verbatim?: string;
 }
 
 export interface Story {
@@ -80,16 +68,16 @@ export interface Story {
   title: string;
   person_ids: string[];
   branch: string;
-  era?: string;
+  era: string;
   summary: string;
   body: string;
   source_ids: string[];
-  image?: string | null;
+  image?: string;
 }
 
 export interface Mystery {
   id: string;
-  person_id?: string;
+  person_id: string;
   branch: string;
   title: string;
   question: string;
@@ -102,7 +90,7 @@ export interface Mystery {
 export interface BranchMeta {
   label: string;
   color: string;
-  origin_clue: string;
+  root_person: string;
 }
 
 export interface FamilyDataset {
@@ -120,7 +108,36 @@ export interface FamilyDataset {
     total_sources: number;
     total_stories: number;
     total_mysteries: number;
-    searches_logged: number;
-    pages_read: number;
   };
+}
+
+export interface WorldPathsData {
+  width: number;
+  height: number;
+  countries: string[];
+  states: string[];
+}
+
+export interface ArtifactHotspot {
+  label: string;
+  detail?: string;
+  x: number; // 0..100 percentage across image width
+  y: number; // 0..100 percentage down image height
+  zoom: number; // e.g. 3.2
+}
+
+export interface ResolvedArtifact {
+  id: string;
+  file: string;
+  title: string;
+  subtitle: string;
+  dateLabel: string;
+  year: number | null;
+  type: string;
+  person: Person;
+  source?: SourceRecord;
+  narrative: string;
+  transcription?: string;
+  translation?: string;
+  hotspots: ArtifactHotspot[];
 }
