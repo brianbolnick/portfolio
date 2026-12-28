@@ -15,6 +15,20 @@ const projection = geoEqualEarth()
 type Stop = { year: number; xy: [number, number]; place: string };
 type Track = { id: string; name: string; line: LineKey; from: number; to: number; stops: Stop[]; jitter: [number, number] };
 
+// Curved trail: long moves bow upward like a great-circle route.
+function trail(stops: Stop[], j: [number, number]) {
+  let d = `M${stops[0].xy[0] + j[0]},${stops[0].xy[1] + j[1]}`;
+  for (let i = 1; i < stops.length; i++) {
+    const [x0, y0] = stops[i - 1].xy;
+    const [x1, y1] = stops[i].xy;
+    const dist = Math.hypot(x1 - x0, y1 - y0);
+    const mx = (x0 + x1) / 2 + j[0];
+    const my = (y0 + y1) / 2 + j[1] - dist * 0.18;
+    d += ` Q${mx},${my} ${x1 + j[0]},${y1 + j[1]}`;
+  }
+  return d;
+}
+
 function hash(s: string) {
   let h = 0;
   for (const c of s) h = (h * 31 + c.charCodeAt(0)) | 0;
@@ -47,7 +61,7 @@ function buildTracks(): Track[] {
     const { birth, death } = lifeYears(p);
     const h = hash(p.id);
     const ang = ((h & 1023) / 1023) * Math.PI * 2;
-    const r = 3 + ((h >> 10) & 7);
+    const r = 4 + ((h >> 10) & 15) * 0.7;
     out.push({
       id: p.id,
       name: p.name,
@@ -133,12 +147,12 @@ export function MigrationMap({ hrefFor, selected }: { hrefFor: (id: string) => s
           })}
           {visible.map(({ t, past }) =>
             past.length > 1 ? (
-              <polyline
+              <path
                 key={`trail-${t.id}`}
-                points={past.map((s) => `${s.xy[0] + t.jitter[0]},${s.xy[1] + t.jitter[1]}`).join(" ")}
+                d={trail(past, t.jitter)}
                 fill="none"
                 stroke={LINES[t.line].color}
-                strokeOpacity={0.35}
+                strokeOpacity={0.4}
                 strokeWidth={1.25}
               />
             ) : null,

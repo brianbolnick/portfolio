@@ -1,13 +1,13 @@
 import { Link } from "react-router";
 import { byId, eventYear, generationOf, LINES, lifeYears, lineOfSlot, ROOT_SLOTS, type LineKey } from "./model";
 
-const Y0 = 1800;
+const Y0 = 1740;
 const Y1 = 2030;
 const ROW = 22;
 const LEFT = 190;
 const WIDTH = 1000;
 
-const x = (y: number) => LEFT + ((y - Y0) / (Y1 - Y0)) * (WIDTH - LEFT - 20);
+const x = (y: number) => LEFT + ((Math.max(Y0, y) - Y0) / (Y1 - Y0)) * (WIDTH - LEFT - 20);
 
 type Row = { id: string; n: number; line: LineKey; birth?: number; death?: number; last?: number; arrival?: number };
 
@@ -34,9 +34,15 @@ export function Lifespans({ selected, hrefFor }: { selected?: string; hrefFor: (
   const order: LineKey[] = ["bolnick", "stone", "pfriender", "pileri", "self"];
   rows.sort((a, b) => order.indexOf(a.line) - order.indexOf(b.line) || (a.birth ?? 0) - (b.birth ?? 0));
 
-  const height = rows.length * ROW + 60;
+  const headerBefore: number[] = [];
+  let h = 0;
+  rows.forEach((r, i) => {
+    if (i === 0 || rows[i - 1].line !== r.line) h++;
+    headerBefore.push(h);
+  });
+  const height = (rows.length + h) * ROW + 60;
   const decades = [];
-  for (let y = Y0; y <= 2020; y += 20) decades.push(y);
+  for (let y = 1750; y <= 2020; y += 25) decades.push(y);
 
   let prevLine: LineKey | undefined;
   return (
@@ -51,7 +57,7 @@ export function Lifespans({ selected, hrefFor }: { selected?: string; hrefFor: (
           </g>
         ))}
         {rows.map((r, i) => {
-          const y = 34 + i * ROW;
+          const y = 34 + (i + headerBefore[i]) * ROW;
           const L = LINES[r.line];
           const p = byId.get(r.id)!;
           const end = r.death ?? Math.min((r.last ?? r.birth!) + 5, 2025);
@@ -60,13 +66,17 @@ export function Lifespans({ selected, hrefFor }: { selected?: string; hrefFor: (
           const gen = generationOf(r.n);
           return (
             <Link key={r.id} to={hrefFor(r.id)} preventScrollReset>
-              {header && <line x1={0} x2={WIDTH} y1={y - 4} y2={y - 4} stroke="#CFC6B6" />}
+              {header && (
+                <g>
+                  <line x1={0} x2={WIDTH} y1={y - ROW + 2} y2={y - ROW + 2} stroke="#CFC6B6" />
+                  <text x={0} y={y - 6} fontSize={11} fill={L.color} fontWeight={700} letterSpacing={1}>
+                    {L.label.toUpperCase()}
+                  </text>
+                </g>
+              )}
               <rect x={0} y={y - 2} width={WIDTH} height={ROW} fill={selected === r.id ? "#EFE7D8" : "transparent"} className="hover:fill-[#F3EDE2]" />
               <text x={LEFT - 10} y={y + 12} textAnchor="end" fontSize={12} fill="#2B2722" fontWeight={selected === r.id ? 700 : 400}>
                 {p.name.length > 26 ? p.name.slice(0, 25) + "…" : p.name}
-              </text>
-              <text x={8} y={y + 12} fontSize={10} fill={L.color} fontWeight={600}>
-                {header ? L.label.toUpperCase() : ""}
               </text>
               <line x1={x(r.birth!)} x2={x(end)} y1={y + 8} y2={y + 8} stroke={L.color} strokeWidth={8} strokeLinecap="round" opacity={r.death ? 0.85 : 0.35} strokeDasharray={r.death ? undefined : "2 5"} />
               {r.arrival && <circle cx={x(r.arrival)} cy={y + 8} r={5} fill="#FBF8F2" stroke="#2B2722" strokeWidth={1.5}><title>Arrived {r.arrival}</title></circle>}
