@@ -33,6 +33,42 @@ const branches = new Map([
   ["pileri", "Pileri & La Rosa"],
 ]);
 const notes: Record<string, [string, string]> = {
+  flb: [
+    "The Gross sisters in Brooklyn",
+    "Flora and Freda lived together in 1910, 1915 and 1920. Their father Jacob polished jewelry for goldsmiths. Their brother Samuel worked as an office boy in the same trade. By 1920 their mother Lena was widowed. We still need a record connecting this Flora to the Florence who married Max.",
+  ],
+  jg: [
+    "The family trade",
+    "The 1910 Brooklyn census lists Jacob as a polisher for goldsmiths and his son Samuel as an office boy. Jacob and Lena reported 18 years of marriage. The 1920 household gives Hungary as both parents’ birthplace.",
+  ],
+  rstone: [
+    "Rose’s signature",
+    "A city index spells her surname Heiman. Rose signed her name Herman. The January and April 1927 marriage records agree on her mother’s name, Anna Finkelstein.",
+  ],
+  ap: [
+    "The two towns called Grafenhausen",
+    "One marriage index points to Bonndorf. The 1819 birth entry for Apollonia belongs to volume 1380, a register for the other Grafenhausen, near Ettenheim. It names Sebastian Fleig and M. Anna Kienz.",
+  ],
+  ki: [
+    "Kierz, Kuenz or Kienz",
+    "Apollonia’s mother appears under three spellings. The 1814 wedding and 1819 birth indexes agree on Kienz. A record naming the same couple and grandparents is dated 1811, three years before the wedding.",
+  ],
+  giolar: [
+    "Father and son",
+    "We first read the passenger’s name as Giovanni. Francesca’s birth index and a closer look at the passenger list identify him as Gioacchino. The 1899 wedding names Giovanni as the groom’s father.",
+  ],
+  domlar: [
+    "Which Domenica?",
+    "A bride aged 24 in 1899 fits a March 1875 birth. But a child with the same name and parents died that September. A December 1878 entry fits her age on the passenger list and gives a different spelling for her mother. Her birthday remains open.",
+  ],
+  giusag: [
+    "A name repeated four times",
+    "On the passenger list Gioacchino identified Giuseppa as his mother. The next line calls her Domenica’s mother-in-law. The two girls below list her as their grandmother. A possible 1920 death record points to Castelvetrano.",
+  ],
+  vsci: [
+    "A surname in several hands",
+    "Vito’s possible 1840 death entry gives his wife’s name as Rosa Turtturico. Francesca’s death index reads Zurturrici. The two families could be the same, but the original entries need a closer look.",
+  ],
   c: [
     "A boy in Brooklyn",
     "The 1940 census lists a ten-year-old Charles in Max and Flora’s household. His age fits the Charles who later lived in Florida. We still need a record naming the adult Charles’s parents to connect the two.",
@@ -71,7 +107,7 @@ const notes: Record<string, [string, string]> = {
   ],
   f: [
     "A signature in Brooklyn",
-    "Francesca named Campobello di Mazara as her birthplace in 1936. Her naturalization papers include a signed portrait. She later signed as Frances Pileri.",
+    "Her January 30, 1909 birth index names Gioacchino La Rosa and Domenica Indelicato. In 1936 Francesca named Campobello di Mazara as her birthplace. Her naturalization papers include a signed portrait. She later signed as Frances Pileri.",
   ],
   jstone: [
     "From a candy shop to a taxi",
@@ -136,6 +172,42 @@ function Limb({
         </div>
       )}
     </div>
+  );
+}
+
+function Lineage({
+  id,
+  edge,
+  selected,
+}: {
+  id: string;
+  edge?: Edge;
+  selected: string;
+}) {
+  const person = people[id];
+  return (
+    <li>
+      <Link to={href(id)} aria-current={selected === id ? "page" : undefined}>
+        {edge && (
+          <small className={edge.candidate ? "unverified" : ""}>
+            {edge.role} / {edge.candidate ? "Candidate" : "Supported"}
+          </small>
+        )}
+        {person.name} <span>{person.dates}</span>
+      </Link>
+      {person.parents.length > 0 && (
+        <ul>
+          {person.parents.map((parent) => (
+            <Lineage
+              key={parent.id}
+              id={parent.id}
+              edge={parent}
+              selected={selected}
+            />
+          ))}
+        </ul>
+      )}
+    </li>
   );
 }
 
@@ -233,6 +305,12 @@ export default function FamilyTree() {
           {uncertain && <b>This path includes a candidate. </b>}Each label
           describes one parent link. Dashed cards mark proposed parents.
         </p>
+        <details key={"lineage-" + id}>
+          <summary>Full {branches.get(path[0])} branch</summary>
+          <ul className="lineage">
+            <Lineage id={path[0]} selected={id} />
+          </ul>
+        </details>
         <details key={id}>
           <summary>Browse all {paths.size - 2} people</summary>
           <div className="directory">

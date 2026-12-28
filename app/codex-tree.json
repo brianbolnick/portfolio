@@ -93,6 +93,8 @@
         }
       ],
       "records": [
+        "XQX4-VXQX",
+        "XQFR-ZLY3",
         "JJ36-LN1",
         "destinationFr",
         "decFr",
@@ -165,19 +167,21 @@
         {
           "id": "giolar",
           "role": "Father",
-          "candidate": true
+          "candidate": false
         },
         {
           "id": "domlar",
           "role": "Mother",
-          "candidate": true
+          "candidate": false
         }
       ],
       "records": [
         "JJ36-LN1",
         "destinationFr",
         "decFr",
-        "6B6G-SG2V"
+        "6B6G-SG2V",
+        "XQX4-VXQX",
+        "XQFR-ZLY3"
       ]
     },
     "jh": {
@@ -425,8 +429,8 @@
     },
     "ap": {
       "name": "Apollonia Fleig",
-      "dates": "",
-      "place": "",
+      "dates": "b. 1819",
+      "place": "Grafenhausen, Baden",
       "parents": [
         {
           "id": "sf",
@@ -449,7 +453,11 @@
         "Q2CK-HHK1",
         "QVYT-N2Y1",
         "QP36-W7PZ",
-        "J4TF-TX2"
+        "J4TF-TX2",
+        "QKBT-3RDS",
+        "NPGM-95M",
+        "catalog",
+        "QKBT-35X9"
       ]
     },
     "eu": {
@@ -503,7 +511,8 @@
         "J4TF-TX2",
         "Q2D2-9FCW",
         "QKBT-3R31",
-        "QP3Z-W3ZK"
+        "QP3Z-W3ZK",
+        "catalog"
       ]
     },
     "vh": {
@@ -526,7 +535,8 @@
         "QP36-W7PZ",
         "J4TF-TX2",
         "Q2D2-9FCW",
-        "QKBT-3R31"
+        "QKBT-3R31",
+        "catalog"
       ]
     },
     "sf": {
@@ -536,17 +546,39 @@
       "parents": [],
       "records": [
         "QP36-W7PZ",
-        "J4TF-TX2"
+        "J4TF-TX2",
+        "QKBT-3RDS",
+        "NPGM-95M",
+        "catalog",
+        "QKBT-35X9"
       ]
     },
     "ki": {
-      "name": "M. Anna Kierz",
-      "dates": "",
-      "place": "",
-      "parents": [],
+      "name": "Maria Anna Kienz",
+      "dates": "Possibly c. 1786 – 1848",
+      "place": "Grafenhausen, Baden",
+      "parents": [
+        {
+          "id": "kienj",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "balde",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
       "records": [
         "QP36-W7PZ",
-        "J4TF-TX2"
+        "J4TF-TX2",
+        "QKBT-3RDS",
+        "NPGM-95M",
+        "catalog",
+        "QKBT-35X9",
+        "QP36-WW34",
+        "V4YP-YXN",
+        "QK9B-NY9F"
       ]
     },
     "ben": {
@@ -568,6 +600,7 @@
       "records": [
         "QKBT-3R31",
         "QP3Z-W3ZK",
+        "catalog",
         "Q11N-R3N2",
         "J4Y7-BQD"
       ]
@@ -591,6 +624,7 @@
       "records": [
         "QKBT-3R31",
         "QP3Z-W3ZK",
+        "catalog",
         "Q11N-R3N2"
       ]
     },
@@ -612,6 +646,7 @@
       ],
       "records": [
         "QKBT-3R31",
+        "catalog",
         "J4Y7-YRX"
       ]
     },
@@ -633,6 +668,7 @@
       ],
       "records": [
         "QKBT-3R31",
+        "catalog",
         "J4Y7-YRX"
       ]
     },
@@ -777,7 +813,11 @@
         "WQZB-J4N2",
         "maxWed",
         "maxBorn",
-        "Q2C6-LX37"
+        "Q2C6-LX37",
+        "gross10",
+        "K9JR-TYG",
+        "gross20",
+        "Q2C2-YP5H"
       ]
     },
     "wr": {
@@ -1050,7 +1090,11 @@
         "graveFlorence",
         "KQ95-HW4",
         "maxWed",
-        "maxBorn"
+        "maxBorn",
+        "gross10",
+        "K9JR-TYG",
+        "gross20",
+        "Q2C2-YP5H"
       ]
     },
     "lb": {
@@ -1064,7 +1108,11 @@
         "graveFlorence",
         "KQ95-HW4",
         "maxWed",
-        "maxBorn"
+        "maxBorn",
+        "gross10",
+        "K9JR-TYG",
+        "gross20",
+        "Q2C2-YP5H"
       ]
     },
     "juls": {
@@ -1404,27 +1452,56 @@
       ]
     },
     "giolar": {
-      "name": "Giovanni La Rosa",
+      "name": "Gioacchino La Rosa",
       "dates": "b. c. 1869",
       "place": "Campobello, Trapani",
-      "parents": [],
+      "parents": [
+        {
+          "id": "giovsr",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "giusag",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
       "records": [
         "JJ36-LN1",
         "destinationFr",
         "decFr",
-        "6B6G-SG2V"
+        "6B6G-SG2V",
+        "XQX4-VXQX",
+        "XQFR-ZLY3"
       ]
     },
     "domlar": {
-      "name": "Domenica La Rosa",
-      "dates": "b. c. 1879",
+      "name": "Domenica Indelicato",
+      "dates": "",
       "place": "Campobello, Trapani",
-      "parents": [],
+      "parents": [
+        {
+          "id": "pietind",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "macc",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
       "records": [
+        "XQXH-6HFB",
+        "XQFD-NWW3",
+        "XQX2-MZLK",
         "JJ36-LN1",
         "destinationFr",
         "decFr",
-        "6B6G-SG2V"
+        "6B6G-SG2V",
+        "XQX4-VXQX",
+        "XQFR-ZLY3"
       ]
     },
     "jstone": {
@@ -1476,6 +1553,7 @@
         }
       ],
       "records": [
+        "Q2C6-N6LW",
         "KQG3-8MG",
         "6X5D-6FYN",
         "X7X4-2PC",
@@ -1707,6 +1785,328 @@
         "vilOrig",
         "rubDraft"
       ]
+    },
+    "kienj": {
+      "name": "Josef Kienz",
+      "dates": "",
+      "place": "Baden",
+      "parents": [],
+      "records": [
+        "QKBT-35X9",
+        "QP36-WW34",
+        "V4YP-YXN",
+        "QK9B-NY9F"
+      ]
+    },
+    "balde": {
+      "name": "Maria Eva Baldinger",
+      "dates": "",
+      "place": "Baden",
+      "parents": [],
+      "records": [
+        "QKBT-35X9",
+        "QP36-WW34",
+        "V4YP-YXN",
+        "QK9B-NY9F"
+      ]
+    },
+    "giovsr": {
+      "name": "Giovanni La Rosa",
+      "dates": "Possibly c. 1829 – 1905",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [
+        {
+          "id": "gioold",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "mtam",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "XQFR-ZLY3",
+        "XQX4-VXQX",
+        "JJ36-LN1",
+        "6NC1-T17K"
+      ]
+    },
+    "giusag": {
+      "name": "Giuseppa Agugliotta",
+      "dates": "Possibly c. 1842 – 1920",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [
+        {
+          "id": "vag",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "fsci",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "XQFR-ZLY3",
+        "XQX4-VXQX",
+        "JJ36-LN1",
+        "Q2HH-HZGB"
+      ]
+    },
+    "pietind": {
+      "name": "Pietro Indelicato",
+      "dates": "Possibly c. 1843 – 1905",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [
+        {
+          "id": "vind",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "dguc",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "XQXL-93CY",
+        "XQFR-ZLY3",
+        "XQX4-VXQX"
+      ]
+    },
+    "macc": {
+      "name": "Maria Accardo",
+      "dates": "",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [],
+      "records": [
+        "XQFR-ZLY3",
+        "XQX4-VXQX"
+      ]
+    },
+    "vind": {
+      "name": "Vincenzo Indelicato",
+      "dates": "Possibly c. 1810 – 1860",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [
+        {
+          "id": "pietold",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "ftam",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "XQXL-93CY",
+        "XQFR-ZLY3",
+        "XQXL-W89H"
+      ]
+    },
+    "dguc": {
+      "name": "Domenica Guccione",
+      "dates": "Possibly c. 1810 – 1875",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [
+        {
+          "id": "gguc",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "amoc",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "XQXL-93CY",
+        "XQFR-ZLY3",
+        "XQFD-ZNR9"
+      ]
+    },
+    "pietold": {
+      "name": "Pietro Indelicato",
+      "dates": "",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [],
+      "records": [
+        "XQXL-W89H",
+        "XQXL-93CY"
+      ]
+    },
+    "ftam": {
+      "name": "Filippa Tamburello",
+      "dates": "",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [],
+      "records": [
+        "XQXL-W89H",
+        "XQXL-93CY"
+      ]
+    },
+    "gguc": {
+      "name": "Giovanni Guccione",
+      "dates": "",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [],
+      "records": [
+        "XQFD-ZNR9",
+        "XQXL-93CY"
+      ]
+    },
+    "amoc": {
+      "name": "Antonina Moceri",
+      "dates": "",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [],
+      "records": [
+        "XQFD-ZNR9",
+        "XQXL-93CY"
+      ]
+    },
+    "gioold": {
+      "name": "Gioacchino La Rosa",
+      "dates": "",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [],
+      "records": [
+        "6NC1-T17K",
+        "XQFR-ZLY3"
+      ]
+    },
+    "mtam": {
+      "name": "Marianna Tamburello",
+      "dates": "",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [],
+      "records": [
+        "6NC1-T17K",
+        "XQFR-ZLY3"
+      ]
+    },
+    "vag": {
+      "name": "Vincenzo Aguglitta",
+      "dates": "Possibly c. 1814 – 1864",
+      "place": "Castelvetrano, Sicily",
+      "parents": [
+        {
+          "id": "dag",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "gfer",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "Q2HH-HZGB",
+        "XQFR-ZLY3",
+        "XQKP-1328"
+      ]
+    },
+    "fsci": {
+      "name": "Francesca Scirica",
+      "dates": "Possibly c. 1821 – 1891",
+      "place": "Castelvetrano, Sicily",
+      "parents": [
+        {
+          "id": "vsci",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "rzur",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "Q2HH-HZGB",
+        "XQFR-ZLY3",
+        "XQ6T-M9DP"
+      ]
+    },
+    "dag": {
+      "name": "Damiano Agoglitta",
+      "dates": "",
+      "place": "Castelvetrano, Sicily",
+      "parents": [],
+      "records": [
+        "XQKP-1328",
+        "Q2HH-HZGB"
+      ]
+    },
+    "gfer": {
+      "name": "Giuseppa Ferro",
+      "dates": "",
+      "place": "Castelvetrano, Sicily",
+      "parents": [],
+      "records": [
+        "XQKP-1328",
+        "Q2HH-HZGB"
+      ]
+    },
+    "vsci": {
+      "name": "Vito Scirica",
+      "dates": "Possibly c. 1770 – 1840",
+      "place": "Castelvetrano, Sicily",
+      "parents": [
+        {
+          "id": "gsci",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "acra",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "XQ6T-M9DP",
+        "Q2HH-HZGB",
+        "XQ6P-918N"
+      ]
+    },
+    "rzur": {
+      "name": "Rosa Zurturrici (?)",
+      "dates": "",
+      "place": "Castelvetrano, Sicily",
+      "parents": [],
+      "records": [
+        "XQ6T-M9DP",
+        "Q2HH-HZGB"
+      ]
+    },
+    "gsci": {
+      "name": "Giuseppe Scirica",
+      "dates": "",
+      "place": "Castelvetrano, Sicily",
+      "parents": [],
+      "records": [
+        "XQ6P-918N",
+        "XQ6T-M9DP"
+      ]
+    },
+    "acra": {
+      "name": "Anna Cragara (?)",
+      "dates": "",
+      "place": "Castelvetrano, Sicily",
+      "parents": [],
+      "records": [
+        "XQ6P-918N",
+        "XQ6T-M9DP"
+      ]
     }
   },
   "records": {
@@ -1804,6 +2204,16 @@
       "title": "Andrew J. Pfriender in the Queens license book",
       "url": "https://archive.org/details/NYC_Marriage_Index_Queens_1928/page/n197/mode/1up",
       "type": "Original image"
+    },
+    "XQX4-VXQX": {
+      "title": "Francesca La Rosa, January 30, 1909",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQX4-VXQX",
+      "type": "Record index"
+    },
+    "XQFR-ZLY3": {
+      "title": "La Rosa and Indelicato, May 29, 1899",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQFR-ZLY3",
+      "type": "Record index"
     },
     "JJ36-LN1": {
       "title": "Hamburg, May 12, 1914, T715, list 13, lines 3–6",
@@ -2005,6 +2415,26 @@
       "url": "https://www.familysearch.org/ark:/61903/1:1:Q2D2-9FCW",
       "type": "Record index"
     },
+    "QKBT-3RDS": {
+      "title": "Apollonia Fleig, February 8, 1819",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QKBT-3RDS",
+      "type": "Record index"
+    },
+    "NPGM-95M": {
+      "title": "Grafenhausen christening, February 9, 1819",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:NPGM-95M",
+      "type": "Record index"
+    },
+    "catalog": {
+      "title": "Which Grafenhausen?",
+      "url": "https://data.matricula-online.eu/en/deutschland/baden_wuerttemberg/bw-12179/",
+      "type": "Archive catalog"
+    },
+    "QKBT-35X9": {
+      "title": "Grafenhausen wedding, July 11, 1814",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QKBT-35X9",
+      "type": "Record index"
+    },
     "QKBT-3LYX": {
       "title": "Grafenhausen birth, January 29, 1815",
       "url": "https://www.familysearch.org/ark:/61903/1:1:QKBT-3LYX",
@@ -2028,6 +2458,21 @@
     "QP3Z-W3ZK": {
       "title": "Baden marriage index, February 2, 1812",
       "url": "https://www.familysearch.org/ark:/61903/1:1:QP3Z-W3ZK",
+      "type": "Record index"
+    },
+    "QP36-WW34": {
+      "title": "Freiburg parish index, July 11, 1814",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QP36-WW34",
+      "type": "Record index"
+    },
+    "V4YP-YXN": {
+      "title": "Issidor Fleig, March 27, 1811",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:V4YP-YXN",
+      "type": "Record index"
+    },
+    "QK9B-NY9F": {
+      "title": "Maria Anna Kienz, July 30, 1848",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QK9B-NY9F",
       "type": "Record index"
     },
     "Q11N-R3N2": {
@@ -2083,6 +2528,26 @@
     "Q2C6-LX37": {
       "title": "Florence Gross, Brooklyn marriage, June 17, 1928",
       "url": "https://www.familysearch.org/ark:/61903/1:1:Q2C6-LX37",
+      "type": "Record index"
+    },
+    "gross10": {
+      "title": "Brooklyn, 1910, sheet 6B, household 104",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RNY-BYP",
+      "type": "Original image"
+    },
+    "K9JR-TYG": {
+      "title": "Flora Gross, New York state census, 1915",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:K9JR-TYG",
+      "type": "Record index"
+    },
+    "gross20": {
+      "title": "Brooklyn, 1920, lines 81–84",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RXN-JNT",
+      "type": "Original image"
+    },
+    "Q2C2-YP5H": {
+      "title": "New York marriage records, Frieda Gross",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2C2-YP5H",
       "type": "Record index"
     },
     "MSLF-PJZ": {
@@ -2200,6 +2665,21 @@
       "url": "https://a860-historicalvitalrecords.nyc.gov/view/7671979",
       "type": "Original image"
     },
+    "XQXH-6HFB": {
+      "title": "Domenica Indelicato, March 16, 1875",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQXH-6HFB",
+      "type": "Record index"
+    },
+    "XQFD-NWW3": {
+      "title": "Domenica Indelicato, September 20, 1875",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQFD-NWW3",
+      "type": "Record index"
+    },
+    "XQX2-MZLK": {
+      "title": "Domenica Indelicato, December 5, 1878",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQX2-MZLK",
+      "type": "Record index"
+    },
     "Q2C6-F3MJ": {
       "title": "Brooklyn marriage, January 5, 1927",
       "url": "https://www.familysearch.org/ark:/61903/1:1:Q2C6-F3MJ",
@@ -2243,6 +2723,51 @@
     "K9R7-8YC": {
       "title": "Joseph Stone in New York, 1915",
       "url": "https://www.familysearch.org/ark:/61903/1:1:K9R7-8YC",
+      "type": "Record index"
+    },
+    "Q2C6-N6LW": {
+      "title": "Rose Herman, Brooklyn, April 9, 1927",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2C6-N6LW",
+      "type": "Record index"
+    },
+    "6NC1-T17K": {
+      "title": "Giovanni La Rosa, March 30, 1905",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6NC1-T17K",
+      "type": "Record index"
+    },
+    "Q2HH-HZGB": {
+      "title": "Giuseppa Aguglitta, May 5, 1920",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2HH-HZGB",
+      "type": "Record index"
+    },
+    "XQXL-93CY": {
+      "title": "Pietro Indelicato, May 8, 1905",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQXL-93CY",
+      "type": "Record index"
+    },
+    "XQXL-W89H": {
+      "title": "Vincenzo Indelicato, July 18, 1860",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQXL-W89H",
+      "type": "Record index"
+    },
+    "XQFD-ZNR9": {
+      "title": "Domenica Guccione, January 20, 1875",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQFD-ZNR9",
+      "type": "Record index"
+    },
+    "XQKP-1328": {
+      "title": "Vincenzo Agoglitta, December 21, 1864",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQKP-1328",
+      "type": "Record index"
+    },
+    "XQ6T-M9DP": {
+      "title": "Francesca Scirica, August 6, 1891",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQ6T-M9DP",
+      "type": "Record index"
+    },
+    "XQ6P-918N": {
+      "title": "Vito Scirica, December 12, 1840",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQ6P-918N",
       "type": "Record index"
     }
   }

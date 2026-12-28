@@ -305,3 +305,43 @@
   padding: 6px 0;
   border-bottom: 1px solid var(--rule);
 }
+.papers .lineage {
+  margin: 16px 0;
+  padding: 10px 0;
+  background: #fffef9;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+.papers .lineage ul {
+  margin-left: clamp(8px, 2vw, 36px);
+  border-left: 1px solid #96aba3;
+}
+.papers .lineage a {
+  display: block;
+  position: relative;
+  padding: 8px 8px 8px 20px;
+  font:
+    22px/1.25 Georgia,
+    serif;
+  overflow-wrap: anywhere;
+}
+.papers .lineage ul a:before {
+  content: "";
+  position: absolute;
+  top: 17px;
+  left: 0;
+  width: 14px;
+  border-top: 1px solid #96aba3;
+}
+.papers .lineage a[aria-current] {
+  background: #e6efe6;
+}
+.papers .lineage .unverified {
+  color: var(--clay);
+}
+.papers .lineage span {
+  font:
+    14px Inter,
+    sans-serif;
+  color: var(--muted);
+}
