@@ -866,12 +866,12 @@
         {
           "id": "jwei",
           "role": "Father",
-          "candidate": true
+          "candidate": false
         },
         {
           "id": "min",
           "role": "Mother",
-          "candidate": true
+          "candidate": false
         }
       ],
       "records": [
@@ -880,7 +880,13 @@
         "K9GN-WY2",
         "MJPM-BPZ",
         "Q2CK-SQDG",
-        "2WGK-64H"
+        "2WGK-64H",
+        "2WDC-B4F",
+        "2W3V-BCK",
+        "wein20",
+        "MJ11-HCH",
+        "MP13-6SQ",
+        "Q2CK-SQX9"
       ]
     },
     "mo": {
@@ -1412,8 +1418,13 @@
         "Q2CK-SQDG",
         "K9GN-WY2",
         "2WGK-64H",
-        "wein24",
+        "2WDC-B4F",
+        "2W3V-BCK",
         "wein20",
+        "MJ11-HCH",
+        "MP13-6SQ",
+        "Q2CK-SQX9",
+        "wein24",
         "2W2L-SPB",
         "QP3D-3FDD"
       ]
@@ -1433,11 +1444,14 @@
         "Q2CK-SQDG",
         "K9GN-WY2",
         "2WGK-64H",
-        "wein20",
-        "min32",
-        "2WKZ-GP5",
         "2WDC-B4F",
-        "2W3V-BCK"
+        "2W3V-BCK",
+        "wein20",
+        "MJ11-HCH",
+        "MP13-6SQ",
+        "Q2CK-SQX9",
+        "min32",
+        "2WKZ-GP5"
       ]
     },
     "wb": {
@@ -2782,6 +2796,36 @@
       "url": "https://www.familysearch.org/ark:/61903/1:1:2WGK-64H",
       "type": "Record index"
     },
+    "2WDC-B4F": {
+      "title": "Jennie Weiman, Manhattan birth, 1883",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2WDC-B4F",
+      "type": "Record index"
+    },
+    "2W3V-BCK": {
+      "title": "Minnie Weimann, parental names",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2W3V-BCK",
+      "type": "Record index"
+    },
+    "wein20": {
+      "title": "John and Minnie Weinmann in Queens, 1920",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRXQ-J4B",
+      "type": "Original image"
+    },
+    "MJ11-HCH": {
+      "title": "Queens census, 1920",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MJ11-HCH",
+      "type": "Record index"
+    },
+    "MP13-6SQ": {
+      "title": "Brooklyn census, 1910",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MP13-6SQ",
+      "type": "Record index"
+    },
+    "Q2CK-SQX9": {
+      "title": "Jennie Weinmann, 1908 bride",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2CK-SQX9",
+      "type": "Record index"
+    },
     "7MMJ-6J2M": {
       "title": "Baden marriage, 1756, DGS 007989405 item 001",
       "url": "https://www.familysearch.org/ark:/61903/1:1:7MMJ-6J2M",
@@ -2877,11 +2921,6 @@
       "url": "https://a860-historicalvitalrecords.nyc.gov/view/10844874",
       "type": "City index and scan text"
     },
-    "wein20": {
-      "title": "John and Minnie Weinmann in Queens, 1920",
-      "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRXQ-J4B",
-      "type": "Original image"
-    },
     "2W2L-SPB": {
       "title": "Queens death, August 1, 1924",
       "url": "https://www.familysearch.org/ark:/61903/1:1:2W2L-SPB",
@@ -2900,16 +2939,6 @@
     "2WKZ-GP5": {
       "title": "Minna Weinmann, Brooklyn death index, 1932",
       "url": "https://www.familysearch.org/ark:/61903/1:1:2WKZ-GP5",
-      "type": "Record index"
-    },
-    "2WDC-B4F": {
-      "title": "Jennie Weiman, Manhattan birth, 1883",
-      "url": "https://www.familysearch.org/ark:/61903/1:1:2WDC-B4F",
-      "type": "Record index"
-    },
-    "2W3V-BCK": {
-      "title": "Minnie Weimann, parental names",
-      "url": "https://www.familysearch.org/ark:/61903/1:1:2W3V-BCK",
       "type": "Record index"
     },
     "ber83": {

@@ -16,7 +16,7 @@ const places: [string, number, number, string][] = [
     "New York",
     -74,
     40.7,
-    "c john a g jh an st idp f andreap maxb flb jg lb reb ids jstone rstone mxst acst",
+    "c john a g jw jwei min wr jh an st idp f andreap maxb flb jg lb reb ids jstone rstone mxst acst",
   ],
   ["South Florida", -80.14, 26.1, "c maxb flb"],
   [
@@ -48,6 +48,12 @@ const abstracts: Record<string, string> = {
     "The birthplace columns at the far right both read Ravenna. Parco was his last residence.",
   flora04:
     "Flora was the sixth living child. Her parents Jakob and Lina were both born in Hungary. Lina’s birth surname reads Bleier.",
+  "2WDC-B4F":
+    "The birth index names John Weiman and Minnie Brennes. Jennie’s marriage gives Weinmann and Beneis. Both records name John and Minnie.",
+  "2WGK-64H":
+    "This likely death record for Jennie gives Josephine as her mother and a birth date two days earlier. Her birth and marriage records agree on Minnie.",
+  wein20:
+    "John and Minnie appear on lines 68 and 69. Their house number matches the one recorded for the family in 1915.",
   gross10:
     "Jacob and Lena reported eight children, six living. Their daughter Flora was six.",
   gross20:

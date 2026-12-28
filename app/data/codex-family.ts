@@ -85,6 +85,10 @@ export const notes: Record<string, [string, string]> = {
     "The baker on Third Avenue",
     "A Brooklyn directory lists Stephen Pfriender as a baker at 560 Third Avenue. A trade notice lists bakery fixtures under S. Pfriender at the same address.",
   ],
+  jw: [
+    "Three generations in Queens",
+    "In 1915 Jennie Bering and her six-year-old daughter Genevieve lived in the household of Jennie’s father, John. Five years later John and Minnie appear at the same house number in Queens. Jennie and Genevieve appear together in the Bronx under the surname Reissmann.",
+  ],
   g: [
     "Two names, one birthday",
     "Genevieve Reissman and Genevieve Bering share a birth date. Census records suggest a change of surname during childhood. The reason remains open.",
