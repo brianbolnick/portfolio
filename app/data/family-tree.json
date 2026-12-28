@@ -4297,6 +4297,28 @@
       48.1,
       8.73
      ]
+    },
+    {
+     "type": "death",
+     "date": "13 Oct 1809",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S179",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    },
+    {
+     "type": "marriage",
+     "date": "15 May 1768",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S179",
+     "geo": [
+      48.1,
+      8.73
+     ]
     }
    ],
    "sources": [
@@ -4319,6 +4341,17 @@
      "place": "Aixheim, Wuerttemberg, Germany",
      "status": "likely",
      "source": "S163",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    },
+    {
+     "type": "death",
+     "date": "4 Mar 1808",
+     "place": "Aixheim, Wuerttemberg",
+     "status": "strongly_supported",
+     "source": "S179",
      "geo": [
       48.1,
       8.73
@@ -10624,17 +10657,17 @@
    "type": "parent",
    "parent": "conradPfriender",
    "child": "agnesPfriender",
-   "status": "likely",
+   "status": "strongly_supported",
    "basis": "original_record",
-   "note": "1749 baptism original (C317). Link by elimination: only two Aixheim Agnes Pfrienders baptized 1735-62 (index control); both were married in 1774 (image 83), the other to Laurentius Häusler, who named a son Carolus after the 1740 Agnes's father; Jakob's Agnes had a child in 1791, ruling out the 1740-born one. 1768 witness Maria Schneckenburgerin fits. Cross on 1749 entry unexplained."
+   "note": "1749 baptism original (C317). Link by elimination: only two Aixheim Agnes Pfrienders baptized 1735-62 (index control); both were married in 1774 (image 83), the other to Laurentius Häusler, who named a son Carolus after the 1740 Agnes's father; Jakob's Agnes had a child in 1791, ruling out the 1740-born one. 1768 witness Maria Schneckenburgerin fits. Cross on 1749 entry unexplained. Confirmed by Familienregister fol. 221 (C337): Agnes b. 14 Jan 1749, daughter of Konrad Pfriender and Maria Schneckenburger."
   },
   {
    "type": "parent",
    "parent": "mariaSchneckenburger1736",
    "child": "agnesPfriender",
-   "status": "likely",
+   "status": "strongly_supported",
    "basis": "original_record",
-   "note": "1749 baptism original (C317). Link by elimination: only two Aixheim Agnes Pfrienders baptized 1735-62 (index control); both were married in 1774 (image 83), the other to Laurentius Häusler, who named a son Carolus after the 1740 Agnes's father; Jakob's Agnes had a child in 1791, ruling out the 1740-born one. 1768 witness Maria Schneckenburgerin fits. Cross on 1749 entry unexplained."
+   "note": "1749 baptism original (C317). Link by elimination: only two Aixheim Agnes Pfrienders baptized 1735-62 (index control); both were married in 1774 (image 83), the other to Laurentius Häusler, who named a son Carolus after the 1740 Agnes's father; Jakob's Agnes had a child in 1791, ruling out the 1740-born one. 1768 witness Maria Schneckenburgerin fits. Cross on 1749 entry unexplained. Confirmed by Familienregister fol. 221 (C337): Agnes b. 14 Jan 1749, daughter of Konrad Pfriender and Maria Schneckenburger."
   },
   {
    "type": "parent",
@@ -12111,6 +12144,10 @@
   {
    "id": "S178",
    "title": "Familienregister I fol. 165-166, Joseph Held, Maria N. and Anna Bertsche, Weigheim"
+  },
+  {
+   "id": "S179",
+   "title": "Familienregister I fol. 221, Jakob Pfriender and Agnes Pfriender, Aixheim"
   }
  ]
 }
