@@ -4587,7 +4587,7 @@
    "name": "William Reissman",
    "aliases": [],
    "sex": "M",
-   "summary": " C157 lead: Genevieve is in the 1920 Bronx household of Arthur Reissmann (b. ~1883 NY) and Jennie; an Arthur R. Reissman with wife Jennie is in Queens in 1930 and 1940, and a Jennie Reissman, widow of Arthur, died in Queens in 1945. Whether William (1928 marriage) and Arthur are one man is unproven.",
+   "summary": "Named as Genevieve's father on her 1928 marriage (C10). Not found under that name in any other record. The man in the household is Arthur Reissman (see arthurReissman); whether William and Arthur are one man is unresolved.",
    "events": [],
    "sources": [
     "S46"
@@ -4596,20 +4596,40 @@
   {
    "id": "jennieWeinman",
    "name": "Jennie Weinman",
-   "aliases": [],
+   "aliases": [
+    "Jennie Finmann",
+    "Jennie Reissman",
+    "Jennie Reissmann"
+   ],
    "sex": "F",
-   "summary": "",
+   "summary": "Genevieve's mother. Born 18 Oct 1883 in New York to German-born parents John Finmann (Weinmann?) and Josephine Breineis. Married Arthur Reissman; widowed 1941; died Queens 1945.",
    "events": [
+    {
+     "type": "birth",
+     "date": "18 Oct 1883",
+     "place": "New York",
+     "status": "likely",
+     "source": "S96",
+     "geo": [
+      40.71,
+      -74.0
+     ]
+    },
     {
      "type": "death",
      "date": "12 Aug 1945",
      "place": "Queens General Hospital, Queens, New York",
-     "status": "candidate",
+     "status": "documented",
      "source": "S96",
      "geo": [
       40.72,
       -73.84
      ]
+    },
+    {
+     "type": "other",
+     "status": "likely",
+     "source": "S96"
     }
    ],
    "sources": [
@@ -5849,6 +5869,109 @@
    "sources": [
     "S93",
     "S91"
+   ]
+  },
+  {
+   "id": "arthurReissman",
+   "name": "Arthur Reissman",
+   "aliases": [
+    "Arthur Reissmann",
+    "Arthur Joseph Reissman",
+    "Arthur Reismann"
+   ],
+   "sex": "M",
+   "summary": "Jennie's husband. Laborer in a paperbox factory. The 1920 census shows Genevieve as his daughter, but her 1928 marriage names her father William, and a 1910 census index shows an Arthur Reissman, 27, single, in his widowed father Charles's Bronx household. He may be her father under another name, or her stepfather.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "10 Jul 1882",
+     "place": "New York",
+     "status": "likely",
+     "source": "S97",
+     "geo": [
+      40.71,
+      -74.0
+     ]
+    },
+    {
+     "type": "residence",
+     "date": "1920",
+     "place": "Forest Ave, Bronx, New York",
+     "status": "candidate",
+     "source": "S97",
+     "geo": [
+      40.71,
+      -74.0
+     ]
+    },
+    {
+     "type": "death",
+     "date": "11 Jan 1941",
+     "place": "1708 Linden St, Queens, New York",
+     "status": "documented",
+     "source": "S97",
+     "geo": [
+      40.72,
+      -73.84
+     ]
+    }
+   ],
+   "sources": [
+    "S97"
+   ]
+  },
+  {
+   "id": "charlesReissman",
+   "name": "Charles Reissman",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Arthur Reissman's father, per Arthur's 1941 death certificate (informant: Arthur's wife).",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1843",
+     "place": "Germany",
+     "status": "candidate",
+     "source": "S97"
+    }
+   ],
+   "sources": [
+    "S97"
+   ]
+  },
+  {
+   "id": "annaPetry",
+   "name": "Anna Petry",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Arthur Reissman's mother, per his 1941 death certificate; born Germany (a 1910 census index gives Switzerland).",
+   "events": [],
+   "sources": [
+    "S97"
+   ]
+  },
+  {
+   "id": "johnFinmann",
+   "name": "John Finmann",
+   "aliases": [
+    "John Weinmann"
+   ],
+   "sex": "M",
+   "summary": "Jennie's father per her 1945 death certificate; born Germany. Surname may be Weinmann.",
+   "events": [],
+   "sources": [
+    "S96"
+   ]
+  },
+  {
+   "id": "josephineBreineis",
+   "name": "Josephine Breineis",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Jennie's mother per her 1945 death certificate; born Germany.",
+   "events": [],
+   "sources": [
+    "S96"
    ]
   }
  ],
@@ -7685,6 +7808,70 @@
    "status": "documented",
    "basis": "original_record",
    "note": "Death certificate names Hill and Hannah Hyman; 1900 census son Bernard."
+  },
+  {
+   "type": "spouse",
+   "person1": "arthurReissman",
+   "person2": "jennieWeinman",
+   "status": "documented",
+   "basis": "certificates",
+   "note": "Each is named as the other's spouse on both death certificates."
+  },
+  {
+   "type": "parent",
+   "parent": "arthurReissman",
+   "child": "genevieveReissman",
+   "parent_kind": "unknown",
+   "status": "candidate",
+   "basis": "index",
+   "note": "1920 census lists Genevieve as Arthur's daughter (index). Conflicts with the 1928 marriage naming her father William. Could be the same man or a stepfather."
+  },
+  {
+   "type": "parent",
+   "parent": "charlesReissman",
+   "child": "arthurReissman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "death_certificate"
+  },
+  {
+   "type": "parent",
+   "parent": "annaPetry",
+   "child": "arthurReissman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "death_certificate"
+  },
+  {
+   "type": "spouse",
+   "person1": "charlesReissman",
+   "person2": "annaPetry",
+   "status": "likely",
+   "basis": "death_certificate"
+  },
+  {
+   "type": "parent",
+   "parent": "johnFinmann",
+   "child": "jennieWeinman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "death_certificate",
+   "note": "Informant was Jennie's daughter."
+  },
+  {
+   "type": "parent",
+   "parent": "josephineBreineis",
+   "child": "jennieWeinman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "death_certificate"
+  },
+  {
+   "type": "spouse",
+   "person1": "johnFinmann",
+   "person2": "josephineBreineis",
+   "status": "likely",
+   "basis": "death_certificate"
   }
  ],
  "sources": [
@@ -8416,12 +8603,21 @@
   },
   {
    "id": "S96",
-   "title": "NYC Municipal Deaths index: Jennie Reissman, d. 12 Aug 1945 Queens, cert. 6340",
-   "type": "index",
-   "source_grade": "derivative",
-   "url": "https://www.familysearch.org/ark:/61903/1:1:2WGK-64H",
-   "review": "Index only, image unavailable on FamilySearch (C157). Age 61, b. 18 Oct 1883 New York, widowed, helper in a box factory, died Queens General Hospital, buried 16 Aug 1945; father John 'Finmann' b. Germany, mother Josephine Breineis b. Germany; spouse Arthur Reissman. Identity with Jennie Weinman (Genevieve's mother, C10) is a candidate: Finmann may be an indexing error for Weinmann.",
+   "title": "Death certificate D-Q-1945-0006340: Jennie Reissman, d. 12 Aug 1945 Queens",
+   "type": "certificate",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/7214473",
+   "review": "Image read by Claude (C158) and Codex blind read (agrees on all graded fields). Widow of Arthur Reissman, b. 18 Oct 1883 New York, 118-09 149th Ave, helper in a box factory; father John Finmann b. Germany, mother Josephine Breineis b. Germany; informant Genevieve Pfriender, daughter, 66-4x 79 Pl.; buried Lutheran Cem. 16 Aug 1945; funeral director Jacob Stenger. FamilySearch index 2WGK-64H.",
    "year": 1945
+  },
+  {
+   "id": "S97",
+   "title": "Death certificate D-Q-1941-0000342: Arthur Reissman, d. 11 Jan 1941 Queens",
+   "type": "certificate",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/6929610",
+   "review": "Image read by Claude (C159) and Codex blind read (agrees). 1708 Linden St, Queens; married, wife Jennie (informant); b. 10 Jul 1882 New York; laborer, paperbox factory; father Charles Reissman b. Germany, mother Anna Petry b. Germany; buried Lutheran Cem. 14 Jan 1941; funeral director Jacob Stenger (same as Jennie 1945).",
+   "year": 1941
   }
  ]
 }
