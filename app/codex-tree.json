@@ -2397,17 +2397,19 @@
         {
           "id": "aixjg",
           "role": "Father",
-          "candidate": true
+          "candidate": false
         },
         {
           "id": "aixme",
           "role": "Mother",
-          "candidate": true
+          "candidate": false
         }
       ],
       "records": [
         "aix90",
-        "aix126"
+        "aix126",
+        "aix125",
+        "aixwed19"
       ]
     },
     "aixjose": {
@@ -2418,17 +2420,18 @@
         {
           "id": "aixjh",
           "role": "Father",
-          "candidate": true
+          "candidate": false
         },
         {
           "id": "aixas",
           "role": "Mother",
-          "candidate": true
+          "candidate": false
         }
       ],
       "records": [
         "aix90",
-        "aix126"
+        "aix126",
+        "aixwed19"
       ]
     },
     "aixjak": {
@@ -2439,17 +2442,18 @@
         {
           "id": "aixgeo",
           "role": "Father",
-          "candidate": true
+          "candidate": false
         },
         {
           "id": "aixfr",
           "role": "Mother",
-          "candidate": true
+          "candidate": false
         }
       ],
       "records": [
         "aix229",
-        "aix221"
+        "aix221",
+        "aix44"
       ]
     },
     "aixagn": {
@@ -2493,20 +2497,48 @@
     },
     "aixjg": {
       "name": "Jakob Gulden",
-      "dates": "",
-      "place": "",
-      "parents": [],
+      "dates": "1758 – 1836",
+      "place": "Aixheim, Württemberg",
+      "parents": [
+        {
+          "id": "aixphil",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "aixmeold",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
       "records": [
-        "aix126"
+        "aix126",
+        "aix125",
+        "aixwed19",
+        "aix58"
       ]
     },
     "aixme": {
       "name": "Maria Effinger",
-      "dates": "",
-      "place": "",
-      "parents": [],
+      "dates": "1766 – 1856",
+      "place": "Aixheim, Württemberg",
+      "parents": [
+        {
+          "id": "aixge",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "aixhub",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
       "records": [
-        "aix126"
+        "aix126",
+        "aix125",
+        "aixwed19",
+        "aix66"
       ]
     },
     "aixjh": {
@@ -2515,16 +2547,18 @@
       "place": "",
       "parents": [],
       "records": [
-        "aix126"
+        "aix126",
+        "aixwed19"
       ]
     },
     "aixas": {
-      "name": "Anna Schneider (?)",
+      "name": "Anna Schneider",
       "dates": "",
       "place": "",
       "parents": [],
       "records": [
-        "aix126"
+        "aix126",
+        "aixwed19"
       ]
     },
     "aixgeo": {
@@ -2533,16 +2567,18 @@
       "place": "",
       "parents": [],
       "records": [
-        "aix221"
+        "aix221",
+        "aix44"
       ]
     },
     "aixfr": {
-      "name": "Franziska Schmid (?)",
+      "name": "Franziska Schneider",
       "dates": "",
       "place": "",
       "parents": [],
       "records": [
-        "aix221"
+        "aix221",
+        "aix44"
       ]
     },
     "aixkon": {
@@ -2561,6 +2597,46 @@
       "parents": [],
       "records": [
         "aix221"
+      ]
+    },
+    "aixphil": {
+      "name": "Philipp Gulden",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix58",
+        "aix125"
+      ]
+    },
+    "aixmeold": {
+      "name": "Maria Effinger",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix58",
+        "aix125"
+      ]
+    },
+    "aixge": {
+      "name": "Georg Effinger",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix66",
+        "aix125"
+      ]
+    },
+    "aixhub": {
+      "name": "Maria Huber",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix66",
+        "aix125"
       ]
     }
   },
@@ -3429,6 +3505,31 @@
       "title": "Vito Scirica, December 12, 1840",
       "url": "https://www.familysearch.org/ark:/61903/1:1:XQ6P-918N",
       "type": "Record index"
+    },
+    "aix125": {
+      "title": "Jakob Gulden and Maria, family 125",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+010/?pg=129",
+      "type": "Original image"
+    },
+    "aixwed19": {
+      "title": "Dominikus Gulden and Josepha Held, July 1819",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+005/?pg=12",
+      "type": "Original image"
+    },
+    "aix44": {
+      "title": "Jacobus Pfriender, July 24, 1744",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+001/?pg=49",
+      "type": "Original image"
+    },
+    "aix58": {
+      "title": "Jacobus, July 25, 1758",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+001/?pg=67",
+      "type": "Original image"
+    },
+    "aix66": {
+      "title": "Maria Effinger, January 2, 1766",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+001/?pg=76",
+      "type": "Original image"
     }
   }
 }
