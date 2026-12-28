@@ -1,7 +1,7 @@
 {
  "root": "brianJonathanBolnick",
  "exported": "2026-12-28",
- "tree_updated": "2026-12-27",
+ "tree_updated": "2026-12-28",
  "people": [
   {
    "id": "brianJonathanBolnick",
@@ -6251,7 +6251,7 @@
     "John Weiman"
    ],
    "sex": "M",
-   "summary": "Jennie's father per her 1945 death certificate; born Germany. Surname may be Weinmann.",
+   "summary": "Jennie's father. Johann Weinmann, b. 17 Feb 1857 in Baden (Schwetzingen?), machinist, son of Johann Weinmann and Gertrude Gaupp (1885 marriage, S137).",
    "events": [
     {
      "type": "birth",
@@ -6302,32 +6302,46 @@
     },
     {
      "type": "marriage",
-     "date": "abt 1882-1883",
-     "place": "New York (not found in the NYC index)",
-     "status": "likely",
-     "source": "S133",
+     "date": "11 Jul 1885",
+     "place": "New York City (Manhattan), by Rev. Chas. E. F. Berger",
+     "status": "strongly_supported",
+     "source": "S137",
      "geo": [
-      40.71,
-      -74.0
+      40.78,
+      -73.97
+     ]
+    },
+    {
+     "type": "birth",
+     "date": "17 Feb 1857",
+     "place": "Schwetzingen [reading uncertain], Baden, Germany",
+     "status": "likely",
+     "source": "S137",
+     "geo": [
+      48.0,
+      8.2
      ]
     }
    ],
    "sources": [
     "S113",
     "S117",
-    "S96"
+    "S96",
+    "S137"
    ]
   },
   {
    "id": "josephineBreineis",
-   "name": "Minnie Brennes",
+   "name": "Minnie Brenneis",
    "aliases": [
     "Josephine Breineis",
     "Minnie Beneis",
+    "Minnie Bremer",
+    "Minnie Brennes",
     "Minnie Weiman"
    ],
    "sex": "F",
-   "summary": "Jennie's mother per her 1945 death certificate; born Germany.",
+   "summary": "Jennie's mother. Minnie Brenneis, b. 28 Jan 1859 Wagenschwend, Baden, daughter of Andreas Brenneis and Catharine Fink [or Link] (1885 marriage, S137); d. 1932 Brooklyn.",
    "events": [
     {
      "type": "birth",
@@ -6357,12 +6371,35 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "birth",
+     "date": "28 Jan 1859",
+     "place": "Wagenschwend, Baden, Germany",
+     "status": "strongly_supported",
+     "source": "S137",
+     "geo": [
+      48.0,
+      8.2
+     ]
+    },
+    {
+     "type": "marriage",
+     "date": "11 Jul 1885",
+     "place": "New York City (Manhattan)",
+     "status": "strongly_supported",
+     "source": "S137",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     }
    ],
    "sources": [
     "S113",
     "S117",
-    "S96"
+    "S96",
+    "S137"
    ]
   },
   {
@@ -6985,6 +7022,53 @@
    "sources": [
     "S127",
     "S128"
+   ]
+  },
+  {
+   "id": "johannWeinmannSr",
+   "name": "Johann Weinmann",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of the groom on the 1885 marriage return of Johann Weinmann and Minnie Brenneis. Presumably of Baden; nothing else known.",
+   "events": [],
+   "sources": [
+    "S137"
+   ]
+  },
+  {
+   "id": "gertrudeGaupp",
+   "name": "Gertrude Gaupp",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of the groom (maiden name) on the 1885 marriage return; Codex reads 'Gaupp' at 85%.",
+   "events": [],
+   "sources": [
+    "S137"
+   ]
+  },
+  {
+   "id": "andreasBrenneis",
+   "name": "Andreas Brenneis",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of the bride on the 1885 marriage return; presumably of Wagenschwend, Baden. Her 1932 death record indexes her father as 'John Brenners', a conflict on the given name.",
+   "events": [],
+   "sources": [
+    "S137",
+    "S134"
+   ]
+  },
+  {
+   "id": "catharineFink",
+   "name": "Catharine Fink",
+   "aliases": [
+    "Catharine Link"
+   ],
+   "sex": "F",
+   "summary": "Mother of the bride (maiden name) on the 1885 marriage return; surname read Fink (Codex, 95%) or Link (Claude).",
+   "events": [],
+   "sources": [
+    "S137"
    ]
   }
  ],
@@ -8868,8 +8952,8 @@
    "type": "spouse",
    "person1": "johnFinmann",
    "person2": "josephineBreineis",
-   "status": "likely",
-   "basis": "death_certificate"
+   "status": "strongly_supported",
+   "basis": "marriage_record"
   },
   {
    "type": "parent",
@@ -9177,6 +9261,56 @@
    "person2": "gussieStone",
    "status": "documented",
    "basis": "certificate"
+  },
+  {
+   "type": "parent",
+   "parent": "johannWeinmannSr",
+   "child": "johnFinmann",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "marriage_record",
+   "note": "Single original record (1885 marriage return), Codex blind read agrees. Likely rather than strongly supported until a second independent record (a German baptism) confirms."
+  },
+  {
+   "type": "parent",
+   "parent": "gertrudeGaupp",
+   "child": "johnFinmann",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "marriage_record",
+   "note": "Single original record (1885 marriage return), Codex blind read agrees. Likely rather than strongly supported until a second independent record (a German baptism) confirms."
+  },
+  {
+   "type": "parent",
+   "parent": "andreasBrenneis",
+   "child": "josephineBreineis",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "marriage_record",
+   "note": "Single original record (1885 marriage return), Codex blind read agrees. Likely rather than strongly supported until a second independent record (a German baptism) confirms."
+  },
+  {
+   "type": "parent",
+   "parent": "catharineFink",
+   "child": "josephineBreineis",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "marriage_record",
+   "note": "Single original record (1885 marriage return), Codex blind read agrees. Likely rather than strongly supported until a second independent record (a German baptism) confirms."
+  },
+  {
+   "type": "spouse",
+   "person1": "johannWeinmannSr",
+   "person2": "gertrudeGaupp",
+   "status": "likely",
+   "basis": "marriage_record"
+  },
+  {
+   "type": "spouse",
+   "person1": "andreasBrenneis",
+   "person2": "catharineFink",
+   "status": "likely",
+   "basis": "marriage_record"
   }
  ],
  "sources": [
@@ -10265,6 +10399,15 @@
    "url": "https://www.familysearch.org/ark:/61903/1:1:M578-G4Q",
    "review": "Image read (C232), Codex agrees: William Bering head 61 (Codex 64), b. Germany, marital status Wd written over an earlier entry with '27' years married left standing; sons Charles 23 (first written 'Wife', corrected to 'Son') and Frederick 16, daughter Theresa 17. Next household: Charles and Anna Rossmeissen with son Charles.",
    "year": 1910
+  },
+  {
+   "id": "S137",
+   "title": "Marriage certificate and return, Johann Weinmann and Minnie Brenneis, Manhattan, 11 Jul 1885, NYC Municipal Archives M-M-1885-0047109",
+   "type": "marriage_record",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/8019898",
+   "review": "Image read (C244), Codex blind read agrees on every field except the bride's mother's surname (Claude Link/Lisk, Codex Fink 95%). Groom Johann Weinmann, 188 Forsyth St, 28 next birthday on Feb 17, machinist, b. Sch[we]tzingen, Baden, son of Johann Weinmann and Gertrude Gaupp, first marriage. Bride Minnie Brenneis, 188 Forsyth St, 26 next birthday on Jan 28, b. Wagenschwend, Baden, daughter of Andreas Brenneis and Catharine Fink [or Link], first marriage. Minister Chas. E. F. Berger, 314 6th St; witnesses Joseph Wurm, Eva Berger.",
+   "year": 1885
   }
  ]
 }
