@@ -71,7 +71,7 @@ export function FanChart({
 
       if (!s?.id) {
         cells.push(
-          <path key={n} d={path} fill="none" stroke="#B9B0A2" strokeDasharray="3 3" strokeWidth={1}>
+          <path key={n} d={path} fill="none" stroke="#CFC8BC" strokeDasharray="3 3" strokeWidth={1}>
             <title>{n % 2 === 0 ? "Father" : "Mother"} not yet found</title>
           </path>,
         );
@@ -89,8 +89,8 @@ export function FanChart({
       const years = yearsLabel(p);
       let label;
       if (radial) {
-        const maxChars = Math.floor((r1 - r0 - 8) / 5.6);
-        const fs = Math.min(11, Math.max(6, (rad(w) * rm) / 1.6));
+        const fs = Math.min(13, Math.max(6, (rad(w) * rm) / 1.5));
+        const maxChars = Math.floor((r1 - r0 - 8) / (fs * 0.47));
         if (fs >= 6.5) {
           const flip = mid < 0;
           const rot = flip ? mid + 90 : mid - 90;
@@ -110,8 +110,8 @@ export function FanChart({
         }
       } else {
         const arcLen = rad(w) * rm;
-        const fs = g <= 2 ? 12.5 : g === 3 ? 11 : 9.5;
-        const maxChars = Math.floor(arcLen / (fs * 0.56));
+        const fs = g <= 2 ? 15 : g === 3 ? 13 : 11;
+        const maxChars = Math.floor(arcLen / (fs * 0.48));
         const flip = Math.abs(mid) > 90;
         const rot = flip ? mid + 180 : mid;
         const [tx, ty] = pt(cx, cy, rm, mid);
@@ -130,12 +130,12 @@ export function FanChart({
               {fit(g <= 3 ? first : p.name, maxChars)}
             </tspan>
             {g <= 3 && (
-              <tspan x={0} dy={fs * 1.1} fontWeight={600}>
+              <tspan x={0} dy={fs * 1.1}>
                 {fit(last, maxChars)}
               </tspan>
             )}
             {years && maxChars > 6 && (
-              <tspan x={0} dy={fs * 1.15} fontSize={fs * 0.8} fill="#6B6358">
+              <tspan x={0} dy={fs * 1.15} fontSize={fs * 0.8} fill="#7A7367" fontFamily="Inter, sans-serif">
                 {years}
               </tspan>
             )}
@@ -148,9 +148,9 @@ export function FanChart({
           <path
             d={path}
             fill={fill}
-            stroke={isSel ? "#1F1B16" : L.color}
-            strokeWidth={isSel ? 2.5 : k === "candidate" ? 0.75 : 1.25}
-            strokeOpacity={k === "candidate" ? 0.5 : 1}
+            stroke={isSel ? "#1F1B16" : "#F7F5F0"}
+            strokeWidth={isSel ? 2.5 : 1.25}
+            opacity={k === "candidate" ? 0.6 : 1}
             className="cursor-pointer transition-[filter] hover:brightness-95"
           >
             <title>{`${p.name}${years ? ` (${years})` : ""}\nLink to child: ${STATUS[k].label}`}</title>
@@ -162,26 +162,26 @@ export function FanChart({
   }
 
   return (
-    <svg viewBox={`0 0 ${2 * cx} ${height}`} className="h-auto w-full" role="img" aria-label="Fan chart of ancestors">
+    <svg width={2 * cx} height={height} viewBox={`0 0 ${2 * cx} ${height}`} role="img" aria-label="Fan chart of ancestors" style={{ fontFamily: "'Instrument Serif', Georgia, serif" }}>
       <defs>
         {(Object.keys(LINES) as LineKey[]).map((k) => (
           <pattern key={k} id={`hatch-${k}`} width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-            <rect width="7" height="7" fill="#FBF8F2" />
+            <rect width="7" height="7" fill="#F7F5F0" />
             <rect width="3" height="7" fill={LINES[k].tint} />
           </pattern>
         ))}
         <pattern id="hatch-doubtful" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-          <rect width="6" height="6" fill="#FBF8F2" />
+          <rect width="6" height="6" fill="#F7F5F0" />
           <rect width="1.5" height="6" fill="#CFC8BC" />
         </pattern>
       </defs>
       {cells}
       <Link to={hrefFor(root)} preventScrollReset>
-        <circle cx={cx} cy={cy} r={radii[0] - 2} fill="#2B2722" stroke={selected === root ? "#B5832A" : "none"} strokeWidth={3} />
-        <text x={cx} y={cy - 4} textAnchor="middle" fontSize={13} fill="#F5F0E6" fontWeight={600}>
+        <circle cx={cx} cy={cy} r={radii[0] - 6} fill="#FBFAF6" stroke={selected === root ? "#1F1B16" : "#DDD7CC"} strokeWidth={selected === root ? 2 : 1} />
+        <text x={cx} y={cy - 2} textAnchor="middle" fontSize={22} fill="#2B2722">
           {fit(rootPerson?.name.split(" ")[0] ?? "", 12)}
         </text>
-        <text x={cx} y={cy + 13} textAnchor="middle" fontSize={11} fill="#CFC6B6">
+        <text x={cx} y={cy + 16} textAnchor="middle" fontSize={11} fill="#7A7367" fontFamily="Inter, sans-serif">
           {fit(rootPerson?.name.split(" ").slice(-1)[0] ?? "", 14)}
         </text>
       </Link>

@@ -1,437 +1,308 @@
-import { Link, useSearchParams } from "react-router";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Link, useNavigate, useSearchParams } from "react-router";
+import { ArtifactsGallery, ArtifactsIndex, ArtifactViewer } from "~/components/family/Artifacts";
 import { FanChart } from "~/components/family/FanChart";
 import { Lifespans } from "~/components/family/Lifespans";
 import { MigrationMap } from "~/components/family/MigrationMap";
-import {
-  ahnentafel,
-  byId,
-  childrenOf,
-  EXPORTED,
-  isSolid,
-  LINES,
-  lineOfPerson,
-  parentsOf,
-  people,
-  ROOT,
-  ROOT_SLOTS,
-  sourceById,
-  spousesOf,
-  STATUS,
-  statusKey,
-  yearsLabel,
-  type LineKey,
-  type Person,
-  type Rel,
-  type StatusKey,
-} from "~/components/family/model";
+import { Pedigree } from "~/components/family/Pedigree";
+import { PersonDrawer, type DrawerTab } from "~/components/family/PersonDrawer";
+import { ERAS, PlacesMap } from "~/components/family/Places";
+import { Summary } from "~/components/family/Summary";
+import { ZoomCanvas } from "~/components/family/ZoomCanvas";
+import { byId, EXPORTED, kinship, LINES, people, ROOT, sourceById, yearsLabel, type LineKey } from "~/components/family/model";
 
-const VIEWS = [
-  { key: "fan", label: "Fan" },
+const TABS = [
   { key: "tree", label: "Tree" },
-  { key: "lifespans", label: "Lifespans" },
-  { key: "map", label: "Map" },
+  { key: "records", label: "Records" },
+  { key: "timeline", label: "Timeline" },
+  { key: "places", label: "Places" },
+  { key: "summary", label: "Summary" },
 ] as const;
-type View = (typeof VIEWS)[number]["key"];
+type Tab = (typeof TABS)[number]["key"];
 
-const INK = "#2B2722";
-const MUTED = "#6B6358";
+const pill = "pointer-events-auto rounded-full border border-black/5 bg-white/85 shadow-sm backdrop-blur";
+const seg = (on: boolean) => `rounded-full px-3.5 py-1.5 ${on ? "bg-[#EDEAE4] text-[#24211D]" : "text-[#5E584F] hover:text-[#24211D]"}`;
 
 export default function ClaudeTree() {
   const [params] = useSearchParams();
-  const view = (VIEWS.find((v) => v.key === params.get("view"))?.key ?? "fan") as View;
-  const selected = byId.get(params.get("p") ?? "") ?? byId.get(ROOT)!;
-  const chartRoot = byId.get(params.get("root") ?? "")?.id ?? ROOT;
-  const depth = Math.min(9, Math.max(4, Number(params.get("g")) || (view === "fan" ? 7 : 5)));
-  const href = (over: Record<string, string>) => {
-    const q = new URLSearchParams(params);
-    for (const [k, v] of Object.entries(over)) q.set(k, v);
-    return `?${q.toString()}`;
-  };
-  const hrefFor = (id: string) => href({ p: id });
+  const tab = (TABS.find((t) => t.key === params.get("tab"))?.key ?? "tree") as Tab;
+  const person = byId.get(params.get("p") ?? "");
+  const ptab = (["story", "family", "sources", "notes"].includes(params.get("ptab") ?? "") ? params.get("ptab") : "story") as DrawerTab;
+  const doc = sourceById.get(params.get("doc") ?? "");
+  const root = byId.get(params.get("root") ?? "")?.id ?? ROOT;
+  const chart = params.get("chart") === "pedigree" ? "pedigree" : "fan";
+  const depth = Math.min(9, Math.max(4, Number(params.get("g")) || (chart === "fan" ? 8 : 5)));
+  const view = params.get("view");
+  const era = ERAS.find((e) => e.key === params.get("era")) ?? ERAS[0];
 
-  const ancestors = [...ROOT_SLOTS.values()].filter((s) => s.n > 1 && s.id);
-  const proven = ancestors.filter((s) => isSolid(statusKey(s.rel))).length;
-  const deepest = Math.max(...ancestors.map((s) => Math.floor(Math.log2(s.n))));
+  const href = useCallback(
+    (over: Record<string, string | null>) => {
+      const q = new URLSearchParams(params);
+      for (const [k, v] of Object.entries(over)) {
+        if (v === null) q.delete(k);
+        else q.set(k, v);
+      }
+      if ("tab" in over) {
+        q.delete("view");
+        if (over.tab !== "records") q.delete("doc");
+      }
+      if ("p" in over && over.p !== null && !("ptab" in over)) q.delete("ptab");
+      const s = q.toString();
+      return s ? `?${s}` : "?";
+    },
+    [params],
+  );
+  const hrefFor = useCallback((id: string) => href({ p: id, doc: null }), [href]);
 
   return (
-    <div className="min-h-screen w-full bg-[#F5F0E6] font-display" style={{ color: INK }}>
+    <div className="fixed inset-0 z-40 overflow-hidden bg-[#F4F2ED] font-['Inter'] text-[#24211D]">
       <meta name="robots" content="noindex, nofollow" />
-      <title>Bolnick family tree (work in progress)</title>
+      <title>Bolnick family tree</title>
+      <style>{CSS}</style>
 
-      <main className="mx-auto max-w-7xl px-4 pb-16 pt-10 sm:px-6">
-        <header className="flex flex-wrap items-end justify-between gap-6 border-b border-[#D9D0C0] pb-6">
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.18em]" style={{ color: MUTED }}>
-              Work in progress · updated {EXPORTED}
-            </p>
-            <h1 className="mt-1 font-hero text-5xl leading-none sm:text-6xl">The Bolnick family tree</h1>
-            <p className="mt-3 max-w-2xl text-[15px] leading-relaxed" style={{ color: MUTED }}>
-              Every parent link is being checked against original records: births, marriages, deaths, censuses and
-              passenger lists. Striped boxes are links we haven't proven yet. Living relatives are shown by name only.
-            </p>
+      {tab === "tree" && (
+        <ZoomCanvas
+          fitKey={`${chart}-${root}-${depth}`}
+          controls={
+            <>
+              <div className={`${pill} flex items-center p-1 text-[13px]`}>
+                {(["fan", "pedigree"] as const).map((c) => (
+                  <Link key={c} to={href({ chart: c, g: null })} preventScrollReset className={seg(chart === c)}>
+                    {c === "fan" ? "Fan" : "Pedigree"}
+                  </Link>
+                ))}
+              </div>
+              <div className={`${pill} hidden items-center gap-1 px-3 py-1.5 text-[13px] text-[#5E584F] md:flex`}>
+                Generations
+                {[4, 5, 6, 7, 8, 9].map((n) => (
+                  <Link
+                    key={n}
+                    to={href({ g: String(n) })}
+                    preventScrollReset
+                    className={`w-5 text-center ${n === depth ? "font-semibold text-[#24211D]" : "hover:text-[#24211D]"}`}
+                  >
+                    {n}
+                  </Link>
+                ))}
+              </div>
+            </>
+          }
+        >
+          {chart === "fan" ? (
+            <FanChart root={root} depth={depth} selected={person?.id} hrefFor={hrefFor} />
+          ) : (
+            <Pedigree root={root} depth={Math.min(depth, 7)} selected={person?.id} hrefFor={hrefFor} />
+          )}
+        </ZoomCanvas>
+      )}
+      {tab === "records" && (view === "index" ? <ArtifactsIndex href={href} /> : <ArtifactsGallery href={href} />)}
+      {tab === "timeline" && (
+        <div className="absolute inset-0 overflow-y-auto px-5 pb-28 pt-24 sm:px-10">
+          <div className="mx-auto max-w-6xl">
+            <Lifespans selected={person?.id} hrefFor={hrefFor} />
           </div>
-          <dl className="flex gap-8 text-right">
-            <Stat label="Ancestors found" value={ancestors.length} />
-            <Stat label="Links backed by records" value={proven} />
-            <Stat label="Generations" value={deepest + 1} />
-          </dl>
-        </header>
+        </div>
+      )}
+      {tab === "places" &&
+        (view === "time" ? (
+          <div className="absolute inset-0 overflow-y-auto px-5 pb-28 pt-24 sm:px-10">
+            <div className="mx-auto max-w-6xl">
+              <MigrationMap selected={person?.id} hrefFor={hrefFor} />
+            </div>
+          </div>
+        ) : (
+          <ZoomCanvas
+            fitKey={`places-${era.key}`}
+            controls={
+              <div className={`${pill} hidden items-center p-1 text-[13px] sm:flex`}>
+                {ERAS.map((e) => (
+                  <Link key={e.key} to={href({ era: e.key })} preventScrollReset className={seg(e.key === era.key)}>
+                    {e.label}
+                  </Link>
+                ))}
+              </div>
+            }
+          >
+            <PlacesMap era={era} hrefFor={hrefFor} />
+          </ZoomCanvas>
+        ))}
+      {tab === "summary" && <Summary hrefFor={hrefFor} exported={EXPORTED} />}
 
-        <nav className="mt-6 flex flex-wrap items-center gap-2">
-          {VIEWS.map((v) => (
-            <Link
-              key={v.key}
-              to={href({ view: v.key })}
-              preventScrollReset
-              className={`rounded-full border px-4 py-1.5 text-sm font-medium ${
-                v.key === view ? "border-[#2B2722] bg-[#2B2722] text-[#F5F0E6]" : "border-[#CFC6B6] hover:border-[#2B2722]"
-              }`}
-            >
-              {v.label}
+      <div className="pointer-events-none absolute inset-x-0 top-0 z-20 flex items-start justify-between gap-3 p-4">
+        <Link to="?" className={`${pill} flex items-baseline gap-2 px-4 py-1.5`}>
+          <span className="font-['Instrument_Serif'] text-[21px] italic leading-none">Family Tree</span>
+          <span className="hidden text-[11px] text-[#8A8173] sm:inline">Work in progress</span>
+        </Link>
+
+        <div className="hidden md:block">
+          {tab === "tree" && root === ROOT && <Legend />}
+          {tab === "tree" && root !== ROOT && (
+            <Link to={href({ root: null })} preventScrollReset className={`${pill} block px-4 py-1.5 text-[13px]`}>
+              {byId.get(root)?.name}'s ancestors · Back to {byId.get(ROOT)?.name.split(" ")[0]}
             </Link>
-          ))}
-          {(view === "fan" || view === "tree") && (
-            <span className="ml-3 flex items-center gap-2 text-sm" style={{ color: MUTED }}>
-              Generations
-              {[4, 5, 6, 7, 8, 9].map((n) => (
-                <Link key={n} to={href({ g: String(n) })} preventScrollReset className={n === depth ? "font-bold text-[#2B2722]" : "hover:text-[#2B2722]"}>
-                  {n}
-                </Link>
-              ))}
-            </span>
           )}
-          {chartRoot !== ROOT && (view === "fan" || view === "tree") && (
-            <Link to={href({ root: ROOT, p: ROOT })} preventScrollReset className="ml-3 text-sm underline">
-              Back to {byId.get(ROOT)?.name.split(" ")[0]}
-            </Link>
+          {tab === "records" && (
+            <div className={`${pill} flex p-1 text-[13px]`}>
+              <Link to={href({ view: null })} preventScrollReset className={seg(view !== "index")}>
+                Gallery
+              </Link>
+              <Link to={href({ view: "index" })} preventScrollReset className={seg(view === "index")}>
+                Index
+              </Link>
+            </div>
           )}
-        </nav>
-
-        <Legend />
-
-        <div className="mt-6 grid gap-8 lg:grid-cols-[minmax(0,1fr)_360px]">
-          <section className="min-w-0">
-            {view === "fan" && <FanChart root={chartRoot} depth={depth} selected={selected.id} hrefFor={hrefFor} />}
-            {view === "tree" && <Pedigree root={chartRoot} depth={depth} selected={selected.id} hrefFor={hrefFor} />}
-            {view === "lifespans" && <Lifespans selected={selected.id} hrefFor={hrefFor} />}
-            {view === "map" && <MigrationMap selected={selected.id} hrefFor={hrefFor} />}
-          </section>
-          <aside className="lg:sticky lg:top-6 lg:self-start">
-            <PersonPanel
-              p={selected}
-              hrefFor={hrefFor}
-              centerHref={selected.id !== chartRoot && !selected.living ? href({ root: selected.id, p: selected.id }) : undefined}
-            />
-          </aside>
+          {tab === "places" && (
+            <div className={`${pill} flex p-1 text-[13px]`}>
+              <Link to={href({ view: null })} preventScrollReset className={seg(view !== "time")}>
+                Places
+              </Link>
+              <Link to={href({ view: "time" })} preventScrollReset className={seg(view === "time")}>
+                Over time
+              </Link>
+            </div>
+          )}
         </div>
 
-        <Everyone selected={selected.id} hrefFor={hrefFor} />
-      </main>
+        <SearchButton hrefFor={hrefFor} />
+      </div>
+
+      <nav className={`${pill} absolute bottom-5 left-5 z-20 flex p-1 text-[13px]`}>
+        {TABS.map((t) => (
+          <Link key={t.key} to={href({ tab: t.key })} preventScrollReset className={seg(t.key === tab)}>
+            {t.label}
+          </Link>
+        ))}
+      </nav>
+
+      {person && <PersonDrawer p={person} tab={ptab} href={href} hrefFor={hrefFor} />}
+      {tab === "records" && doc && <ArtifactViewer s={doc} href={href} hrefFor={(id) => href({ p: id, doc: null })} />}
     </div>
   );
-}
-
-function Stat({ label, value }: { label: string; value: number }) {
-  return (
-    <div>
-      <dd className="font-hero text-4xl leading-none">{value}</dd>
-      <dt className="mt-1 text-xs uppercase tracking-wide" style={{ color: MUTED }}>
-        {label}
-      </dt>
-    </div>
-  );
-}
-
-function Swatch({ status, line = "pileri" }: { status: StatusKey; line?: LineKey }) {
-  const L = LINES[line];
-  const style =
-    status === "candidate"
-      ? { background: "repeating-linear-gradient(45deg,#CFC8BC 0 1.5px,#FBF8F2 1.5px 5px)", borderColor: "#B9B0A2" }
-      : status === "unverified"
-        ? { background: `repeating-linear-gradient(45deg,${L.tint} 0 3px,#FBF8F2 3px 6px)`, borderColor: L.color }
-        : { background: L.tint, borderColor: L.color };
-  return <span className="inline-block h-3.5 w-5 rounded-sm border" style={style} />;
 }
 
 function Legend() {
   return (
-    <div className="mt-5 flex flex-wrap gap-x-8 gap-y-3 text-sm">
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-        {(["bolnick", "stone", "pfriender", "pileri"] as LineKey[]).map((k) => (
-          <span key={k} className="flex items-center gap-1.5">
-            <span className="inline-block h-3 w-3 rounded-full" style={{ background: LINES[k].color }} />
-            {LINES[k].label}
-          </span>
-        ))}
-      </div>
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-2" style={{ color: MUTED }}>
-        <span className="flex items-center gap-1.5" title={STATUS.documented.help}>
-          <Swatch status="documented" /> Backed by records or confirmed by family
+    <div className={`${pill} flex items-center gap-4 px-4 py-2 text-[12px] text-[#4A453E]`}>
+      {(["bolnick", "stone", "pfriender", "pileri"] as LineKey[]).map((k) => (
+        <span key={k} className="flex items-center gap-1.5">
+          <span className="h-2.5 w-2.5 rounded-full" style={{ background: LINES[k].color }} />
+          {LINES[k].label}
         </span>
-        <span className="flex items-center gap-1.5" title={STATUS.unverified.help}>
-          <Swatch status="unverified" /> Not yet checked
-        </span>
-        <span className="flex items-center gap-1.5" title={STATUS.candidate.help}>
-          <Swatch status="candidate" /> Doubtful
-        </span>
-      </div>
+      ))}
+      <span className="h-4 w-px bg-black/10" />
+      <span className="flex items-center gap-1.5" title="Not yet checked against a record">
+        <span
+          className="h-3 w-4 rounded-sm border border-black/10"
+          style={{ background: "repeating-linear-gradient(45deg,#E6E2DA 0 2.5px,#FBFAF6 2.5px 5px)" }}
+        />
+        Unproven
+      </span>
     </div>
   );
 }
 
-// ---------- Tree (horizontal pedigree) ----------
-const COL_W = 220;
-const CARD_W = 196;
-const CARD_H = 48;
-const LEAF_H = 56;
+function SearchButton({ hrefFor }: { hrefFor: (id: string) => string }) {
+  const [open, setOpen] = useState(false);
+  const [q, setQ] = useState("");
+  const [i, setI] = useState(0);
+  const navigate = useNavigate();
+  const input = useRef<HTMLInputElement>(null);
 
-function Pedigree({ root, depth, selected, hrefFor }: { root: string; depth: number; selected: string; hrefFor: (id: string) => string }) {
-  const slots = ahnentafel(root, depth);
-  let G = depth;
-  while (G > 1 && ![...slots.keys()].some((n) => n >= 2 ** (G - 1) && n < 2 ** G)) G--;
-  const leaves = 2 ** (G - 1);
-  const height = leaves * LEAF_H;
-  const width = (G - 1) * COL_W + CARD_W + 8;
-  const cy = (n: number) => {
-    const g = Math.floor(Math.log2(n));
-    const i = n - 2 ** g;
-    return ((i + 0.5) * height) / 2 ** g;
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        setOpen((o) => !o);
+      }
+      if (e.key === "Escape") setOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+  useEffect(() => {
+    if (open) {
+      setQ("");
+      setI(0);
+      setTimeout(() => input.current?.focus(), 0);
+    }
+  }, [open]);
+
+  const results = useMemo(() => {
+    const t = q.trim().toLowerCase();
+    const list = t
+      ? people.filter((p) => [p.name, ...(p.aliases ?? [])].some((n) => n.toLowerCase().includes(t)))
+      : people.filter((p) => kinship(p.id));
+    return list.slice(0, 10);
+  }, [q]);
+
+  const go = (id: string) => {
+    setOpen(false);
+    navigate(hrefFor(id), { preventScrollReset: true });
   };
-  const fromRoot = root === ROOT;
-  const cells = [];
-  for (let n = 1; n < 2 ** G; n++) {
-    const g = Math.floor(Math.log2(n));
-    if (n > 1 && !slots.get(Math.floor(n / 2))?.id) continue;
-    const s = slots.get(n);
-    const top = cy(n) - CARD_H / 2;
-    const left = g * COL_W;
-    const line: LineKey = fromRoot ? (n < 4 ? "self" : (lineOfPerson.get(s?.id ?? "") ?? "self")) : "self";
-    if (n > 1) {
-      const x1 = (g - 1) * COL_W + CARD_W;
-      const y1 = cy(Math.floor(n / 2));
-      const mid = x1 + (left - x1) / 2;
-      const k = s?.id ? statusKey(s.rel) : "candidate";
-      cells.push(
-        <path
-          key={`l${n}`}
-          d={`M${x1},${y1} H${mid} V${cy(n)} H${left}`}
-          fill="none"
-          stroke={s?.id ? LINES[line].color : "#B9B0A2"}
-          strokeOpacity={s?.id && isSolid(k) ? 0.9 : 0.5}
-          strokeWidth={s?.id ? 1.75 : 1}
-          strokeDasharray={!s?.id || !isSolid(k) ? "4 3" : undefined}
-        />,
-      );
-    }
-    if (!s?.id) {
-      cells.push(
-        <foreignObject key={n} x={left} y={top} width={CARD_W} height={CARD_H}>
-          <div className="flex h-full items-center rounded border border-dashed border-[#B9B0A2] px-2 text-xs" style={{ color: "#9A9083" }}>
-            {n % 2 === 0 ? "Father" : "Mother"} not yet found
+
+  return (
+    <>
+      <button
+        type="button"
+        onClick={() => setOpen(true)}
+        className={`${pill} flex items-center gap-2 px-3.5 py-2 text-[13px] text-[#4A453E] hover:bg-white`}
+      >
+        <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden>
+          <circle cx="7" cy="7" r="5" stroke="currentColor" strokeWidth="1.5" fill="none" />
+          <path d="M11 11l3.5 3.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+        </svg>
+        Search
+        <span className="hidden text-[11px] text-[#9A9387] sm:inline">⌘K</span>
+      </button>
+      {open && (
+        <div className="pointer-events-auto fixed inset-0 z-[60] flex items-start justify-center bg-black/20 px-4 pt-[12vh]" onClick={() => setOpen(false)}>
+          <div className="w-full max-w-lg overflow-hidden rounded-2xl bg-[#FBFAF7] shadow-2xl" onClick={(e) => e.stopPropagation()}>
+            <input
+              ref={input}
+              value={q}
+              onChange={(e) => {
+                setQ(e.target.value);
+                setI(0);
+              }}
+              onKeyDown={(e) => {
+                if (e.key === "ArrowDown") setI((x) => Math.min(results.length - 1, x + 1));
+                if (e.key === "ArrowUp") setI((x) => Math.max(0, x - 1));
+                if (e.key === "Enter" && results[i]) go(results[i].id);
+              }}
+              placeholder="Search people"
+              className="w-full border-b border-black/5 bg-transparent px-5 py-4 text-[16px] outline-none placeholder:text-[#9A9387]"
+            />
+            <ul className="max-h-[50vh] overflow-y-auto p-2">
+              {results.map((p, k) => (
+                <li key={p.id}>
+                  <button
+                    type="button"
+                    onMouseEnter={() => setI(k)}
+                    onClick={() => go(p.id)}
+                    className={`flex w-full items-baseline justify-between gap-3 rounded-xl px-3 py-2 text-left ${k === i ? "bg-black/[0.05]" : ""}`}
+                  >
+                    <span className="font-['Instrument_Serif'] text-[19px] leading-tight">{p.name}</span>
+                    <span className="shrink-0 text-[12px] text-[#7A7367]">{[kinship(p.id), yearsLabel(p)].filter(Boolean).join(" · ")}</span>
+                  </button>
+                </li>
+              ))}
+              {!results.length && <li className="px-3 py-3 text-[14px] text-[#7A7367]">No one by that name yet.</li>}
+            </ul>
           </div>
-        </foreignObject>,
-      );
-      continue;
-    }
-    const p = byId.get(s.id)!;
-    const k = n === 1 ? "documented" : statusKey(s.rel);
-    const L = LINES[line];
-    const bg =
-      k === "candidate"
-        ? "repeating-linear-gradient(45deg,#E5E0D6 0 1.5px,#FBF8F2 1.5px 6px)"
-        : k === "unverified"
-          ? `repeating-linear-gradient(45deg,${L.tint} 0 4px,#FBF8F2 4px 8px)`
-          : "#FBF8F2";
-    cells.push(
-      <foreignObject key={n} x={left} y={top} width={CARD_W} height={CARD_H}>
-        <Link
-          to={hrefFor(p.id)}
-          preventScrollReset
-          title={n > 1 ? `Link to child: ${STATUS[k].label}` : undefined}
-          className={`flex h-full flex-col justify-center overflow-hidden rounded px-2.5 leading-tight shadow-[0_1px_0_rgba(0,0,0,0.06)] hover:brightness-95 ${
-            p.id === selected ? "ring-2 ring-[#2B2722]" : ""
-          }`}
-          style={{ background: bg, border: `1px solid ${L.color}55`, borderLeft: `4px solid ${L.color}`, opacity: k === "candidate" ? 0.65 : 1 }}
-        >
-          <span className="truncate text-[13px] font-semibold">{p.name}</span>
-          <span className="text-[11px]" style={{ color: MUTED }}>
-            {yearsLabel(p) || " "}
-          </span>
-        </Link>
-      </foreignObject>,
-    );
-  }
-  return (
-    <div className="overflow-x-auto">
-      <svg width={width} height={height} role="img" aria-label="Pedigree chart">
-        {cells}
-      </svg>
-    </div>
+        </div>
+      )}
+    </>
   );
 }
 
-// ---------- Person panel ----------
-function isPublicRecordUrl(url?: string) {
-  return !!url && !url.includes("/search") && /nyc\.gov|familysearch\.org\/ark|antenati|findagrave|jewishgen/.test(url);
-}
-
-function PersonPanel({ p, hrefFor, centerHref }: { p: Person; hrefFor: (id: string) => string; centerHref?: string }) {
-  const line = LINES[lineOfPerson.get(p.id) ?? "self"];
-  const srcIds = Array.from(new Set([...(p.sources ?? []), ...(p.events ?? []).map((e) => e.source).filter(Boolean)])) as string[];
-  const srcs = srcIds.map((id) => sourceById.get(id)).filter((s) => s && s.id !== "S001");
-
-  return (
-    <div className="rounded-xl border border-[#D9D0C0] bg-[#FBF8F2] p-5" style={{ borderTop: `5px solid ${line.color}` }}>
-      {line.label && (
-        <p className="text-[11px] font-semibold uppercase tracking-[0.16em]" style={{ color: line.color }}>
-          {line.label} line
-        </p>
-      )}
-      <h2 className="mt-1 font-hero text-3xl leading-tight">{p.name}</h2>
-      <div className="text-sm" style={{ color: MUTED }}>
-        {yearsLabel(p)}
-      </div>
-      {centerHref && (
-        <Link to={centerHref} preventScrollReset className="mt-1 inline-block text-sm underline">
-          Show {p.name.split(" ")[0]}'s ancestors
-        </Link>
-      )}
-      {p.living && <p className="mt-3 text-sm" style={{ color: MUTED }}>Living. Details are kept private.</p>}
-      {p.aliases && p.aliases.length > 0 && (
-        <p className="mt-2 text-sm" style={{ color: MUTED }}>
-          Also recorded as {p.aliases.join(", ")}
-        </p>
-      )}
-      {p.summary && <p className="mt-3 text-[14px] leading-relaxed">{p.summary}</p>}
-
-      <Rels title="Parents" rels={parentsOf.get(p.id) ?? []} other={(r) => r.parent} hrefFor={hrefFor} />
-      <Rels title="Spouses" rels={spousesOf.get(p.id) ?? []} other={(r) => (r.person1 === p.id ? r.person2 : r.person1)} hrefFor={hrefFor} />
-      <Rels title="Children" rels={childrenOf.get(p.id) ?? []} other={(r) => r.child} hrefFor={hrefFor} />
-
-      {p.events && p.events.length > 0 && (
-        <PanelSection title="Life events">
-          <ol className="space-y-1.5 text-[13px]">
-            {p.events.map((e, i) => (
-              <li key={i} className="grid grid-cols-[88px_1fr] gap-2">
-                <span style={{ color: MUTED }}>{e.date || "—"}</span>
-                <span>
-                  <span className="font-medium capitalize">{e.type}</span>
-                  {e.place && <span style={{ color: MUTED }}> · {e.place}</span>}
-                </span>
-              </li>
-            ))}
-          </ol>
-        </PanelSection>
-      )}
-
-      {srcs.length > 0 && (
-        <PanelSection title="Records">
-          <ul className="space-y-3 text-[13px]">
-            {srcs.map((s) => (
-              <li key={s!.id}>
-                <div className="font-medium">
-                  {isPublicRecordUrl(s!.url) ? (
-                    <a href={s!.url} target="_blank" rel="noreferrer" className="underline decoration-[#CFC6B6] underline-offset-2 hover:decoration-[#2B2722]">
-                      {s!.title}
-                    </a>
-                  ) : (
-                    s!.title
-                  )}
-                </div>
-                {s!.review && <div className="mt-0.5" style={{ color: MUTED }}>{s!.review}</div>}
-              </li>
-            ))}
-          </ul>
-        </PanelSection>
-      )}
-    </div>
-  );
-}
-
-function PanelSection({ title, children }: { title: string; children: React.ReactNode }) {
-  return (
-    <div className="mt-5 border-t border-[#E4DCCD] pt-3">
-      <h3 className="mb-2 text-[11px] font-semibold uppercase tracking-[0.16em]" style={{ color: MUTED }}>
-        {title}
-      </h3>
-      {children}
-    </div>
-  );
-}
-
-function Rels({ title, rels, other, hrefFor }: { title: string; rels: Rel[]; other: (r: Rel) => string | undefined; hrefFor: (id: string) => string }) {
-  if (!rels.length) return null;
-  return (
-    <PanelSection title={title}>
-      <ul className="space-y-2 text-[14px]">
-        {rels.map((r, i) => {
-          const o = byId.get(other(r) ?? "");
-          const k = statusKey(r);
-          return (
-            <li key={i}>
-              <div className="flex items-center gap-2">
-                <Swatch status={k} line={lineOfPerson.get(o?.id ?? "") ?? "self"} />
-                {o ? (
-                  <Link to={hrefFor(o.id)} preventScrollReset className="underline decoration-[#CFC6B6] underline-offset-2 hover:decoration-[#2B2722]">
-                    {o.name}
-                  </Link>
-                ) : (
-                  "Unknown"
-                )}
-                <span className="text-xs" style={{ color: MUTED }}>
-                  {yearsLabel(o)}
-                </span>
-              </div>
-              <div className="ml-7 text-xs" style={{ color: MUTED }}>
-                {STATUS[k].label}
-                {r.note ? ` · ${r.note}` : ""}
-              </div>
-            </li>
-          );
-        })}
-      </ul>
-    </PanelSection>
-  );
-}
-
-// ---------- Everyone ----------
-function Everyone({ selected, hrefFor }: { selected: string; hrefFor: (id: string) => string }) {
-  const groups = new Map<LineKey, Person[]>();
-  for (const p of people) {
-    const k = lineOfPerson.get(p.id) ?? "self";
-    if (!groups.has(k)) groups.set(k, []);
-    groups.get(k)!.push(p);
-  }
-  const order: LineKey[] = ["bolnick", "stone", "pfriender", "pileri", "self"];
-  return (
-    <section className="mt-16 border-t border-[#D9D0C0] pt-8">
-      <h2 className="font-hero text-3xl">Everyone in the tree</h2>
-      <div className="mt-4 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-        {order
-          .filter((k) => groups.get(k)?.length)
-          .map((k) => (
-            <div key={k}>
-              <h3 className="text-[11px] font-semibold uppercase tracking-[0.16em]" style={{ color: LINES[k].color }}>
-                {LINES[k].label || "Other"}
-              </h3>
-              <ul className="mt-2 space-y-1 text-[14px]">
-                {groups
-                  .get(k)!
-                  .sort((a, b) => a.name.localeCompare(b.name))
-                  .map((p) => (
-                    <li key={p.id}>
-                      <Link to={hrefFor(p.id)} className={`hover:underline ${p.id === selected ? "font-semibold" : ""}`}>
-                        {p.name}
-                      </Link>{" "}
-                      <span className="text-xs" style={{ color: MUTED }}>
-                        {yearsLabel(p)}
-                      </span>
-                    </li>
-                  ))}
-              </ul>
-            </div>
-          ))}
-      </div>
-    </section>
-  );
-}
+const CSS = `
+.artifact-md p { margin: 0.6em 0; }
+.artifact-md table { width: 100%; border-collapse: collapse; margin: 0.8em 0; font-size: 12px; }
+.artifact-md th, .artifact-md td { border-bottom: 1px solid rgba(60,45,30,0.15); padding: 5px 6px; text-align: left; vertical-align: top; }
+.artifact-md th { font-weight: 600; color: #5E5446; }
+.artifact-md ul, .artifact-md ol { padding-left: 1.2em; margin: 0.5em 0; list-style: disc; }
+.artifact-md ol { list-style: decimal; }
+.artifact-md hr { border: 0; border-top: 1px dashed rgba(60,45,30,0.25); margin: 1.4em 0; }
+.artifact-md strong { font-weight: 600; }
+.artifact-md code { font-family: ui-monospace, monospace; font-size: 0.95em; background: rgba(60,45,30,0.07); padding: 0 3px; border-radius: 3px; }
+`;

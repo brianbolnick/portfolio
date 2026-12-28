@@ -47,10 +47,10 @@ export function Lifespans({ selected, hrefFor }: { selected?: string; hrefFor: (
   let prevLine: LineKey | undefined;
   return (
     <div className="overflow-x-auto">
-      <svg viewBox={`0 0 ${WIDTH} ${height}`} className="h-auto w-full min-w-[760px]" role="img" aria-label="Lifespans of ancestors">
+      <svg viewBox={`0 0 ${WIDTH} ${height}`} className="h-auto w-full min-w-[760px]" role="img" aria-label="Lifespans of ancestors" style={{ fontFamily: "Inter, sans-serif" }}>
         {decades.map((y) => (
           <g key={y}>
-            <line x1={x(y)} x2={x(y)} y1={24} y2={height - 10} stroke="#E2DACB" />
+            <line x1={x(y)} x2={x(y)} y1={24} y2={height - 10} stroke="#E3DFD7" />
             <text x={x(y)} y={16} textAnchor="middle" fontSize={11} fill="#7A7164">
               {y}
             </text>
@@ -68,24 +68,24 @@ export function Lifespans({ selected, hrefFor }: { selected?: string; hrefFor: (
             <Link key={r.id} to={hrefFor(r.id)} preventScrollReset>
               {header && (
                 <g>
-                  <line x1={0} x2={WIDTH} y1={y - ROW + 2} y2={y - ROW + 2} stroke="#CFC6B6" />
-                  <text x={0} y={y - 6} fontSize={11} fill={L.color} fontWeight={700} letterSpacing={1}>
-                    {L.label.toUpperCase()}
+                  <line x1={0} x2={WIDTH} y1={y - ROW + 2} y2={y - ROW + 2} stroke="#DDD8CF" />
+                  <text x={0} y={y - 4} fontSize={18} fill="#24211D" style={{ fontFamily: "'Instrument Serif', Georgia, serif" }}>
+                    {L.label}
                   </text>
                 </g>
               )}
-              <rect x={0} y={y - 2} width={WIDTH} height={ROW} fill={selected === r.id ? "#EFE7D8" : "transparent"} className="hover:fill-[#F3EDE2]" />
-              <text x={LEFT - 10} y={y + 12} textAnchor="end" fontSize={12} fill="#2B2722" fontWeight={selected === r.id ? 700 : 400}>
+              <rect x={0} y={y - 2} width={WIDTH} height={ROW} fill={selected === r.id ? "#E9E5DD" : "transparent"} className="hover:fill-[#ECE9E2]" />
+              <text x={LEFT - 10} y={y + 13} textAnchor="end" fontSize={15} fill="#2B2722" style={{ fontFamily: "'Instrument Serif', Georgia, serif" }} fontWeight={selected === r.id ? 700 : 400}>
                 {p.name.length > 26 ? p.name.slice(0, 25) + "…" : p.name}
               </text>
-              <line x1={x(r.birth!)} x2={x(end)} y1={y + 8} y2={y + 8} stroke={L.color} strokeWidth={8} strokeLinecap="round" opacity={r.death ? 0.85 : 0.35} strokeDasharray={r.death ? undefined : "2 5"} />
-              {r.arrival && <circle cx={x(r.arrival)} cy={y + 8} r={5} fill="#FBF8F2" stroke="#2B2722" strokeWidth={1.5}><title>Arrived {r.arrival}</title></circle>}
+              <line x1={x(r.birth!)} x2={x(end)} y1={y + 8} y2={y + 8} stroke={L.color} strokeWidth={8} strokeLinecap="round" opacity={r.death ? 0.9 : 0.45} strokeDasharray={r.death ? undefined : "2 5"} />
+              {r.arrival && <circle cx={x(r.arrival)} cy={y + 8} r={5} fill="#F4F2ED" stroke="#2B2722" strokeWidth={1.5}><title>Arrived {r.arrival}</title></circle>}
               <title>{`${p.name}: ${r.birth ?? "?"}–${r.death ?? "?"}${r.arrival ? `, arrived ${r.arrival}` : ""}`}</title>
             </Link>
           );
         })}
       </svg>
-      <p className="mt-2 text-sm text-[#6B6358]">
+      <p className="mt-3 text-[13px] text-[#7A7367]">
         Solid bars run from birth to death. Dotted bars mean the death year isn't found yet. Open circles mark arrival in America.
       </p>
     </div>

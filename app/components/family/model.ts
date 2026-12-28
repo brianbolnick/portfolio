@@ -35,6 +35,8 @@ export type Source = {
   source_grade?: string;
   url?: string;
   review?: string;
+  year?: number;
+  transcription?: string;
 };
 
 export const ROOT = data.root as string;
@@ -147,11 +149,11 @@ export const generationOf = (n: number) => Math.floor(Math.log2(n));
 // ---------- Family lines (the four grandparents of the root) ----------
 export type LineKey = "bolnick" | "stone" | "pfriender" | "pileri" | "self";
 export const LINES: Record<LineKey, { label: string; color: string; tint: string }> = {
-  bolnick: { label: "Bolnick", color: "#A13D2D", tint: "#F1D9D2" },
-  stone: { label: "Stone & Herman", color: "#2D5D7B", tint: "#D5E3EC" },
-  pfriender: { label: "Pfriender & Reissman", color: "#4D7A3A", tint: "#DCE8D3" },
-  pileri: { label: "Pileri & La Rosa", color: "#B5832A", tint: "#F2E5C8" },
-  self: { label: "", color: "#2B2722", tint: "#E7E1D6" },
+  bolnick: { label: "Bolnick", color: "#A46F62", tint: "#EBDAD3" },
+  stone: { label: "Stone & Herman", color: "#5F7F99", tint: "#D6E1EA" },
+  pfriender: { label: "Pfriender & Reissman", color: "#6E8F69", tint: "#DAE6D4" },
+  pileri: { label: "Pileri & La Rosa", color: "#A68A5B", tint: "#EAE0CC" },
+  self: { label: "", color: "#3A3631", tint: "#E6E2DA" },
 };
 const LINE_BY_GRANDPARENT: Record<number, LineKey> = { 4: "bolnick", 5: "stone", 6: "pfriender", 7: "pileri" };
 export function lineOfSlot(n: number): LineKey {
@@ -189,3 +191,57 @@ export const lineOfPerson = new Map<string, LineKey>();
     }
   }
 }
+
+// ---------- Kinship to the root ----------
+const ORD = ["", "", "2nd", "3rd", "4th", "5th", "6th", "7th", "8th", "9th", "10th", "11th", "12th"];
+export function kinship(id: string): string | undefined {
+  const n = slotOfPerson.get(id);
+  if (!n || n === 1) return undefined;
+  const g = generationOf(n);
+  const male = n % 2 === 0;
+  const base = male ? "father" : "mother";
+  if (g === 1) return male ? "Father" : "Mother";
+  if (g === 2) return `Grand${base}`;
+  if (g === 3) return `Great-grand${base}`;
+  return `${ORD[g - 2]} great-grand${base}`;
+}
+
+// ---------- Records ----------
+export const sourcesOfPerson = (p: Person) =>
+  Array.from(new Set([...(p.sources ?? []), ...(p.events ?? []).map((e) => e.source).filter(Boolean)] as string[]))
+    .map((id) => sourceById.get(id))
+    .filter((s): s is Source => !!s && s.id !== "S001");
+export const peopleInSource = new Map<string, Person[]>();
+for (const p of people) {
+  if (p.living) continue;
+  for (const s of sourcesOfPerson(p)) {
+    if (!peopleInSource.has(s.id)) peopleInSource.set(s.id, []);
+    peopleInSource.get(s.id)!.push(p);
+  }
+}
+export function recordKind(s: Source) {
+  const t = (s.title ?? "").toLowerCase();
+  if (t.includes("marriage")) return "Marriage";
+  if (t.includes("birth") || t.includes("nati,") || t.includes("nati ")) return "Birth";
+  if (t.includes("death")) return "Death";
+  if (t.includes("census")) return "Census";
+  if (t.includes("manifest") || t.includes("arrival")) return "Passenger list";
+  if (t.includes("naturaliz") || t.includes("petition")) return "Naturalization";
+  if (t.includes("draft")) return "Draft card";
+  if (t.includes("headstone") || t.includes("grave")) return "Burial";
+  if (t.includes("index")) return "Index";
+  return "Record";
+}
+export const isPublicRecordUrl = (url?: string) =>
+  !!url && !url.includes("/search") && /nyc\.gov|familysearch\.org\/ark|antenati|findagrave|jewishgen/.test(url);
+export const initials = (name: string) =>
+  name
+    .replace(/\(.*?\)/g, "")
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((w) => w[0])
+    .filter((c) => /[A-Za-z]/.test(c))
+    .slice(0, 1)
+    .concat(name.split(/\s+/).slice(-1).map((w) => w[0]))
+    .join("")
+    .toUpperCase();

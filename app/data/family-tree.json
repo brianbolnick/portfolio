@@ -6739,7 +6739,8 @@
    "id": "S002",
    "title": "1940 United States Federal Census",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1940
   },
   {
    "id": "S003",
@@ -6751,7 +6752,8 @@
    "id": "S004",
    "title": "U.S., Social Security Death Index, 1935-Current",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1935
   },
   {
    "id": "S005",
@@ -6763,13 +6765,15 @@
    "id": "S006",
    "title": "Web: Florida, Find A Grave Index, 1800-2012",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1800
   },
   {
    "id": "S007",
    "title": "1920 United States Federal Census",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1920
   },
   {
    "id": "S008",
@@ -6781,7 +6785,8 @@
    "id": "S009",
    "title": "New York, Passenger Lists, 1820-1957",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1820
   },
   {
    "id": "S012",
@@ -6793,55 +6798,64 @@
    "id": "S013",
    "title": "U.S., World War II Draft Registration Cards, 1942",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1942
   },
   {
    "id": "S014",
    "title": "1910 United States Federal Census",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1910
   },
   {
    "id": "S015",
    "title": "New York, State Census, 1925",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1925
   },
   {
    "id": "S016",
    "title": "1930 United States Federal Census",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1930
   },
   {
    "id": "S018",
    "title": "New York, State Census, 1915",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1915
   },
   {
    "id": "S020",
    "title": "Palermo, Italy, Births, 1896-1905",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1896
   },
   {
    "id": "S021",
    "title": "Palermo, Italy, Marriages, 1820-1895",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1820
   },
   {
    "id": "S022",
    "title": "Selected U.S. Naturalization Records - Original Documents, 1790-1974",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1790
   },
   {
    "id": "S023",
    "title": "U.S., World War I Draft Registration Cards, 1917-1918",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1917
   },
   {
    "id": "S024",
@@ -6853,55 +6867,64 @@
    "id": "S025",
    "title": "U.S., Social Security Applications and Claims Index, 1936-2007",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1936
   },
   {
    "id": "S026",
    "title": "New York, New York, Marriage Index 1866-1937",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1866
   },
   {
    "id": "S027",
    "title": "New York, New York National Guard Service Cards, 1917-1954",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1917
   },
   {
    "id": "S028",
    "title": "U.S., Obituary Collection, 1930-2018",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1930
   },
   {
    "id": "S029",
    "title": "New York, New York, U.S., Marriage License Indexes, 1907-2018",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1907
   },
   {
    "id": "S032",
    "title": "1950 United States Federal Census",
    "type": "secondary reference",
-   "review": "Population Schedules for the 1950 Census, 1950 - 1950"
+   "review": "Population Schedules for the 1950 Census, 1950 - 1950",
+   "year": 1950
   },
   {
    "id": "S034",
    "title": "U.S., World War II Draft Cards Young Men, 1940-1947",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1940
   },
   {
    "id": "S036",
    "title": "New York, New York, U.S., Index to Birth Certificates, 1866-1909",
    "type": "secondary reference",
-   "review": "New York City Birth Certificates"
+   "review": "New York City Birth Certificates",
+   "year": 1866
   },
   {
    "id": "S037",
    "title": "U.S., Reports of Deaths of American Citizens Abroad, 1835-1974",
    "type": "secondary reference",
-   "review": "Imported from GEDCOM SOUR record; verify against original."
+   "review": "Imported from GEDCOM SOUR record; verify against original.",
+   "year": 1835
   },
   {
    "id": "S38",
@@ -6909,7 +6932,9 @@
    "type": "civil register",
    "source_grade": "primary_original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/",
-   "review": "Image read (C1). Blind second read agrees on Anna Cohen; fathers' names disputed (Max/Wolf; Hirsch/Herbert). Finkelstein was read on screen; the saved crop cuts it."
+   "review": "Image read (C1). Blind second read agrees on Anna Cohen; fathers' names disputed (Max/Wolf; Hirsch/Herbert). Finkelstein was read on screen; the saved crop cuts it.",
+   "year": 1927,
+   "transcription": "- **Groom: “Philip” — moderate confidence, about 70%.** Letter by letter: **P–h–i–l–i–p**. The middle strokes run together; the final descending **p** is clearer. **“Phillip”** is an alternative, but I cannot distinguish an additional **l**.\n\n- **Bride: not confidently readable as a complete name — low confidence, about 25%.** My tentative letter sequence is **H?–[unclear]–i?–e?–t?**. The initial could also be **K**; the final stroke could belong to **d** rather than **t**. The long **y** descending from “Bklyn” above crosses the middle of this entry. I cannot justify a full-name expansion from the visible strokes alone.\n\nThe percentages are subjective transcription confidence.\n\n---\n\n1. **Record type and date**\n\n“CERTIFICATE AND RECORD OF MARRIAGE,” City of New York, Department of Health.\n\nMarriage date: not fully legible in this image. Visible date stamps: “JAN 13 1927” and “JAN 5-1[cropped].”\n\n2. **Filled-in fields**\n\n`[cropped]` indicates text cut off by the image edge. Abbreviations are preserved.\n\n| Field | Literal transcription |\n|---|---|\n| Groom | Joseph Stone |\n| Bride | Rose He[cropped] |\n| Groom’s residence | 684. Ralph Av |\n| Groom’s age | 25 |\n| Groom’s color | W |\n| Groom’s occupation | Chauffeur |\n| Groom’s birthplace | Bklyn N[?]Y[?]. |\n| Groom’s father’s name | Wolf[?] |\n| Groom’s mother’s maiden name | Anna Cohen |\n| Number of groom’s marriage | first |\n| Bride’s residence | 3064. [illegible; cropped] |\n| Bride’s age | 23 |\n| Bride’s color | W |\n| Bride’s birthplace | Bklyn |\n| Bride’s father’s name | H[?][illegible]t[?] |\n| Bride’s mother’s maiden name | Anna [illegible; cropped] |\n| Signature of person performing the ceremony | Thomas F[?]. [illegible; cropped] |\n| Witness to the marriage | Chas Salz[?] |\n| Additional stamps across ceremony and witness area | [illegible] |\n\n3. **Parent-name readings**\n\n- **Groom’s father:** Best reading **Wolf**; alternative **Wulf**. The handwriting is uncertain.\n- **Groom’s mother:** **Anna Cohen**. No strong alternative reading.\n- **Bride’s father:** Tentative reading **Herbt[?]**; alternative **Herbert[?]**. The middle letters overlap handwriting descending from the birthplace field, so neither reading is secure.\n- **Bride’s mother:** **Anna**. Too little of the maiden surname is visible to suggest a reliable reading."
   },
   {
    "id": "S39",
@@ -6917,7 +6942,9 @@
    "type": "civil register",
    "source_grade": "primary_original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/",
-   "review": "Image read (C3); blind second read agrees."
+   "review": "Image read (C3); blind second read agrees.",
+   "year": 1928,
+   "transcription": "1. **Record type and date**\n\n   **Certificate and Record of Marriage**, City of New York, Department of Health.\n   - Marriage date → `17th of Jun[?]` [remainder cropped]\n   - Received stamp → `JUL 23 1928`\n\n   `[cropped]` indicates text extending beyond the image.\n\n2. **Every filled-in field**\n\n| Label | Literal text |\n|---|---|\n| Certificate number, upper right | `9[?]` [cropped] |\n| Groom | `Max Bolnick` |\n| Groom’s Residence | `2052 - 80` |\n| Groom’s Age | `25` |\n| Groom’s Color | `w` |\n| Groom: Single, Widowed or Divorced | `Single` |\n| Groom’s Occupation | `Hair Dresser` |\n| Groom’s Birthplace | `NYC` |\n| Groom’s Father’s Name | `Reubi[?]n` |\n| Groom’s Mother’s Maiden Name | `Ida Strass` |\n| Number of Groom’s Marriage | `1` |\n| Bride | `Florence` [cropped] |\n| Bride’s Residence | `2052 -` [cropped] |\n| Bride’s Age | `22` |\n| Bride’s Color | `w` |\n| Bride: Single, Widowed or Divorced | `Sing[?]` [cropped] |\n| Bride: Maiden Name, if a Widow | Horizontal stroke |\n| Bride’s Birthplace | `NYC` |\n| Bride’s Father’s Name | `Jacob` |\n| Bride’s Mother’s Maiden Name | `Lena P[?]` [cropped] |\n| Number of Bride’s Marriage | `1` |\n| Marriage location: “at” | `Hotel St George` |\n| Borough of | `Bklyn[?]` |\n| Marriage day | `17th` |\n| Marriage month | `Jun[?]` [cropped] |\n| Signature of person performing the Ceremony | `Samuel Ge[?]` [cropped] |\n| Official Station | `Rabbi Temple Ah[?]` [cropped] |\n| Officiant’s Residence | `1786 E 19th` [cropped] |\n| Witness to the Marriage, first line | `Gertrude Abramson` |\n| Witness to the Marriage, second line | `Joseph M[?]argolin` |\n| Received stamp | `RECEIVED / JUL 23 1928` |\n\n3. **Parents’ names: best readings and alternatives**\n\n| Field | Best reading | Alternative reading |\n|---|---|---|\n| Groom’s father | **Reubin** | **Reuben**; the vowel before the final `n` is uncertain. |\n| Groom’s mother | **Ida Strass** | **Ida Strauss**; a separate `u` is not clearly distinguishable. |\n| Bride’s father | **Jacob** | No substantial ambiguity. |\n| Bride’s mother | **Lena P[?]** [cropped] | **Lena B[?]** [cropped]. The surname cannot be read from this crop. |"
   },
   {
    "id": "S40",
@@ -6925,7 +6952,8 @@
    "type": "original archival / government record",
    "source_grade": "primary_original",
    "url": "https://www.ancestry.com/search/collections/2280/records/3375604",
-   "review": "Image read (C4/C69); blind second read agrees except arrival year."
+   "review": "Image read (C4/C69); blind second read agrees except arrival year.",
+   "year": 1924
   },
   {
    "id": "S41",
@@ -6933,7 +6961,9 @@
    "type": "original immigration manifest",
    "source_grade": "primary_original",
    "url": "https://www.ancestry.com/search/collections/7488/records/4014779804",
-   "review": "Image read (C5); blind second read agrees."
+   "review": "Image read (C5); blind second read agrees.",
+   "year": 1914,
+   "transcription": "1. **Record type and date**\n\n- Record type -> Passenger manifest, cropped.\n- Date -> Not visible in this image.\n\n2. **Visible fields**\n\nColumn headings are outside the crop; the labels below are descriptive. `do` represents the handwritten ditto sign. Some text is obscured by viewer controls.\n\n**Partial entry at the upper edge**\n\n- Surname -> `[?]orello`\n- Given name -> `Giuseppe`\n- Age -> `17[?]`\n- Sex -> `m`\n- Occupation -> `farmer[?]`\n- Nationality -> `Italy`\n- Race or people -> `South`\n- Residence -> `Trapani`; `Castellammar[?]`\n- Remaining cropped text -> `[illegible]`\n\n**First complete entry**\n\n- Surname -> `[illegible] Rosa`\n- Given name -> `Gioachino[?]`\n- Age -> `45`\n- Sex -> `m`\n- Marital status -> `m`\n- Occupation -> `Labourer[?]`\n- Read -> `yes`\n- Write -> `yes`\n- Nationality -> `Italy`\n- Race or people -> `South`\n- Residence, first column -> `Trapani`\n- Residence, second column -> `Campobello`\n- Relative -> `Mother Ag[?]glietta Giuseppa`\n- Relative’s address -> `Campobello do`\n- Destination, state -> `N.Y.`\n- Destination, city -> `Bro[illegible]` — partly covered.\n\n**Second complete entry**\n\n- Surname -> `[illegible] Rosa`\n- Parenthetical surname annotation -> `(Indelica[?]o)` — crossed through.\n- Given name -> `Domenica`\n- Age -> `35[?]`\n- Sex -> `f`\n- Marital status -> `m`\n- Occupation -> `Domestic` — overwritten.\n- Read -> `yes`\n- Write -> `yes`\n- Nationality -> `Italy`\n- Race or people -> `South`\n- Residence, first column -> `Trapani`\n- Residence, second column -> `Campobello`\n- Relative -> `Mother in law Ag[?]glietta Giuseppa`\n- Relative’s address -> `Campobello do`\n- Destination, state -> `N.Y.`\n- Destination, city -> `Brooklyn`\n\n**Third complete entry**\n\n- Surname -> `do`\n- Given name -> `Francesca`\n- Age -> `6`\n- Sex -> `f`\n- Marital-status mark -> `〃`\n- Occupation mark -> `〃`\n- Nationality -> `Italy`\n- Race or people -> `South`\n- Residence, first column -> `do`\n- Residence, second column -> `do`\n- Relative -> `Grand mother do do`\n- Destination, state -> `do`\n- Destination, city -> `do`\n\n**Fourth complete entry**\n\n- Surname -> `do`\n- Given name -> `Giovanna`\n- Age -> `4`\n- Sex -> `f`\n- Marital-status mark -> `〃`\n- Occupation mark -> `〃`\n- Read -> `yes[?]`\n- Write -> `yes[?]`\n- Nationality -> `Italy`\n- Race or people -> `South`\n- Residence, first column -> `do`\n- Residence, second column -> `do`\n- Relative -> `Grand mother do do`\n- Destination, state -> `do`\n- Destination, city -> `do`\n\n**Fifth complete entry — crossed through horizontally**\n\n- Surname -> `[illegible] Rosa`\n- Given name -> `Giuseppa`\n- Age -> `12`\n- Sex -> `f`\n- Marital status -> `s`\n- Occupation -> `Domestic`\n- Read -> `yes`\n- Write -> `yes`\n- Nationality -> `Italy`\n- Race or people -> `South`\n- Residence, first column -> `Trapani`\n- Residence, second column -> `Campobello`\n- Relative -> `Grand mother Ag[?]glietta Giuseppa`\n- Relative’s address -> `Campobello do`\n- Destination, state -> `N.Y.`\n- Destination, city -> `Brooklyn`\n\n**Sixth complete entry**\n\n- Surname -> `La Rosa`\n- Given name -> `Maria`\n- Age -> `13`\n- Sex -> `f`\n- Marital status -> `s`\n- Occupation -> `Domestic`\n- Read -> `yes`\n- Write -> `yes`\n- Nationality -> `Italy`\n- Race or people -> `South`\n- Residence, first column -> `Trapani`\n- Residence, second column -> `Campobello`\n- Relative -> `Grand mother Ag[?]glietta Giuseppa`\n- Relative’s address -> `Campobello do`\n- Destination, state -> `N.Y.`\n- Destination, city -> `Brooklyn`\n\n**Seventh complete entry**\n\n- Surname -> `La Rosa`\n- Given name -> `Marianna`\n- Age -> `16`\n- Sex -> `f`\n- Marital status -> `s`\n- Occupation -> `Domestic`\n- Read -> `yes`\n- Write -> `yes`\n- Nationality -> `Italy`\n- Race or people -> `South`\n- Residence, first column -> `Trapani`\n- Residence, second column -> `Campobello`\n- Relative -> `Grand mother Ag[?]glietta G[?]ppa`\n- Relative’s address -> `Campobello do`\n- Destination, state -> `N.Y.`\n- Destination, city -> `Brooklyn`\n\n**Eighth complete entry**\n\n- Surname -> `Albarelli`\n- Given name -> `Maria`\n- Age -> `23`\n- Sex -> `f`\n- Marital status -> `s`\n- Occupation -> `Domestic`\n- Read -> `yes`\n- Write -> `yes`\n- Nationality -> `Italy`\n- Race or people -> `South`\n- Residence, first column -> `Trapani`\n- Residence, second column -> `Campobello`\n- Relative -> `father Albarelli Accursio[?]`\n- Relative’s address -> `Campobello do`\n- Destination, state -> `Pa`\n- Destination, city -> `Bristol`\n\n**Additional annotations**\n\nPlacement overlaps multiple fields, so these are transcribed separately.\n\n- Faint annotation above Domenica -> `778347[?] - [illegible]`\n- Annotation beside the children’s names -> `[illegible]`\n- Number above Francesca’s occupation area -> `2-480588[?]`\n- Adjacent date -> `10/15/36`\n- Number below that -> `2 468532[?]`\n- Adjacent date -> `9/14/36[?]`\n- Number above Maria’s occupation -> `2-885005`\n- Adjacent overwritten date -> `7-22-[illegible]`\n- Repeated date farther right -> `7-22-41`\n- Overprinted stamp -> `Bureau [illegible]`; `[illegible] Office`; `[illegible] No. [illegible]`\n- Other faint marginal writing -> `[illegible]`\n- Marks beside several ages -> `✓`\n\n3. **Parent-name readings**\n\n- **Mother / mother-in-law / grandmother:** best reading -> **Aguglietta Giuseppa**. Alternative surname readings -> **Agoglietta**, **Agugliella**. The internal vowels and final tall strokes are uncertain. The image does not explicitly label this surname as a maiden name.\n- **Father of Maria Albarelli:** best reading -> **Albarelli Accursio**. Alternative given-name reading -> **Agnusio[?]**. The middle letters of the given name are blurred and crossed by a horizontal stroke."
   },
   {
    "id": "S42",
@@ -6941,7 +6971,9 @@
    "type": "civil register",
    "source_grade": "primary_original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/",
-   "review": "Image read (C6). Second read disagrees on father's surname (Strashunsky vs Anoshinsky)."
+   "review": "Image read (C6). Second read disagrees on father's surname (Strashunsky vs Anoshinsky).",
+   "year": 1923,
+   "transcription": "1. **Record type and date**\n\nDeath certificate. The record date and date of death are not visible in this crop.\n\n2. **Filled-in fields**\n\n- Borough of → Manhattan\n- No. → 1593 Madison Ave\n- Character of premises → Tenement\n- Full name → Ida Bolnick\n- Sex → female\n- Color or race → white\n- Single, married, widowed, or divorced → married\n- Date of birth → August 2[?] 1881\n- Age → 42\n- Occupation → H. W.\n- Birthplace → Russia\n- How long in U.S. (if of foreign birth) → 21 y\n- How long resident in City of New York → 21 y\n- Name of father → Eli Anosh[?]nsky\n- Birthplace of father → Russia\n- Maiden name of mother → M[?]riam Cohen\n- Birthplace of mother → Russia\n\nThe uncertain birth-day digit appears to be **2**. Handwriting at the right edge is cut off and cannot be transcribed reliably.\n\n3. **Parents’ names: best readings and alternatives**\n\n- **Father:** Best reading: **Eli Anoshinsky**. Alternative: **Eli Anoshunsky**. The vowel after the **h** is unclear.\n- **Mother:** Best reading: **Meriam Cohen**. Alternative: **Miriam Cohen**. The first vowel is ambiguous."
   },
   {
    "id": "S43",
@@ -6949,7 +6981,9 @@
    "type": "civil register",
    "source_grade": "primary_original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/",
-   "review": "Image read (C7). Father's name reads 'Sylster' (both readers): conflicts with Rubin."
+   "review": "Image read (C7). Father's name reads 'Sylster' (both readers): conflicts with Rubin.",
+   "year": 1902,
+   "transcription": "1. **Record type and date**\n\n   “CERTIFICATE AND RECORD OF BIRTH,” City of New York, State of New York. Birth date: **Dec 27. 1902**. Received stamp: **DEC 30 1902**.\n\n2. **Filled-in fields**\n\n   - No. of Certificate → 52026\n   - Name of Child → Max Bolnick\n   - Signature [person making report] → [illegible] Morgan[?]\n   - Residence [reporter’s stamp; right edge cropped] → “—SOCIETY OF— / The Lying-in Hospit[?] / OF THE CITY OF N. Y. / Second Ave., 17th & 18th S[?]”\n   - Sex → Male\n   - Color → White\n   - Date of Birth → Dec 27. 1902\n   - Place of Birth, Street and No. → 53 Rutgers st.\n   - Father’s Name → Syl[?]ter Bolnick\n   - Residence [father] → 53 Rutgers st.\n   - Birthplace [father] → Russia\n   - Age [father] → 24.\n   - Occupation [father] → Painter\n   - Mother’s Name → Ida Bolnick\n   - Mother’s Name before Marriage → Ida Stw[?]linski\n   - Residence [mother] → 53 Rutgers st.\n   - Birthplace [mother] → Russia\n   - Age [mother] → 21.\n   - Number of previous Children → one.\n   - How many now living (in all) → one.\n   - Reception stamp → BUREAU OF RECORDS / RECEIVED / DEC 30 1902 / BOROUGH OF MANHATTAN\n\n3. **Parent-name readings**\n\n   - **Father:** Best reading: **Sylster Bolnick**. Alternative: **Sylter Bolnick**. The small stroke between the **l** and **t** is uncertain.\n   - **Mother’s maiden name:** Best reading: **Ida Stwalinski**. Alternative: **Ida Stwolinski**. The vowel following **Stw** is uncertain."
   },
   {
    "id": "S44",
@@ -6957,7 +6991,9 @@
    "type": "civil register",
    "source_grade": "primary_original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/",
-   "review": "Image read (C8); blind second read agrees."
+   "review": "Image read (C8); blind second read agrees.",
+   "year": 1904,
+   "transcription": "1. **Record type and date**\n\n   “Certificate and Record of Birth,” City of New York. Birth dated **Dec 13th 1904**; report dated **Dec 21th 1904**.\n\n2. **Filled-in fields**\n\n   | Label | Literal text as written |\n   |---|---|\n   | No. of Certificate | 57531 |\n   | Name of Child | Flora Gross |\n   | Sex | female |\n   | Color | weite |\n   | Date of Birth | Dec 13th 1904 |\n   | Place of Birth, Street and No. | 334 E 11th St |\n   | Father’s Name | Jakob Gross |\n   | Father’s Residence | 334 E 11th St |\n   | Father’s Birthplace | Hungary[?] |\n   | Father’s Age | 36 |\n   | Father’s Occupation | Taylor |\n   | Mother’s Name | Lina Gross |\n   | Mother’s Name before Marriage | — Bl[?]ier |\n   | Mother’s Residence | 334 E 11th St |\n   | Mother’s Birthplace | Hungary[?] |\n   | Mother’s Age | 33 |\n   | Number of previous Children | 5 |\n   | How many now living (in all) | 6 |\n   | Signature of person making this report | L[?]na Manisch[?]ff |\n   | Residence of person making this report | 94 Scher[?]ff St |\n   | Date of Report | Dec 21th 1904 |\n   | Received stamp—date | [illegible] |\n\n   Both birthplace entries appear to have an additional **e** after “Hungary.” The report’s handwritten ordinal appears to be “21th.”\n\n3. **Parent-name readings**\n\n   - **Father:** Best reading **Jakob Gross**. Possible alternative: **Jacob Gross**, though the middle consonant looks more like **k**.\n   - **Mother:** **Lina Gross**.\n   - **Mother’s maiden name:** Best reading **Bleier**. Alternative: **Blier**; the presence of an **e** before the dotted **i** is uncertain."
   },
   {
    "id": "S45",
@@ -6965,7 +7001,9 @@
    "type": "civil register",
    "source_grade": "primary_original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/",
-   "review": "Image read (C9); blind second read agrees."
+   "review": "Image read (C9); blind second read agrees.",
+   "year": 1909,
+   "transcription": "1. **Record type and date**\n\nCertificate and Record of Birth, City of New York, Department of Health, State of New York. Birth: April 15, 1909. Report: April 21, 1909.\n\n2. **Filled-in fields**\n\n“[cropped]” indicates text cut off by the image edge.\n\n| Label | Literal text as written |\n|---|---|\n| No. of C[cropped] | [illegible] [cropped] |\n| Additional number beneath, unlabeled | 410[?] [cropped] |\n| Name of Child | Andrew Pfriender |\n| Sex | Male |\n| Color | White |\n| Date of Birth | April 15 1909. |\n| Place of Birth, Street and No. | 295 Trautman Str. Borough of Brooklyn |\n| Father’s Name | Joseph Pfriender |\n| Father’s Residence | 295 Trautman Str |\n| Father’s Birthplace | New York |\n| Father’s Age | 21. |\n| Father’s Occupation | Machinist |\n| Mother’s Name | Anna Pfr[cropped] |\n| Mother’s Name before Marriage | Anna Ho[?] [cropped] |\n| Mother’s Residence | 295 Trautman[cropped] |\n| Mother’s Birthplace | Germany |\n| Mother’s Age | 19. |\n| Number of previous Children | 1. |\n| How many now living (in all) | 1. |\n| Signature, person making this report | Julia Krieg. |\n| Residence, person making this report | 1930 Greene Ave. Ridge[cropped] |\n| Date of Report | April 21 1909 |\n\n3. **Parent-name readings**\n\n- **Father:** Best reading: **Joseph Pfriender**. No clear alternative reading.\n- **Mother’s maiden name:** Best reading of the visible portion: **Anna Hol…**; alternative: **Anna Hoh…**. The surname extends beyond the image, so its full spelling cannot be determined."
   },
   {
    "id": "S46",
@@ -6973,7 +7011,9 @@
    "type": "civil register",
    "source_grade": "primary_original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/",
-   "review": "Image read (C10); blind second read agrees."
+   "review": "Image read (C10); blind second read agrees.",
+   "year": 1928,
+   "transcription": "1. **Record type and date**\n\nCertificate and Record of Marriage — City of New York, Department of Health, State of New York.\n\nMarriage date: `19th of Feb[cropped]`. The year is outside the visible marriage-date field. A receipt stamp shows `1928`.\n\n`[cropped]` indicates text cut off by the image boundary; `[?]` marks an uncertain reading.\n\n2. **Filled-in fields**\n\n| Label | Literal text |\n|---|---|\n| Groom | Andrew Pfriender |\n| Groom’s Residence | 7248 - 66th Drive |\n| Groom’s Age | 18 |\n| Groom’s Color | White |\n| Groom — Single, Widowed or Divorced | Single |\n| Groom’s Occupation | Butcher |\n| Groom’s Birthplace | Brooklyn, N.Y. |\n| Groom’s Father’s Name | Joseph |\n| Groom’s Mother’s Maiden Name | Anna H[?]oller |\n| Number of Groom’s Marriage | 1 |\n| Bride | Genevie[cropped] |\n| Bride’s Residence | 11093[?] - [cropped] |\n| Bride’s Age | 18 |\n| Bride’s Color | White |\n| Bride — Single, Widowed or Divorced | Single |\n| Bride’s Birthplace | Brooklyn, [cropped] |\n| Bride’s Father’s Name | Willia[cropped] |\n| Bride’s Mother’s Maiden Name | Jennie [cropped] |\n| Number of Bride’s Marriage | 1 |\n| Marriage location — “at” | The Church of the Holy [illegible] [cropped] |\n| Borough of | Queens |\n| Marriage day — “this” | 19th |\n| Marriage month — “of” | Feb[cropped] |\n| Signature of person performing the Ceremony | John A. [illegible] [cropped] |\n| Official Station | Assist[cropped] |\n| Officiant’s Residence | 8578 - 11[cropped] |\n| Witness to the Marriage | Joseph Bayer[?] |\n| Witness to the Marriage | Mathild[?] Merz[?] |\n| Receipt stamp — visible date | [cropped] 23 1928 |\n\n3. **Parents’ names: readings and alternatives**\n\n| Field | Best reading | Alternatives or limitation |\n|---|---|---|\n| Groom’s father | Joseph | No substantial ambiguity. |\n| Groom’s mother | Anna Holler | Anna Koller; Anna Haller. The surname’s initial and first vowel are uncertain. |\n| Bride’s father | Willia[cropped] | The ending is cut off; no completion supplied. |\n| Bride’s mother | Jennie [cropped] | Jennie is legible; the surname is cut off. |\n\n---\n\n**1. Record type and date**\n\nCertificate and Record of Marriage, State of New York. Marriage date: **19th of February, 1928**.\n\n**2. Filled-in fields**\n\n`[cropped]` indicates text cut off by the image boundary. `[?]` marks an uncertain preceding letter.\n\n- No. of Certificate -> 428\n- Groom’s name -> [cropped]ndrew Pfriender\n- Bride’s name -> Genevieve Reissman\n\n- Groom’s residence -> 7248 - 66th Drive\n- Groom’s age -> 18\n- Groom’s color -> White\n- Groom’s marital status -> Single\n- Groom’s occupation -> Butcher\n- Groom’s birthplace -> Brooklyn, N.Y.\n- Groom’s father’s name -> Joseph\n- Groom’s mother’s maiden name -> [cropped]nna H[?]oller\n- Number of groom’s marriage -> 1\n\n- Bride’s residence -> 11093 - 85th Ave.\n- Bride’s age -> 18\n- Bride’s color -> White\n- Bride’s marital status -> Single\n- Bride’s maiden name, if a widow -> —\n- Bride’s birthplace -> Brooklyn, N.Y.\n- Bride’s father’s name -> William\n- Bride’s mother’s maiden name -> Jennie W[?]einman\n- Number of bride’s marriage -> 1\n\n- Place of ceremony -> The Church of the Holy Child Jesus\n- Borough -> [cropped]ueens\n- Day -> 19th\n- Month -> February\n- Year -> 1928\n- Signature of person performing the ceremony -> John A. D[?]ooley\n- Official station -> Assistant\n- Officiant’s residence -> 8578 - 112th St.\n- First lower-left signature; label cropped -> [cropped]eph Bauer\n- Second lower-left signature; label cropped -> [cropped]athilda Merz\n\n**3. Parents’ names: best readings and alternatives**\n\n- **Groom’s father:** Joseph. No clear ambiguity.\n- **Groom’s mother:** Best reading **Anna Holler**, with the initial **A** partly cropped. Alternative: **Anna Woller**.\n- **Bride’s father:** William. No clear ambiguity.\n- **Bride’s mother:** Best reading **Jennie Weinman**. Alternative: **Jennie Kleinman**. The opening strokes of the surname are ambiguous."
   },
   {
    "id": "S47",
@@ -6981,7 +7021,9 @@
    "type": "civil register",
    "source_grade": "primary_original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/",
-   "review": "Image read (C11); blind second read agrees."
+   "review": "Image read (C11); blind second read agrees.",
+   "year": 1908,
+   "transcription": "**1. Record type and date**\n\nNew York City Department of Health, **Certificate and Record of Marriage**.\n\nDate: **21st of N[?] [cut off]**. The complete month and year are not visible.\n\n`[cut off]` indicates text extending beyond the image.\n\n**2. Filled-in fields**\n\n| Label | Literal transcription |\n|---|---|\n| Groom’s name | Joseph Pfriender |\n| Bride’s name | Anna [cut off] |\n| Groom’s Residence | 169 Ten Eyck Str |\n| Age — groom | 21 |\n| Color — groom | White |\n| Single, Widowed or Divorced — groom | Single |\n| Occupation — groom | machinist |\n| Birthplace — groom | New York City |\n| Father’s Name — groom | Stephan Pfriender |\n| Mother’s Maiden Name — groom | Ida Ha[?]enfinger |\n| Number of Groom’s Marriage | First |\n| Bride’s Residence | 295 M[?] [cut off] |\n| Age — bride | 1[?] [cut off] |\n| Color — bride | Whit[cut off] |\n| Single, Widowed or Divorced — bride | Sin[cut off] |\n| Maiden Name, if a Widow | [illegible mark] |\n| Birthplace — bride | Gra[?]e[?] [cut off] |\n| Father’s Name — bride | Rudolf [cut off] |\n| Mother’s Maiden Name — bride | Magd[cut off] |\n| Number of Bride’s Marriage | Fi[cut off] |\n| Place of marriage | St. Leonards R. C. Church Hambur[cut off] |\n| Borough | Brooklyn |\n| Date of marriage | 21st of N[?] [cut off] |\n| Witness — first visible line | Andrew Bau[?][?] |\n| Witness — lower line | [illegible] [cut off] |\n| Signature of person performing the Ceremony | Henr[?] [cut off] |\n| Official Station | Asst of St [cut off] |\n\nAdditional handwriting below “Official Station” is cut off and illegible.\n\n**3. Parents’ names: readings and alternatives**\n\n- **Groom’s father:** **Stephan Pfriender**. The given name appears to contain an **a**; **Stephen Pfriender** is a less likely alternative.\n- **Groom’s mother:** Best reading: **Ida Hazenfinger**. Alternatives: **Ida Hafenfinger** or **Ida Hasenfinger**. The letter immediately after “Ha” is ambiguous.\n- **Bride’s father:** **Rudolf [cut off]**. The crop does not show a complete name.\n- **Bride’s mother:** **Magd[cut off]**. Too little is visible to supply a reliable complete name or alternative.\n\n---\n\n1. **Record type and date**\n\nState of New York, Certificate and Record of Marriage. Marriage date: **21st November 1908**.\n\n2. **Filled-in fields**\n\n`[cropped]` indicates text outside the supplied image. Bracketed field labels are supplied where the printed labels are cropped.\n\n| Label | Literal text as written |\n|---|---|\n| No. of Certificate | 9303 |\n| [Groom’s name] | [cropped] Pfriender |\n| [Bride’s name] | Anna Holler |\n| Bride’s Residence | 295 Troutman Str |\n| Age | 19 |\n| Color | White |\n| Single, Widowed or Divorced | Single |\n| Maiden Name, if a Widow | [illegible] |\n| Birthplace | Grafenhausen i B[?]. Germany |\n| Father’s Name | Rudolf Holler |\n| Mother’s Maiden Name | Magdalena Kurz |\n| Number of Bride’s Marriage | First |\n| [Groom’s residence] | [cropped] Eyck Str |\n| [Groom’s age] | [cropped] [illegible] |\n| [Groom’s color] | [cropped]te |\n| [Groom’s marital status] | [cropped]gle |\n| [Groom’s occupation] | [cropped]inist |\n| [Groom’s birthplace] | [cropped]ork City |\n| [Groom’s father’s name] | [cropped]m[?] Pfriender |\n| [Groom’s mother’s maiden name] | [cropped] Hafenf[?]inger |\n| [Number of groom’s marriage] | [cropped]rst |\n| [Place of ceremony] | St. Leonards R. C. Church Hamburg av. Jeffers[?] St |\n| [Borough] | [cropped]lyn |\n| [Day] | 21st |\n| [Month] | November |\n| [Year] | 1908 |\n| Signature of person performing the Ceremony | Henry [illegible] |\n| Official Station | Asst. of St. Leonards R. C. Church |\n| [Address below official station; bottom cropped] | 100[?] Jefferson St |\n| [Lower-left signature; label cropped] | [cropped] Bau[?]r |\n| [Further signature at bottom edge; label cropped] | [illegible] |\n\n3. **Parents’ names: best readings and alternatives**\n\n- **Bride’s father:** **Rudolf Holler**. No substantial ambiguity.\n- **Bride’s mother:** **Magdalena Kurz**. No substantial ambiguity.\n- **Groom’s father:** **[cropped]m[?] Pfriender**. The given name cannot be recovered from this image.\n- **Groom’s mother:** Best reading **[cropped] Hafenfinger**; alternatives **Hafensinger** or **Hafenzinger**. The letter immediately after “Hafen” is uncertain."
   },
   {
    "id": "S48",
@@ -6997,7 +7039,9 @@
    "type": "civil register",
    "source_grade": "primary_original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/",
-   "review": "Image read (C12); blind second read agrees on names and parents and reads the return date 25 Aug 1880; the ceremony date is not established."
+   "review": "Image read (C12); blind second read agrees on names and parents and reads the return date 25 Aug 1880; the ceremony date is not established.",
+   "year": 1880,
+   "transcription": "1. **Record type and date**\n\n“RETURN OF A MARRIAGE,” Health Department of the City of New York. Date written on the return: **Aug. 25. 1880**.\n\n2. **Every filled-in field**\n\n- 1. Full Name of Groom → Stephen Pfriender\n- 2. Place of Residence → 506 – 10. Av.\n- 3. Age next Birthday → 26\n- 4. [Unlabeled; color] → white\n- 5. Occupation → Baker\n- 6. Place of Birth → Germany\n- 7. Father’s Name → William\n- 8. Mother’s Maiden Name → Maria Guld[?]n\n- 9. No. of Groom’s Marriage → First\n- 10. Full Name of Bride → Ida Juich\n- Maiden Name, if a Widow → Ida Maier\n- 11. Place of Residence → 506 – 10. Av\n- 12. Age next Birthday → 23\n- 13. [Unlabeled; color] → white\n- 14. Place of Birth → New York\n- 15. Father’s Name → Alexander Maier\n- 16. Mother’s Maiden Name → Christin[?] Metzger\n- 17. No. of Bride’s Marriage → Second\n- Date, following printed “New York” → Aug. 25. 1880\n- Groom’s signature → Steph[?]n Pfriender\n- Bride’s signature → Ida Maier\n- Signed in presence of → Karolina [?]aier\n- and → Henry Hafelfinger\n\n3. **Parent-name readings**\n\n- **Groom’s father:** William. No substantial ambiguity.\n- **Groom’s mother:** Best reading **Maria Gulden**; possible alternative **Maria Guldin**.\n- **Bride’s father:** Alexander Maier. No substantial ambiguity.\n- **Bride’s mother:** Best reading **Christine Metzger**; possible alternative **Christina Metzger**."
   },
   {
    "id": "S50",
@@ -7005,7 +7049,9 @@
    "type": "civil register",
    "source_grade": "primary_original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/",
-   "review": "Image read (C13); blind second read agrees."
+   "review": "Image read (C13); blind second read agrees.",
+   "year": 1928,
+   "transcription": "**1. Record type and date**\n\nNew York City **Standard Certificate of Death**. Death date: **April 28**; year cropped in that field. The physician’s attendance entry gives **1928**.\n\n`[cropped]` indicates text outside the supplied image.\n\n**2. Filled-in fields**\n\n- Borough of -> Brooklyn\n- No. / street -> 18 Bleeker\n- Character of premises -> Private\n- Registered No. -> 9[cropped]\n- Full name -> Ida Pfriender\n- Sex -> Female\n- Color or race -> White\n- Single, married, widowed, or divorced -> Married\n- Date of birth -> Jan 18, 1860\n- Age -> 68 yrs.\n- Occupation -> Housewife\n- Birthplace -> U.S.\n- How long in U.S. (if foreign birth) -> Life\n- How long resident in City of New York -> Life\n- Name of father -> John Me[?]yer\n- Birthplace of father -> Germany\n- Maiden name of mother -> Cresc[?]entia Metzger\n- Birthplace of mother -> Germany\n- Date of death -> April 28, [year cropped]\n- I attended the deceased from -> Jan [remainder cropped]\n- To -> April 28, 1928\n- I last saw [deceased] alive on the -> 28 day of April [year cropped]\n- Death occurred … at about -> 10 [remainder cropped]\n- Cause of death -> Chronic Myocarditis\n- Duration -> 5 yrs.\n- Contributory (Secondary) -> Chronic Nephritis\n- Duration -> 5 yrs.\n- Witness my hand this … day of -> 29 … April [remainder cropped]\n- Signature -> Andrew N[?] [illegible]\n- Address [physician] -> 168 Stagg St\n- Place of burial -> Lutheran Cemetery\n- Date of burial -> May 2nd\n- Undertaker -> Fred Roemmele\n- Address [undertaker] -> 706 Grand Stree[cropped]\n- Filed [stamp] -> APR 30 1928[?]\n\nAdditional handwritten marks:\n\n- Below undertaker’s entry -> 667\n- Lower portion, left margin -> 627249\n- Beneath that number -> 1C-H[?]\n- Beneath that notation -> 3-10-3[?]\n- Circled mark beside those notations -> [illegible]\n\n**3. Parents’ names: readings and alternatives**\n\n- **Father:** Best reading **John Meyer**. Alternative: **John Mayer**; the vowel immediately after the capital M is somewhat ambiguous.\n- **Mother:** Best reading **Crescentia Metzger**. Alternative: **Cresentia Metzger**; the small letter between “Cres” and “entia” is difficult to distinguish."
   },
   {
    "id": "S51",
@@ -7013,7 +7059,9 @@
    "type": "civil register",
    "source_grade": "primary_original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/",
-   "review": "Image read (C15); blind second read done (see research/second-readings)."
+   "review": "Image read (C15); blind second read done (see research/second-readings).",
+   "year": 1926,
+   "transcription": "1. **Record type and date**\n\nCertificate and Record of Marriage, City of New York. Marriage date stamped **OCT 30 1926**.\n\n2. **Filled-in fields**\n\nBracketed notes identify clipping or uncertainty.\n\n| Label | Literal transcription |\n|---|---|\n| Certificate number | 33 [remainder cropped] |\n| Groom | Rubin Bolnick |\n| Bride | Minnie Slatkow[?] [remainder cropped] |\n| Groom’s Residence | 1593 Mad. Ave City |\n| Groom’s Age | 48 |\n| Groom’s Color | White |\n| Groom: Single, Widowed or Divorced | Widower |\n| Groom’s Occupation | Painter |\n| Groom’s Birthplace | Wilna Russia |\n| Groom’s Father’s Name | Samuel [ditto marks to the right] |\n| Groom’s Mother’s Maiden Name | Gitel[?] |\n| Number of Groom’s Marriage | Second |\n| Bride’s Residence | 111 E 112 St City |\n| Bride’s Age | 46 |\n| Bride’s Color | White |\n| Bride: Single, Widowed or Divorced | Widow |\n| Maiden Name if a Widow | — |\n| Bride’s Birthplace | Wilno[?] Russia |\n| Bride’s Father’s Name | Z[?]elik S[?]ar |\n| Bride’s Mother’s Maiden Name | Hind[?] — |\n| Number of Bride’s Marriage | Second |\n| Marriage location (“at”) | MUNICIPAL BUILDING |\n| Borough | Manhattan |\n| Marriage date | OCT 30 1926 |\n| Witness to Marriage | Paul Pro[?][?]ano |\n| Witness to Marriage | Thos[?] J Douglas |\n| Signature of person performing the Ceremony | [illegible] |\n| Official Station, stamped | DEPUTY CITY CLERK |\n| Officiant’s Residence, stamped | 3675 BROADWAY |\n| Received stamp | OFFICE OF THE ASST. REGISTRAR / RECEIVED / NOV 18 19[?][?] / BOROUGH OF MANHATTAN |\n\n3. **Parent-name readings**\n\n| Parent | Best reading | Alternative readings |\n|---|---|---|\n| Groom’s father | Samuel | No clear ambiguity |\n| Groom’s mother | Gitel | Gittel |\n| Bride’s father | Zelik Sar | Jelik Sar; Zelik Bar |\n| Bride’s mother | Hinda | Hinde; Hindl |\n\nThe alternatives reflect ambiguous handwriting only."
   },
   {
    "id": "S52",
@@ -7021,7 +7069,9 @@
    "type": "civil register",
    "source_grade": "primary_original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/",
-   "review": "Image read (C16); blind second read done (see research/second-readings)."
+   "review": "Image read (C16); blind second read done (see research/second-readings).",
+   "year": 1902,
+   "transcription": "1. **Record type and date**\n\nCity of New York, “Certificate and Record of Birth.” Birth dated January 17, 1902; report dated February 4, 1902.\n\n2. **Filled-in fields**\n\n| Label | Literal text |\n|---|---|\n| No. of Certificate | 290 [remainder cropped] |\n| Name of Child | Joe Stone |\n| Signature [person making report] | Eva Elias |\n| Residence [person making report] | 110 Seigel St. |\n| Date of Report | FEB. 4 1902 |\n| Sex | male |\n| Color | white |\n| Date of Birth | Jan. 17, 1902 |\n| Place of Birth, Street and No. | 19 Boerum St. |\n| Father’s Name | Max Stone |\n| Residence [father] | 19 Boerum St. |\n| Birthplace [father] | Russia |\n| Age [father] | 30 |\n| Occupation [father] | Business |\n| Mother’s Name | Annie Stone |\n| Mother’s Name before Marriage | Annie Cohen |\n| Residence [mother] | 19 Boerum St. |\n| Birthplace [mother] | Russia |\n| Age [mother] | 28 |\n| Number of previous Children | 3[?] |\n| How many now living (in all) | 3 |\n\n3. **Parents’ names**\n\n- **Father:** Best reading: **Max Stone**. No substantial ambiguity.\n- **Mother’s maiden name:** Best reading: **Annie Cohen**. Possible alternative: **Annie Cohn**, if the small stroke after the “h” is a connecting stroke rather than an “e.”"
   },
   {
    "id": "S53",
@@ -7029,7 +7079,9 @@
    "type": "civil register",
    "source_grade": "primary_original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/",
-   "review": "Image read (C17); blind second read done (see research/second-readings)."
+   "review": "Image read (C17); blind second read done (see research/second-readings).",
+   "year": 1895,
+   "transcription": "1. **Record type and date**\n\nMarriage certificate/return, containing particulars and signatures of the groom and bride. No marriage date is visible. A separate pencil notation appears to read `1/1[?]/38`; its purpose is not stated.\n\n2. **Filled-in fields**\n\n**Of the groom**\n\n- Name → Max Stone\n- Residence → B’lyn\n- Age → 24\n- Color → white\n- No. of Marriage* → first\n- Occupation → Packer\n- Place of Birth → Russia\n- Father’s Name → Salomon\n- Mother’s Maiden Name → Ester Citr[?]nberg\n\n**Of the bride**\n\n- Name → Anne Cohn\n- Maiden Name if a Widow → [horizontal wavy stroke]\n- Residence → B’lyn\n- Age → 20\n- Color → white\n- No. of Marriage* → first\n- Place of Birth → Russia\n- Father’s Name → Benjamin\n- Mother’s Maiden Name → Gi[?]he Blum\n\n**Signatures**\n\n- Groom → Max Stone\n- Bride → Ane Cohn\n\n3. **Parents’ names: readings and alternatives**\n\n- **Groom’s father:** Salomon. No substantial ambiguity.\n- **Groom’s mother:** Best reading: **Ester Citrenberg**. Alternative: **Ester Citronberg**. The vowel following `Citr` is uncertain.\n- **Bride’s father:** Benjamin. No substantial ambiguity.\n- **Bride’s mother:** Best reading: **Gishe Blum**. Alternative: **Gische Blum**. The middle letters of the given name are uncertain; `Blum` is clear."
   },
   {
    "id": "S54",
@@ -7037,7 +7089,9 @@
    "type": "civil register",
    "source_grade": "primary_original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/",
-   "review": "Image read (C19); blind second read done (see research/second-readings)."
+   "review": "Image read (C19); blind second read done (see research/second-readings).",
+   "year": 1893,
+   "transcription": "**1. Record type and date**\n\nCertificate and Record of Birth, City of New York, County of New York, State of New York. Birth: October 22, 1893. Report and recording: October 28, 1893.\n\n**2. Every filled-in field**\n\n- No. of Certificate → 42638\n- Stamped number → 42638\n- Name of Child → Cecilie Gross\n- Signature [person making this report] → Julia Kohn\n- Residence [person making this report] → 216 Stanton St\n- Date of Report → Oct. 28th 1893\n- Name → Cecilie Gross\n- Sex → Girl\n- Color → White\n- Date of Birth → Oct. 22th. 1893\n- Place of Birth → 228. Stanton St\n- Father’s Name → Jacob Gross\n- Residence [father] → 228 Stanton St.\n- Birthplace [father] → Hungary\n- Age [father] → 25 Years\n- Occupation [father] → Jewler\n- Mother’s Name → Lin[?]a Gross\n- Mother’s Name before Marriage → Lin[?]a Bleier\n- Residence [mother] → 228 Stanton St\n- Birthplace [mother] → Hungary\n- Age [mother] → 24. Years\n- Number of previous Children → 2\n- How many now living (in all) → 2\n- Date of Record → Oct. 28th 1893\n\n**3. Parent-name readings**\n\n- **Father:** Jacob Gross. No substantial ambiguity.\n- **Mother’s maiden name:** Best reading: **Linna Bleier**. Alternative: **Lina Bleier**. The uncertainty concerns whether the given name contains one or two *n*s."
   },
   {
    "id": "S55",
@@ -7045,7 +7099,8 @@
    "type": "civil register",
    "source_grade": "primary_original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/",
-   "review": "Image read (C20); informant wife Lena; blind second read agrees."
+   "review": "Image read (C20); informant wife Lena; blind second read agrees.",
+   "year": 1941
   },
   {
    "id": "S56",
@@ -7053,7 +7108,9 @@
    "type": "civil register",
    "source_grade": "primary_original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/",
-   "review": "Image read (C21); blind second read agrees on father Coelestine and reads mother 'Apolonia Holler nee D[?]ig' (Deig), compatible with but not a reading of Fleig."
+   "review": "Image read (C21); blind second read agrees on father Coelestine and reads mother 'Apolonia Holler nee D[?]ig' (Deig), compatible with but not a reading of Fleig.",
+   "year": 1899,
+   "transcription": "**1. Record type and date**\n\nCity of New York, State of New York — “CERTIFICATE AND RECORD OF DEATH.” Death dated September 3, 1899; physician’s certification dated September 4, 1899.\n\n**2. Filled-in fields**\n\nUncertainty is marked with `[?]`; unreadable words with `[illegible]`.\n\n- No. of Certificate -> 15303\n- Certificate and Record of Death of -> Rudolph Holler\n- Attended deceased from -> February 1899\n- Attended deceased to -> September 3 1899\n- Last saw -> him\n- Last seen alive on -> 2nd day of September 1899\n- Pronoun before “died” -> he\n- Died on -> 3d day of September 1899\n- Time of death -> 5²⁰ o’clock A. M. [“or P. M.” crossed out]\n- Pronoun before “death” -> his\n- Cause of death, first line -> Anasarca\n- Cause of death, second line -> Emphysema of Lungs\n- Witness my hand this -> 4th day of September 1899\n- Signature -> Philip H[?] Berlenbach[?] M.D.\n- Physician’s residence -> 9[?] Stuyvesant Ave\n- Place of Burial -> Holy Trinity\n- Date of Burial -> Sep 5[?]th 1899\n- Undertaker -> [illegible] & Co\n- Undertaker’s residence -> 184 Montrose Ave\n- Date of Death -> September 3d 1899\n- Full Name -> Rudolph Holler\n- Age, in years, mos. and days -> 50 years no months 17 d[?]\n- Color -> white\n- Single, Married or Widowed -> married\n- Occupation -> laborer\n- Birthplace -> Baden Germany\n- How long in U. S. if foreign born -> 6 years\n- How long resident in City of New York -> 6 years\n- Father’s Name -> Coelestine[?] Holler\n- Father’s Birthplace -> Baden Germany\n- Mother’s Name -> Apolonia[?] Holler nee D[?]ig\n- Mother’s Birthplace -> Baden Germany\n- Place of Death -> 175 Montrose Ave\n- Additional notation beside Place of Death -> 16\n- Last place of Residence -> 175 Montrose Ave\n- Class of Dwell’g -> tenement\n- Direct cause of Death -> Anasarca\n- Indirect cause of Death -> Emphysema of Lungs\n- Date of Record -> September 4th 1899 [partly clipped at image edge]\n- Stamped date/time -> SEP 5 1899 1 PM\n- Legible lower stamp text -> BOROUGH OF BROOKLYN\n\n**3. Parents’ names: best readings and alternatives**\n\n- **Father:** Best reading: **Coelestine Holler**. Alternative: **Coelestin Holler**; the ending is uncertain.\n- **Mother:** Best reading: **Apolonia Holler, nee Deig**. Possible alternatives: **Apolonie** for the given name and **Dig** for the maiden surname. The maiden surname is the least secure part of this reading."
   },
   {
    "id": "S57",
@@ -7061,7 +7118,8 @@
    "type": "original immigration manifest",
    "source_grade": "primary_original",
    "url": "https://www.ancestry.com/search/collections/7488/records/4000205147",
-   "review": "Image read on screen (C23), not saved."
+   "review": "Image read on screen (C23), not saved.",
+   "year": 1893
   },
   {
    "id": "S58",
@@ -7069,7 +7127,9 @@
    "type": "civil register",
    "source_grade": "primary_original",
    "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua16096192/5dyk8yG",
-   "review": "Image read (C57); blind second read done (see research/second-readings)."
+   "review": "Image read (C57); blind second read done (see research/second-readings).",
+   "year": 1909,
+   "transcription": "1. **Record type and date**\n\nCivil birth record, no. 59. Recorded **3 February 1909**, at twelve o’clock. The image cuts off during the witness section.\n\n2. **Filled-in fields**\n\n- Record number → `59`\n- Marginal name → `La Rosa Francesca`\n- Year, following printed “millenovecento” → `nove`\n- Day → `tre`\n- Month → `Febbraio`\n- Hour of registration → `Dodici`\n- Registrar’s name → `Co[?]tanzo Francesco`\n- Registrar’s title and authority → `Segretario delegato dal Sindaco con atto del diciotto Agosto mille novecentotre, approvato`\n- Municipality → `Campobello`\n- Declarant’s name → `La Rosa Gioachino`\n- Declarant’s age → `quaranta`\n- Declarant’s occupation → `muratore`\n- Declarant’s domicile → `campobello`\n- Hour of birth → `quattordici`\n- Day of birth → `[?]renta`  \n  The pointer obscures the beginning of this word.\n- Month of birth, relative expression → `dello scorso`\n- Street → `Via Cavour`\n- House number → `197`\n- Mother’s name → `Imbria[?]o Domenica`\n- Mother’s relationship, occupation and residence → `sua moglie, donna di casa, secolui convivente`\n- Child’s sex → `femminile`\n- Person presenting the child, following “che” → `egli`\n- Child’s given name → `Francesca`\n- Visible witness’s name → `Leone Antonino`\n\nThe registration-minute and birth-minute spaces contain strokes rather than legible numbers.\n\n3. **Parents’ names: best and alternative readings**\n\n- **Father:** best reading **La Rosa Gioachino**. Possible alternative: **La Rosa Gioacchino**; the presence of a second *c* is uncertain.\n- **Mother:** best reading **Imbriato Domenica**—given name **Domenica**, maiden surname **Imbriato**. Possible alternative surname: **Imbrialo**; the tall penultimate letter is ambiguous between *t* and *l*."
   },
   {
    "id": "S59",
@@ -7077,7 +7137,9 @@
    "type": "civil register",
    "source_grade": "primary_derivative",
    "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua36076114",
-   "review": "Index page image read (C58). The 1880 register itself is not online."
+   "review": "Index page image read (C58). The 1880 register itself is not online.",
+   "year": 1876,
+   "transcription": "## 1. Record type and date\n\n- Record type -> Handwritten name index. The title and column headings are outside the crop.\n- Date -> [illegible]. No complete date is securely readable.\n\n## 2. Every filled-in field\n\nPositions below run from top to bottom within each half. Labels are supplied for reference because the original headings are absent. `»` represents an apparent repetition mark; uncertain readings carry `[?]`.\n\n### Left half\n\n| Position | Name/text -> literal reading | First narrow column -> text | Second narrow column -> text |\n|---|---|---|---|\n| Clipped top line | [illegible] | [illegible] | [illegible] |\n| 1 | Pileri S[?] di Gaetano[?] | »[?] | [illegible] |\n| 2 | [illegible] Anna[?] di [illegible] | »[?] | [illegible] |\n| 3 | [illegible] di [illegible] | »[?] | [illegible] |\n| 4 | [illegible] Giuseppe di B[?] | 18[?] | [illegible] |\n| 5 | Pileri Giuseppe di Andrea | »[?] | 2[?] |\n| 6 | Pileri Giuseppe di Gaspare[?] | »[?] | 40 |\n| 7 | [illegible] di Giuseppe[?] | »[?] | 4[?] |\n| 8 | » Anton[?]o di [illegible] | »[?] | [illegible] |\n| 9 | [illegible] Leonardo[?] di [illegible] | »[?] | [illegible] |\n| 10 | » Giovanni di Francesco[?] | »[?] | [illegible] |\n| Bottom line | [illegible] Anton[?]o di [illegible] | [illegible] | 6[?] |\n\n### Right half\n\n| Position | Name/text -> literal reading | First narrow column -> text | Second narrow column -> text |\n|---|---|---|---|\n| Clipped top line | [illegible] | [illegible] | [illegible] |\n| 1 | [illegible] | »[?] | [illegible] |\n| 2 | [illegible] di Anton[?]o | 18[?] | [illegible] |\n| 3 | [illegible] di Anton[?]o | »[?] | [illegible] |\n| 4 | [illegible] Anna di Francesco[?] | »[?] | [illegible] |\n| 5 | [illegible] Anton[?]o di [illegible] | »[?] | 3[?] |\n| 6 | [illegible] Giuseppe di [illegible] | »[?] | [illegible] |\n| 7 | » [illegible] di [illegible] | »[?] | [illegible] |\n| 8 | [illegible] Salvatore[?] di Francesco[?] | »[?] | [illegible] |\n| 9 | [illegible] Giuseppa[?] di [illegible] | »[?] | 10[?] |\n| 10 | [illegible] | »[?] | [illegible] |\n| Clipped bottom line | [illegible] | [illegible] | [illegible] |\n\n## 3. Parent-name readings\n\nThe names following **“di”** appear to be parent references; the crop does not show an explicit parent-field heading.\n\n- **Left 5, Pileri Giuseppe:** best reading **Andrea**. No sufficiently supported alternative.\n- **Left 6, Pileri Giuseppe:** best reading **Gaspare**; alternative **Gasparo**.\n- **Left 1:** best reading **Gaetano**, uncertain.\n- **Left 4:** only initial **B** is secure; the remaining letters are insufficient for a reliable name.\n- **Left 7:** best reading **Giuseppe**, uncertain.\n- **Left 10; right 4 and 8:** best reading **Francesco**, uncertain.\n- **Right 2 and 3:** best reading **Antonio**; alternative **Antonino**.\n- **Mother’s maiden name ->** No explicitly identifiable mother’s maiden-name field is visible."
   },
   {
    "id": "S60",
@@ -7085,7 +7147,9 @@
    "type": "civil register",
    "source_grade": "primary_original",
    "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua36081032",
-   "review": "Images read (C70): no Andrea Pileri birth 10-28 Jan 1904; an Andrea Pileri, farmer, witnesses acts 18 and 22 (age read 40s or 60s; unusable)."
+   "review": "Images read (C70): no Andrea Pileri birth 10-28 Jan 1904; an Andrea Pileri, farmer, witnesses acts 18 and 22 (age read 40s or 60s; unusable).",
+   "year": 1904,
+   "transcription": "1. **Record type and date**\n   - Record type -> Not identifiable from this crop; witness and closing section only.\n   - Date -> Not visible.\n\n2. **Filled-in fields**\n   - First witness, surname -> Sposito\n   - First witness, given name -> Francesco\n   - First witness, “di anni” -> trentacinque\n   - First witness, occupation -> calzolaio\n   - Second witness, surname -> Pileri\n   - Second witness, given name -> Andrea\n   - Second witness, “di anni” -> quarant[?]\n   - Second witness, occupation -> contadino\n   - Closing statement ->\n     > Letto il presente atto agli intervenuti è  \n     > stato da me solamente sottoscritto per essere  \n     > i medesimi analfabeti.\n   - Handwriting cut off at bottom -> [illegible]\n\n3. **Parents’ names**\n   - No father’s name or mother’s maiden name is visible. The named individuals are witnesses."
   },
   {
    "id": "S61",
@@ -7093,7 +7157,8 @@
    "type": "census",
    "source_grade": "primary_derivative",
    "url": "https://www.ancestry.com/search/collections/2442/",
-   "review": "Index entries; the 1930 Peleri page (R21) was image-read."
+   "review": "Index entries; the 1930 Peleri page (R21) was image-read.",
+   "year": 1900
   },
   {
    "id": "S62",
@@ -7101,7 +7166,8 @@
    "type": "census",
    "source_grade": "primary_original",
    "url": "https://www.ancestry.com/search/collections/6224/records/39942311",
-   "review": "Image read (R21); blind second read agrees."
+   "review": "Image read (R21); blind second read agrees.",
+   "year": 1930
   },
   {
    "id": "S63",
@@ -7109,7 +7175,8 @@
    "type": "published transcription / index",
    "source_grade": "primary_derivative",
    "url": "https://www.ancestry.com/search/collections/7488/records/4024995722",
-   "review": "Index entries (C67, C68)."
+   "review": "Index entries (C67, C68).",
+   "year": 1921
   },
   {
    "id": "S64",
@@ -7117,7 +7184,8 @@
    "type": "published transcription / index",
    "source_grade": "primary_derivative",
    "url": "https://www.ancestry.com/search/collections/9866/",
-   "review": "Index only (C24, C27, C28, C30, C32, C34, C37, C39, C42, C44, C46). FHL film images not yet read."
+   "review": "Index only (C24, C27, C28, C30, C32, C34, C37, C39, C42, C44, C46). FHL film images not yet read.",
+   "year": 1558
   },
   {
    "id": "S65",
@@ -7125,7 +7193,8 @@
    "type": "published transcription / index",
    "source_grade": "primary_derivative",
    "url": "https://www.ancestry.com/search/collections/9870/",
-   "review": "Index only (C25, C26, C29, C31, C33, C35, C36, C38, C40, C41, C43, C45, C47, C48). FHL film images not yet read."
+   "review": "Index only (C25, C26, C29, C31, C33, C35, C36, C38, C40, C41, C43, C45, C47, C48). FHL film images not yet read.",
+   "year": 1558
   },
   {
    "id": "S66",
@@ -7141,7 +7210,8 @@
    "type": "published transcription / index",
    "source_grade": "primary_derivative",
    "url": "https://www.familysearch.org/search/record/results",
-   "review": "Index only (C50, C51 note)."
+   "review": "Index only (C50, C51 note).",
+   "year": 1925
   },
   {
    "id": "S68",
@@ -7149,7 +7219,8 @@
    "type": "census",
    "source_grade": "primary_original",
    "url": "https://www.ancestry.com/search/collections/6061/",
-   "review": "Image read (C71). Blind second read agrees on names, relationships and occupation; Rubin's age read 41 (Claude) or 44 (Codex)."
+   "review": "Image read (C71). Blind second read agrees on names, relationships and occupation; Rubin's age read 41 (Claude) or 44 (Codex).",
+   "year": 1191
   },
   {
    "id": "S69",
@@ -7157,7 +7228,8 @@
    "type": "original military record",
    "source_grade": "primary_original",
    "url": "https://www.ancestry.com/search/collections/1002/",
-   "review": "Image read (C72); blind second read agrees on every field."
+   "review": "Image read (C72); blind second read agrees on every field.",
+   "year": 1942
   },
   {
    "id": "S70",
@@ -7165,7 +7237,8 @@
    "type": "published transcription / index",
    "source_grade": "primary_derivative",
    "url": "https://www.ancestry.com/search/collections/",
-   "review": "Index only (C73). A second index gives b. 4 Dec 1879."
+   "review": "Index only (C73). A second index gives b. 4 Dec 1879.",
+   "year": 1949
   },
   {
    "id": "S71",
@@ -7181,7 +7254,9 @@
    "type": "original immigration manifest",
    "source_grade": "primary_original",
    "url": "https://www.ancestry.com/search/collections/7488/",
-   "review": "Image read (C76). Blind second read agrees on name, age 21 and the Brooklyn cousin; disagrees on occupation (painter/joiner) and last residence (Gelwan/Janow)."
+   "review": "Image read (C76). Blind second read agrees on name, age 21 and the Brooklyn cousin; disagrees on occupation (painter/joiner) and last residence (Gelwan/Janow).",
+   "year": 1900,
+   "transcription": "1. **Record type and date**\n\n   Passenger-list/manifest fragment. **No date is visible.** The transcription below covers **row 11**, identified in the supplied filename. Column headings are cropped out.\n\n2. **Every filled-in field in row 11**\n\n   Fields are listed from left to right. `〃` represents a ditto mark; descriptive labels are supplied where the headings are absent.\n\n   | Field | Literal reading |\n   |---|---|\n   | Row number | 11 |\n   | Name | Bolnik Rubin |\n   | Age | 21 |\n   | Next narrow field | 〃 |\n   | Next narrow field | un |\n   | Occupation | joiner |\n   | Next narrow field | / |\n   | Next narrow field | / |\n   | Next field | 〃 |\n   | Place entry | Janow[?] |\n   | Next field | 〃 |\n   | Destination entry | N. Y. |\n   | Faint annotation beside destination | [illegible] |\n   | Next field | 〃 |\n   | Next field | 〃 |\n   | Amount entry | 25[?] |\n   | Next field | 〃 |\n   | Contact/address entry | cousin, Brooklyn[?] |\n   | Address continuation across subsequent columns | 616 — 3 Ave |\n   | Next field | 〃 |\n   | Final field | 〃 |\n   | Repeated row number at right | 11 |\n   | Left-margin annotation | [illegible] |\n\n3. **Parents’ names**\n\n   No father’s name or mother’s maiden name is identifiable in this crop. The contact entry appears to say **“cousin”**, without a legible personal name."
   },
   {
    "id": "S73",
@@ -7189,7 +7264,8 @@
    "type": "published transcription / index",
    "source_grade": "primary_derivative",
    "url": "https://www.ancestry.com/search/collections/",
-   "review": "Index only (C77); papers not read."
+   "review": "Index only (C77); papers not read.",
+   "year": 1900
   },
   {
    "id": "S74",
@@ -7213,7 +7289,9 @@
    "type": "original immigration manifest",
    "source_grade": "primary_original",
    "url": "https://www.ancestry.com/search/collections/7488/records/4024995722",
-   "review": "Image read (C80): father Giuseppe Pileri, Palermo; uncle Salvatore Pileri, New York."
+   "review": "Image read (C80): father Giuseppe Pileri, Palermo; uncle Salvatore Pileri, New York.",
+   "year": 1921,
+   "transcription": "1. **Record type and date**\n\nPassenger manifest excerpt. The heading and record date are outside the crop. Column labels below are inferred from the layout.\n\n2. **Filled-in fields**\n\n| Field | Line 25 | Line 26 |\n|---|---|---|\n| Line number | 25 | 26 |\n| Surname | Pileri | Fortunato |\n| Given name | Andrea | Pasqua |\n| Age, years | 17 | 39 |\n| Age, months | — | — |\n| Sex | m | f. |\n| Marital status | S | M |\n| Occupation | meccanico | domest. |\n| Ability to read | [illegible] | no |\n| Language | Italian | Italian |\n| Ability to write | Yes | no |\n| Nationality | Italian | Italian |\n| Race or people | South | South |\n| Residence, first column | Palermo | Trapani |\n| Residence, second column | Parco | Mazzara |\n| Relative and address, first written line | Father Giuseppe Pile[?]ri Via Pie[?]- | Sister Fortunato Maria Via |\n| Relative and address, continuation | demonte 3 Palermo | Carminello 80 Mazzara |\n| Destination, state | N.Y. | N.Y. |\n| Destination, city | New-York | New-York |\n\nAdditional visible markings:\n\n- Handwriting across line 25 → `[illegible]`; `[illegible]`; `[illegible] 9/17/37[?]`\n- Handwriting above line 26’s language field → `4-2658`\n- Several handwritten check marks cross both entries.\n- Far right of line 25 → `[illegible]`\n- Preceding row → `24`; a thick horizontal strike obscures the entry.\n- The following row is cut off; visible fragments include `Via`, `N.Y.`, and `New-York`.\n\n3. **Parents’ names**\n\n- Father: best reading **Giuseppe Pileri**. Alternative: **Giuseppe Pilori**; the vowel after the `l` is blurred.\n- Mother’s name or maiden name: **not visible in this crop**.\n\n---\n\n1. **Record type and date**\n\n   Passenger manifest, cropped to one row. **Date: not visible.** Column headings are outside the crop.\n\n2. **Filled fields**\n\n   Position labels below are editorial; entries run left to right.\n\n   | Field position | Literal text |\n   |---|---|\n   | 1 — row number | 25[?] |\n   | 2 | no |\n   | 3 | Himself |\n   | 4 | 25 |\n   | 5 | no |\n   | 6 | no |\n   | 7 | no |\n   | 8 — name and address, two lines | Uncle Pileri Salvatore .562<br>4-Stret New-York |\n   | 9 | no |\n   | 10 | Always |\n   | 11 | Yes |\n   | 12 | no |\n   | 13 | no |\n   | 14 | no |\n   | 15 | no |\n   | 16 | no |\n   | 17 | no |\n   | 18 | good |\n   | 19 | no |\n   | 20 | 5 |\n   | 21 | 7 |\n   | 22 | nat. |\n   | 23 | chestnut |\n   | 24 | n o n |\n   | 25 | Ravenna |\n   | 26 | Ravenna |\n\n   Handwritten marks crossing the row → [illegible].\n\n   Fragments of the adjacent row at the bottom edge → [illegible].\n\n3. **Parents’ names**\n\n   No father’s name or mother’s maiden name is visible. The relationship explicitly written is **“Uncle”**, followed by **“Pileri Salvatore.”**"
   },
   {
    "id": "S77",
@@ -7221,7 +7299,8 @@
    "type": "published transcription / index",
    "source_grade": "primary_derivative",
    "url": "https://www.familysearch.org/search/record/results",
-   "review": "Index only (C81)."
+   "review": "Index only (C81).",
+   "year": 1872
   },
   {
    "id": "S78",
@@ -7229,7 +7308,8 @@
    "type": "published transcription / index",
    "source_grade": "primary_derivative",
    "url": "https://www.familysearch.org/search/record/results",
-   "review": "Index only (C82): naturalization b. 11 Nov 1872 Parco; NUMIDENT parents Andrew Pileri and Concetta Terranova; 1917 marriage parents Andrea and 'Co... Terano...'; d. Brooklyn 5 Apr 1948, where the death index gives birth year 1876 and mother 'Maria' (conflicts)."
+   "review": "Index only (C82): naturalization b. 11 Nov 1872 Parco; NUMIDENT parents Andrew Pileri and Concetta Terranova; 1917 marriage parents Andrea and 'Co... Terano...'; d. Brooklyn 5 Apr 1948, where the death index gives birth year 1876 and mother 'Maria' (conflicts).",
+   "year": 1917
   },
   {
    "id": "S79",
@@ -7237,7 +7317,8 @@
    "type": "civil registration image",
    "source_grade": "original",
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/9746467",
-   "review": "Image read (C129); blind second read agrees. Groom Murray Herman, 22, chauffeur, 3064 E. 6th St, b. Brooklyn; father Chiel; mother Anna (no maiden name given)."
+   "review": "Image read (C129); blind second read agrees. Groom Murray Herman, 22, chauffeur, 3064 E. 6th St, b. Brooklyn; father Chiel; mother Anna (no maiden name given).",
+   "year": 1927
   },
   {
    "id": "S80",
@@ -7245,7 +7326,8 @@
    "type": "published index",
    "source_grade": "derivative",
    "url": "https://www.ancestry.com/search/collections/3693/",
-   "review": "Index only (C127). Birth date matches the 1902 Brooklyn birth certificate exactly."
+   "review": "Index only (C127). Birth date matches the 1902 Brooklyn birth certificate exactly.",
+   "year": 1902
   },
   {
    "id": "S81",
@@ -7253,7 +7335,8 @@
    "type": "census image",
    "source_grade": "original",
    "url": "https://www.ancestry.com/search/collections/62308/",
-   "review": "Image read (C122); blind second read agrees. Lena Gross, mother-in-law, 72, widowed, b. Hungary, naturalized."
+   "review": "Image read (C122); blind second read agrees. Lena Gross, mother-in-law, 72, widowed, b. Hungary, naturalized.",
+   "year": 1950
   }
  ]
 }
