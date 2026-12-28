@@ -3348,16 +3348,17 @@
    ],
    "sources": [
     "S001",
-    "S034",
     "S002",
-    "S016",
     "S009",
-    "S026",
+    "S016",
     "S025",
+    "S026",
     "S029",
     "S032",
-    "S52",
+    "S034",
+    "S124",
     "S38",
+    "S52",
     "S80"
    ]
   },
@@ -4941,10 +4942,22 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "residence",
+     "date": "1 Jun 1915",
+     "place": "Brooklyn Assembly District 6, Kings, New York",
+     "status": "documented",
+     "source": "S124",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
     "S123",
+    "S124",
     "S52",
     "S53",
     "S61"
@@ -4966,12 +4979,36 @@
      "place": "Russia",
      "status": "likely",
      "source": "S53"
+    },
+    {
+     "type": "residence",
+     "date": "1 Jun 1915",
+     "place": "Brooklyn Assembly District 6, Kings, New York",
+     "status": "documented",
+     "source": "S124",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "residence",
+     "date": "28 Apr 1938",
+     "place": "376 Legion St, Brooklyn, Kings, New York",
+     "status": "strongly_supported",
+     "source": "S123",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
-    "S53",
-    "S52",
+    "S123",
+    "S124",
     "S38",
+    "S52",
+    "S53",
     "S61"
    ]
   },
@@ -9848,6 +9885,15 @@
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/6729356",
    "review": "Image read (C193); Codex blind read agrees on all fields except the mother's surname (Claude Sitroman[?], Codex Liteman 70%). Husband of Annie; b. Apr 1871 Poland; waiter; 47 yrs in US; father Solomon; buried Mount Hebron.",
    "year": 1938
+  },
+  {
+   "id": "S124",
+   "title": "1915 New York State census, Kings AD 6, ED 25, p. 10, Max Stone household",
+   "type": "census",
+   "source_grade": "original",
+   "url": "https://www.ancestry.com/search/collections/2703/records/5691075",
+   "review": "Image read (C195). Max 42 waiter, Russian Poland, 25 yrs US; Annie 42, 23 yrs US; Margaret 18, Benjamin 15, Joseph 13, Augusta 8.",
+   "year": 1915
   }
  ]
 }
