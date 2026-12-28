@@ -9780,9 +9780,9 @@
    "parent": "kreszentiaHilpert",
    "child": "gertrudeGaupp",
    "parent_kind": "biological",
-   "status": "possible",
+   "status": "likely",
    "basis": "church_index",
-   "note": "Mother named Kreszentia in both indexes; her surname is Hilpert (1854 marriage) vs Paul (1828 baptism). Unresolved: kept possible."
+   "note": "Named Kreszentia Hilpert in the 1854 marriage (S148) and as Ulrich Gampp's wife in about 14 Freiburg baptism and marriage index entries for his children (C278). \"Crescentia Paul\" in Gertrud's own baptism index (S150) is a lone outlier, read as an index error."
   },
   {
    "type": "spouse",
@@ -9796,7 +9796,7 @@
    "type": "spouse",
    "person1": "ulrichGampp",
    "person2": "kreszentiaHilpert",
-   "status": "possible",
+   "status": "likely",
    "basis": "church_index",
    "note": "Index only (1854 Waldkirch marriage, S148); image restricted at FamilySearch. Possible until the register image is read."
   }
