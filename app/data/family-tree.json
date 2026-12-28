@@ -1,6 +1,6 @@
 {
  "root": "brianJonathanBolnick",
- "exported": "2026-12-27",
+ "exported": "2026-12-28",
  "tree_updated": "2026-12-27",
  "people": [
   {
@@ -3427,6 +3427,7 @@
    "id": "murayHerman",
    "name": "Murray Herman",
    "aliases": [
+    "Morris Herman",
     "Muray Herman"
    ],
    "sex": "M",
@@ -3436,7 +3437,7 @@
      "type": "birth",
      "date": "26 Sep 1904",
      "place": "Brooklyn, Kings, New York",
-     "status": "candidate",
+     "status": "likely",
      "source": "S85",
      "geo": [
       40.65,
@@ -3489,8 +3490,11 @@
    "id": "annaHerman",
    "name": "Anna Finkelstein",
    "aliases": [
+    "Anna Chernik",
     "Anna Herman",
-    "Anne Herman"
+    "Anne Herman",
+    "Annie Herman",
+    "Annie Hyman"
    ],
    "sex": "F",
    "summary": "Birth in Warsaw and 1910 residence came from Solomon Berman's census entry (wrong family); removed. Maiden name Finkelstein from her daughter Rose's 1927 marriage certificate. Maiden name conflict: Finkelstein on Rose's 1927 marriage; Ch[e/a]rycho on the 1904 Morris birth (S85); Chernik on the 1923 Sam marriage (S88); Tcharka on a 1899 Manhattan birth index (unread); Charkey in six Ancestry member trees (unsourced). Four of five point to a Ch-/Tch- name (C147).",
@@ -3516,13 +3520,25 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "residence",
+     "date": "1 Jun 1905",
+     "place": "42 Humboldt St, Brooklyn, Kings, New York",
+     "status": "likely",
+     "source": "S89",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
     "S001",
     "S007",
     "S015",
-    "S38"
+    "S38",
+    "S89"
    ]
   },
   {
@@ -3530,7 +3546,10 @@
    "name": "Chiel (Hil) Herman",
    "aliases": [
     "Chiel Herman",
-    "Hil Herman"
+    "Heal Herman",
+    "Hil Herman",
+    "Hill Herman",
+    "Hill Hyman"
    ],
    "sex": "M",
    "summary": "Father of Rose and Murray Herman. His son Murray's 1927 marriage certificate names him Chiel (a Yiddish form of Yechiel, often shortened to Hil), with mother Anna and the family address 3064 E. 6th St. Anna was a widow by 1920, so he died before then. The old tree's 1858 Warsaw birth and 1910 census came from a different family (Solomon Berman) and are not his.",
@@ -3545,8 +3564,19 @@
      "type": "death",
      "date": "26 Oct 1919",
      "place": "Methodist Episcopal Hospital, Brooklyn, New York",
-     "status": "candidate",
+     "status": "likely",
      "source": "S86",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    },
+    {
+     "type": "residence",
+     "date": "1 Jun 1905",
+     "place": "42 Humboldt St, Brooklyn, Kings, New York",
+     "status": "likely",
+     "source": "S89",
      "geo": [
       40.65,
       -73.95
@@ -3556,18 +3586,8 @@
    "sources": [
     "S001",
     "S79",
-    "S86"
-   ]
-  },
-  {
-   "id": "samuelHerman",
-   "name": "Samuel Herman",
-   "aliases": [],
-   "sex": "M",
-   "summary": "His 1896 birth and 1910 residence came from the 1910 census entry of Solomon Berman's household, rejected for Rose (R14); removed. Parentage unproven.",
-   "events": [],
-   "sources": [
-    "S001"
+    "S86",
+    "S89"
    ]
   },
   {
@@ -5411,7 +5431,7 @@
     "Samuel Herman"
    ],
    "sex": "M",
-   "summary": "Candidate son of Chiel (Hill) Herman and Anna. His 1923 marriage names parents Hill and Anna Chernik; not yet tied to Anna's household.",
+   "summary": "Son of Hill and Anna: named on his 1923 marriage and in their 1905 household.",
    "events": [
     {
      "type": "birth",
@@ -5434,10 +5454,122 @@
       40.65,
       -73.95
      ]
+    },
+    {
+     "type": "residence",
+     "date": "1 Jun 1905",
+     "place": "42 Humboldt St, Brooklyn",
+     "status": "likely",
+     "source": "S89",
+     "geo": [
+      40.65,
+      -73.95
+     ]
     }
    ],
    "sources": [
-    "S88"
+    "S88",
+    "S89"
+   ]
+  },
+  {
+   "id": "rachelHerman",
+   "name": "Rachel Herman",
+   "aliases": [
+    "Rachel Hyman"
+   ],
+   "sex": "F",
+   "summary": "Daughter in the 1905 household, 18, born Russia, 17 years in US.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1887",
+     "place": "Russia",
+     "status": "likely",
+     "source": "S89"
+    }
+   ],
+   "sources": [
+    "S89"
+   ]
+  },
+  {
+   "id": "jeanHerman",
+   "name": "Jean Herman",
+   "aliases": [
+    "Jennetta Hyman",
+    "Jennetta Herman"
+   ],
+   "sex": "F",
+   "summary": "Jennetta, 11, in the 1905 household; Jean, 24, in Anna Herman's 1925 household (ages of the daughters run younger in 1925).",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1894",
+     "place": "New York",
+     "status": "likely",
+     "source": "S89",
+     "geo": [
+      40.71,
+      -74.0
+     ]
+    }
+   ],
+   "sources": [
+    "S89",
+    "S015"
+   ]
+  },
+  {
+   "id": "florenceHerman",
+   "name": "Florence Herman",
+   "aliases": [
+    "Flo Herman",
+    "Florence Hyman"
+   ],
+   "sex": "F",
+   "summary": "Florence, 2, in the 1905 household; Flo, 18, in Anna Herman's 1925 household.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1903",
+     "place": "New York",
+     "status": "likely",
+     "source": "S89",
+     "geo": [
+      40.71,
+      -74.0
+     ]
+    }
+   ],
+   "sources": [
+    "S89",
+    "S015"
+   ]
+  },
+  {
+   "id": "benjaminHerman",
+   "name": "Benjamin Herman",
+   "aliases": [
+    "Benjamin Pterman"
+   ],
+   "sex": "M",
+   "summary": "Son, 11, in Anne Herman's 1920 household (indexed Pterman) with Rose.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1909",
+     "place": "New York",
+     "status": "likely",
+     "source": "S007",
+     "geo": [
+      40.71,
+      -74.0
+     ]
+    }
+   ],
+   "sources": [
+    "S007"
    ]
   }
  ],
@@ -6318,24 +6450,6 @@
   },
   {
    "type": "parent",
-   "parent": "hilHerman",
-   "child": "samuelHerman",
-   "parent_kind": "biological",
-   "status": "candidate",
-   "basis": "family_memory",
-   "note": "From the rejected 1910 Berman household (R14)."
-  },
-  {
-   "type": "parent",
-   "parent": "annaHerman",
-   "child": "samuelHerman",
-   "parent_kind": "biological",
-   "status": "candidate",
-   "basis": "family_memory",
-   "note": "From the rejected 1910 Berman household (R14); not shown to be Anna Finkelstein's son."
-  },
-  {
-   "type": "parent",
    "parent": "annaHerman",
    "child": "roseHerman",
    "parent_kind": "biological",
@@ -7192,16 +7306,88 @@
    "parent": "hilHerman",
    "child": "samHerman",
    "parent_kind": "biological",
-   "status": "candidate",
-   "note": "1923 marriage names parents Hill and Anna Chernik; household link not yet found (C147)."
+   "status": "likely",
+   "note": "1923 marriage names parents Hill and Anna Chernik; 1905 census has son Samuel in Hill and Annie's household at 42 Humboldt St (C149)."
   },
   {
    "type": "parent",
    "parent": "annaHerman",
    "child": "samHerman",
    "parent_kind": "biological",
-   "status": "candidate",
-   "note": "1923 marriage names parents Hill and Anna Chernik; household link not yet found (C147)."
+   "status": "likely",
+   "note": "1923 marriage names parents Hill and Anna Chernik; 1905 census has son Samuel in Hill and Annie's household at 42 Humboldt St (C149)."
+  },
+  {
+   "type": "parent",
+   "parent": "hilHerman",
+   "child": "rachelHerman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Daughter in the 1905 household, 18, born Russia, 17 years in US."
+  },
+  {
+   "type": "parent",
+   "parent": "annaHerman",
+   "child": "rachelHerman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Daughter in the 1905 household, 18, born Russia, 17 years in US."
+  },
+  {
+   "type": "parent",
+   "parent": "hilHerman",
+   "child": "jeanHerman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Jennetta, 11, in the 1905 household; Jean, 24, in Anna Herman's 1925 household (ages of the daughters run younger in 1925)."
+  },
+  {
+   "type": "parent",
+   "parent": "annaHerman",
+   "child": "jeanHerman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Jennetta, 11, in the 1905 household; Jean, 24, in Anna Herman's 1925 household (ages of the daughters run younger in 1925)."
+  },
+  {
+   "type": "parent",
+   "parent": "hilHerman",
+   "child": "florenceHerman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Florence, 2, in the 1905 household; Flo, 18, in Anna Herman's 1925 household."
+  },
+  {
+   "type": "parent",
+   "parent": "annaHerman",
+   "child": "florenceHerman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Florence, 2, in the 1905 household; Flo, 18, in Anna Herman's 1925 household."
+  },
+  {
+   "type": "parent",
+   "parent": "hilHerman",
+   "child": "benjaminHerman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Son, 11, in Anne Herman's 1920 household (indexed Pterman) with Rose."
+  },
+  {
+   "type": "parent",
+   "parent": "annaHerman",
+   "child": "benjaminHerman",
+   "parent_kind": "biological",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Son, 11, in Anne Herman's 1920 household (indexed Pterman) with Rose."
   }
  ],
  "sources": [
@@ -7876,6 +8062,15 @@
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/9675785",
    "review": "Image read (C147), blind second read agrees. Groom Sam Herman, 27, salesman, born NYC, single; father Hill; mother Anna Chernik (alt. Chermik). Bride Rose Gilbert, 25, born Austria, father Harry, mother Tillie Schranz. Married at Brighton Beach by Rev. Joseph Gottschalk, 403 Kosciusko St, Brooklyn. Witnesses Al Engler, Hyman Gubelman.",
    "year": 1923
+  },
+  {
+   "id": "S89",
+   "title": "1905 New York State census, Brooklyn, A.D. 15, E.D. 15, 42 Humboldt St: household of Hill Hyman",
+   "type": "census image",
+   "source_grade": "original",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:MKSX-MB8",
+   "review": "Image read (C149), blind second read agrees. House 42, street Humboldt St in the margin. Hill Hyman (Heyman possible) head, ~40, Russia, 17 years in US, citizen, clothing store; Annie wife ~40, Russia, 17 years; Rachel 18 Russia; Jennetta 11, Samuel 7-9, Rose 5, Florence 2, Leo (infant, months), all US-born. Same address as Morris Herman's 1904 birth (S85, born at 42 Humboldt St to Heal and Annie Herman).",
+   "year": 1905
   }
  ]
 }
