@@ -2531,6 +2531,7 @@
    "id": "andrewPileri",
    "name": "Andrew Pileri",
    "aliases": [
+    "Andrea Baroncelli",
     "Andrea Pileri"
    ],
    "sex": "M",
@@ -2550,9 +2551,9 @@
     {
      "type": "birth",
      "date": "21 Jan 1904",
-     "place": "'Ravenna', Italy (place unidentified)",
-     "status": "likely",
-     "source": "S40"
+     "place": "San Biagio (Sobborgo Saffi), Ravenna, Italy",
+     "status": "strongly_supported",
+     "source": "S108"
     },
     {
      "type": "immigration",
@@ -2569,9 +2570,10 @@
    "sources": [
     "S001",
     "S004",
+    "S108",
     "S40",
-    "S63",
-    "S62"
+    "S62",
+    "S63"
    ]
   },
   {
@@ -2768,11 +2770,19 @@
       39.95,
       -75.17
      ]
+    },
+    {
+     "type": "marriage",
+     "date": "19 Apr 1906",
+     "place": "Ravenna, Italy",
+     "status": "strongly_supported",
+     "source": "S108"
     }
    ],
    "sources": [
     "S001",
     "S022",
+    "S108",
     "S40",
     "S48",
     "S59",
@@ -2789,14 +2799,14 @@
     "Josephine Pileri"
    ],
    "sex": "F",
-   "summary": "Born Giuseppa Maria Francesca Baroncelli in Ravenna, 1 Mar 1885, daughter of Gaetano Baroncelli and Giulia Vernocchi. Married Giuseppe Pileri of Parco (children Andrea 1904, Alfredo 1907-1907, Gaetana 1909, all at Ravenna); lived later in Parco; arrived New York 20 Jul 1921.",
+   "summary": "Born Giuseppa Maria Francesca Baroncelli at San Biagio, Ravenna, 1 Mar 1885, daughter of Gaetano Baroncelli and Giulia Vernocchi. Mother of Andrea (b. 1904 under her name, legitimated at her marriage) and married Giuseppe Pileri of Parco at Ravenna 19 Apr 1906; children Alfredo (1907, died an infant) and Gaetana (1909-1927). Arrived New York 20 Jul 1921 with Gaetana.",
    "events": [
     {
      "type": "birth",
      "date": "1 Mar 1885",
-     "place": "Ravenna, Emilia-Romagna, Italy",
-     "status": "likely",
-     "source": "S103"
+     "place": "Via Sabbionara 22, San Biagio, Ravenna, Italy",
+     "status": "strongly_supported",
+     "source": "S106"
     },
     {
      "type": "immigration",
@@ -2819,6 +2829,13 @@
       40.71,
       -74.0
      ]
+    },
+    {
+     "type": "marriage",
+     "date": "19 Apr 1906",
+     "place": "Ravenna, Italy",
+     "status": "strongly_supported",
+     "source": "S108"
     }
    ],
    "sources": [
@@ -2826,6 +2843,9 @@
     "S102",
     "S103",
     "S104",
+    "S105",
+    "S106",
+    "S108",
     "S40"
    ]
   },
@@ -6151,19 +6171,29 @@
    "name": "Gaetano Baroncelli",
    "aliases": [],
    "sex": "M",
-   "summary": "Giuseppina's father. Married Giulia Vernocchi at Ravenna in 1875; other indexed children Domenico and Ernesta. His own parents are garbled in the index.",
+   "summary": "Bracciante (labourer) of Ravenna, son of Francesco Baroncelli and Teresa Melandri. Married Giulia Vernocchi 1875; living at San Biagio in 1885 and Sobborgo Darsena in 1906.",
    "events": [
+    {
+     "type": "birth",
+     "date": "abt 1846",
+     "place": "Ravenna, Italy",
+     "status": "likely",
+     "source": "S107"
+    },
     {
      "type": "marriage",
      "date": "31 Jul 1875",
      "place": "Ravenna, Italy",
-     "status": "likely",
-     "source": "S104"
+     "status": "strongly_supported",
+     "source": "S107"
     }
    ],
    "sources": [
     "S103",
-    "S104"
+    "S104",
+    "S106",
+    "S107",
+    "S108"
    ]
   },
   {
@@ -6171,11 +6201,22 @@
    "name": "Giulia Vernocchi",
    "aliases": [],
    "sex": "F",
-   "summary": "Giuseppina's mother.",
-   "events": [],
+   "summary": "Bracciante of Ravenna, daughter of the late Andrea Vernocchi and Luigia Zanotti.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1847",
+     "place": "Ravenna, Italy",
+     "status": "likely",
+     "source": "S107"
+    }
+   ],
    "sources": [
     "S103",
-    "S104"
+    "S104",
+    "S106",
+    "S107",
+    "S108"
    ]
   },
   {
@@ -6209,14 +6250,14 @@
    "name": "Gaetana Pileri",
    "aliases": [],
    "sex": "F",
-   "summary": "Daughter of Giuseppe Pileri and Giuseppa Baroncelli. Died in New York City before 1950 (NYC Municipal Deaths index names both parents; certificate not yet read).",
+   "summary": "Daughter of Giuseppe Pileri and Giuseppa Baroncelli, born Ravenna 1909, came to New York with her mother in 1921, died single in Manhattan 19 Apr 1927, aged 18.",
    "events": [
     {
      "type": "birth",
-     "date": "28 Mar 1909",
+     "date": "29 Mar 1909",
      "place": "Ravenna, Italy",
-     "status": "likely",
-     "source": "S104"
+     "status": "strongly_supported",
+     "source": "S105"
     },
     {
      "type": "immigration",
@@ -6228,11 +6269,68 @@
       40.71,
       -74.0
      ]
+    },
+    {
+     "type": "death",
+     "date": "19 Apr 1927",
+     "place": "216 East 5th St, Manhattan, New York",
+     "status": "documented",
+     "source": "S105",
+     "geo": [
+      40.78,
+      -73.97
+     ]
     }
    ],
    "sources": [
     "S102",
-    "S104"
+    "S104",
+    "S105"
+   ]
+  },
+  {
+   "id": "francescoBaroncelli",
+   "name": "Francesco Baroncelli",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of Gaetano; living at Ravenna in 1875.",
+   "events": [],
+   "sources": [
+    "S106",
+    "S107"
+   ]
+  },
+  {
+   "id": "teresaMelandri",
+   "name": "Teresa Melandri",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Gaetano Baroncelli; living at Ravenna in 1875.",
+   "events": [],
+   "sources": [
+    "S107"
+   ]
+  },
+  {
+   "id": "andreaVernocchi",
+   "name": "Andrea Vernocchi",
+   "aliases": [],
+   "sex": "M",
+   "summary": "Father of Giulia; dead by Jul 1875.",
+   "events": [],
+   "sources": [
+    "S107"
+   ]
+  },
+  {
+   "id": "luigiaZanotti",
+   "name": "Luigia Zanotti",
+   "aliases": [],
+   "sex": "F",
+   "summary": "Mother of Giulia Vernocchi; living at Ravenna in 1875.",
+   "events": [],
+   "sources": [
+    "S107"
    ]
   }
  ],
@@ -6325,24 +6423,24 @@
    "person1": "giuseppePileri",
    "person2": "giuseppinaPileri",
    "status": "strongly_supported",
-   "basis": "records",
-   "note": "Manifest names her husband Giuseppe Pileri; Ravenna births name both as parents."
+   "basis": "original_record",
+   "note": "Married 19 Apr 1906, Ravenna, act 156."
   },
   {
    "type": "parent",
    "parent": "giuseppePileri",
    "child": "andrewPileri",
    "parent_kind": "biological",
-   "status": "likely",
-   "note": "Petition names only son Andrea b. 21 Jan 1904; Andrea's 1921 arrival names father Giuseppe of Parco."
+   "status": "strongly_supported",
+   "note": "Petition names only son Andrea b. 21 Jan 1904; Andrea's 1921 arrival names father Giuseppe of Parco. UPDATE C170: born 21 Jan 1904 as natural son of Giuseppa Baroncelli; Giuseppe Pileri declared himself the father and recognized him in the 1906 marriage act (legitimation)."
   },
   {
    "type": "parent",
    "parent": "giuseppinaPileri",
    "child": "andrewPileri",
    "parent_kind": "biological",
-   "status": "likely",
-   "note": "Petition names wife Giuseppina and only son Andrea. Andrea b. Jan 1904 'Ravena' (his naturalization index); his Ravenna birth is not indexed under Pileri or Baroncelli."
+   "status": "strongly_supported",
+   "note": "Petition names wife Giuseppina and only son Andrea. Andrea b. Jan 1904 'Ravena' (his naturalization index); his Ravenna birth is not indexed under Pileri or Baroncelli. UPDATE C170: born 21 Jan 1904 as natural son of Giuseppa Baroncelli; Giuseppe Pileri declared himself the father and recognized him in the 1906 marriage act (legitimation)."
   },
   {
    "type": "parent",
@@ -7606,9 +7704,9 @@
    "type": "parent",
    "parent": "andreaPileri",
    "child": "giuseppePileri",
-   "status": "likely",
-   "basis": "secondary_compilation",
-   "note": "Parco birth index 1876-85: 'Pileri Giuseppe di Andrea', 1880, act 22. The 1921 manifest's uncle Salvatore Pileri may be the Parco-born son (1872) of an Andrea Pileri, which would fit, but that identity is unproven."
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Parco birth index 1876-85: 'Pileri Giuseppe di Andrea', 1880, act 22. The 1921 manifest's uncle Salvatore Pileri may be the Parco-born son (1872) of an Andrea Pileri, which would fit, but that identity is unproven. UPDATE C170: his 1906 Ravenna marriage act names him 'figlio di fu Andrea' and of 'Terranova Concetta, residente in Parco'."
   },
   {
    "type": "parent",
@@ -7813,9 +7911,9 @@
    "type": "parent",
    "parent": "concettaTerranova",
    "child": "giuseppePileri",
-   "status": "candidate",
-   "basis": "indirect_records",
-   "note": "Hypothesis: no record names Giuseppe's mother. Giuseppe is 'di Andrea' (Parco 1880 index); his son's 1921 manifest names an uncle Salvatore Pileri in New York. If that uncle is the Parco-born Salvatore (1872) of the indexes, son of Andrea Pileri and Concetta Terranova, Concetta is probably Giuseppe's mother. Two unproven steps: the uncle's identity (no matching address yet) and shared maternity."
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Hypothesis: no record names Giuseppe's mother. Giuseppe is 'di Andrea' (Parco 1880 index); his son's 1921 manifest names an uncle Salvatore Pileri in New York. If that uncle is the Parco-born Salvatore (1872) of the indexes, son of Andrea Pileri and Concetta Terranova, Concetta is probably Giuseppe's mother. Two unproven steps: the uncle's identity (no matching address yet) and shared maternity. UPDATE C170: his 1906 Ravenna marriage act names him 'figlio di fu Andrea' and of 'Terranova Concetta, residente in Parco'."
   },
   {
    "type": "spouse",
@@ -8215,24 +8313,25 @@
    "parent": "gaetanoBaroncelli",
    "child": "giuseppinaPileri",
    "parent_kind": "biological",
-   "status": "likely",
-   "basis": "index",
-   "note": "Ravenna birth index, 1 Mar 1885; matches name, town and (SSDI) birthdate."
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Her birth act (declared by Gaetano) and her marriage act."
   },
   {
    "type": "parent",
    "parent": "giuliaVernocchi",
    "child": "giuseppinaPileri",
    "parent_kind": "biological",
-   "status": "likely",
-   "basis": "index"
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "Her birth act (declared by Gaetano) and her marriage act."
   },
   {
    "type": "spouse",
    "person1": "gaetanoBaroncelli",
    "person2": "giuliaVernocchi",
-   "status": "likely",
-   "basis": "index",
+   "status": "strongly_supported",
+   "basis": "original_record",
    "note": "Married 31 Jul 1875, Ravenna."
   },
   {
@@ -8263,6 +8362,54 @@
    "child": "gaetanaPileri",
    "parent_kind": "biological",
    "status": "strongly_supported"
+  },
+  {
+   "type": "parent",
+   "parent": "francescoBaroncelli",
+   "child": "gaetanoBaroncelli",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record",
+   "note": "1875 marriage act; 1885 birth act names Gaetano 'di Francesco'."
+  },
+  {
+   "type": "parent",
+   "parent": "teresaMelandri",
+   "child": "gaetanoBaroncelli",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record"
+  },
+  {
+   "type": "spouse",
+   "person1": "francescoBaroncelli",
+   "person2": "teresaMelandri",
+   "status": "likely",
+   "basis": "original_record",
+   "note": "Joint parents in the 1875 act; no marriage record seen."
+  },
+  {
+   "type": "parent",
+   "parent": "andreaVernocchi",
+   "child": "giuliaVernocchi",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record"
+  },
+  {
+   "type": "parent",
+   "parent": "luigiaZanotti",
+   "child": "giuliaVernocchi",
+   "parent_kind": "biological",
+   "status": "strongly_supported",
+   "basis": "original_record"
+  },
+  {
+   "type": "spouse",
+   "person1": "andreaVernocchi",
+   "person2": "luigiaZanotti",
+   "status": "likely",
+   "basis": "original_record"
   }
  ],
  "sources": [
@@ -9072,6 +9219,42 @@
    "url": "https://www.familysearch.org/en/search/record/results?q.surname=Pileri&q.anyPlace=Ravenna",
    "review": "Index only (C166). Parents Giuseppe Pileri and Giuseppa Baroncelli (Gaetana's mother indexed Baroncini). NYC Municipal Deaths index also names Gaetana Pileri's parents Joseph Pileri and Giuseppina Baroncelli.",
    "year": 1875
+  },
+  {
+   "id": "S105",
+   "title": "NYC death certificate D-M-1927-0010185, Gaetana Pileri, d. 19 Apr 1927, 216 East 5th St, Manhattan (NYC Municipal Archives view 5869334)",
+   "type": "certificate",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/5869334",
+   "review": "Image read (C167). Single, 18, b. 29 Mar 1909 Italy, 6 yrs in US; father Joseph Pileri b. Italy; mother Giuseppina Baroncelli b. Italy; pulmonary tuberculosis; Calvary Cemetery 20 Apr 1927; undertaker engaged by Joseph Pileri, father.",
+   "year": 1927
+  },
+  {
+   "id": "S106",
+   "title": "Ravenna, Atti di nascita 1885, act 120: Giuseppa Maria Francesca Baroncelli, with marginal note of her 1906 marriage (FamilySearch, Ravenna Birth Records 1885, image 50)",
+   "type": "civil_register",
+   "source_grade": "original",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:XQHV-T28J",
+   "review": "Image read (C168). Declared 3 Mar 1885 by Gaetano Baroncelli di Francesco, 38, bracciante, of S. Biagio; born 1 Mar 1885, 8 pm, Via Sabbionara 22, of Giulia Vernocchi his wife. Margin: married 19 Apr 1906 at Ravenna Pileri Giuseppe fu Andrea, marriage act 156, part I, office I, 1906.",
+   "year": 1885
+  },
+  {
+   "id": "S107",
+   "title": "Ravenna, Atti di matrimonio 1875, act 236: Gaetano Baroncelli and Giulia Vernocchi, 31 Jul 1875 (FamilySearch, Ravenna Marriage Records 1875, image 130)",
+   "type": "civil_register",
+   "source_grade": "original",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:XSNH-HCHP",
+   "review": "Image read (C169). Groom 29, bracciante, single, b. and res. Ravenna, son of Francesco and Teresa Melandri; bride 28, bracciante, single, b. and res. Ravenna, daughter of the late Andrea and of Luigia Zanotti. The index garbles both sets of parents.",
+   "year": 1875
+  },
+  {
+   "id": "S108",
+   "title": "Ravenna, Atti di matrimonio 1906, act 156: Giuseppe Pileri and Giuseppa Baroncelli, 19 Apr 1906 (FamilySearch, Ravenna Marriage Records 1906, image 87; not indexed)",
+   "type": "civil_register",
+   "source_grade": "original",
+   "url": "https://www.familysearch.org/search/catalog",
+   "review": "Image read (C170). Groom single, b. Parco 5 Feb 1880, shoemaker, res. Parco, son of the late Andrea and of Concetta Terranova of Parco; bride single, b. San Biagio 1 Mar 1885, res. Sobborgo Darsena, daughter of Gaetano and Giulia Vernocchi of Darsena. Banns at Ravenna and Parco 25 Mar and 1 Apr 1906. Recognition and legitimation of Andrea, born 21 Jan 1904 at S. Biagio (Sobborgo Saffi) as natural son of Giuseppa Baroncelli, birth act 46, part I, 1904.",
+   "year": 1906
   }
  ]
 }
