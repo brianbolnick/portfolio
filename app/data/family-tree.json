@@ -4371,9 +4371,22 @@
    "aliases": [],
    "sex": "F",
    "summary": "",
-   "events": [],
+   "events": [
+    {
+     "type": "burial",
+     "date": "6 Jun 1738",
+     "place": "Aixheim, Wuerttemberg, Germany",
+     "status": "likely",
+     "source": "S159",
+     "geo": [
+      48.1,
+      8.73
+     ]
+    }
+   ],
    "sources": [
     "S157",
+    "S159",
     "S64"
    ]
   },
@@ -11194,6 +11207,11 @@
    "id": "S158",
    "title": "Aixheim Catholic parish register M 0523 B 001 (marriages 1708-1809), image 130: marriage 24 Nov 1736 of H.J. Georgius Pfriender and Francisca Schneiderin; witness Martinus Pfriender",
    "year": 1708
+  },
+  {
+   "id": "S159",
+   "title": "Aixheim Catholic parish register M 0523 B 001 (burials, 'Nomina in Christo defunctorum'), image 162: 6 Jun 1738 Maria Schneckenburgerin, with 'Matthias Pfriender' written above the name",
+   "year": 1738
   }
  ]
 }
