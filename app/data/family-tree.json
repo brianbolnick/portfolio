@@ -7801,7 +7801,7 @@
    "name": "Johann Heinrich Weise",
    "aliases": [],
    "sex": "M",
-   "summary": "Resident (Einwohner) of Reinstädt. Father of Sophie Magdalene Dorothee Weise, his fifth child and third daughter (S167, S168). Possibly the Johann Heinrich Weise buried 17 May 1821, aged about 79 (index only).",
+   "summary": "Resident (Einwohner) of Reinstädt. Father of Sophie Magdalene Dorothee Weise, his fifth child and third daughter (S167, S168). Very probably the Johann Heinrich Weise, Einwohner in Reinstädt, who died 17 Mar 1821 aged 79y 3m 2w 1d (so born about Dec 1741) of old age and shortness of breath (S169; the FS index wrongly gives May).",
    "events": [
     {
      "type": "residence",
@@ -7811,15 +7811,30 @@
      "source": "S167"
     },
     {
+     "type": "birth",
+     "date": "about 1741-12",
+     "status": "likely",
+     "source": "S169"
+    },
+    {
+     "type": "death",
+     "date": "1821-03-17",
+     "place": "Reinstädt",
+     "status": "likely",
+     "source": "S169"
+    },
+    {
      "type": "burial",
-     "date": "1821-05-17",
-     "place": "Reinstädt (Geunitz parish)",
-     "status": "candidate"
+     "date": "1821-03-20",
+     "place": "Reinstädt churchyard",
+     "status": "likely",
+     "source": "S169"
     }
    ],
    "sources": [
     "S167",
-    "S168"
+    "S168",
+    "S169"
    ]
   }
  ],
@@ -11466,6 +11481,11 @@
    "id": "S168",
    "title": "Reinstädt/Geunitz Lutheran baptisms 1820, church-book duplicate, p. 68 no. 5: Charlotte Marie, illegitimate, born 17 May 1820 2 a.m., baptized 21 May 1820 at Reinstädt by the pastor. Father named: Johann Andreas Linck, servant (Bedienter) to the court marshal von Wurmb in Rudolstadt. Mother: Sophie Magdalene Dorothee Weise, legitimate 5th child and 3rd daughter of Johann Heinrich Weise, resident of Reinstädt. Godmother Anne Marie Köhler, wife of Johann Andreas(?) Köhler of Reinstädt.",
    "year": 1820
+  },
+  {
+   "id": "S169",
+   "title": "Reinstädt/Geunitz Lutheran burials 1821, church-book duplicate, no. 3: Johann Heinrich Weise, resident (Einwohner) of Reinstädt, died 17 March [1821] at midnight, buried 20 March in the local churchyard in the afternoon, quietly; aged 79 years 3 months 2 weeks 1 day; cause: weakness of old age and [shortness of breath]",
+   "year": 1821
   }
  ]
 }
