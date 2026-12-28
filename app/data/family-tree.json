@@ -3493,7 +3493,7 @@
     "Anne Herman"
    ],
    "sex": "F",
-   "summary": "Birth in Warsaw and 1910 residence came from Solomon Berman's census entry (wrong family); removed. Maiden name Finkelstein from her daughter Rose's 1927 marriage certificate.",
+   "summary": "Birth in Warsaw and 1910 residence came from Solomon Berman's census entry (wrong family); removed. Maiden name Finkelstein from her daughter Rose's 1927 marriage certificate. Maiden name conflict: Finkelstein on Rose's 1927 marriage; Ch[e/a]rycho on the 1904 Morris birth (S85); Chernik on the 1923 Sam marriage (S88); Tcharka on a 1899 Manhattan birth index (unread); Charkey in six Ancestry member trees (unsourced). Four of five point to a Ch-/Tch- name (C147).",
    "events": [
     {
      "type": "residence",
@@ -5403,6 +5403,42 @@
    "sources": [
     "S66"
    ]
+  },
+  {
+   "id": "samHerman",
+   "name": "Sam Herman",
+   "aliases": [
+    "Samuel Herman"
+   ],
+   "sex": "M",
+   "summary": "Candidate son of Chiel (Hill) Herman and Anna. His 1923 marriage names parents Hill and Anna Chernik; not yet tied to Anna's household.",
+   "events": [
+    {
+     "type": "birth",
+     "date": "abt 1896",
+     "place": "New York City",
+     "status": "candidate",
+     "source": "S88",
+     "geo": [
+      40.71,
+      -74.0
+     ]
+    },
+    {
+     "type": "marriage",
+     "date": "25 Mar 1923",
+     "place": "Brighton Beach, Brooklyn, New York",
+     "status": "documented",
+     "source": "S88",
+     "geo": [
+      40.65,
+      -73.95
+     ]
+    }
+   ],
+   "sources": [
+    "S88"
+   ]
   }
  ],
  "relationships": [
@@ -7150,6 +7186,22 @@
    "person2": "ninfaAccardo",
    "status": "likely",
    "basis": "secondary_compilation"
+  },
+  {
+   "type": "parent",
+   "parent": "hilHerman",
+   "child": "samHerman",
+   "parent_kind": "biological",
+   "status": "candidate",
+   "note": "1923 marriage names parents Hill and Anna Chernik; household link not yet found (C147)."
+  },
+  {
+   "type": "parent",
+   "parent": "annaHerman",
+   "child": "samHerman",
+   "parent_kind": "biological",
+   "status": "candidate",
+   "note": "1923 marriage names parents Hill and Anna Chernik; household link not yet found (C147)."
   }
  ],
  "sources": [
@@ -7815,6 +7867,15 @@
    "url": "https://www.ancestry.com/search/collections/6224/records/39665780",
    "review": "Image read (C145). Dwelling 227: Murray Herman 25, married at 22, born NY, parents born Russia, chauffeur; wife Rebecca 25; son Milton R. Dwelling 229: Joseph Stone 28, Rose 26, Estelle 1. Street in the margin reads East [9th?]. Anna Herman is not in either household.",
    "year": 1911
+  },
+  {
+   "id": "S88",
+   "title": "Brooklyn marriage certificate M-K-1923-0003960: Sam Herman and Rose Gilbert, 25 Mar 1923",
+   "type": "civil registration image",
+   "source_grade": "original",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/9675785",
+   "review": "Image read (C147), blind second read agrees. Groom Sam Herman, 27, salesman, born NYC, single; father Hill; mother Anna Chernik (alt. Chermik). Bride Rose Gilbert, 25, born Austria, father Harry, mother Tillie Schranz. Married at Brighton Beach by Rev. Joseph Gottschalk, 403 Kosciusko St, Brooklyn. Witnesses Al Engler, Hyman Gubelman.",
+   "year": 1923
   }
  ]
 }
