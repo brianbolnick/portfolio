@@ -459,6 +459,15 @@
      "credit": "Photo by Jon Andersen, 2011, Record A Grave 44126, CC BY 4.0.",
      "type": "headstone",
      "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/flora-gross-portrait.jpg",
+     "caption": "Flora Gross Bolnick",
+     "title": "Flora Gross Bolnick",
+     "story": "A portrait of Flora, labeled \"Flo\" in the family tree. Undated.",
+     "credit": "Family photograph from Brian's Ancestry tree (Memories)",
+     "type": "portrait",
+     "confidence": "probable"
     }
    ],
    "residences": [
@@ -622,6 +631,15 @@
      "credit": "US Patent 4,520,758, filed 22 Feb 1983, granted 4 Jun 1985. US government publication.",
      "type": "story",
      "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/john-pfriender-toast.jpg",
+     "caption": "John Pfriender raising a glass",
+     "title": "John Pfriender raising a glass",
+     "story": "John at a family dinner, probably in the 1990s.",
+     "credit": "Family photograph from Brian's Ancestry tree (Memories)",
+     "type": "portrait",
+     "confidence": "probable"
     }
    ],
    "residences": [
@@ -778,7 +796,17 @@
    "branch": "bolnick",
    "name": "Jacob Gross",
    "sex": "M",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/jacob-gross-portrait.jpg",
+     "caption": "Jacob Gross",
+     "title": "Jacob Gross",
+     "story": "A hand-tinted portrait labeled Jacob Gross in the family tree. Undated; Jacob died in 1917, so it was taken before then.",
+     "credit": "Family photograph from Brian's Ancestry tree (Memories)",
+     "type": "portrait",
+     "confidence": "probable"
+    }
+   ],
    "residences": [
     {
      "date": "1910",
@@ -916,7 +944,17 @@
    "branch": "bolnick",
    "name": "Lena Bleier",
    "sex": "F",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/lena-bleier-portrait.jpg",
+     "caption": "Lena Bleier Gross",
+     "title": "Lena Bleier Gross",
+     "story": "Lena in old age, labeled \"Lena Bleier (Blair)\" in the family tree. Undated.",
+     "credit": "Family photograph from Brian's Ancestry tree (Memories)",
+     "type": "portrait",
+     "confidence": "probable"
+    }
+   ],
    "residences": [
     {
      "date": "1910",
@@ -1700,6 +1738,15 @@
      "credit": "NYC Municipal Archives, Tax Department photographs (c. 1940), block 3175 lot 42, via 1940s.nyc.",
      "type": "home",
      "confidence": "proven"
+    },
+    {
+     "file": "/family-tree/media/francesca-larosa-portrait.jpg",
+     "caption": "Frances La Rosa in later life",
+     "title": "Frances La Rosa in later life",
+     "story": "Frances in later life, labeled in the family tree. Undated.",
+     "credit": "Family photograph from Brian's Ancestry tree (Memories)",
+     "type": "portrait",
+     "confidence": "probable"
     }
    ],
    "residences": [
@@ -1902,7 +1949,17 @@
    "branch": "larosa-pileri",
    "name": "Giuseppe Pileri",
    "sex": "M",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/giuseppe-pileri-uniform.jpg",
+     "caption": "Giuseppe Pileri in uniform",
+     "title": "Giuseppe Pileri in uniform",
+     "story": "A studio portrait of Giuseppe as a young soldier, probably taken during his Italian army service before his 1906 marriage.",
+     "credit": "Family photograph from Brian's Ancestry tree (Memories)",
+     "type": "military",
+     "confidence": "probable"
+    }
+   ],
    "residences": [
     {
      "date": null,
@@ -2071,7 +2128,17 @@
    "branch": "larosa-pileri",
    "name": "Domenica Indelicato",
    "sex": "F",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/domenica-indelicato-portrait.jpg",
+     "caption": "Domenica Indelicato in later life",
+     "title": "Domenica Indelicato in later life",
+     "story": "Domenica in old age, holding a grandchild (cropped here). Labeled in the family tree; undated.",
+     "credit": "Family photograph from Brian's Ancestry tree (Memories)",
+     "type": "portrait",
+     "confidence": "probable"
+    }
+   ],
    "residences": [
     {
      "date": "13 May 1914",
@@ -2310,7 +2377,7 @@
      "story": "The Stone family rented here in 1940, when Rose reported $35 a month in rent. The number 479 is over the door. The people on the steps are unidentified.",
      "credit": "NYC Municipal Archives, Tax Department photographs (c. 1940), block 4031 lot 16, via 1940s.nyc.",
      "type": "home",
-     "confidence": "probable"
+     "confidence": "proven"
     },
     {
      "file": "/family-tree/media/1320-east-9th-st-1940.jpg",
@@ -2471,7 +2538,7 @@
      "story": "The Stone family rented here in 1940, when Rose reported $35 a month in rent. The number 479 is over the door. The people on the steps are unidentified.",
      "credit": "NYC Municipal Archives, Tax Department photographs (c. 1940), block 4031 lot 16, via 1940s.nyc.",
      "type": "home",
-     "confidence": "probable"
+     "confidence": "proven"
     },
     {
      "file": "/family-tree/media/1320-east-9th-st-1940.jpg",
