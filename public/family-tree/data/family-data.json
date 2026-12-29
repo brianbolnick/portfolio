@@ -10514,24 +10514,26 @@
    "child_id": "annaGentile",
    "parent_id": "giuseppeGentile",
    "role": "father",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, one certain reading",
    "sources": [
+    "S248",
     "S66"
    ],
-   "gap": "Named as father in Anna's 1832 marriage and 1861 death indexes."
+   "gap": "1861 death act 44 (original, low-resolution scan): my reading is Anna Gentile, 45, widow of Andrea Accardo, born Campobello, living in via San Michele, daughter of the late Giuseppe, farm worker, and the late Ninfa Accardo; the FamilySearch index reads the same. Blind a second reading reading agrees on 'fu Giuseppe' (98%) and 'fu Ninfa' (85%, surname unresolved) but reads the deceased 'Anna Gatto' and the husband 'Cal?a Paolo'. Via San Michele matches Andrea Accardo's 1856 death act."
   },
   {
    "id": "ninfaAccardo--annaGentile",
    "child_id": "annaGentile",
    "parent_id": "ninfaAccardo",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, one certain reading",
    "sources": [
+    "S248",
     "S66"
    ],
-   "gap": "Named as mother in Anna's 1832 marriage and 1861 death indexes."
+   "gap": "1861 death act 44 (original, low-resolution scan): my reading is Anna Gentile, 45, widow of Andrea Accardo, born Campobello, living in via San Michele, daughter of the late Giuseppe, farm worker, and the late Ninfa Accardo; the FamilySearch index reads the same. Blind a second reading reading agrees on 'fu Giuseppe' (98%) and 'fu Ninfa' (85%, surname unresolved) but reads the deceased 'Anna Gatto' and the husband 'Cal?a Paolo'. Via San Michele matches Andrea Accardo's 1856 death act."
   },
   {
    "id": "johnFinmann--jennieWeinman",
@@ -14754,6 +14756,13 @@
    "citation": "Archivio di Stato di Trapani, Stato civile della restaurazione, Campobello di Mazara, Morti 1860 (Antenati an_ua1392155), image 41, act 79 (right page). 18 July 1860, 21 o'clock. Declarants Francesco Agola, 42, gravedigger, and Bartolomeo Rizzo, carpenter. Vincenzo Indelicato died that day at 19 o'clock in his own house, aged 50, husband of Domenica Guccione, born in Campobello, farmer, living in via Madrice; son of the late Pietro, farm worker, and the late Filippa Tamburello.",
    "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1392155"
   },
+  "S248": {
+   "id": "S248",
+   "title": "Campobello di Mazara, Atti di morte 1861, act 44: Anna Gentile",
+   "type": "civil record",
+   "citation": "Archivio di Stato di Trapani, Stato civile della restaurazione, Campobello di Mazara, Morti 1861 (Antenati an_ua1389702), image 24, act 44 (left page). 21 May 1861. Declarants Francesco Agola, gravedigger, and Bartolomeo R?zzo, carpenter. Died that day at 22 o'clock in her house: Anna Gentile, 45, widow of Andrea Accardo, born in Campobello, living in via San Michele; daughter of the late Giuseppe, farm worker, and the late Ninfa Accardo (the first reading's reading of a low-resolution scan).",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1389702"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -18071,7 +18080,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 227,
+  "total_sources": 228,
   "total_stories": 16,
   "total_mysteries": 9
  }
