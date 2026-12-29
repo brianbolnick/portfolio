@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-28T03:20:00Z",
+  "generated_at": "2026-12-28T05:15:00Z",
   "redacted_living": true,
   "title": "Bolnick & Pfriender Family Ledger",
   "branches": {
     "bolnick": {
       "label": "Bolnick (Paternal Grandfather)",
       "color": "#3b82f6",
-      "origin_clue": "Vilnius (Wilna), Lithuania / Russian Empire → Manhattan & Brooklyn, NY → Colorado → Fort Lauderdale, FL"
+      "origin_clue": "Gelvonai & Ukmerge (Wilkomir), Lithuania; Hungary; Manhattan, Brooklyn & Glen Cove, NY; Colorado; Fort Lauderdale, FL"
     },
     "stone": {
       "label": "Stone (Paternal Grandmother)",
       "color": "#10b981",
-      "origin_clue": "Brooklyn, New York → Florida (Stone / Herman / Cohen lines)"
+      "origin_clue": "Poland (Warsaw / Lublin / Siedlce) & Russian Empire; Manhattan & Brooklyn, NY; Florida"
     },
     "pfriender": {
       "label": "Pfriender (Maternal Grandfather)",
       "color": "#f59e0b",
-      "origin_clue": "Dotternhausen (1604), Weigheim (1625) & Aixheim, Württemberg; Grafenhausen, Baden (1746) → Manhattan, Brooklyn & Middle Village, Queens → Jericho, NY"
+      "origin_clue": "Dotternhausen (1604), Weigheim (1625) & Aixheim, Württemberg; Grafenhausen (1668) & Kürzell (1675), Baden; Switzerland (1844); Manhattan, Bronx, Brooklyn, Middle Village & Jericho, NY"
     },
     "larosa-pileri": {
       "label": "La Rosa & Pileri (Maternal Grandmother)",
       "color": "#ec4899",
-      "origin_clue": "Campobello di Mazara, Trapani, Sicily & Italy → Brooklyn & Middle Village, Queens → Jericho, NY"
+      "origin_clue": "Campobello di Mazara & Castelvetrano, Trapani (1740); Parco (Altofonte), Palermo; Ravenna, Emilia-Romagna; Brooklyn, Middle Village & Jericho, NY"
     }
   },
   "people": {
@@ -104,8 +104,7 @@
         "lat": 26.1224,
         "lng": -80.1373,
         "sources": [
-          "S-0012",
-          "S-0002"
+          "S-0012"
         ]
       },
       "burial": {
@@ -129,12 +128,11 @@
           ]
         },
         {
-          "date": "1959",
+          "date": "1960s",
           "place": "Glen Cove, Nassau County, New York, USA",
           "lat": 40.8623,
           "lng": -73.6337,
           "sources": [
-            "S-0002",
             "S-0013"
           ]
         },
@@ -144,8 +142,7 @@
           "lat": 39.6133,
           "lng": -105.0166,
           "sources": [
-            "S-0013",
-            "S-0002"
+            "S-0013"
           ]
         },
         {
@@ -165,7 +162,7 @@
           "caption": "Headstone of Charles Bolnick (1930–2009), Star of David Memorial Gardens, North Lauderdale, FL",
           "type": "headstone",
           "source_id": "S-0012",
-          "transcription": "BOLNICK · CHARLES · 1930–2009 · BELOVED HUSBAND, DAD, GRANDPA"
+          "transcription": "BOLNICK — CHARLES — 1930–2009 — BELOVED HUSBAND, DAD, GRANDPA"
         }
       ],
       "biography": "Born in Brooklyn on March 23, 1930, to Max Bolnick (who owned the Emerald Beauty Shop) and Florence Gross. Charles grew up on East 3rd Street in Midwood, Brooklyn—just blocks from Avenue P where his future wife Beverly Stone lived. They obtained their Brooklyn marriage license in 1952 (#6200), raised their children in Glen Cove on Long Island, lived for many years in the Denver/Littleton/Lakewood area of Colorado, and retired to Fort Lauderdale, Florida, where Charles passed away on September 18, 2009.",
@@ -278,7 +275,7 @@
           "caption": "Corporal John Andrew Pfriender in uniform, U.S. Army 25th Infantry Division ('Tropic Lightning'), Korea 1952–1953",
           "type": "military",
           "source_id": "S-0008",
-          "transcription": "John Andrew Pfriender Corporal · U.S. Army 1952-1953 · 25th Infantry Division · 21st Anti-Aircraft-Artillery Automatic Weapons Battalion · Korean War Veteran"
+          "transcription": "John Andrew Pfriender Corporal — U.S. Army 1952-1953 — 25th Infantry Division — 21st Anti-Aircraft-Artillery Automatic Weapons Battalion — Korean War Veteran"
         },
         {
           "file": "/agy-tree/evidence/portraits/A6-john-pfriender-1987.jpg",
@@ -398,7 +395,7 @@
           "caption": "Shared headstone of Max Bolnick (1902–1994) and Florence Bolnick (1904–1996), Star of David Memorial Gardens, FL",
           "type": "headstone",
           "source_id": "S-0017",
-          "transcription": "BOLNICK · MAX 1902–1994 BELOVED HUSBAND, FATHER, GRANDFATHER, GREAT-GRANDFATHER · FLORENCE 1904–1996 BELOVED WIFE, MOTHER, GRANDMOTHER, GREAT-GRANDMOTHER"
+          "transcription": "BOLNICK — MAX 1902–1994 BELOVED HUSBAND, FATHER, GRANDFATHER, GREAT-GRANDFATHER — FLORENCE 1904–1996 BELOVED WIFE, MOTHER, GRANDMOTHER, GREAT-GRANDMOTHER"
         }
       ],
       "biography": "Born in Manhattan on December 27, 1902 (NYC Birth Cert #52026) to Lithuanian Jewish immigrants Rubin Bolnick and Ida Strashunsky. At age 17 in 1920 he worked in a broker's office; on June 17, 1928, he married Florence Gross in Brooklyn (Cert #9580; wedding announced in the Brooklyn Times Union). By 1940–1942 Max owned and operated the Emerald Beauty Shop in Brooklyn, prosperous enough to employ a live-in household helper on East 3rd Street. His 1942 WWII draft card describes him as 5'7\", 170 lbs, with black hair and brown eyes. He passed away in Denver, Colorado on January 9, 1994, at age 91 and shares a monument with Florence in North Lauderdale, Florida.",
@@ -563,17 +560,19 @@
       "branch": "stone",
       "name": "Rose Herman",
       "variants": [
+        "Rosie Herman",
         "Rose Stone"
       ],
       "sex": "F",
       "living": false,
       "status": "partial",
       "birth": {
-        "date": "abt 1904",
-        "place": "New York, USA",
-        "lat": 40.6782,
-        "lng": -73.9442,
+        "date": "23 Oct 1903",
+        "place": "Manhattan, New York City, New York, USA",
+        "lat": 40.7831,
+        "lng": -73.9712,
         "sources": [
+          "S-0144",
           "S-0019",
           "S-0020",
           "S-0034"
@@ -587,6 +586,15 @@
       "burial": null,
       "occupation": "Homemaker",
       "residences": [
+        {
+          "date": "1925",
+          "place": "Brooklyn AD 02, Kings County, New York, USA",
+          "lat": 40.65,
+          "lng": -73.95,
+          "sources": [
+            "S-0144"
+          ]
+        },
         {
           "date": "1940",
           "place": "479 Warwick Street, Brooklyn, New York, USA",
@@ -608,7 +616,13 @@
       ],
       "media": [],
       "notes": "Maiden name Rose Herman proven by 1927 Brooklyn marriage to Joseph Stone and daughter Estelle/Stella Stone's NUMIDENT record. Parents (Gen 5 Herman line) to pull from 1927 marriage cert.",
-      "research_stage": "extend"
+      "research_stage": "extend",
+      "siblings_for_disambiguation": [
+        "Jeannette 'Jean' Herman Peterson (b. ~1901, m. 30 Oct 1927)",
+        "Murray Herman (b. ~1904, m. 6 Feb 1927)",
+        "Flora 'Flo' Herman (b. ~1907)"
+      ],
+      "biography": "Born in Manhattan on October 23, 1903 (NYC Birth Cert #37143) to Russian-Jewish immigrants Yechiel Hillel ('Hilel / Chiel') Herman and Anna Finkelstein. In 1925 she lived in Brooklyn with her mother Anna and siblings Jean, Murray, and Flo; in 1927, Murray (February 6), Rose (April 9, to Joseph Stone), and Jeannette (October 30) all married in Brooklyn. Rose and Joseph raised daughters Stella and Beverly in Brooklyn, living at 479 Warwick Street in 1940 and 380 Avenue P in Midwood by 1950."
     },
     "A-12": {
       "id": "A-12",
@@ -1046,11 +1060,11 @@
       "ahnentafel": 17,
       "generation": 5,
       "branch": "bolnick",
-      "name": "Ida Strashunsky",
+      "name": "Ida Clara Strashunsky",
       "variants": [
+        "Ida Strashunsky",
         "Ida Stroshinsky",
-        "Ida Strass",
-        "Ida Bolnick"
+        "Ida Strass"
       ],
       "sex": "F",
       "living": false,
@@ -1104,7 +1118,8 @@
         }
       ],
       "biography": "Born August 22, 1881, in the Russian Empire to Eli Strashunsky and Miriam (Merian) Cohen. Yiddish-speaking immigrant who married Rubin Bolnick and raised four children in Manhattan—Max, Mandel, Ray, and Alexander Charles. Ida passed away in Manhattan on August 23, 1923, just one day after her 42nd birthday, and was buried the following day at Mount Zion Cemetery in Maspeth, Queens, where her oval porcelain cameo portrait survives on her gravestone.",
-      "research_stage": "extend"
+      "research_stage": "extend",
+      "notes": "Full given name Ida Clara Strashunsky recorded on son Emanuel (Mandel) Bolnick's 7 May 1928 Bronx marriage record (ARK Q2CJ-KYK2); parents Eli Strashunsky and Miriam Cohen proven by 24 Aug 1923 Manhattan death record."
     },
     "A-20": {
       "id": "A-20",
@@ -2001,8 +2016,10 @@
       "branch": "bolnick",
       "name": "Lena Bleier",
       "variants": [
+        "Lena Bleier",
         "Lena Blau",
         "Lena Blair",
+        "Lena Bler",
         "Lena Gross"
       ],
       "sex": "F",
@@ -2014,7 +2031,8 @@
         "lat": 47.4979,
         "lng": 19.0402,
         "sources": [
-          "S-0087"
+          "S-0087",
+          "S-0145"
         ]
       },
       "death": null,
@@ -2057,7 +2075,7 @@
           "source_id": "S-0132"
         }
       ],
-      "notes": "Maiden name recorded as 'Lena Bleier (Blair)' by Gross family descendants ('Lena Bleier married Jacob Gross and was the grandmother of Jerome Leonard Gross') and indexed as 'Lena Blau' on daughter Florence's 1928 Brooklyn marriage record. Signed husband Jacob Gross's 14 May 1941 death certificate at 108 Hopkins St., Brooklyn; died before 1954.",
+      "notes": "Maiden surname spelled 'Lena Bleier' on 5-year-old daughter Hattie Gross's 26 May 1913 Brooklyn death certificate (#10847), 'Lena Blau' on daughters Frieda (1922) and Florence (1928) Gross's marriage records, and 'Lena Blair' on sons Samuel (1917) and Charles (1929) Gross's vital records.",
       "research_stage": "extend"
     },
     "A-22": {
@@ -2067,19 +2085,22 @@
       "branch": "stone",
       "name": "Hillel Herman",
       "variants": [
+        "Yechiel Hillel Herman",
         "Hilel Herman",
-        "Hulet Herman"
+        "Chiel Herman",
+        "Hilton Herman"
       ],
       "sex": "M",
       "living": false,
       "status": "open",
       "birth": {
-        "date": null,
-        "place": "Eastern Europe / New York",
-        "lat": 40.6782,
-        "lng": -73.9442,
+        "date": "est. 1865–1872",
+        "place": "Russian Empire",
+        "lat": 53.9,
+        "lng": 27.56,
         "sources": [
-          "S-0057"
+          "S-0057",
+          "S-0144"
         ]
       },
       "death": null,
@@ -2087,7 +2108,7 @@
       "occupation": null,
       "residences": [],
       "media": [],
-      "notes": "Named as father of Rose Herman on her 9 Apr 1927 Brooklyn marriage record to Joseph Stone.",
+      "notes": "Recorded as 'Hilel' on daughter Rose's 9 Apr 1927 Brooklyn marriage, 'Chiel' (Yechiel) on son Murray's 6 Feb 1927 Brooklyn marriage, and 'Hilton' on daughter Jeannette's 30 Oct 1927 Brooklyn marriage.",
       "research_stage": "extend"
     },
     "A-23": {
@@ -2216,29 +2237,59 @@
       "ahnentafel": 53,
       "generation": 6,
       "branch": "pfriender",
-      "name": "Anna Petry",
+      "name": "Anna Maria Peterli",
       "variants": [
-        "Anna Reissman"
+        "Anna Petry",
+        "Anna Maria Reissman",
+        "Annie Reissmann"
       ],
       "sex": "F",
       "living": false,
-      "status": "open",
+      "status": "complete",
       "birth": {
-        "date": null,
-        "place": "Germany / New York",
-        "lat": 50.1,
-        "lng": 8.7,
+        "date": "abt 1844",
+        "place": "Switzerland",
+        "lat": 47.3769,
+        "lng": 8.5417,
         "sources": [
+          "S-0143",
           "S-0053"
         ]
       },
-      "death": null,
-      "burial": null,
+      "death": {
+        "date": "7 Nov 1909",
+        "place": "920 Forest Ave., The Bronx, New York City, New York, USA",
+        "lat": 40.8235,
+        "lng": -73.9045,
+        "sources": [
+          "S-0143"
+        ]
+      },
+      "burial": {
+        "date": "10 Nov 1909",
+        "place": "The Bronx / New York City, New York, USA",
+        "lat": 40.8448,
+        "lng": -73.8648,
+        "sources": [
+          "S-0143"
+        ]
+      },
       "occupation": null,
-      "residences": [],
+      "residences": [
+        {
+          "date": "1900–1909",
+          "place": "920 Forest Ave., The Bronx, New York City, New York, USA",
+          "lat": 40.8235,
+          "lng": -73.9045,
+          "sources": [
+            "S-0143"
+          ]
+        }
+      ],
       "media": [],
       "notes": "Named as mother of Arthur Reissmann on his 11 Jan 1941 Queens municipal death certificate.",
-      "research_stage": "extend"
+      "research_stage": "extend",
+      "biography": "Born around 1844 in Switzerland (maiden surname recorded as 'Peterli' on her 1909 Bronx death certificate and 'Anna Petry' on husband Charles Reissmann's records). She lived with husband Charles Reissmann and sons George and Arthur in the Bronx in the 1900 and 1905 censuses before dying at 920 Forest Avenue in the Bronx on November 7, 1909 (Cert #5578), leaving Charles widowed in the April 1910 Bronx census."
     },
     "A-60": {
       "id": "A-60",
@@ -2551,19 +2602,28 @@
       ],
       "sex": "M",
       "living": false,
-      "status": "open",
+      "status": "complete",
       "birth": {
-        "date": "1795",
-        "place": "Campobello di Mazara, Trapani, Sicily, Italy",
-        "lat": 37.6344,
-        "lng": 12.7475,
+        "date": "abt 1793",
+        "place": "Castelvetrano, Trapani, Sicily, Italy",
+        "lat": 37.6786,
+        "lng": 12.7919,
         "sources": [
+          "S-0135",
           "S-0083"
         ]
       },
-      "death": null,
+      "death": {
+        "date": "14 Mar 1855",
+        "place": "Via Maestra, Campobello di Mazara, Trapani, Sicily, Italy",
+        "lat": 37.6344,
+        "lng": 12.7475,
+        "sources": [
+          "S-0135"
+        ]
+      },
       "burial": null,
-      "occupation": "Mastro Marammiere / Muratore (Master Builder & Mason)",
+      "occupation": "Muratore & Fabbriciere (Master Mason & Builder)",
       "residences": [
         {
           "date": "1826",
@@ -2581,10 +2641,19 @@
           "caption": "Original 24 November 1828 Campobello di Mazara Civil Birth Act #127 (Portale Antenati) — Mastro Gioacchino La Rosa (age 32, master builder/marammiere) & Donna Marianna Tamburello (age 35) on Strada Maestra, with 1855 Trapani Civil Tribunal rectification",
           "type": "civil_register",
           "source_id": "S-0086"
+        },
+        {
+          "file": "/agy-tree/evidence/parish/A120-gioacchino-larosa-1855-campobello-death.jpg",
+          "caption": "Campobello di Mazara Death Act #25 (14 Mar 1855, Folio 13) — Maestro Gioachino La Rosa, 62, fabbriciere born in Castelvetrano, son of Mastro Gaspare La Rosa & Epifania Certa",
+          "type": "parish",
+          "source_id": "S-0135",
+          "transcription": "Numero d'ordine Venticinque. 14 Marzo 1855: è morto nella casa di sua abitazione Maestro Gioachino la Rosa di anni sessantadue vedovo di Donna Marianna Tamborello, sposo di Rosaria Impeduglia, nato in Castelvetrano di professione fabbriciere domiciliato in Campobello via maestra figlio di fu Mastro Gaspare di professione fabbriciere domiciliato allora in Castelvetrano e di fu Epifania Certa.",
+          "translation": "Order No. 25, March 14, 1855: Died in his home Maestro Gioachino La Rosa, aged 62, widower of Donna Marianna Tamborello, husband of Rosaria Impeduglia, born in Castelvetrano, master builder residing in Campobello on Via Maestra, son of the late Mastro Gaspare, master builder in Castelvetrano, and of the late Epifania Certa."
         }
       ],
       "notes": "Master mason & builder ('Mastro muratore' in 1826, 'Mastro marammiere' in 1828) living on Strada Maestra in Campobello di Mazara; recorded age 31 in Dec 1826 and age 32 in Nov 1828 (born ~1795–1796). With wife Donna Marianna Tamburello had children Giovanni (b. ~1829), Salvatore (1828 & 1830), Vita, Epifania, Gaspare, and Vincenzo.",
-      "research_stage": "extend"
+      "research_stage": "extend",
+      "biography": "Born around 1793 in Castelvetrano, Trapani, where his father Mastro Gaspare La Rosa worked as a fabbriciere (master builder). Following the family trade into neighboring Campobello di Mazara, Maestro Gioacchino lived on Via Maestra and married Donna Marianna Tamborello, daughter of Campobello landowner Don Antonino Tamborello and Donna Vita Stallone. After Marianna's death in November 1837, Gioacchino remarried Rosaria Impeduglia in Mazara in May 1840 and worked on Via Maestra until his death on March 14, 1855, at age 62 (Act #25)."
     },
     "A-121": {
       "id": "A-121",
@@ -2593,23 +2662,31 @@
       "branch": "larosa-pileri",
       "name": "Donna Marianna Tamburello",
       "variants": [
-        "Marianna Tamburello",
-        "Maria Anna Tamborello",
-        "Marianna Tummarello"
+        "Donna Maria Anna Tamborello",
+        "Marianna Tamborello"
       ],
       "sex": "F",
       "living": false,
-      "status": "open",
+      "status": "complete",
       "birth": {
-        "date": "1793",
+        "date": "abt 1791",
         "place": "Campobello di Mazara, Trapani, Sicily, Italy",
         "lat": 37.6344,
         "lng": 12.7475,
         "sources": [
+          "S-0136",
           "S-0086"
         ]
       },
-      "death": null,
+      "death": {
+        "date": "9 Nov 1837",
+        "place": "Via Maestra, Campobello di Mazara, Trapani, Sicily, Italy",
+        "lat": 37.6344,
+        "lng": 12.7475,
+        "sources": [
+          "S-0136"
+        ]
+      },
       "burial": null,
       "occupation": null,
       "residences": [
@@ -2623,9 +2700,19 @@
           ]
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "file": "/agy-tree/evidence/parish/A121-marianna-tamborello-1837-campobello-death.jpg",
+          "caption": "Campobello di Mazara Death Act #54 (9 Nov 1837, with 3 May 1855 Tribunal Rectification) — Donna Marianna Tamborello, 46, daughter of Don Antonino Tamborello & Donna Vita Stallone",
+          "type": "parish",
+          "source_id": "S-0136",
+          "transcription": "Numero d'ordine Cinquantaquattro. 9 Novembre 1837 (dichiarante Mastro Salvadore la Rosa di anni 41 muratore): è morta Donna Marianna Tamborello di anni quarantasei moglie di Mastro Gioachino la Rosa, figlia del fu Don Antonino di professione allora civile e della fu Donna Vita Stallone. [Margine, 3 Maggio 1855: rettificato per sentenza del Tribunale Civile del 24 Aprile 1855 sostituendo il nome di Maria Anna invece di Marianna.]",
+          "translation": "Order No. 54, November 9, 1837 (declarant Mastro Salvadore La Rosa, 41, mason): Died Donna Marianna Tamborello, aged 46, wife of Mastro Gioachino La Rosa, daughter of the late Don Antonino, landowner, and the late Donna Vita Stallone. [Margin, May 3, 1855: rectified by Civil Tribunal judgment of April 24, 1855 substituting Maria Anna in place of Marianna.]"
+        }
+      ],
       "notes": "Styled 'Donna Marianna Tamborello' (an honorific of local standing) at age 35 (born ~1793) on Strada Maestra in Campobello di Mazara on 24 Nov 1828; her given name 'Maria Anna' was formally confirmed by a May 1855 decree of the Civil Tribunal of Trapani. Wife of Mastro Gioacchino La Rosa and mother of Giovanni La Rosa (b. ~1829).",
-      "research_stage": "extend"
+      "research_stage": "extend",
+      "biography": "Born around 1791 in Campobello di Mazara into a local landowning (civile) family, daughter of Don Antonino Tamborello and Donna Vita Stallone. She married Castelvetrano-born master builder Maestro Gioacchino La Rosa and lived on Via Maestra in Campobello until her death on November 9, 1837, at age 46 (Act #54, signed by her mason brother-in-law Salvadore La Rosa). Eighteen years later, in May 1855—just weeks after Gioacchino's own death—a Trapani Civil Tribunal judgment was inscribed in the margin of her 1837 death act formally rectifying her name from Marianna to Maria Anna."
     },
     "A-192": {
       "id": "A-192",
@@ -2785,11 +2872,12 @@
       "living": false,
       "status": "partial",
       "birth": {
-        "date": "est. 1780–1795",
+        "date": "abt 1788",
         "place": "Grafenhausen, Ettenheim, Baden, Germany",
-        "lat": 48.2708,
+        "lat": 48.2736,
         "lng": 7.7728,
         "sources": [
+          "S-0141",
           "S-0051"
         ]
       },
@@ -2806,7 +2894,7 @@
       "occupation": null,
       "residences": [],
       "media": [],
-      "notes": "Married Maria Anna Kienz on 11 Jul 1814 in Grafenhausen, Baden; father of Apollonia Fleig (b. 1819); died 15 Feb 1871.",
+      "notes": "Married Maria Anna Kienz in Grafenhausen on 11 Jul 1814 (Cert #10, Staatsarchiv Freiburg L10 Bd. 1380); buried 15 Feb 1871 in Grafenhausen.",
       "research_stage": "extend"
     },
     "A-203": {
@@ -2879,17 +2967,20 @@
       "ahnentafel": 207,
       "generation": 8,
       "branch": "pfriender",
-      "name": "Agatha Wachenheim",
-      "variants": [],
+      "name": "Maria Agatha Wachenheim",
+      "variants": [
+        "Agatha Wachenheim"
+      ],
       "sex": "F",
       "living": false,
       "status": "open",
       "birth": {
-        "date": "1783",
-        "place": "Grafenhausen, Ettenheim, Baden, Germany",
-        "lat": 48.2736,
-        "lng": 7.7728,
+        "date": "4 Feb 1784",
+        "place": "Kürzell, Lahr, Baden, Germany",
+        "lat": 48.3822,
+        "lng": 7.8017,
         "sources": [
+          "S-0140",
           "S-0060"
         ]
       },
@@ -2906,7 +2997,7 @@
       "occupation": null,
       "residences": [],
       "media": [],
-      "notes": "Born 1783, died 30 Mar 1858 in Grafenhausen. Married Jacobus Kurz on 25 Aug 1806 in Grafenhausen; marriage register names her parents Benedict Wachenheim & Barbara Keuepf [Kempf].",
+      "notes": "Baptized 4 Feb 1784 in Kürzell, Lahr, Baden (just north of Grafenhausen) to Benedictus Wachenheim and Barbara Kempf; married Jacob Kurz in Grafenhausen on 25 Aug 1806; died 30 Mar 1858 in Grafenhausen.",
       "research_stage": "extend"
     },
     "A-406": {
@@ -3343,38 +3434,46 @@
       "ahnentafel": 414,
       "generation": 9,
       "branch": "pfriender",
-      "name": "Benedict Wachenheim",
+      "name": "Benedictus Wachenheim",
       "variants": [
-        "Benedictus Wachenheim"
+        "Benedict Wachenheim"
       ],
       "sex": "M",
       "living": false,
-      "status": "partial",
+      "status": "complete",
       "birth": {
-        "date": "est. 1745–1765",
-        "place": "Grafenhausen, Ettenheim, Baden, Germany",
-        "lat": 48.2736,
-        "lng": 7.7728,
+        "date": "16 Aug 1739",
+        "place": "Kürzell, Lahr, Baden, Germany",
+        "lat": 48.3822,
+        "lng": 7.8017,
         "sources": [
-          "S-0060"
+          "S-0140"
         ]
       },
-      "death": null,
+      "death": {
+        "date": "4 Jan 1809",
+        "place": "Kürzell, Lahr, Baden, Germany",
+        "lat": 48.3822,
+        "lng": 7.8017,
+        "sources": [
+          "S-0140"
+        ]
+      },
       "burial": null,
       "occupation": null,
       "residences": [
         {
-          "date": "1783–1806",
-          "place": "Grafenhausen, Ettenheim, Baden, Germany",
-          "lat": 48.2736,
-          "lng": 7.7728,
+          "date": "1739–1809",
+          "place": "Kürzell, Lahr, Baden, Germany",
+          "lat": 48.3822,
+          "lng": 7.8017,
           "sources": [
-            "S-0060"
+            "S-0140"
           ]
         }
       ],
       "media": [],
-      "notes": "Father of Agatha Wachenheim (b. 1783, d. 30 Mar 1858) per her 25 Aug 1806 Grafenhausen Catholic marriage to Jacobus Kurz.",
+      "notes": "Baptized 16 Aug 1739 in Kürzell (#63, parents Georgius Wachenheim & Anna Maria Kopff); married Barbara Kempf in Kürzell on 25 Jan 1768 (#22); died 4 Jan 1809 in Kürzell.",
       "research_stage": "extend"
     },
     "A-415": {
@@ -3382,21 +3481,21 @@
       "ahnentafel": 415,
       "generation": 9,
       "branch": "pfriender",
-      "name": "Barbara Keuepf",
+      "name": "Barbara Kempf",
       "variants": [
-        "Barbara Kempf",
-        "Barbara Knöpf"
+        "Barbara Kempff",
+        "Barbara Keuepf (1806 OCR)"
       ],
       "sex": "F",
       "living": false,
-      "status": "partial",
+      "status": "complete",
       "birth": {
-        "date": "est. 1748–1766",
-        "place": "Grafenhausen, Ettenheim, Baden, Germany",
-        "lat": 48.2736,
-        "lng": 7.7728,
+        "date": "est. 1742–1748",
+        "place": "Kürzell, Lahr, Baden, Germany",
+        "lat": 48.3822,
+        "lng": 7.8017,
         "sources": [
-          "S-0060"
+          "S-0140"
         ]
       },
       "death": null,
@@ -3404,17 +3503,17 @@
       "occupation": null,
       "residences": [
         {
-          "date": "1783–1806",
-          "place": "Grafenhausen, Ettenheim, Baden, Germany",
-          "lat": 48.2736,
-          "lng": 7.7728,
+          "date": "1768–1784",
+          "place": "Kürzell, Lahr, Baden, Germany",
+          "lat": 48.3822,
+          "lng": 7.8017,
           "sources": [
-            "S-0060"
+            "S-0140"
           ]
         }
       ],
       "media": [],
-      "notes": "Mother of Agatha Wachenheim (b. 1783) per her 25 Aug 1806 Grafenhausen Catholic marriage to Jacobus Kurz (indexed 'Keuepf', likely Kempf/Knöpf).",
+      "notes": "Married Benedictus Wachenheim in Kürzell on 25 Jan 1768 (#22, naming parents Franciscus Kempf & Anna Maria Seelweger).",
       "research_stage": "extend"
     },
     "A-384": {
@@ -6184,8 +6283,28 @@
           "S-0109"
         ]
       },
-      "occupation": "Italian Military (youth); WPA Laborer (1940–1942); Band Saw Operator, Aviation Industry (1950)",
+      "occupation": "Calzolaio / Shoemaker in Ravenna (1906); Band Saw Operator in Aviation, Long Island (1950)",
       "residences": [
+        {
+          "date": "1880–1921",
+          "place": "Parco (Altofonte), Palermo, Sicily, Italy",
+          "lat": 38.0439,
+          "lng": 13.2975,
+          "sources": [
+            "S-0098",
+            "S-0122",
+            "S-0137"
+          ]
+        },
+        {
+          "date": "1906–1909",
+          "place": "Ravenna, Emilia-Romagna, Italy",
+          "lat": 44.4184,
+          "lng": 12.2035,
+          "sources": [
+            "S-0137"
+          ]
+        },
         {
           "date": "1921",
           "place": "Parco (Altofonte), Palermo, Sicily, Italy",
@@ -6232,7 +6351,8 @@
         }
       ],
       "notes": "Born 5 Feb 1880 in Parco (Altofonte), Palermo, Sicily; named as father in Palermo on 17-year-old Andrea Pileri's 24 Jan 1921 Ellis Island manifest. Arrived 3 weeks later on 18 Feb 1921 at Philadelphia aboard S.S. Ferdinando Palasciano from Naples/Palermo (age 40, b. Parco, spouse Giuseppa). Filed NY Naturalization Declaration/Petition 27 Feb 1924; registered for 1942 WWII Draft in Elmont, Nassau, NY (5'7\", 183 lbs, gray hair & eyes, next of kin Guiseppina Pileri); died Apr 1971 in Elmont, NY; buried Calvary Cemetery, Woodside, Queens (Sec 58, Plot 44, Grave 4, Find a Grave #277692988, with spouse Giuseppina Pileri 1885–1982 and daughter Gaetanina Pileri 1909–1927).",
-      "research_stage": "extend"
+      "research_stage": "extend",
+      "biography": "Born February 5, 1880, in Parco (now Altofonte) overlooking Palermo to Andrea Pileri and Concetta Terranova, and younger brother of Salvatore Pileri (born 1872). After serving in the Italian Army, Giuseppe worked as a shoemaker (calzolaio) in Ravenna, Emilia-Romagna, where he married Ravenna native Giuseppina Maria Francesca Baroncelli on April 17, 1906 (Cert #156) and recorded the births of Alfredo (1907) and Gaetanina (1909) before returning with his family to Parco. Following seventeen-year-old son Andrea's January 1921 voyage to New York, Giuseppe arrived in Philadelphia in February 1921 and Giuseppina followed through Ellis Island in July 1921. Settling first on Jefferson Street in Bushwick (naturalized in Brooklyn in April 1927, Cert #139346) and later at 51 Sweetman Avenue in Elmont, Long Island, Giuseppe operated an aviation band saw at age 70 before passing away in April 1971."
     },
     "A-40": {
       "id": "A-40",
@@ -6316,8 +6436,9 @@
       "branch": "stone",
       "name": "Esther Citrenberg",
       "variants": [
-        "Ester Citreuberg",
-        "Esther Sitreman"
+        "Esther Citrenberg",
+        "Esther Citraman",
+        "Esther Stone"
       ],
       "sex": "F",
       "living": false,
@@ -6330,7 +6451,8 @@
         "sources": [
           "S-0095",
           "S-0096",
-          "S-0116"
+          "S-0116",
+          "S-0145"
         ]
       },
       "death": null,
@@ -6348,7 +6470,7 @@
         }
       ],
       "media": [],
-      "notes": "Born abt 1852 in Poland/Russian Empire ('Ester Citreuberg' on son Max's 1895 marriage, 'Esther Sitreman/Litreman' on Max's 1938 death cert; Citrenberg is a rare Warszawa/Lublin/Siedlce surname in JRI-Poland). Immigrated with husband Solomon Stone to Cook Street, Brooklyn Ward 16.",
+      "notes": "Maiden surname Citrenberg (recorded on son Max Stone's 1895 marriage and 1938 death, and as 'Esther Citraman' on custom-tailor son Nathan Stone's 6 Apr 1940 Brooklyn Death Cert #7756) clusters in Congress Poland (18 Warszawa, 3 Lublin, and 2 Siedlce Gubernia records in JRI-Poland).",
       "research_stage": "extend"
     },
     "A-54": {
@@ -6801,23 +6923,32 @@
       "ahnentafel": 802,
       "generation": 10,
       "branch": "pfriender",
-      "name": "Jacob Sprang",
+      "name": "Joannes Jacobus Sprang",
       "variants": [
-        "Jacobi Sprang"
+        "Jacob Sprang",
+        "Jacobus Sprang"
       ],
       "sex": "M",
       "living": false,
-      "status": "partial",
+      "status": "complete",
       "birth": {
-        "date": "est. 1710–1726",
+        "date": "Aug 1700",
         "place": "Grafenhausen, Ettenheim, Baden, Germany",
         "lat": 48.2736,
         "lng": 7.7728,
         "sources": [
-          "S-0105"
+          "S-0142"
         ]
       },
-      "death": null,
+      "death": {
+        "date": "20 Sep 1771",
+        "place": "Grafenhausen, Ettenheim, Baden, Germany",
+        "lat": 48.2736,
+        "lng": 7.7728,
+        "sources": [
+          "S-0142"
+        ]
+      },
       "burial": null,
       "occupation": null,
       "residences": [
@@ -6832,7 +6963,7 @@
         }
       ],
       "media": [],
-      "notes": "Father of Justina Sprang (1744–1810) per her 1770/1771 Grafenhausen marriage to Benedictus Holler.",
+      "notes": "Baptized Aug 1700 (son of Johannes Sprang & Catharina Kurst); married Catharina Richter in 1723; buried 20 Sep 1771.",
       "research_stage": "extend"
     },
     "A-803": {
@@ -6879,23 +7010,33 @@
       "ahnentafel": 812,
       "generation": 10,
       "branch": "pfriender",
-      "name": "Sebastian Kientz",
+      "name": "Sebastian Küenz",
       "variants": [
-        "Sebastiani Kientz"
+        "Sebastian Kientz",
+        "Sebastianus Kienz"
       ],
       "sex": "M",
       "living": false,
-      "status": "partial",
+      "status": "complete",
       "birth": {
-        "date": "est. 1720–1738",
+        "date": "abt 1731",
         "place": "Grafenhausen, Ettenheim, Baden, Germany",
         "lat": 48.2736,
         "lng": 7.7728,
         "sources": [
+          "S-0141",
           "S-0106"
         ]
       },
-      "death": null,
+      "death": {
+        "date": "23 Jun 1803",
+        "place": "Grafenhausen, Ettenheim, Baden, Germany",
+        "lat": 48.2736,
+        "lng": 7.7728,
+        "sources": [
+          "S-0141"
+        ]
+      },
       "burial": null,
       "occupation": null,
       "residences": [
@@ -6910,7 +7051,7 @@
         }
       ],
       "media": [],
-      "notes": "Father of Josephus Kientz per his 30 Apr 1781 Grafenhausen marriage to Maria Eva Baldinger.",
+      "notes": "Married Barbara Häen on 30 Jul 1753 (parents Joseph Küenz & Anna Maria Hämerler); died 23 Jun 1803 in Grafenhausen (#32).",
       "research_stage": "extend"
     },
     "A-813": {
@@ -6918,20 +7059,21 @@
       "ahnentafel": 813,
       "generation": 10,
       "branch": "pfriender",
-      "name": "Barbara Hoehn",
+      "name": "Barbara Häen",
       "variants": [
-        "Barbarae Hoehn",
+        "Barbara Hoehn",
         "Barbara Hein"
       ],
       "sex": "F",
       "living": false,
-      "status": "partial",
+      "status": "complete",
       "birth": {
-        "date": "est. 1722–1740",
+        "date": "est. 1730–1735",
         "place": "Grafenhausen, Ettenheim, Baden, Germany",
         "lat": 48.2736,
         "lng": 7.7728,
         "sources": [
+          "S-0141",
           "S-0106"
         ]
       },
@@ -6950,7 +7092,7 @@
         }
       ],
       "media": [],
-      "notes": "Mother of Josephus Kientz per his 30 Apr 1781 Grafenhausen marriage.",
+      "notes": "Married Sebastian Küenz on 30 Jul 1753 (parents Jacob Häen & Christina Burger).",
       "research_stage": "extend"
     },
     "A-42": {
@@ -7352,12 +7494,13 @@
       "living": false,
       "status": "partial",
       "birth": {
-        "date": "est. 1670–1698",
+        "date": "est. 1665–1678",
         "place": "Grafenhausen, Ettenheim, Baden, Germany",
         "lat": 48.2736,
         "lng": 7.7728,
         "sources": [
-          "S-0114"
+          "S-0114",
+          "S-0142"
         ]
       },
       "death": null,
@@ -7564,12 +7707,13 @@
       "living": false,
       "status": "partial",
       "birth": {
-        "date": "est. 1670–1698",
+        "date": "est. 1668–1682",
         "place": "Grafenhausen, Ettenheim, Baden, Germany",
         "lat": 48.2736,
         "lng": 7.7728,
         "sources": [
-          "S-0114"
+          "S-0114",
+          "S-0142"
         ]
       },
       "death": null,
@@ -7786,21 +7930,23 @@
       "ahnentafel": 29,
       "generation": 5,
       "branch": "larosa-pileri",
-      "name": "Giuseppina Pileri",
+      "name": "Giuseppina Maria Francesca Baroncelli",
       "variants": [
-        "Giuseppa Pileri",
+        "Giuseppina Pileri",
+        "Giuseppa Baroncelli",
         "Josephine Pileri"
       ],
       "sex": "F",
       "living": false,
-      "status": "partial",
+      "status": "complete",
       "birth": {
         "date": "1 Mar 1885",
-        "place": "Parco (Altofonte) / Palermo area, Sicily, Italy",
-        "lat": 38.0439,
-        "lng": 13.2975,
+        "place": "San Biagio, Ravenna, Emilia-Romagna, Italy",
+        "lat": 44.4184,
+        "lng": 12.2035,
         "sources": [
-          "S-0122",
+          "S-0139",
+          "S-0137",
           "S-0131"
         ]
       },
@@ -7824,6 +7970,25 @@
       },
       "occupation": "Homemaker",
       "residences": [
+        {
+          "date": "1885–1909",
+          "place": "Ravenna, Emilia-Romagna, Italy",
+          "lat": 44.4184,
+          "lng": 12.2035,
+          "sources": [
+            "S-0139",
+            "S-0137"
+          ]
+        },
+        {
+          "date": "1910–1921",
+          "place": "Parco (Altofonte), Palermo, Sicily, Italy",
+          "lat": 38.0439,
+          "lng": 13.2975,
+          "sources": [
+            "S-0137"
+          ]
+        },
         {
           "date": "1921",
           "place": "Arrived Philadelphia 18 Feb 1921 with spouse Giuseppe Pileri",
@@ -7862,7 +8027,8 @@
         }
       ],
       "notes": "Born 1 Mar 1885 in Sicily; married Giuseppe Pileri ~1903/1904 (1950 U.S. Census at 51 Sweetman Ave., Hempstead explicitly states 'Years Since Married: 46, Previous Marriage: No' for Joseph & Josephine Pileri, confirming no prior marriage and placing marriage at Andrew Pileri's Jan 1904 birth). Lived one block from son Andrew Pileri on Jefferson St., Bushwick in 1930 and in Elmont/Hempstead alongside him in 1940–1950; maiden surname in Parco (Altofonte) civil birth register (1904) still to be pulled.",
-      "research_stage": "extend"
+      "research_stage": "extend",
+      "biography": "Born March 1, 1885, in the San Biagio parish of Ravenna, Emilia-Romagna (Ravenna Civil Birth #120) to day laborer Gaetano Baroncelli and fruit seller Giulia Vernocchi. On April 17, 1906, she married Sicilian-born Giuseppe Pileri in Ravenna (Cert #156), later moving south with him to his hometown of Parco (Altofonte), Sicily. Standing 5 feet 8 inches tall, Giuseppina sailed from Naples aboard the S.S. Pesaro and arrived at Ellis Island on July 20, 1921, to reunite with Giuseppe and son Andrew in New York. She endured the loss of eighteen-year-old daughter Gaetanina in Manhattan in April 1927, lived for decades at 51 Sweetman Avenue in Elmont, Long Island, passed away in February 1982 at age 96, and rests beside Giuseppe and Gaetanina in Calvary Cemetery."
     },
     "A-1614": {
       "id": "A-1614",
@@ -7981,6 +8147,1076 @@
       ],
       "media": [],
       "notes": "Named as father ('Kaspar Ludwigg') of bride Barbara Ludwig in the 18 Nov 1726 Grafenhausen Catholic marriage register (ARK 7MMK-3M2M).",
+      "research_stage": "extend"
+    },
+    "A-106": {
+      "id": "A-106",
+      "ahnentafel": 106,
+      "generation": 7,
+      "branch": "pfriender",
+      "name": "Peterli",
+      "variants": [
+        "Petry"
+      ],
+      "sex": "M",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1805–1822",
+        "place": "Switzerland",
+        "lat": 47.3769,
+        "lng": 8.5417,
+        "sources": [
+          "S-0143"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1844",
+          "place": "Switzerland",
+          "lat": 47.3769,
+          "lng": 8.5417,
+          "sources": [
+            "S-0143"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Father of Anna Maria Peterli (Petry) Reissmann per her 7 Nov 1909 Bronx Municipal Death Certificate (#5578).",
+      "research_stage": "extend"
+    },
+    "A-56": {
+      "id": "A-56",
+      "ahnentafel": 56,
+      "generation": 6,
+      "branch": "larosa-pileri",
+      "name": "Andrea Pileri",
+      "variants": [
+        "Andrea Pilerz"
+      ],
+      "sex": "M",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1830–1845",
+        "place": "Parco (Altofonte), Palermo, Sicily, Italy",
+        "lat": 38.0439,
+        "lng": 13.2975,
+        "sources": [
+          "S-0137",
+          "S-0138"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1855–1880",
+          "place": "Parco (Altofonte), Palermo, Sicily, Italy",
+          "lat": 38.0439,
+          "lng": 13.2975,
+          "sources": [
+            "S-0138"
+          ]
+        }
+      ],
+      "media": [],
+      "biography": "Patriarch of the Pileri family in Parco (now Altofonte) in the hills above Palermo. With his wife Concetta Terranova, Andrea raised Serafina, Salvatore (born November 16, 1872, later named as Uncle Salvatore on grandson Andrew Pileri's 1921 Ellis Island manifest), Giuseppa (born 1875), Rosaria, and Giuseppe Pileri (born February 5, 1880).",
+      "research_stage": "extend"
+    },
+    "A-57": {
+      "id": "A-57",
+      "ahnentafel": 57,
+      "generation": 6,
+      "branch": "larosa-pileri",
+      "name": "Concetta Terranova",
+      "variants": [
+        "Cancella Terranova"
+      ],
+      "sex": "F",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1834–1848",
+        "place": "Parco (Altofonte), Palermo, Sicily, Italy",
+        "lat": 38.0439,
+        "lng": 13.2975,
+        "sources": [
+          "S-0137",
+          "S-0138"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1855–1880",
+          "place": "Parco (Altofonte), Palermo, Sicily, Italy",
+          "lat": 38.0439,
+          "lng": 13.2975,
+          "sources": [
+            "S-0138"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Mother of Giuseppe Pileri (1906 Ravenna marriage #156) and Salvatore, Giuseppa, Rosaria, and Serafina Pileri in Parco, Palermo civil records.",
+      "research_stage": "extend"
+    },
+    "A-58": {
+      "id": "A-58",
+      "ahnentafel": 58,
+      "generation": 6,
+      "branch": "larosa-pileri",
+      "name": "Gaetano Baroncelli",
+      "variants": [],
+      "sex": "M",
+      "living": false,
+      "status": "complete",
+      "birth": {
+        "date": "est. 1845–1852",
+        "place": "Ravenna, Emilia-Romagna, Italy",
+        "lat": 44.4184,
+        "lng": 12.2035,
+        "sources": [
+          "S-0139"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": "Bracciante (Day Laborer)",
+      "residences": [
+        {
+          "date": "1875–1906",
+          "place": "Ravenna, Emilia-Romagna, Italy",
+          "lat": 44.4184,
+          "lng": 12.2035,
+          "sources": [
+            "S-0139",
+            "S-0137"
+          ]
+        }
+      ],
+      "media": [],
+      "biography": "Born in Ravenna to Francesco Baroncelli and Teresa Chiaffretto, Gaetano worked as a bracciante (agricultural day laborer) and married fruit vendor Giulia Vernocchi in Ravenna on July 31, 1875 (Cert #236). Their children included Domenico, Ernesta, and Giuseppina Maria Francesca Baroncelli (born March 1, 1885).",
+      "research_stage": "extend"
+    },
+    "A-59": {
+      "id": "A-59",
+      "ahnentafel": 59,
+      "generation": 6,
+      "branch": "larosa-pileri",
+      "name": "Giulia Vernocchi",
+      "variants": [
+        "Gallia Vernocchi"
+      ],
+      "sex": "F",
+      "living": false,
+      "status": "complete",
+      "birth": {
+        "date": "abt 1847",
+        "place": "Ravenna, Emilia-Romagna, Italy",
+        "lat": 44.4184,
+        "lng": 12.2035,
+        "sources": [
+          "S-0139"
+        ]
+      },
+      "death": {
+        "date": "6 Feb 1920",
+        "place": "Ravenna, Emilia-Romagna, Italy",
+        "lat": 44.4184,
+        "lng": 12.2035,
+        "sources": [
+          "S-0139"
+        ]
+      },
+      "burial": null,
+      "occupation": "Fruttivendola (Fruit Seller / Greengrocer)",
+      "residences": [
+        {
+          "date": "1847–1920",
+          "place": "Ravenna, Emilia-Romagna, Italy",
+          "lat": 44.4184,
+          "lng": 12.2035,
+          "sources": [
+            "S-0139"
+          ]
+        }
+      ],
+      "media": [],
+      "biography": "Born around 1847 in Ravenna to Andrea Vernocchi and Luigia Zanotti, Giulia worked as a fruttivendola (fruit seller) in Ravenna. She married Gaetano Baroncelli on July 31, 1875 (Cert #236) and died in Ravenna on February 6, 1920, at age 73 (Cert #25) — seventeen months before her daughter Giuseppina sailed for New York.",
+      "research_stage": "extend"
+    },
+    "A-116": {
+      "id": "A-116",
+      "ahnentafel": 116,
+      "generation": 7,
+      "branch": "larosa-pileri",
+      "name": "Francesco Baroncelli",
+      "variants": [
+        "Quancefio Baroncelli (1875 index OCR)"
+      ],
+      "sex": "M",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1812–1825",
+        "place": "Ravenna, Emilia-Romagna, Italy",
+        "lat": 44.4184,
+        "lng": 12.2035,
+        "sources": [
+          "S-0139"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1845–1875",
+          "place": "Ravenna, Emilia-Romagna, Italy",
+          "lat": 44.4184,
+          "lng": 12.2035,
+          "sources": [
+            "S-0139"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Father of Gaetano Baroncelli per his 31 Jul 1875 Ravenna civil marriage (#236).",
+      "research_stage": "extend"
+    },
+    "A-117": {
+      "id": "A-117",
+      "ahnentafel": 117,
+      "generation": 7,
+      "branch": "larosa-pileri",
+      "name": "Teresa Chiaffretto",
+      "variants": [
+        "Cereja Chiaffretto (1875 index OCR)"
+      ],
+      "sex": "F",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1815–1828",
+        "place": "Ravenna, Emilia-Romagna, Italy",
+        "lat": 44.4184,
+        "lng": 12.2035,
+        "sources": [
+          "S-0139"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1845–1875",
+          "place": "Ravenna, Emilia-Romagna, Italy",
+          "lat": 44.4184,
+          "lng": 12.2035,
+          "sources": [
+            "S-0139"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Mother of Gaetano Baroncelli per his 31 Jul 1875 Ravenna civil marriage (#236).",
+      "research_stage": "extend"
+    },
+    "A-118": {
+      "id": "A-118",
+      "ahnentafel": 118,
+      "generation": 7,
+      "branch": "larosa-pileri",
+      "name": "Andrea Vernocchi",
+      "variants": [],
+      "sex": "M",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1812–1825",
+        "place": "Ravenna, Emilia-Romagna, Italy",
+        "lat": 44.4184,
+        "lng": 12.2035,
+        "sources": [
+          "S-0139"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1847–1875",
+          "place": "Ravenna, Emilia-Romagna, Italy",
+          "lat": 44.4184,
+          "lng": 12.2035,
+          "sources": [
+            "S-0139"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Father of Giulia Vernocchi per both her 31 Jul 1875 Ravenna marriage (#236) and her 6 Feb 1920 Ravenna death (#25).",
+      "research_stage": "extend"
+    },
+    "A-119": {
+      "id": "A-119",
+      "ahnentafel": 119,
+      "generation": 7,
+      "branch": "larosa-pileri",
+      "name": "Luigia Zanotti",
+      "variants": [],
+      "sex": "F",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1815–1827",
+        "place": "Ravenna, Emilia-Romagna, Italy",
+        "lat": 44.4184,
+        "lng": 12.2035,
+        "sources": [
+          "S-0139"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1847–1875",
+          "place": "Ravenna, Emilia-Romagna, Italy",
+          "lat": 44.4184,
+          "lng": 12.2035,
+          "sources": [
+            "S-0139"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Mother of Giulia Vernocchi per both her 31 Jul 1875 Ravenna marriage (#236) and her 6 Feb 1920 Ravenna death (#25).",
+      "research_stage": "extend"
+    },
+    "A-240": {
+      "id": "A-240",
+      "ahnentafel": 240,
+      "generation": 8,
+      "branch": "larosa-pileri",
+      "name": "Mastro Gaspare La Rosa",
+      "variants": [
+        "Gaspare la Rosa"
+      ],
+      "sex": "M",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1755–1768",
+        "place": "Castelvetrano, Trapani, Sicily, Italy",
+        "lat": 37.6786,
+        "lng": 12.7919,
+        "sources": [
+          "S-0135"
+        ]
+      },
+      "death": {
+        "date": "bef. 1840",
+        "place": "Castelvetrano, Trapani, Sicily, Italy",
+        "lat": 37.6786,
+        "lng": 12.7919,
+        "sources": [
+          "S-0135"
+        ]
+      },
+      "burial": null,
+      "occupation": "Fabbriciere (Master Builder / Mason)",
+      "residences": [
+        {
+          "date": "1793–1820",
+          "place": "Castelvetrano, Trapani, Sicily, Italy",
+          "lat": 37.6786,
+          "lng": 12.7919,
+          "sources": [
+            "S-0135"
+          ]
+        }
+      ],
+      "media": [],
+      "biography": "Master builder (fabbriciere) in Castelvetrano, Sicily. With his wife Epifania Certa, Mastro Gaspare raised mason sons Maestro Gioacchino La Rosa (born ~1793) and Mastro Salvadore La Rosa (born ~1796), along with Susanna, Anna, and Domenico La Rosa.",
+      "research_stage": "extend"
+    },
+    "A-241": {
+      "id": "A-241",
+      "ahnentafel": 241,
+      "generation": 8,
+      "branch": "larosa-pileri",
+      "name": "Epifania Certa",
+      "variants": [
+        "Stefania Certa",
+        "Epifania Corsa (index OCR)"
+      ],
+      "sex": "F",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1758–1770",
+        "place": "Castelvetrano, Trapani, Sicily, Italy",
+        "lat": 37.6786,
+        "lng": 12.7919,
+        "sources": [
+          "S-0135"
+        ]
+      },
+      "death": {
+        "date": "bef. 1840",
+        "place": "Castelvetrano, Trapani, Sicily, Italy",
+        "lat": 37.6786,
+        "lng": 12.7919,
+        "sources": [
+          "S-0135"
+        ]
+      },
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1793–1820",
+          "place": "Castelvetrano, Trapani, Sicily, Italy",
+          "lat": 37.6786,
+          "lng": 12.7919,
+          "sources": [
+            "S-0135"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Read directly as 'fu Epifania Certa' on son Maestro Gioacchino La Rosa's 14 Mar 1855 Campobello death scan and 1855 handwritten index, and corroborated across five sibling death records in Trapani Stato Civile.",
+      "research_stage": "extend"
+    },
+    "A-242": {
+      "id": "A-242",
+      "ahnentafel": 242,
+      "generation": 8,
+      "branch": "larosa-pileri",
+      "name": "Don Antonino Tamborello",
+      "variants": [
+        "Antonino Tamburello"
+      ],
+      "sex": "M",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1750–1762",
+        "place": "Campobello di Mazara, Trapani, Sicily, Italy",
+        "lat": 37.6344,
+        "lng": 12.7475,
+        "sources": [
+          "S-0136"
+        ]
+      },
+      "death": {
+        "date": "bef. 1837",
+        "place": "Campobello di Mazara, Trapani, Sicily, Italy",
+        "lat": 37.6344,
+        "lng": 12.7475,
+        "sources": [
+          "S-0136"
+        ]
+      },
+      "burial": null,
+      "occupation": "Civile (Landowner / Gentry)",
+      "residences": [
+        {
+          "date": "1778–1820",
+          "place": "Campobello di Mazara, Trapani, Sicily, Italy",
+          "lat": 37.6344,
+          "lng": 12.7475,
+          "sources": [
+            "S-0136"
+          ]
+        }
+      ],
+      "media": [],
+      "biography": "Recorded with the honorific 'Don' and status 'civile' (landowning gentry) in Campobello di Mazara. With his wife Donna Vita Stallone, he raised Antonino (born ~1778), Donna Marianna (born ~1791), Pietro, Filippa, and Antonia Tamborello.",
+      "research_stage": "extend"
+    },
+    "A-243": {
+      "id": "A-243",
+      "ahnentafel": 243,
+      "generation": 8,
+      "branch": "larosa-pileri",
+      "name": "Donna Vita Stallone",
+      "variants": [
+        "Vita Stallone"
+      ],
+      "sex": "F",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1753–1764",
+        "place": "Campobello di Mazara, Trapani, Sicily, Italy",
+        "lat": 37.6344,
+        "lng": 12.7475,
+        "sources": [
+          "S-0136"
+        ]
+      },
+      "death": {
+        "date": "bef. 1837",
+        "place": "Campobello di Mazara, Trapani, Sicily, Italy",
+        "lat": 37.6344,
+        "lng": 12.7475,
+        "sources": [
+          "S-0136"
+        ]
+      },
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1778–1820",
+          "place": "Campobello di Mazara, Trapani, Sicily, Italy",
+          "lat": 37.6344,
+          "lng": 12.7475,
+          "sources": [
+            "S-0136"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Recorded as 'fu Donna Vita Stallone' on daughter Donna Marianna Tamborello's 9 Nov 1837 Campobello civil death record (#54).",
+      "research_stage": "extend"
+    },
+    "A-828": {
+      "id": "A-828",
+      "ahnentafel": 828,
+      "generation": 10,
+      "branch": "pfriender",
+      "name": "Johann Georg Wachenheim",
+      "variants": [
+        "Joan Georgius Wachenhem",
+        "Georgius Wachenheim"
+      ],
+      "sex": "M",
+      "living": false,
+      "status": "complete",
+      "birth": {
+        "date": "abt 1705",
+        "place": "Kürzell, Lahr, Baden, Germany",
+        "lat": 48.3822,
+        "lng": 7.8017,
+        "sources": [
+          "S-0140"
+        ]
+      },
+      "death": {
+        "date": "5 Sep 1780",
+        "place": "Kürzell, Lahr, Baden, Germany",
+        "lat": 48.3822,
+        "lng": 7.8017,
+        "sources": [
+          "S-0140"
+        ]
+      },
+      "burial": {
+        "date": "5 Sep 1780",
+        "place": "Kürzell, Lahr, Baden, Germany",
+        "lat": 48.3822,
+        "lng": 7.8017,
+        "sources": [
+          "S-0140"
+        ]
+      },
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1705–1780",
+          "place": "Kürzell, Lahr, Baden, Germany",
+          "lat": 48.3822,
+          "lng": 7.8017,
+          "sources": [
+            "S-0140"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Son of Jacob Wachenheim and Maria Schneider; married Anna Maria Kopff in Kürzell on 5 Aug 1737 (#6); buried 5 Sep 1780 in Kürzell.",
+      "research_stage": "extend"
+    },
+    "A-829": {
+      "id": "A-829",
+      "ahnentafel": 829,
+      "generation": 10,
+      "branch": "pfriender",
+      "name": "Anna Maria Kopff",
+      "variants": [
+        "Annae Mariae Kopff"
+      ],
+      "sex": "F",
+      "living": false,
+      "status": "complete",
+      "birth": {
+        "date": "est. 1710–1718",
+        "place": "Kürzell, Lahr, Baden, Germany",
+        "lat": 48.3822,
+        "lng": 7.8017,
+        "sources": [
+          "S-0140"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1737–1745",
+          "place": "Kürzell, Lahr, Baden, Germany",
+          "lat": 48.3822,
+          "lng": 7.8017,
+          "sources": [
+            "S-0140"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Daughter of Jacob Kopff and Christina Kopff; married Johann Georg Wachenheim in Kürzell on 5 Aug 1737 (#6).",
+      "research_stage": "extend"
+    },
+    "A-830": {
+      "id": "A-830",
+      "ahnentafel": 830,
+      "generation": 10,
+      "branch": "pfriender",
+      "name": "Franz Kempf",
+      "variants": [
+        "Franciscus Kempf",
+        "Francisci Kempf"
+      ],
+      "sex": "M",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1708–1720",
+        "place": "Kürzell, Lahr, Baden, Germany",
+        "lat": 48.3822,
+        "lng": 7.8017,
+        "sources": [
+          "S-0140"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1742–1768",
+          "place": "Kürzell, Lahr, Baden, Germany",
+          "lat": 48.3822,
+          "lng": 7.8017,
+          "sources": [
+            "S-0140"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Father of Barbara Kempf per her 25 Jan 1768 Kürzell marriage (#22).",
+      "research_stage": "extend"
+    },
+    "A-831": {
+      "id": "A-831",
+      "ahnentafel": 831,
+      "generation": 10,
+      "branch": "pfriender",
+      "name": "Anna Maria Seelweger",
+      "variants": [
+        "Anna Maria Zellweger"
+      ],
+      "sex": "F",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1712–1722",
+        "place": "Kürzell, Lahr, Baden, Germany",
+        "lat": 48.3822,
+        "lng": 7.8017,
+        "sources": [
+          "S-0140"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1742–1768",
+          "place": "Kürzell, Lahr, Baden, Germany",
+          "lat": 48.3822,
+          "lng": 7.8017,
+          "sources": [
+            "S-0140"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Mother of Barbara Kempf per her 25 Jan 1768 Kürzell marriage (#22) and son Simon Kempf's baptism.",
+      "research_stage": "extend"
+    },
+    "A-1605": {
+      "id": "A-1605",
+      "ahnentafel": 1605,
+      "generation": 11,
+      "branch": "pfriender",
+      "name": "Catharina Kurst",
+      "variants": [
+        "Catharina Kurz"
+      ],
+      "sex": "F",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1668–1680",
+        "place": "Grafenhausen, Ettenheim, Baden, Germany",
+        "lat": 48.2736,
+        "lng": 7.7728,
+        "sources": [
+          "S-0142"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1700",
+          "place": "Grafenhausen, Ettenheim, Baden, Germany",
+          "lat": 48.2736,
+          "lng": 7.7728,
+          "sources": [
+            "S-0142"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Mother of Joannes Jacobus Sprang on his August 1700 baptism (ARK QB19-4Q3Z).",
+      "research_stage": "extend"
+    },
+    "A-1624": {
+      "id": "A-1624",
+      "ahnentafel": 1624,
+      "generation": 11,
+      "branch": "pfriender",
+      "name": "Joseph Küenz",
+      "variants": [
+        "Josephi Küenz",
+        "Joseph Kienz"
+      ],
+      "sex": "M",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1695–1708",
+        "place": "Grafenhausen, Ettenheim, Baden, Germany",
+        "lat": 48.2736,
+        "lng": 7.7728,
+        "sources": [
+          "S-0141"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1731–1753",
+          "place": "Grafenhausen, Ettenheim, Baden, Germany",
+          "lat": 48.2736,
+          "lng": 7.7728,
+          "sources": [
+            "S-0141"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Father of Sebastian Küenz per his 30 Jul 1753 marriage record (ARK 7MMK-XDMM).",
+      "research_stage": "extend"
+    },
+    "A-1625": {
+      "id": "A-1625",
+      "ahnentafel": 1625,
+      "generation": 11,
+      "branch": "pfriender",
+      "name": "Anna Maria Hämerler",
+      "variants": [
+        "Annae Mariae Hämerler"
+      ],
+      "sex": "F",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1698–1710",
+        "place": "Grafenhausen, Ettenheim, Baden, Germany",
+        "lat": 48.2736,
+        "lng": 7.7728,
+        "sources": [
+          "S-0141"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1731–1753",
+          "place": "Grafenhausen, Ettenheim, Baden, Germany",
+          "lat": 48.2736,
+          "lng": 7.7728,
+          "sources": [
+            "S-0141"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Mother of Sebastian Küenz per his 30 Jul 1753 marriage record (ARK 7MMK-XDMM).",
+      "research_stage": "extend"
+    },
+    "A-1626": {
+      "id": "A-1626",
+      "ahnentafel": 1626,
+      "generation": 11,
+      "branch": "pfriender",
+      "name": "Jacob Häen",
+      "variants": [
+        "Jacobi Häen",
+        "Jacob Hoehn"
+      ],
+      "sex": "M",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1695–1710",
+        "place": "Grafenhausen, Ettenheim, Baden, Germany",
+        "lat": 48.2736,
+        "lng": 7.7728,
+        "sources": [
+          "S-0141"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1730–1753",
+          "place": "Grafenhausen, Ettenheim, Baden, Germany",
+          "lat": 48.2736,
+          "lng": 7.7728,
+          "sources": [
+            "S-0141"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Father of Barbara Häen per her 30 Jul 1753 marriage record (ARK 7MMK-XDMM).",
+      "research_stage": "extend"
+    },
+    "A-1627": {
+      "id": "A-1627",
+      "ahnentafel": 1627,
+      "generation": 11,
+      "branch": "pfriender",
+      "name": "Christina Burger",
+      "variants": [
+        "Christinae Burger"
+      ],
+      "sex": "F",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1698–1712",
+        "place": "Grafenhausen, Ettenheim, Baden, Germany",
+        "lat": 48.2736,
+        "lng": 7.7728,
+        "sources": [
+          "S-0141"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1730–1753",
+          "place": "Grafenhausen, Ettenheim, Baden, Germany",
+          "lat": 48.2736,
+          "lng": 7.7728,
+          "sources": [
+            "S-0141"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Mother of Barbara Häen per her 30 Jul 1753 marriage record (ARK 7MMK-XDMM).",
+      "research_stage": "extend"
+    },
+    "A-1656": {
+      "id": "A-1656",
+      "ahnentafel": 1656,
+      "generation": 11,
+      "branch": "pfriender",
+      "name": "Jacob Wachenheim",
+      "variants": [
+        "Jacobi Wachenhem"
+      ],
+      "sex": "M",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1672–1684",
+        "place": "Kürzell, Lahr, Baden, Germany",
+        "lat": 48.3822,
+        "lng": 7.8017,
+        "sources": [
+          "S-0140"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1705–1737",
+          "place": "Kürzell, Lahr, Baden, Germany",
+          "lat": 48.3822,
+          "lng": 7.8017,
+          "sources": [
+            "S-0140"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Father of Johann Georg Wachenheim per his 5 Aug 1737 Kürzell marriage (#6, ARK WXPX-PGN2).",
+      "research_stage": "extend"
+    },
+    "A-1657": {
+      "id": "A-1657",
+      "ahnentafel": 1657,
+      "generation": 11,
+      "branch": "pfriender",
+      "name": "Maria Schneider",
+      "variants": [
+        "Mariae Schneider"
+      ],
+      "sex": "F",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1675–1686",
+        "place": "Kürzell, Lahr, Baden, Germany",
+        "lat": 48.3822,
+        "lng": 7.8017,
+        "sources": [
+          "S-0140"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1705–1737",
+          "place": "Kürzell, Lahr, Baden, Germany",
+          "lat": 48.3822,
+          "lng": 7.8017,
+          "sources": [
+            "S-0140"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Mother of Johann Georg Wachenheim per his 5 Aug 1737 Kürzell marriage (#6, ARK WXPX-PGN2).",
+      "research_stage": "extend"
+    },
+    "A-1658": {
+      "id": "A-1658",
+      "ahnentafel": 1658,
+      "generation": 11,
+      "branch": "pfriender",
+      "name": "Jacob Kopff",
+      "variants": [
+        "Jacobi Kopff"
+      ],
+      "sex": "M",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1678–1692",
+        "place": "Kürzell, Lahr, Baden, Germany",
+        "lat": 48.3822,
+        "lng": 7.8017,
+        "sources": [
+          "S-0140"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1710–1737",
+          "place": "Kürzell, Lahr, Baden, Germany",
+          "lat": 48.3822,
+          "lng": 7.8017,
+          "sources": [
+            "S-0140"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Father of Anna Maria Kopff per her 5 Aug 1737 Kürzell marriage (#6, ARK WXPX-PGN2).",
+      "research_stage": "extend"
+    },
+    "A-1659": {
+      "id": "A-1659",
+      "ahnentafel": 1659,
+      "generation": 11,
+      "branch": "pfriender",
+      "name": "Christina Kopff",
+      "variants": [],
+      "sex": "F",
+      "living": false,
+      "status": "partial",
+      "birth": {
+        "date": "est. 1680–1694",
+        "place": "Kürzell, Lahr, Baden, Germany",
+        "lat": 48.3822,
+        "lng": 7.8017,
+        "sources": [
+          "S-0140"
+        ]
+      },
+      "death": null,
+      "burial": null,
+      "occupation": null,
+      "residences": [
+        {
+          "date": "1710–1737",
+          "place": "Kürzell, Lahr, Baden, Germany",
+          "lat": 48.3822,
+          "lng": 7.8017,
+          "sources": [
+            "S-0140"
+          ]
+        }
+      ],
+      "media": [],
+      "notes": "Mother of Anna Maria Kopff per her 5 Aug 1737 Kürzell marriage (#6, ARK WXPX-PGN2).",
       "research_stage": "extend"
     }
   },
@@ -8511,13 +9747,13 @@
       "child_id": "A-26",
       "parent_id": "A-53",
       "role": "mother",
-      "confidence": "probable",
+      "confidence": "proven",
       "basis": "vital_death",
       "sources": [
-        "S-0053"
+        "S-0053",
+        "S-0143"
       ],
-      "blind_verified": false,
-      "gap": "Named on Arthur Reissmann's 1941 Queens death cert",
+      "blind_verified": true,
       "id": "L-0040"
     },
     {
@@ -8619,26 +9855,28 @@
       "child_id": "A-60",
       "parent_id": "A-120",
       "role": "father",
-      "confidence": "probable",
+      "confidence": "proven",
       "basis": "civil_death_register",
       "sources": [
-        "S-0054"
+        "S-0054",
+        "S-0129",
+        "S-0135"
       ],
-      "blind_verified": false,
-      "gap": "Named on Giovanni La Rosa's 30 Mar 1905 Campobello civil death record",
+      "blind_verified": true,
       "id": "L-0048"
     },
     {
       "child_id": "A-60",
       "parent_id": "A-121",
       "role": "mother",
-      "confidence": "probable",
+      "confidence": "proven",
       "basis": "civil_death_register",
       "sources": [
-        "S-0054"
+        "S-0054",
+        "S-0129",
+        "S-0136"
       ],
-      "blind_verified": false,
-      "gap": "Named on Giovanni La Rosa's 30 Mar 1905 Campobello civil death record",
+      "blind_verified": true,
       "id": "L-0049"
     },
     {
@@ -10299,10 +11537,12 @@
       "basis": "census_and_gravestone",
       "sources": [
         "S-0122",
-        "S-0131"
+        "S-0131",
+        "S-0137",
+        "S-0140"
       ],
       "blind_verified": false,
-      "gap": "Pull 1904 Parco (Altofonte) civil birth record or 1928 Brooklyn marriage cert (#14457) for Giuseppina's maiden surname",
+      "gap": "Confirm 1904 Parco birth record or 1928 Brooklyn marriage cert (#14457) alongside 1906 Ravenna civil marriage",
       "id": "L-0173"
     },
     {
@@ -10346,18 +11586,351 @@
       "blind_verified": true,
       "gap": null,
       "id": "L-0176"
+    },
+    {
+      "child_id": "A-28",
+      "parent_id": "A-56",
+      "role": "father",
+      "confidence": "proven",
+      "basis": "vital_marriage",
+      "sources": [
+        "S-0137",
+        "S-0138"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0177"
+    },
+    {
+      "child_id": "A-28",
+      "parent_id": "A-57",
+      "role": "mother",
+      "confidence": "proven",
+      "basis": "vital_marriage",
+      "sources": [
+        "S-0137",
+        "S-0138"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0178"
+    },
+    {
+      "child_id": "A-29",
+      "parent_id": "A-58",
+      "role": "father",
+      "confidence": "proven",
+      "basis": "vital_birth",
+      "sources": [
+        "S-0139",
+        "S-0137"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0179"
+    },
+    {
+      "child_id": "A-29",
+      "parent_id": "A-59",
+      "role": "mother",
+      "confidence": "proven",
+      "basis": "vital_birth",
+      "sources": [
+        "S-0139",
+        "S-0137"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0180"
+    },
+    {
+      "child_id": "A-58",
+      "parent_id": "A-116",
+      "role": "father",
+      "confidence": "proven",
+      "basis": "vital_marriage",
+      "sources": [
+        "S-0139"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0181"
+    },
+    {
+      "child_id": "A-58",
+      "parent_id": "A-117",
+      "role": "mother",
+      "confidence": "proven",
+      "basis": "vital_marriage",
+      "sources": [
+        "S-0139"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0182"
+    },
+    {
+      "child_id": "A-59",
+      "parent_id": "A-118",
+      "role": "father",
+      "confidence": "proven",
+      "basis": "vital_death",
+      "sources": [
+        "S-0139"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0183"
+    },
+    {
+      "child_id": "A-59",
+      "parent_id": "A-119",
+      "role": "mother",
+      "confidence": "proven",
+      "basis": "vital_death",
+      "sources": [
+        "S-0139"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0184"
+    },
+    {
+      "child_id": "A-120",
+      "parent_id": "A-240",
+      "role": "father",
+      "confidence": "proven",
+      "basis": "vital_death",
+      "sources": [
+        "S-0135"
+      ],
+      "blind_verified": true,
+      "gap": null,
+      "id": "L-0185"
+    },
+    {
+      "child_id": "A-120",
+      "parent_id": "A-241",
+      "role": "mother",
+      "confidence": "proven",
+      "basis": "vital_death",
+      "sources": [
+        "S-0135"
+      ],
+      "blind_verified": true,
+      "gap": null,
+      "id": "L-0186"
+    },
+    {
+      "child_id": "A-121",
+      "parent_id": "A-242",
+      "role": "father",
+      "confidence": "proven",
+      "basis": "vital_death",
+      "sources": [
+        "S-0136"
+      ],
+      "blind_verified": true,
+      "gap": null,
+      "id": "L-0187"
+    },
+    {
+      "child_id": "A-121",
+      "parent_id": "A-243",
+      "role": "mother",
+      "confidence": "proven",
+      "basis": "vital_death",
+      "sources": [
+        "S-0136"
+      ],
+      "blind_verified": true,
+      "gap": null,
+      "id": "L-0188"
+    },
+    {
+      "child_id": "A-53",
+      "parent_id": "A-106",
+      "role": "father",
+      "confidence": "proven",
+      "basis": "vital_death",
+      "sources": [
+        "S-0143"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0189"
+    },
+    {
+      "child_id": "A-414",
+      "parent_id": "A-828",
+      "role": "father",
+      "confidence": "proven",
+      "basis": "parish_register",
+      "sources": [
+        "S-0140"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0190"
+    },
+    {
+      "child_id": "A-414",
+      "parent_id": "A-829",
+      "role": "mother",
+      "confidence": "proven",
+      "basis": "parish_register",
+      "sources": [
+        "S-0140"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0191"
+    },
+    {
+      "child_id": "A-415",
+      "parent_id": "A-830",
+      "role": "father",
+      "confidence": "proven",
+      "basis": "parish_register",
+      "sources": [
+        "S-0140"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0192"
+    },
+    {
+      "child_id": "A-415",
+      "parent_id": "A-831",
+      "role": "mother",
+      "confidence": "proven",
+      "basis": "parish_register",
+      "sources": [
+        "S-0140"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0193"
+    },
+    {
+      "child_id": "A-802",
+      "parent_id": "A-1605",
+      "role": "mother",
+      "confidence": "proven",
+      "basis": "parish_register",
+      "sources": [
+        "S-0142"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0194"
+    },
+    {
+      "child_id": "A-812",
+      "parent_id": "A-1624",
+      "role": "father",
+      "confidence": "proven",
+      "basis": "parish_register",
+      "sources": [
+        "S-0141"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0195"
+    },
+    {
+      "child_id": "A-812",
+      "parent_id": "A-1625",
+      "role": "mother",
+      "confidence": "proven",
+      "basis": "parish_register",
+      "sources": [
+        "S-0141"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0196"
+    },
+    {
+      "child_id": "A-813",
+      "parent_id": "A-1626",
+      "role": "father",
+      "confidence": "proven",
+      "basis": "parish_register",
+      "sources": [
+        "S-0141"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0197"
+    },
+    {
+      "child_id": "A-813",
+      "parent_id": "A-1627",
+      "role": "mother",
+      "confidence": "proven",
+      "basis": "parish_register",
+      "sources": [
+        "S-0141"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0198"
+    },
+    {
+      "child_id": "A-828",
+      "parent_id": "A-1656",
+      "role": "father",
+      "confidence": "proven",
+      "basis": "parish_register",
+      "sources": [
+        "S-0140"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0199"
+    },
+    {
+      "child_id": "A-828",
+      "parent_id": "A-1657",
+      "role": "mother",
+      "confidence": "proven",
+      "basis": "parish_register",
+      "sources": [
+        "S-0140"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0200"
+    },
+    {
+      "child_id": "A-829",
+      "parent_id": "A-1658",
+      "role": "father",
+      "confidence": "proven",
+      "basis": "parish_register",
+      "sources": [
+        "S-0140"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0201"
+    },
+    {
+      "child_id": "A-829",
+      "parent_id": "A-1659",
+      "role": "mother",
+      "confidence": "proven",
+      "basis": "parish_register",
+      "sources": [
+        "S-0140"
+      ],
+      "blind_verified": false,
+      "gap": null,
+      "id": "L-0202"
     }
   ],
   "sources": {
-    "S-0002": {
-      "id": "S-0002",
-      "title": "Oral intake #2 (Brian Bolnick)",
-      "type": "oral_history",
-      "independence_group": "oral-brian-2026-12",
-      "repository": "Direct interview",
-      "citation": "Brian Bolnick, oral family history intake #2, 26 Dec 2026.",
-      "verbatim": "Confirmed NY births (1959/1960), aunts/uncles (Nina Brogan, Susan Bebry, Robert Pfriender, Nancy Merrill), Charles Bolnick's CO & FL years, and Nina's nickname Gerry."
-    },
     "S-0003": {
       "id": "S-0003",
       "title": "Nassau County NY Property & Surrogate Index",
@@ -10519,7 +12092,7 @@
       "independence_group": "us-census-1950-ny-kings-24-269",
       "repository": "NARA 1950 Census (Direct IIIF Scan)",
       "citation": "1950 U.S. Census, Brooklyn, Kings County, NY, ED 24-269, Sheet 2 (Apr 5, 1950), 380 Avenue P (3FL): Joseph Stone (48, NY, Taxicab Driver, 60 hrs/wk), Rose (46, NY), Beverly (daughter, NY).",
-      "local_file": "evidence/census/A5-A10-A11-1950-ny-brooklyn-stone.jpg",
+      "local_file": "/agy-tree/evidence/census/A5-A10-A11-1950-ny-brooklyn-stone.jpg",
       "url": "https://www.ancestry.com/search/collections/62308/records/279585790"
     },
     "S-0022": {
@@ -10529,7 +12102,7 @@
       "independence_group": "us-census-1950-ny-queens-41-1069",
       "repository": "NARA 1950 Census (Direct IIIF Scan)",
       "citation": "1950 U.S. Census, Queens, NY, ED 41-1069, Sheet 21 (Apr 10, 1950), 66-48 79th Place: Andrew (40, Gardener), Genevieve (40, Knitting Mill), John (21, Commercial Artist, C4), Joan (17), Maryann (6), Joseph H. (62, NY), Anna (60, Germany).",
-      "local_file": "evidence/census/A6-A12-A24-1950-ny-queens-pfriender.jpg",
+      "local_file": "/agy-tree/evidence/census/A6-A12-A24-1950-ny-queens-pfriender.jpg",
       "url": "https://www.ancestry.com/search/collections/62308/records/292261457"
     },
     "S-0023": {
@@ -10566,7 +12139,7 @@
       "independence_group": "us-census-1950-ny-queens-41-1059",
       "repository": "NARA 1950 Census (Direct IIIF Scan)",
       "citation": "1950 U.S. Census, Queens, NY, ED 41-1059, Sheet 10 (Apr 5, 1950), 64-71 82nd St: Peter La Rosa (50, Italy, Musician - Musical Comedy), Frances (41, Italy), Nina B. Pileri (NY), Domenica La Rosa (71, Italy).",
-      "local_file": "evidence/census/A7-1950-ny-queens-pileri-larosa.jpg",
+      "local_file": "/agy-tree/evidence/census/A7-1950-ny-queens-pileri-larosa.jpg",
       "url": "https://www.ancestry.com/search/collections/62308/records/287608369"
     },
     "S-0027": {
@@ -10889,7 +12462,7 @@
       "independence_group": "dar-aixheim-M0523-B010-II-90",
       "repository": "Diözesanarchiv Rottenburg-Stuttgart via Matricula Online",
       "citation": "Katholische Pfarrei St. Georg Aixheim, M 0523, B 010 (Familienregister I–II), Vol. II, Folio 90 (img 376): Wilhelm Pfriender (b. 29 Mar 1821, d. 30 Dec 1888) & Maria Gulden (b. 13 Jun 1824, d. 10 May 1895), m. 20 Oct 1846; children incl. Stephanus (b. 18 Dec 1854), Veronika & Josepha ('nach Amerika').",
-      "local_file": "evidence/parish/A96-wilhelm-pfriender-aixheim-famreg-II-90.jpg",
+      "local_file": "/agy-tree/evidence/parish/A96-wilhelm-pfriender-aixheim-famreg-II-90.jpg",
       "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+010/"
     },
     "S-0066": {
@@ -10899,7 +12472,7 @@
       "independence_group": "dar-aixheim-M0523-B005-1810",
       "repository": "Diözesanarchiv Rottenburg-Stuttgart via Matricula Online",
       "citation": "Katholische Pfarrei St. Georg Aixheim, M 0523, B 005 (Trauungen 1808–1873), 1810 #4 (img 4): 18 Jun 1810 Georgius Pfriender (b. 5 Mar 1783, parents baker Jakob Pfriender & late Agnes Pfriender) & Anna Effinger (b. 6 Jul 1785, parents weaver Alois Effinger & Elisabetha Sauter).",
-      "local_file": "evidence/parish/A192-georg-pfriender-aixheim-1810-marriage.jpg",
+      "local_file": "/agy-tree/evidence/parish/A192-georg-pfriender-aixheim-1810-marriage.jpg",
       "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+005/"
     },
     "S-0067": {
@@ -10918,7 +12491,7 @@
       "independence_group": "dar-aixheim-M0523-B010-I-221",
       "repository": "Diözesanarchiv Rottenburg-Stuttgart via Matricula Online",
       "citation": "Katholische Pfarrei St. Georg Aixheim, M 0523, B 010, Vol. I, Folio 221 (img 222): Jakob Pfriender (b. 24 Jul 1744, parents Georgius Pfriender & Franziska Schneider) & Agnes Pfriender (b. 14 Jan 1749, d. 4 Mar 1808, parents Konrad Pfriender & Maria Schneckenburger), m. 15 May 1768; child #11 Georgius (b. 5 Mar 1783 -> fol. 229).",
-      "local_file": "evidence/parish/A384-jakob-pfriender-aixheim-famreg-I-221.jpg",
+      "local_file": "/agy-tree/evidence/parish/A384-jakob-pfriender-aixheim-famreg-I-221.jpg",
       "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+010/"
     },
     "S-0069": {
@@ -10964,7 +12537,7 @@
       "independence_group": "dar-weigheim-M0312-B008-165",
       "repository": "Diözesanarchiv Rottenburg-Stuttgart via Matricula Online",
       "citation": "Katholische Pfarrei St. Otmar Weigheim, M 0312, B 008 (Familienregister I), Folios 165–166 (imgs 167–168): Shoemaker Joseph Held (b. 15 May 1747, d. 31 Dec 1823, parents carpenter Michael Held 1717–1781 & Katharina Schnee d. 1784) & II wife Anna Bertsche (b. 26 Oct 1762, d. 24 Dec 1823, parents tailor Johann Bertsche & Magdalena Bühler, Folio 39), m. 26 Apr 1785; child #7 Josepha (b. 11 Apr 1798, 'in Aixheim').",
-      "local_file": "evidence/parish/A390-joseph-held-weigheim-famreg-I-165.jpg",
+      "local_file": "/agy-tree/evidence/parish/A390-joseph-held-weigheim-famreg-I-165.jpg",
       "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/weigheim/M+0312%252C+B+008/"
     },
     "S-0074": {
@@ -10992,7 +12565,7 @@
       "independence_group": "dar-weigheim-M0312-B001-bertsche-1692-1727",
       "repository": "Diözesanarchiv Rottenburg-Stuttgart via Matricula Online",
       "citation": "Katholische Pfarrei St. Otmar Weigheim, M 0312, B 001: Bap. 18 Jan 1692 Franciscus Antonius Bertschi (parents Paulus Bertsche & Anna Häuserin, img 18); Mar. 8 Feb 1720 Franc. Antonius Bertsch (brother Bonaventura witness) & Maria Tritschlerin (miller's daughter, img 108); Bap. 1 Sep 1727 Joannes Bertsche (parents Franciscus Bertsche & Maria Tritschlerin, img 42).",
-      "local_file": "evidence/parish/A1564-franz-bertsche-weigheim-1692-baptism.jpg",
+      "local_file": "/agy-tree/evidence/parish/A1564-franz-bertsche-weigheim-1692-baptism.jpg",
       "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/weigheim/M+0312%252C+B+001/"
     },
     "S-0077": {
@@ -11002,7 +12575,7 @@
       "independence_group": "dar-weigheim-M0312-B001-bertsche-1662-1685",
       "repository": "Diözesanarchiv Rottenburg-Stuttgart via Matricula Online",
       "citation": "Katholische Pfarrei St. Otmar Weigheim, M 0312, B 001: Bap. 24 Jan 1662 Paulus Bertsche (parents Joannes Bertsche & Maria Burkhartin, img 5; sibling Laurentius bap. Jun 1662 on facing page); Mar. 18 Nov 1685 Paulus Bertsche (Weigheim) & Anna Häuserin (Hofen), witness brother Laurentius Bertsche (img 103).",
-      "local_file": "evidence/parish/A3128-paulus-bertsche-weigheim-1662-baptism.jpg",
+      "local_file": "/agy-tree/evidence/parish/A3128-paulus-bertsche-weigheim-1662-baptism.jpg",
       "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/weigheim/M+0312%252C+B+001/"
     },
     "S-0078": {
@@ -11030,7 +12603,7 @@
       "independence_group": "dar-dotternhausen-M0323-B001-1681-1707",
       "repository": "Diözesanarchiv Rottenburg-Stuttgart via Matricula Online",
       "citation": "Katholische Pfarrei St. Martinus Dotternhausen, M 0323, B 001: Bap. 17 Mar 1681 Josephus (Melchior Sauter & Anna Bayerin, img 11); Bap. 4 Mar 1685 Regina (Michael Kleiber & Anna Weinmännin, img 15); Bap. 15 Dec 1688 twins Anna & Regina (Gallus Effinger & Anna Moserin, img 18); Mar. 5 Jul 1705 Josephus Sauter & Regina Klaiberin (img 44); Mar. 21 Nov 1707 Christianus Singlin & Regina Evingerin (img 44).",
-      "local_file": "evidence/parish/A1548-A1550-dotternhausen-1705-1707-marriages.jpg",
+      "local_file": "/agy-tree/evidence/parish/A1548-A1550-dotternhausen-1705-1707-marriages.jpg",
       "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/dotternhausen/M+0323%252C+B+001/"
     },
     "S-0081": {
@@ -11040,7 +12613,7 @@
       "independence_group": "dar-dotternhausen-M0323-B001-effinger-1669-1721",
       "repository": "Diözesanarchiv Rottenburg-Stuttgart via Matricula Online",
       "citation": "Katholische Pfarrei St. Martinus Dotternhausen, M 0323, B 001: Mar. 22 Nov 1669 Gallus Efinger & Anna Moserin (img 41); Deaths: Anna Moserin uxor Galli Efinger 17 Aug 1717 age 71 (img 56); Gallus Efinger 17 Oct 1721 age 80 (img 56).",
-      "local_file": "evidence/parish/A3102-gallus-effinger-dotternhausen-1669-marriage.jpg",
+      "local_file": "/agy-tree/evidence/parish/A3102-gallus-effinger-dotternhausen-1669-marriage.jpg",
       "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/dotternhausen/M+0323%252C+B+001/"
     },
     "S-0082": {
@@ -11050,7 +12623,7 @@
       "independence_group": "dar-dotternhausen-M0323-B001-1684-jacobus-effinger",
       "repository": "Diözesanarchiv Rottenburg-Stuttgart via Matricula Online",
       "citation": "Katholische Pfarrei St. Martinus Dotternhausen, M 0323, B 001 (img 52): Burial 12 Mar 1684 Jacobus Effinger, 'octogenarius' (b. ~1604), survived 'multas calamitates' (Thirty Years' War), cared for by son Gallus ('filij Galli').",
-      "local_file": "evidence/parish/A6204-jacobus-effinger-dotternhausen-1684-burial.jpg",
+      "local_file": "/agy-tree/evidence/parish/A6204-jacobus-effinger-dotternhausen-1684-burial.jpg",
       "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/dotternhausen/M+0323%252C+B+001/"
     },
     "S-0083": {
@@ -11087,7 +12660,7 @@
       "independence_group": "antenati-campobello-1828-nati-127",
       "repository": "Archivio di Stato di Trapani via Portale Antenati",
       "citation": "Campobello di Mazara, Trapani, Nati 1828 (an_ua1392206, img 140, Act #127, 24 Nov 1828): Salvatore La Rosa, son of Donna Marianna Tamborello (age 35 -> b. 1793, Strada Maestra) and Mastro Gioachino la Rosa (age 32 -> b. 1796, marammiere/master builder); with 11 May 1855 Trapani Civil Tribunal marginal rectification.",
-      "local_file": "evidence/parish/A120-A121-gioacchino-larosa-marianna-tamburello-1828-campobello.jpg",
+      "local_file": "/agy-tree/evidence/parish/A120-A121-gioacchino-larosa-marianna-tamburello-1828-campobello.jpg",
       "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1392206/"
     },
     "S-0087": {
@@ -11465,6 +13038,96 @@
       "independence_group": "baden-grafenhausen-1726-kaspar-ludwig",
       "repository": "Erzbistum Freiburg, katholische Kirchenbücher via FamilySearch (ARK 7MMK-3M2M)",
       "citation": "18 Nov 1726, Grafenhausen, Baden: Joseph Richter (parents Josephi Richter & Annae Mariae Lang) m. Barbara Ludwigg (father-in-law Kaspar Ludwigg)."
+    },
+    "S-0135": {
+      "id": "S-0135",
+      "title": "Campobello di Mazara Civil Death Act #25 (14 Mar 1855, Folio 13, original scan) & Mazara Second Marriage #40 (28 May 1840) — Maestro Gioachino La Rosa (parents Mastro Gaspare La Rosa & Epifania Certa of Castelvetrano)",
+      "type": "vital_death",
+      "independence_group": "campobello-1855-morti-25-gioacchino-larosa",
+      "repository": "Archivio di Stato di Trapani via Portale Antenati (an_ua1392131, pag. 14, Folio 13, image read directly) & FamilySearch (ARK XQXL-QFMB, 6NZS-ZC1Z)",
+      "citation": "Comune di Campobello, Atti di Morte 1855, No. 25 (14 Mar 1855, ore 15): Maestro Gioachino la Rosa, age 62, widower of Donna Marianna Tamborello, husband of Rosaria Impeduglia, born in Castelvetrano, fabbriciere (master builder), residing in Campobello on via maestra, son of the late Mastro Gaspare (fabbriciere in Castelvetrano) and the late Epifania Certa. Corroborated by Mazara Marriage #40 (28 May 1840, naming parents Gaspare La Rosa & Stefania Certa).",
+      "verbatim": "è morto nella casa di sua abitazione Maestro Gioachino la Rosa di anni sessantadue vedovo di Donna Marianna Tamborello, sposo di Rosaria Impeduglia nato in Castelvetrano di professione fabbriciere domiciliato in Campobello via maestra figlio di fu Mastro Gaspare di professione fabbriciere domiciliato allora in Castelvetrano e di fu Epifania Certa domiciliata allora ivi."
+    },
+    "S-0136": {
+      "id": "S-0136",
+      "title": "Campobello di Mazara Civil Death Act #54 (9 Nov 1837, original scan with 3 May 1855 Tribunal Rectification) — Donna Marianna Tamborello (parents Don Antonino Tamborello & Donna Vita Stallone)",
+      "type": "vital_death",
+      "independence_group": "campobello-1837-morti-54-marianna-tamborello",
+      "repository": "Archivio di Stato di Trapani via Portale Antenati (an_ua1392033, pag. 29 & index pag. 42, image read directly) & FamilySearch (ARK XQFR-DQN2)",
+      "citation": "Comune di Campobello, Atti di Morte 1837, No. 54 (9 Nov 1837, declared by brother-in-law Mastro Salvadore la Rosa, age 41, muratore on via maestra): Donna Marianna Tamborello, age 46, wife of Mastro Gioachino la Rosa, born and residing in Campobello on via maestra, daughter of the late Don Antonino (civile) and the late Donna Vita Stallone. Margin annotated 3 May 1855 per 24 Apr 1855 Civil Tribunal judgment rectifying given name to Maria Anna.",
+      "verbatim": "è morta nella casa di sua abitazione Donna Marianna Tamborello di anni quarantasei moglie di Mastro Gioachino la Rosa nata in questo comune domiciliata ivi via maestra figlia del fu Don Antonino di professione allora civile domiciliato allora ivi e della fu Donna Vita Stallone domiciliata allora ivi."
+    },
+    "S-0137": {
+      "id": "S-0137",
+      "title": "Ravenna Civil Marriage #156 (17 Apr 1906), Child Births (1907, 1909), Ellis Island Arrival (S.S. Pesaro, 20 Jul 1921) & Brooklyn Naturalization #139346 (Apr 1927) — Giuseppe Pileri & Giuseppina Maria Francesca Baroncelli",
+      "type": "vital_marriage",
+      "independence_group": "ravenna-1906-matrimoni-156-pileri-baroncelli",
+      "repository": "Tribunale di Ravenna Stato Civile via FamilySearch (ARK XSN3-RGZC, XQ7Z-28KN, XQHK-MZ88), NARA T715 (ARK J6GG-CYQ) & EDNY Naturalization (ARK 6LDP-V22Y)",
+      "citation": "Ravenna Matrimoni 17 Apr 1906, Cert #156: Giuseppe Pileri [indexed Vileri], calzolaio (shoemaker), born Parco (Altofonte, Palermo), son of Andrea Pileri and Concetta Terranova, married Giuseppa Baroncelli, born San Biagio (Ravenna), daughter of Gaetano Baroncelli and Giulia Vernocchi. Corroborated by Ravenna births of Alfredo Pileri (13 Jan 1907, Cert #26) and Gaetana Pileri (28 Mar 1909, Cert #189), Giuseppa Baroncelli's 20 Jul 1921 Ellis Island arrival on S.S. Pesaro from Parco joining husband Giuseppe Pileri, Gaetana Pileri's 19 Apr 1927 Manhattan Death Cert #10185 (ARK 2WBT-NV3), and Giuseppe Pileri's Apr 1927 Brooklyn Naturalization #139346 (b. 5 Feb 1880 Parco Palermo, spouse Giuseppina b. Ravenna)."
+    },
+    "S-0138": {
+      "id": "S-0138",
+      "title": "Parco (Altofonte) Civil & Monreale Church Records (1864–1930) — Children of Andrea Pileri & Concetta Terranova (including Salvatore Pileri, b. 16 Nov 1872)",
+      "type": "vital_birth",
+      "independence_group": "parco-palermo-1872-1930-andrea-pileri-terranova",
+      "repository": "Archivio di Stato di Palermo & Diocesi di Monreale via FamilySearch (ARK 6NPS-CH4W, XQX4-9VYS, 6NPQ-46H4, 6NP3-4RN9, XQGK-C4SQ)",
+      "citation": "Parco (Altofonte), Palermo civil registrations for children of Andrea Pileri and Concetta Terranova: Salvatore Pileri (b. 16 Nov 1872 Parco — matching Uncle Salvatore Pileri on Andrew Pileri's 24 Jan 1921 Ellis Island manifest), Giuseppa Pileri (b. 12 Nov 1875 Parco; m. 18 Feb 1906 Parco to Francesco Rinicella), Rosaria Pileri, and Serafina Pileri (b. 1864 Altofonte, d. 17 Aug 1930 Parco)."
+    },
+    "S-0139": {
+      "id": "S-0139",
+      "title": "Ravenna Civil Birth #120 (1 Mar 1885), Marriage #236 (31 Jul 1875) & Death #25 (6 Feb 1920) — Giuseppa Maria Francesca Baroncelli, Gaetano Baroncelli & Giulia Vernocchi",
+      "type": "vital_birth",
+      "independence_group": "ravenna-1875-1920-baroncelli-vernocchi",
+      "repository": "Tribunale di Ravenna Stato Civile (1866–1943) via FamilySearch (ARK XQHV-T28J, XSNH-HCHP, XSNQ-8MSQ)",
+      "citation": "Ravenna Nati 1 Mar 1885, Cert #120: Giuseppa Maria Francesca Baroncelli, daughter of Gaetano Baroncelli and Giulia Vernocchi (matching exact birth date 1 Mar 1885 on Calvary Cemetery headstone). Ravenna Matrimoni 31 Jul 1875, Cert #236: Gaetano Baroncelli (bracciante, son of Francesco [OCR Quancefio] Baroncelli and Teresa [OCR Cereja] Chiaffretto) married Giulia Vernocchi (daughter of Andrea Vernocchi and Luigia Zanotti). Ravenna Morti 6 Feb 1920, Cert #25: Giulia Vernocchi, age 73 (b. ~1847 Ravenna), fruttivendola (fruit seller), daughter of Andrea Vernocchi and Luigia Zanotti."
+    },
+    "S-0140": {
+      "id": "S-0140",
+      "title": "Kürzell (Lahr, Baden) Catholic Registers (1737–1809) — Benedictus Wachenheim & Barbara Kempf (m. 25 Jan 1768) and Joan Georgius Wachenheim & Anna Maria Kopff (m. 5 Aug 1737)",
+      "type": "parish_register",
+      "independence_group": "baden-kuerzell-1737-1809-wachenheim-kempf-kopff",
+      "repository": "Erzbistum Freiburg, katholische Kirchenbücher (Kürzell, Lahr) via FamilySearch (ARK WXP6-XG6Z, WXPN-9ST2, QP3C-6JWG, WXPN-TK6Z, WXPX-PGN2, WXPJ-QXN2)",
+      "citation": "Kürzell, Lahr, Baden: Maria Agatha Wachenheim bap. 4 Feb 1784 (parents Benedicti Wachenheim & Barbarae Kempff); Benedictus Wachenheim bap. 16 Aug 1739 (#63, parents Georgius Wachenheim & Annae Mariae Kopff), bur. 4 Jan 1809, m. 25 Jan 1768 (#22) to Barbara Kempf (parents Francisci Kempf & A. Mariae Seelweger); Joan Georgius Wachenhem (1705–bur. 5 Sep 1780) m. 5 Aug 1737 (#6) to Anna Maria Kopff, naming groom's parents Jacobi Wachenhem & Mariae Schneider and bride's parents Jacobi Kopff & Christina Kopff."
+    },
+    "S-0141": {
+      "id": "S-0141",
+      "title": "Grafenhausen & Freiburg Catholic Registers (1753–1871) — Sebastian Küenz & Barbara Häen (m. 30 Jul 1753, bur. 23 Jun 1803) and Sebastian Fleig & Maria Anna Kienz (m. 11 Jul 1814)",
+      "type": "parish_register",
+      "independence_group": "baden-grafenhausen-1753-1814-kuenz-haen-fleig",
+      "repository": "Erzbistum Freiburg & Staatsarchiv Freiburg L10 Bd. 1380 via FamilySearch (ARK 7MMK-XDMM, QP3J-2BN4, QP36-WW34, QKBT-3562, Q112-W6W2)",
+      "citation": "30 Jul 1753 Marriage: Sebastian Küenz (parents Josephi Küenz & Annae Mariae Hämerler; buried 23 Jun 1803 Grafenhausen #32) married Barbara Häen (parents Jacobi Häen & Christinae Burger). 11 Jul 1814 Grafenhausen Marriage (#10, L10 Bd. 1380): Sebastian Fleig (1788–15 Feb 1871) married Maria Anna Kienz (parents Joseph Kienz & Maria Eva Baldinger). Corroborates 18 Oct 1773 Marriage (#1, Q112-W6W2) of Joannes Kurtz (1747–1790, parents Joannis Georgius Kurtz & Annae Mariae Ludihauser) and Catharina Richter (parents Josephi Richter & Barbarae Ludwig)."
+    },
+    "S-0142": {
+      "id": "S-0142",
+      "title": "Grafenhausen Catholic Baptism (Aug 1700), Marriage (1723) & Burial (20 Sep 1771) — Joannes Jacobus Sprang (Johannes Sprang & Catharina Kurst) & Catharina Richter (Georg Richter)",
+      "type": "parish_register",
+      "independence_group": "baden-grafenhausen-1700-1771-sprang-kurst",
+      "repository": "Erzbistum Freiburg, katholische Kirchenbücher via FamilySearch (ARK QB19-4Q3Z, Q1H4-RQPZ, Q1GM-N1ZM)",
+      "citation": "Baptism Aug 1700: Joannes Jacobus Sprang, son of Johannes Sprang and Catharina Kurst; Marriage 1723: Jacobus Sprang (father Joannis Sprang) and Catharina Richter (father Georgii Richter); Burial 20 Sep 1771: Joannes Jacobus Sprang."
+    },
+    "S-0143": {
+      "id": "S-0143",
+      "title": "NYC Municipal Death Certificate #5578 (The Bronx, 7 Nov 1909) & 1905 NY Census — Anna Maria Peterli (Petry) Reissmann (born c. 1844 Switzerland)",
+      "type": "vital_death",
+      "independence_group": "nyc-bronx-death-1909-5578-anna-reissmann",
+      "repository": "NYC Municipal Deaths & NY State Archives via FamilySearch (ARK 2WD2-LQF, SP68-RNK, M5WV-4XB)",
+      "citation": "Bronx Death Cert #5578 (7 Nov 1909, res. 920 Forest Ave., buried 10 Nov 1909): Anna Maria Reissman, age 65, Married, Housewife, born c. 1844 in Switzerland, Father: Peterli (Switzerland). Matches 1905 NY Census (Bronx AD 35 ED 14: Charles Reissman, Annie Reissman b. 1844, sons George & Arthur) and 1910 U.S. Census (Bronx AD 34: widowed Charles Reissman with George C. & Arthur Reissman)."
+    },
+    "S-0144": {
+      "id": "S-0144",
+      "title": "NYC Birth Index #37143 (23 Oct 1903), 1925 NY State Census (Brooklyn AD 02 ED 20 p. 24) & 1927 Sibling Marriages — Rose Herman & Parents Chiel/Hillel Herman & Anna Finkelstein",
+      "type": "vital_birth",
+      "independence_group": "nyc-1903-1927-herman-finkelstein-cluster",
+      "repository": "NYC Department of Records via Ancestry (#9089/123310, #2704/24099151) & FamilySearch (ARK Q2C6-N6LW, Q2C6-FTYS, Q2C6-VGQJ)",
+      "citation": "Manhattan Birth Cert #37143: Rosie Herman, born 23 Oct 1903. 1925 NY Census (Brooklyn AD 02 ED 20 p. 24, #3064): Anna Herman (56, b. ~1869), Jean Herman (24), Rose Herman (22), Muray Herman (21), Flo Herman (18). Three 1927 Brooklyn marriages from this household confirm parents Yechiel Hillel ('Chiel / Hilel / Hilton') Herman & Anna Finkelstein: Murray Herman m. Rebecca Gottschalk (6 Feb 1927, father Chiel, mother Anna), Rose Herman m. Joseph Stone (9 Apr 1927, father Hilel, mother Anna Finkelstein), Jeannette Herman m. Jacob S. Peterson (30 Oct 1927, father Hilton, mother Anna)."
+    },
+    "S-0145": {
+      "id": "S-0145",
+      "title": "NYC Vital Records & LitvakSIG / JRI-Poland Cross-Checks (1913–1940) — Hattie Gross (mother Lena Bleier), Emanuel Bolnick (mother Ida Clara Strashunsky), Stone Siblings & Ukmerge Balnik Index",
+      "type": "vital_record",
+      "independence_group": "nyc-1913-1940-bleier-strashunsky-citrenberg-litvaksig",
+      "repository": "NYC Municipal Archives via FamilySearch (ARK 2WNC-W18, Q2CJ-KYK2, Q2C6-LXSM, 2W5M-72T, 2WBB-TLP) & LitvakSIG ALD / JewishGen",
+      "citation": "Brooklyn Death #10847 (26 May 1913): Hattie Gross, age 5, parents Jacob Gross & Lena Bleier (confirming exact spelling Bleier alongside Blau/Blair). Bronx Marriage (7 May 1928, ARK Q2CJ-KYK2): Emanuel [Mandel] Bolnick, parents Rubin Bolnick & Ida Clara Strashunsky. Bronx Death #4063 (7 Jun 1925, Annie Lewin: parents Solomon Stone & Esther Stone) & Brooklyn Death #7756 (6 Apr 1940, Nathan Stone, custom tailor: mother Esther Citraman [Citrenberg]). LitvakSIG ALD search for BALNIK returns 93 records in Ukmerge (Vilkomir) uyezd; JRI-Poland index for CITRENBERG returns 23 records (18 Warszawa, 3 Lublin, 2 Siedlce Gubernia)."
     }
   },
   "stories": [
@@ -11490,7 +13153,8 @@
         "S-0008",
         "S-0004"
       ],
-      "image": "/agy-tree/evidence/portraits/A6-john-pfriender-korea-1952.jpg"
+      "image": "/agy-tree/evidence/portraits/A6-john-pfriender-korea-1952.jpg",
+      "sources": []
     },
     {
       "id": "ST-002",
@@ -11524,11 +13188,12 @@
         "S-0130",
         "S-0011"
       ],
-      "image": "/agy-tree/evidence/portraits/A17-ida-stroshinsky-bolnick-portrait.jpg"
+      "image": "/agy-tree/evidence/portraits/A17-ida-stroshinsky-bolnick-portrait.jpg",
+      "sources": []
     },
     {
       "id": "ST-003",
-      "title": "From Campobello di Mazara & Altofonte to Queens: The La Rosa & Pileri Families",
+      "title": "From Castelvetrano, Campobello, Altofonte & Ravenna to Queens: The La Rosa & Pileri Families",
       "person_ids": [
         "A-15",
         "A-14",
@@ -11536,30 +13201,38 @@
         "A-29",
         "A-30",
         "A-31",
-        "A-7",
+        "A-56",
+        "A-57",
+        "A-58",
+        "A-59",
         "A-60",
         "A-61",
         "A-62",
         "A-63",
         "A-120",
-        "A-121"
+        "A-121",
+        "A-240",
+        "A-241",
+        "A-242",
+        "A-243"
       ],
       "branch": "larosa-pileri",
-      "era": "1795–1950",
-      "summary": "From Master Mason Gioacchino La Rosa on Strada Maestra in 1826 Campobello di Mazara to 5-year-old Francesca's 1914 voyage aboard the S.S. Hamburg—and how federal records unraveled the La Rosa / Pileri surname puzzle.",
-      "body": "Two Sicilian towns sixty miles apart—Campobello di Mazara in Trapani and Parco (now Altofonte) overlooking Palermo—converged in 1920s Bushwick, Brooklyn. In Campobello, civil registers trace Master Mason Gioacchino La Rosa (born 1795 on Strada Maestra) and Marianna Tamburello down to Giovanni La Rosa & Giuseppa Aguglitta, and to Gioacchino La Rosa & Domenica Indelicato (married May 29, 1899). Five-year-old Francesca La Rosa sailed out of Palermo aboard the S.S. Hamburg in May 1914 to join her uncle in Brooklyn.\n\nSeven years later, on his 17th birthday—January 24, 1921—Andrea (Andrew) Pileri arrived at Ellis Island aboard the S.S. Argentina from Parco (Altofonte), Palermo, followed three weeks later by his father Giuseppe Pileri (a former Italian soldier who later ran an aviation band saw on Long Island) and mother Giuseppina.\n\nAndrew and Francesca married in Brooklyn on August 21, 1928, raising infant Nina on Troutman Street just one block from Giuseppe and Giuseppina on Jefferson Street. While Andrew went on to build his own tool-and-die machine shop in Hempstead/Elmont, Francesca resumed her maiden name La Rosa after their divorce—a change explicitly cross-referenced on her WWII Alien Registration file (A4794993)—and shared a Middle Village home with her mother Domenica and musical-comedy musician brother Peter.",
+      "era": "1755–1950",
+      "summary": "Master builders in Castelvetrano and Campobello di Mazara, a shoemaker from Altofonte who married a greengrocer's daughter in Ravenna, and two 1914–1921 Atlantic crossings that converged in Bushwick and Middle Village.",
+      "body": "Original handwritten Sicilian civil registers trace the La Rosa craft across generations. Born around 1793 in Castelvetrano to master builder Mastro Gaspare La Rosa and Epifania Certa, Maestro Gioacchino La Rosa brought the mason's trade to Via Maestra in neighboring Campobello di Mazara, marrying Donna Marianna Tamborello, daughter of landowner Don Antonino Tamborello and Donna Vita Stallone. Their line runs through Giovanni La Rosa and Giuseppa Aguglitta to Gioacchino La Rosa and Domenica Indelicato (married May 29, 1899), whose five-year-old daughter Francesca sailed from Palermo aboard the S.S. Hamburg in May 1914.\n\nThe Pileri path crossed Italy from south to north before crossing the Atlantic. Born February 5, 1880, in Parco (now Altofonte) above Palermo to Andrea Pileri and Concetta Terranova, former Italian soldier and shoemaker Giuseppe Pileri married Ravenna native Giuseppina Maria Francesca Baroncelli—daughter of day laborer Gaetano Baroncelli and fruit seller Giulia Vernocchi—in Ravenna on April 17, 1906. Returning to Parco before emigrating in three waves across 1921, Giuseppe, Giuseppina, and seventeen-year-old Andrea Pileri reunited in Brooklyn.\n\nAndrew Pileri and Francesca La Rosa married in Brooklyn on August 21, 1928, raising their daughter on Troutman Street one block from Giuseppe and Giuseppina on Jefferson Street. Andrew built his own tool-and-die machine shop in Hempstead, while Francesca resumed her maiden name La Rosa after their divorce and shared a Middle Village home with her mother Domenica and musical-comedy musician brother Peter.",
       "source_ids": [
+        "S-0135",
+        "S-0136",
+        "S-0137",
+        "S-0139",
         "S-0083",
         "S-0054",
-        "S-0062",
-        "S-0063",
         "S-0037",
-        "S-0028",
-        "S-0036",
         "S-0038",
         "S-0026"
       ],
-      "image": "/agy-tree/evidence/portraits/A28-giuseppe-pileri-portrait.jpg"
+      "image": "/evidence/portraits/A28-giuseppe-pileri-portrait.jpg",
+      "sources": []
     },
     {
       "id": "ST-004",
@@ -11588,21 +13261,22 @@
         "A-415"
       ],
       "branch": "pfriender",
-      "era": "1746–1928",
-      "summary": "Four documented generations in Grafenhausen, Baden—Hollers, Fleigs, Kienzes, Baldingers, Kurzes, and Wachenheims—leading to a 1928 Richmond Hill wedding banquet at Brooklyn's landmark Trommers' hall.",
-      "body": "On February 22, 1928, Brooklyn's The Chat chronicled the marriage of 18-year-old Andrew Joseph Pfriender and Genevieve Reissmann (daughter of Arthur Reissmann of Richmond Hill) at the Church of the Holy Child Jesus—noting Genevieve's lace veil, white satin gown, sweetheart roses, and calla lilies, followed by a celebratory reception at Trommers', the famous Bushwick brewery hall.\n\nTwo years later, the 1930 census caught Andrew, Genevieve, and 1-year-old John Andrew living alongside Andrew's 76-year-old maternal grandmother, Maria Magdalena Kurz Holler (1853–1940). Magdalena had married Rudolph Holler fifty-two years earlier on November 18, 1878, in the Black Forest parish of Grafenhausen, Baden—a village where Archdiocese of Freiburg Catholic registers trace both of their families back four more generations to the mid-1700s: Benedict Holler & Justina Sprang, Jacob Kurz & Agatha Wachenheim (daughter of Benedict Wachenheim & Barbara Keuepf), and Joseph Kientz & Maria Eva Baldinger (born ~1746, married April 30, 1781).",
+      "era": "1675–1928",
+      "summary": "Six documented generations in the Ortenau parishes of Grafenhausen and Kürzell—Hollers, Sprangs, Fleigs, Kienzes, Baldingers, Kurzes, and Wachenheims—leading to a 1928 Richmond Hill wedding banquet at Trommers' hall.",
+      "body": "On February 22, 1928, Brooklyn's The Chat chronicled the marriage of eighteen-year-old Andrew Joseph Pfriender and Genevieve Reissmann at the Church of the Holy Child Jesus—noting Genevieve's lace veil, white satin gown, sweetheart roses, and calla lilies, followed by a reception at Trommers', the landmark Bushwick brewery hall. Through Genevieve's father Arthur Reissmann, her paternal grandmother Anna Maria Peterli (1844–1909) traced back to Switzerland.\n\nTwo years later, the 1930 census recorded Andrew, Genevieve, and infant John Andrew living beside Andrew's seventy-six-year-old maternal grandmother, Maria Magdalena Kurz Holler (1853–1940). Magdalena had married Rudolph Holler on November 18, 1878, in Grafenhausen, Baden—where Archdiocese of Freiburg Catholic registers in Grafenhausen and neighboring Kürzell trace every line back to the turn of the eighteenth century: Joannes Jacobus Sprang (baptized August 1700, son of Johannes Sprang and Catharina Kurst), Johann Georg Wachenheim and Anna Maria Kopff (married August 5, 1737, in Kürzell, naming parents Jacob Wachenheim, Maria Schneider, and Jacob and Christina Kopff), and Sebastian Küenz and Barbara Häen (married July 30, 1753).",
       "source_ids": [
         "S-0035",
         "S-0023",
         "S-0044",
-        "S-0046",
         "S-0047",
         "S-0051",
-        "S-0059",
-        "S-0060",
-        "S-0061"
+        "S-0140",
+        "S-0141",
+        "S-0142",
+        "S-0143"
       ],
-      "image": "/agy-tree/evidence/census/A6-A12-A24-1950-ny-queens-pfriender.jpg"
+      "image": "/evidence/census/A6-A12-A24-1950-ny-queens-pfriender.jpg",
+      "sources": []
     },
     {
       "id": "ST-005",
@@ -11653,7 +13327,8 @@
         "S-0084",
         "S-0085"
       ],
-      "image": "/agy-tree/evidence/parish/A6204-jacobus-effinger-dotternhausen-1684-burial.jpg"
+      "image": "/agy-tree/evidence/parish/A6204-jacobus-effinger-dotternhausen-1684-burial.jpg",
+      "sources": []
     },
     {
       "id": "ST-006",
@@ -11674,19 +13349,20 @@
       "branch": "stone",
       "era": "1847–1977",
       "summary": "Three generations of Yiddish-speaking immigrant grit in Brooklyn—from wool winder Solomon Stone and restaurant waiter Max Stone in Ward 16 to Joseph Stone's 60-hour cab shifts from Avenue P.",
-      "body": "Long before Avenue P in Midwood, the Stone family anchored itself in the Yiddish-speaking tenements of Cook Street in Brooklyn's 16th Ward (Williamsburg/Bushwick). Solomon Stone (born ~1847 in Russian-ruled Poland) and his wife Esther Citrenberg—bearing a distinctive Jewish surname from the Warsaw–Lublin–Siedlce corridor—immigrated at the turn of the century, where 63-year-old Solomon still worked in 1910 as a wool winder.\n\nTheir son Max Stone (1871–1938), a Brooklyn restaurant waiter, married Russian-born Anna Cohen (daughter of Benjamin Cohen and Gische Blum) in Brooklyn on September 1, 1895. On January 17, 1902, their son Joseph Stone was born.\n\nOn April 9, 1927, Joseph married Rose Herman, daughter of Hillel Herman and Anna Finkelstein. Through the Depression and post-war years, Joseph hauled freight as a truckman (1940) and drove a New York City taxicab 60 hours a week (1950), supporting Rose and their daughters Stella and Beverly in their third-floor walkup at 380 Avenue P—just blocks from East 3rd Street, where Charles Bolnick grew up.",
+      "body": "Long before Avenue P in Midwood, the Stone family anchored itself in the Yiddish-speaking tenements of Cook Street in Brooklyn's 16th Ward. Solomon Stone (born ~1847 in Russian-ruled Poland) and his wife Esther Citrenberg—bearing a rare Polish-Jewish surname recorded twenty-three times across the Warsaw, Lublin, and Siedlce provinces—immigrated around 1900, where sixty-three-year-old Solomon still worked in 1910 as a wool winder.\n\nTheir son Max Stone (1871–1938), a Brooklyn restaurant waiter, married Russian-born Anna Cohen (daughter of Benjamin Cohen and Gische Blum) in Brooklyn on September 1, 1895, welcoming son Joseph Stone on January 17, 1902.\n\nIn 1927, three children of Russian-Jewish immigrants Yechiel Hillel ('Chiel / Hilel') Herman and Anna Finkelstein married in Brooklyn within nine months: Murray in February, Manhattan-born Rose Herman (born October 23, 1903, Cert #37143) to Joseph Stone on April 9, and Jeannette in October. Through the Depression and post-war years, Joseph hauled freight as a truckman and drove a New York City taxicab sixty hours a week from 380 Avenue P.",
       "source_ids": [
         "S-0095",
         "S-0096",
         "S-0088",
         "S-0116",
-        "S-0121",
         "S-0129",
+        "S-0144",
+        "S-0145",
         "S-0019",
-        "S-0020",
-        "S-0034"
+        "S-0020"
       ],
-      "image": "/agy-tree/evidence/census/A5-A10-A11-1950-ny-brooklyn-stone.jpg"
+      "image": "/evidence/census/A5-A10-A11-1950-ny-brooklyn-stone.jpg",
+      "sources": []
     }
   ],
   "mysteries": [
@@ -11787,18 +13463,18 @@
       "id": "M-0010",
       "person_id": "A-29",
       "branch": "larosa-pileri",
-      "title": "Find Giuseppina Pileri's maiden surname in Altofonte (Parco), Palermo",
-      "question": "1921 arrival manifests, 1930–1950 censuses (married 46 yrs in 1950, no prior marriage), and the Calvary Cemetery headstone identify Andrew Pileri's mother as Giuseppina Pileri (1 Mar 1885 – Feb 1982). Pulling Andrew's 24 Jan 1904 Altofonte birth record or 21 Aug 1928 Brooklyn marriage certificate (#14457) will give her maiden surname.",
+      "title": "SOLVED: Giuseppina Pileri's maiden name & origin — Giuseppina Maria Francesca Baroncelli of Ravenna (b. 1 Mar 1885)",
+      "question": "Resolved via daughter Gaetana Pileri's 19 Apr 1927 Manhattan Death Cert #10185, Giuseppa Baroncelli's 20 Jul 1921 S.S. Pesaro Ellis Island manifest, Giuseppe Pileri's Apr 1927 Brooklyn Naturalization #139346, Ravenna Birth Cert #120 (1 Mar 1885), and Ravenna Marriage Cert #156 (17 Apr 1906): Giuseppina was born in Ravenna to Gaetano Baroncelli & Giulia Vernocchi (grandchildren of Francesco Baroncelli & Teresa Chiaffretto and Andrea Vernocchi & Luigia Zanotti), and Giuseppe Pileri was the son of Andrea Pileri & Concetta Terranova of Parco (Altofonte), Palermo.",
       "priority": "medium",
-      "status": "open",
-      "for_relatives": true,
+      "status": "resolved",
+      "for_relatives": false,
       "next_record": "21 Aug 1928 Brooklyn marriage cert (#14457) or 1904 Parco (Altofonte) Nati"
     }
   ],
   "stats": {
-    "total_people": 177,
-    "total_sources": 129,
+    "total_people": 203,
+    "total_sources": 139,
     "total_stories": 6,
-    "total_mysteries": 2
+    "total_mysteries": 1
   }
 }

@@ -110,7 +110,8 @@ function SwabiaBlackForestDiagram() {
 
         {/* Villages */}
         {[
-          { x: 150, y: 188, name: "Grafenhausen", sub: "Holler, Fleig, Kurz (1672–1878)", align: "start" as const, dx: 10, dy: 4 },
+          { x: 136, y: 112, name: "Kürzell", sub: "Wachenheim, Kempf, Kopff (1675–1825)", align: "start" as const, dx: 10, dy: 4 },
+          { x: 150, y: 188, name: "Grafenhausen", sub: "Holler, Fleig, Küenz, Kurz (1668–1878)", align: "start" as const, dx: 10, dy: 4 },
           { x: 372, y: 212, name: "Weigheim", sub: "Bertsche & Held (1630–1825)", align: "middle" as const, dx: 0, dy: 22 },
           { x: 418, y: 176, name: "Aixheim", sub: "Pfriender & Gülden (1708–1873)", align: "start" as const, dx: 10, dy: 5 },
           { x: 478, y: 142, name: "Dotternhausen", sub: "Jacobus Effinger (c. 1604–1684)", align: "start" as const, dx: 10, dy: 4 },
@@ -162,8 +163,8 @@ function SwabiaBlackForestDiagram() {
         style={{ fontFamily: "Georgia, serif" }}
         className="mx-auto mt-2 max-w-md text-center text-[14px] italic leading-relaxed text-[#3D666E]"
       >
-        Across Baden and Württemberg, four Catholic parishes preserved three centuries of Pfriender, Gülden, Bertsche,
-        Effinger, and Holler records before emigration in 1873–1882.
+        Across Baden and Württemberg, five Catholic parishes preserved three centuries of Pfriender, Gülden, Bertsche,
+        Effinger, Holler, Küenz, and Wachenheim records before emigration in 1873–1882.
       </figcaption>
     </figure>
   );
@@ -397,7 +398,7 @@ export function SummaryBookView({
             style={{ fontFamily: "Georgia, serif" }}
             className="text-sm italic text-[#3D666E]"
           >
-            Thirteen generations across Lithuania, Poland, Hungary, Baden, Württemberg, Sicily, and New York
+            Thirteen generations across Lithuania, Poland, Hungary, Baden, Württemberg, Switzerland, Sicily, Emilia-Romagna, and New York
           </div>
           <h1
             style={{ fontFamily: "'Instrument Serif', Georgia, serif" }}
@@ -480,16 +481,20 @@ export function SummaryBookView({
               followed the marginal note <em>nach Amerika</em> out of Aixheim to New York, marrying Ida Maier Juich in
               Manhattan in August 1880.
               <Footnote num={4} sourceId="S-0117" data={data} activeNote={activeNote} setActiveNote={setActiveNote} />{" "}
-              Meanwhile, across the Black Forest in Grafenhausen, Baden—where Archdiocese of Freiburg registers trace the
-              Holler, Fleig, Kurz, Oberle, Richter, and Ludwig families back to the 1670s—Rudolph Holler and Maria
-              Magdalena Kurz married in November 1878 before sailing for New York.
+              Meanwhile, across the Upper Rhine in Grafenhausen and Kürzell, Baden—where Archdiocese of Freiburg
+              registers trace the Holler, Fleig, Küenz, Sprang, Kurz, Wachenheim, Kempf, and Kopff families back to the
+              1660s and 1670s—Rudolph Holler and Maria Magdalena Kurz married in November 1878 before sailing for New York.
               <Footnote num={5} sourceId="S-0046" data={data} activeNote={activeNote} setActiveNote={setActiveNote} />
             </p>
 
             <p>
               Their children Joseph Herman Pfriender and Anna Holler wed in Brooklyn in 1908, and on February 19, 1928,
-              their son Andrew Pfriender married Genevieve Reissmann (daughter of Arthur Reissmann and Jennie Finmann)
-              with a reception at Bushwick&rsquo;s famous Trommers&rsquo; brewery hall.
+              their son Andrew Pfriender married Genevieve Reissmann (daughter of Arthur Reissmann—son of Charles
+              Reissmann and Swiss-born{" "}
+              <button onClick={() => onSelectPerson("A-53")} className="underline decoration-[#B5AFA4] underline-offset-4 hover:decoration-[#1D1C1A]">
+                Anna Maria Peterli
+              </button>
+              —and Jennie Finmann) with a reception at Bushwick&rsquo;s famous Trommers&rsquo; brewery hall.
               <Footnote num={6} sourceId="S-0035" data={data} activeNote={activeNote} setActiveNote={setActiveNote} />{" "}
               Their eldest son,{" "}
               <button onClick={() => onSelectPerson("A-6")} className="underline decoration-[#B5AFA4] underline-offset-4 hover:decoration-[#1D1C1A]">
@@ -525,14 +530,19 @@ export function SummaryBookView({
           >
             <p>
               In western Sicily&rsquo;s Trapani province, civil registers open in the 1820s on Strada Maestra in
-              Campobello di Mazara, where Master Mason{" "}
+              Campobello di Mazara, where master builder{" "}
               <button onClick={() => onSelectPerson("A-120")} className="underline decoration-[#B5AFA4] underline-offset-4 hover:decoration-[#1D1C1A]">
                 Maestro Gioacchino La Rosa
               </button>{" "}
-              (born 1795) and Donna Marianna Tamburello raised their family. Nearby in Castelvetrano, civil death entries
-              reach back to the 1740s with Giuseppe Scirica and Anna Cragara, great-grandparents of Giuseppa Aguglitta,
-              who married Giovanni La Rosa.
-              <Footnote num={8} sourceId="S-0083" data={data} activeNote={activeNote} setActiveNote={setActiveNote} />
+              (c. 1793–1855, born in Castelvetrano to master builder Mastro Gaspare La Rosa and Epifania Certa) and{" "}
+              <button onClick={() => onSelectPerson("A-121")} className="underline decoration-[#B5AFA4] underline-offset-4 hover:decoration-[#1D1C1A]">
+                Donna Marianna Tamburello
+              </button>{" "}
+              (c. 1791–1837, daughter of Campobello landowner Don Antonino Tamborello and Donna Vita Stallone) raised
+              their family. Nearby in Castelvetrano, civil death entries reach back to the 1740s with Giuseppe Scirica
+              and Anna Cragara, great-grandparents of Giuseppa Aguglitta, who married Giovanni La Rosa after an 1855
+              Trapani tribunal rectified his late mother&rsquo;s given name.
+              <Footnote num={8} sourceId="S-0136" data={data} activeNote={activeNote} setActiveNote={setActiveNote} />
             </p>
 
             <p>
@@ -541,17 +551,23 @@ export function SummaryBookView({
                 Francesca La Rosa
               </button>{" "}
               (daughter of Gioacchino La Rosa and Domenica Indelicato) arrived at Ellis Island aboard the{" "}
-              <em>S.S. Hamburg</em> from Palermo. Seven years later, on his seventeenth birthday—January 24, 1921—
-              <button onClick={() => onSelectPerson("A-14")} className="underline decoration-[#B5AFA4] underline-offset-4 hover:decoration-[#1D1C1A]">
-                Andrea (Andrew) Pileri
-              </button>{" "}
-              stepped off the <em>S.S. Argentina</em> from the mountain town of Parco (now Altofonte) overlooking
-              Palermo, followed three weeks later by his parents{" "}
+              <em>S.S. Hamburg</em> from Palermo. Meanwhile,{" "}
               <button onClick={() => onSelectPerson("A-28")} className="underline decoration-[#B5AFA4] underline-offset-4 hover:decoration-[#1D1C1A]">
                 Giuseppe Pileri
               </button>{" "}
-              and Giuseppina.
-              <Footnote num={9} sourceId="S-0098" data={data} activeNote={activeNote} setActiveNote={setActiveNote} />
+              (born 1880 in Parco, now Altofonte, to Andrea Pileri and Concetta Terranova) served in the Italian Army and
+              worked as a shoemaker in Ravenna, Emilia-Romagna, where he married Ravenna native{" "}
+              <button onClick={() => onSelectPerson("A-29")} className="underline decoration-[#B5AFA4] underline-offset-4 hover:decoration-[#1D1C1A]">
+                Giuseppina Maria Francesca Baroncelli
+              </button>{" "}
+              (daughter of Gaetano Baroncelli and fruit seller Giulia Vernocchi) on April 17, 1906 before returning to
+              Parco. On his seventeenth birthday—January 24, 1921—
+              <button onClick={() => onSelectPerson("A-14")} className="underline decoration-[#B5AFA4] underline-offset-4 hover:decoration-[#1D1C1A]">
+                Andrea (Andrew) Pileri
+              </button>{" "}
+              stepped off the <em>S.S. Argentina</em> in New York, followed in February by Giuseppe and in July by
+              Giuseppina aboard the <em>S.S. Pesaro</em>.
+              <Footnote num={9} sourceId="S-0137" data={data} activeNote={activeNote} setActiveNote={setActiveNote} />
             </p>
 
             <div className="my-9 grid grid-cols-2 gap-4">
@@ -727,8 +743,9 @@ export function SummaryBookView({
               <button onClick={() => onSelectPerson("A-11")} className="underline decoration-[#B5AFA4] underline-offset-4 hover:decoration-[#1D1C1A]">
                 Rose Herman
               </button>{" "}
-              (daughter of Hillel Herman and Anna Finkelstein) in April 1927 and worked 60 hours a week driving a New
-              York City taxicab from 380 Avenue P in Midwood—just blocks from East 3rd Street where{" "}
+              (born October 23, 1903 in Manhattan to Yechiel Hillel Herman and Anna Finkelstein) in April 1927 and
+              worked 60 hours a week driving a New York City taxicab from 380 Avenue P in Midwood—just blocks from East
+              3rd Street where{" "}
               <button onClick={() => onSelectPerson("A-4")} className="underline decoration-[#B5AFA4] underline-offset-4 hover:decoration-[#1D1C1A]">
                 Charles Bolnick
               </button>{" "}
