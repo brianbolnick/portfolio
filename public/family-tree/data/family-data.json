@@ -10281,24 +10281,26 @@
    "child_id": "pietroIndelicato",
    "parent_id": "vincenzoIndelicato",
    "role": "father",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, one reader certain; indexes agree",
    "sources": [
+    "S244",
     "S66"
    ],
-   "gap": "1905 death index."
+   "gap": "1865 banns no. 47 (original): 'son of the late Vincenzo', my reading; the second reader was unsure (Clemente?, 60%). The 1865 marriage index and 1905 death index both name Vincenzo."
   },
   {
    "id": "domenicaGuccione--pietroIndelicato",
    "child_id": "pietroIndelicato",
    "parent_id": "domenicaGuccione",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, one reader certain; indexes agree",
    "sources": [
+    "S244",
     "S66"
    ],
-   "gap": "1905 death index."
+   "gap": "1865 banns no. 47 (original): mother Domenica Guccione; both readers agree on Guccione, the second reader read the given name as Francesca. The marriage and death indexes name Domenica Guccione."
   },
   {
    "id": "pietroIndelicatoSr--vincenzoIndelicato",
@@ -10454,24 +10456,26 @@
    "child_id": "mariaAccardo",
    "parent_id": "andreaAccardo",
    "role": "father",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
+    "S244",
     "S66"
    ],
-   "gap": "Named as her parents in her 1845 birth index and her 1865 marriage index."
+   "gap": "1865 banns no. 47 (original, two readings agree): Maria Accardo, daughter of the late Andrea and the late Anna Gentile; her 1845 birth index and 1865 marriage index agree. Andrea's 1856 death act fits 'the late'."
   },
   {
    "id": "annaGentile--mariaAccardo",
    "child_id": "mariaAccardo",
    "parent_id": "annaGentile",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
+    "S244",
     "S66"
    ],
-   "gap": "Named as her parents in her 1845 birth index and her 1865 marriage index."
+   "gap": "1865 banns no. 47 (original, two readings agree) names her mother as the late Anna Gentile; birth and marriage indexes agree; Anna died 1861 (index)."
   },
   {
    "id": "antoninoAccardo--andreaAccardo",
@@ -14716,6 +14720,13 @@
    "citation": "Archivio di Stato di Trapani, Stato civile italiano, Campobello di Mazara, Matrimoni 1899 (Antenati an_ua16091143), image 18, act 33. 29 May 1899, 11 o'clock, Casa Comunale, Campobello, before Dr Enrico Scuderi, assessore acting as mayor. Gioacchino La Rosa, 30, muratore, born and resident in Campobello, son of Giovanni and of Giuseppa Agugliotta, both resident in Campobello; Domenica Indelicato, 24, casalinga, born and resident in Campobello, daughter of Pietro and of Maria Accardo, both resident in Campobello. No parent marked deceased.",
    "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua16091143"
   },
+  "S244": {
+   "id": "S244",
+   "title": "Campobello di Mazara, Memorandum (banns) 1865, no. 47: Pietro Indelicato and Maria Accardo",
+   "type": "civil record",
+   "citation": "Archivio di Stato di Trapani, Stato civile della restaurazione, Campobello di Mazara, 1865, Matrimoni, memorandum notificazioni ed opposizioni (Antenati an_ua1389670), image 15, Parte prima no. 47. Sunday 29 October 1865: notice of the solemn promise of marriage posted on the door of the Casa Comunale, between Pietro Indelicato, single, son of the late Vincenzo and of Domenica Guccione, and Maria Accardo, single, daughter of the late Andrea and of the late Anna Gentile. Signed for the officer, Giacomo Scuderi[?]. The marriage itself followed on 21 Nov 1865 (act 53, FamilySearch index).",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1389670"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -15354,10 +15365,10 @@
    "id": "Q08",
    "person_id": "giacomoLaRosa",
    "branch": "larosa-pileri",
-   "title": "Campobello di Mazara marriage of 1865",
-   "question": "The 1899 marriage act is now read and confirms Gioacchino La Rosa's and Domenica Indelicato's parents. The 1865 marriage of Pietro Indelicato and Maria Accardo (act 53) was not found in the main 1865 volume; reading it would confirm Maria's and Pietro's parents.",
+   "title": "Campobello di Mazara marriages of 1899 and 1865",
+   "question": "Both are now read from the originals: the 1899 marriage act and the 1865 banns notice. Pietro Indelicato's father's given name is hard to read in 1865 (Vincenzo, per the indexes).",
    "priority": "high",
-   "status": "open",
+   "status": "closed",
    "next_record": "Antenati, Archivio di Stato di Trapani, Campobello di Mazara; or FamilySearch films 1438754-56 (restricted)."
   },
   {
@@ -18033,7 +18044,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 223,
+  "total_sources": 224,
   "total_stories": 16,
   "total_mysteries": 9
  }
