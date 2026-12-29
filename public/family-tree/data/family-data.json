@@ -10137,24 +10137,26 @@
    "child_id": "gioachinoLaRosa",
    "parent_id": "gaspareLaRosa",
    "role": "father",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, one certain reading",
    "sources": [
+    "S249",
     "S66"
    ],
-   "gap": "1855 death index."
+   "gap": "1855 death act 25 (original): my reading is Mastro Gioachino La Rosa, 62, builder, born Castelvetrano, widower of Donna Marianna Tamborello and husband of a second wife, son of the late Mastro Gaspare, builder, of Castelvetrano, and the late Epifania Corsa; the FamilySearch index reads the same. Blind a second reading reading agrees on Mastro Gioachino, 62, Castelvetrano, builder, 'fu Mastro Gaspare' (95%) and 'fu Epifania' but reads the surname 'Leone', the first wife 'Maria Gaetana So?ello' and the mother's surname 'In?a'. Age, birthplace and trade match his 1826 entry as father."
   },
   {
    "id": "epifaniaCorsa--gioachinoLaRosa",
    "child_id": "gioachinoLaRosa",
    "parent_id": "epifaniaCorsa",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, one certain reading",
    "sources": [
+    "S249",
     "S66"
    ],
-   "gap": "1855 death index."
+   "gap": "1855 death act 25 (original): my reading is Mastro Gioachino La Rosa, 62, builder, born Castelvetrano, widower of Donna Marianna Tamborello and husband of a second wife, son of the late Mastro Gaspare, builder, of Castelvetrano, and the late Epifania Corsa; the FamilySearch index reads the same. Blind a second reading reading agrees on Mastro Gioachino, 62, Castelvetrano, builder, 'fu Mastro Gaspare' (95%) and 'fu Epifania' but reads the surname 'Leone', the first wife 'Maria Gaetana So?ello' and the mother's surname 'In?a'. Age, birthplace and trade match his 1826 entry as father."
   },
   {
    "id": "antoninoTamborello--mariannaTamburello",
@@ -14763,6 +14765,13 @@
    "citation": "Archivio di Stato di Trapani, Stato civile della restaurazione, Campobello di Mazara, Morti 1861 (Antenati an_ua1389702), image 24, act 44 (left page). 21 May 1861. Declarants Francesco Agola, gravedigger, and Bartolomeo R?zzo, carpenter. Died that day at 22 o'clock in her house: Anna Gentile, 45, widow of Andrea Accardo, born in Campobello, living in via San Michele; daughter of the late Giuseppe, farm worker, and the late Ninfa Accardo (the first reading's reading of a low-resolution scan).",
    "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1389702"
   },
+  "S249": {
+   "id": "S249",
+   "title": "Campobello di Mazara, Atti di morte 1855, act 25: Gioachino La Rosa",
+   "type": "civil record",
+   "citation": "Archivio di Stato di Trapani, Stato civile della restaurazione, Campobello di Mazara, Morti 1855 (Antenati an_ua1392131), image 14, act 25 (right page). 14 March 1855, 15 o'clock, before Giuseppe Morici, mayor. Declarants Francesco Agola and Bartolomeo Lupo, gravediggers. Died that day at 14 o'clock in his house: Mastro Gioachino La Rosa, 62, builder (fabbricatore), born in Castelvetrano, living in Campobello, via Maestra; widower of Donna Marianna Tamborello and husband of a second wife (name not settled); son of the late Mastro Gaspare, builder, then living in Castelvetrano, and the late Epifania Corsa (the first reading's reading).",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1392131"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -18080,7 +18089,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 228,
+  "total_sources": 229,
   "total_stories": 16,
   "total_mysteries": 9
  }
