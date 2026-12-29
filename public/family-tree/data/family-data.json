@@ -10163,24 +10163,26 @@
    "child_id": "mariannaTamburello",
    "parent_id": "antoninoTamborello",
    "role": "father",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
+    "S250",
     "S66"
    ],
-   "gap": "1837 death index."
+   "gap": "1837 death act 54 (original): Donna Marianna Tamborello, 46, wife of Mastro Gioachino La Rosa, born Campobello, via Maestra; daughter of the late Don Antonino, gentleman (civile), and the late Donna Vita Stallone. Blind a second reading reading agrees on Marianna Tamb?rello (80%), 46, wife of Mastro Gioachino, and 'fu Don Antonino' (99%)."
   },
   {
    "id": "vitaStallone--mariannaTamburello",
    "child_id": "mariannaTamburello",
    "parent_id": "vitaStallone",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, one certain reading",
    "sources": [
+    "S250",
     "S66"
    ],
-   "gap": "1837 death index."
+   "gap": "1837 death act 54 (original): my reading of the mother is the late Donna Vita Stallone, matching the FamilySearch index. Blind a second reading reading agrees on 'la fu Donna Vita' (95%) but could not resolve the surname, which sits at the cropped edge of the line."
   },
   {
    "id": "vincenzoAgugliotta--giuseppaAgugliotta",
@@ -14772,6 +14774,13 @@
    "citation": "Archivio di Stato di Trapani, Stato civile della restaurazione, Campobello di Mazara, Morti 1855 (Antenati an_ua1392131), image 14, act 25 (right page). 14 March 1855, 15 o'clock, before Giuseppe Morici, mayor. Declarants Francesco Agola and Bartolomeo Lupo, gravediggers. Died that day at 14 o'clock in his house: Mastro Gioachino La Rosa, 62, builder (fabbricatore), born in Castelvetrano, living in Campobello, via Maestra; widower of Donna Marianna Tamborello and husband of a second wife (name not settled); son of the late Mastro Gaspare, builder, then living in Castelvetrano, and the late Epifania Corsa (the first reading's reading).",
    "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1392131"
   },
+  "S250": {
+   "id": "S250",
+   "title": "Campobello di Mazara, Atti di morte 1837, act 54: Marianna Tamborello",
+   "type": "civil record",
+   "citation": "Archivio di Stato di Trapani, Stato civile della restaurazione, Campobello di Mazara, Morti 1837 (Antenati an_ua1392033), image 29, act 54 (left page). 9 November 1837, 17 o'clock, before Martino Bertolini, mayor. Declarants Mastro Salvatore La Rosa, 41, mason, of via Maestra, and Matteo Mazzo, 52, farmer. Died that day at 8 o'clock in her house: Donna Marianna Tamborello, 46, wife of Mastro Gioachino La Rosa, born in Campobello, living in via Maestra; daughter of the late Don Antonino, civile, and the late Donna Vita Stallone (the first reading's reading). A marginal note of 1855 records a rectification of the act ordered by the Trapani tribunal; its content is not yet transcribed.",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1392033"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -18089,7 +18098,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 229,
+  "total_sources": 230,
   "total_stories": 16,
   "total_mysteries": 9
  }
