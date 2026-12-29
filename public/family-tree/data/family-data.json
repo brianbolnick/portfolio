@@ -1304,12 +1304,13 @@
    },
    "burial": null,
    "occupation": null,
-   "biography": "Andrew Pfriender was born on Troutman Street in Brooklyn on 15 April 1909, the son of Joseph Pfriender, a machinist, and Anna Holler, who had come from Baden as a small child. The family moved to Middle Village in Queens in the 1920s.\n\nHe married Genevieve Reissman at the Church of the Holy Child Jesus in Queens on 19 February 1928, when both were eighteen. Their son John was born that September. The young couple lived in his parents' house on 66th Drive, and later his parents lived with them. In 1950 Andrew ran his own gardening business.\n\nAndrew and Genevieve retired to Loch Sheldrake in the Catskills. He died in January 1987.",
+   "biography": "Andrew Pfriender was born on Troutman Street in Brooklyn on 15 April 1909, the son of Joseph Pfriender, a machinist, and Anna Holler, who had come from Baden as a small child. The family moved to Middle Village in Queens in the 1920s.\n\nHe married Genevieve Reissman at the Church of the Holy Child Jesus in Queens on 19 February 1928, when both were eighteen. Their son John was born that September. The young couple lived in his parents' house on 66th Drive, and later his parents lived with them. In 1950 Andrew ran his own gardening business.\n\nAndrew and Genevieve retired to Loch Sheldrake in the Catskills. He died in January 1987.\n\nThe Chat, a Queens society paper, covered the wedding at Holy Child Jesus in Richmond Hill. Genevieve wore white satin and tulle with a veil of duchess lace held by a coronet of orange blossoms, and carried calla lilies. Her cousin Joseph Bayer gave her away and stood as best man. After a wedding supper at Trommers' in Brooklyn the couple left on a trip to the South, then settled in Richmond Hill.",
    "notes": "",
    "leads": [
     "In 1940 he worked for the New York City Parks Department; his draft card describes him as 5 feet 11, 210 pounds, with blue eyes (per agy).",
     "A wedding report in The Chat (Brooklyn) describes Genevieve's white satin gown and a reception at Trommers' (per agy).",
-    "In retirement he made folk art from found materials, later written about by the painter Ken Buhler (per Codex; identification likely, not confirmed)."
+    "In retirement he made folk art from found materials, later written about by the painter Ken Buhler (per Codex; identification likely, not confirmed).",
+    "Joseph Bayer, called Genevieve's cousin in the 1928 wedding notice, also witnessed the marriage. An Andrew Bayer witnessed the Pfriender-Holler wedding in 1908, so the Bayer tie may run through the Pfriender side instead. Not yet traced."
    ]
   },
   "genevieveReissman": {
@@ -1413,10 +1414,11 @@
    },
    "burial": null,
    "occupation": null,
-   "biography": "Genevieve was born Genevieve Bering at 227 Stanhope Street in Brooklyn on 8 May 1909. Her father William, a wagon driver, died of tuberculosis when she was thirteen months old. Her mother Jennie later married Arthur Reissman, and Genevieve grew up under his surname.\n\nShe married Andrew Pfriender in February 1928. In 1950 she was making sweaters in a knitting mill while raising her children in Middle Village. She died in Loch Sheldrake in May 1987, a few months after Andrew.",
+   "biography": "Genevieve was born Genevieve Bering at 227 Stanhope Street in Brooklyn on 8 May 1909. Her father William, a wagon driver, died of tuberculosis when she was thirteen months old. Her mother Jennie later married Arthur Reissman, and Genevieve grew up under his surname.\n\nShe married Andrew Pfriender in February 1928. In 1950 she was making sweaters in a knitting mill while raising her children in Middle Village. She died in Loch Sheldrake in May 1987, a few months after Andrew.\n\nThe Chat, a Queens society paper, covered the wedding at Holy Child Jesus in Richmond Hill. Genevieve wore white satin and tulle with a veil of duchess lace held by a coronet of orange blossoms, and carried calla lilies. Her cousin Joseph Bayer gave her away and stood as best man. After a wedding supper at Trommers' in Brooklyn the couple left on a trip to the South, then settled in Richmond Hill.",
    "notes": "",
    "leads": [
-    "In 1940 she worked as a mender (per agy)."
+    "In 1940 she worked as a mender (per agy).",
+    "Joseph Bayer, called Genevieve's cousin in the 1928 wedding notice, also witnessed the marriage. An Andrew Bayer witnessed the Pfriender-Holler wedding in 1908, so the Bayer tie may run through the Pfriender side instead. Not yet traced."
    ]
   },
   "josephHermanPfriender": {
@@ -3028,15 +3030,15 @@
    },
    "death": {
     "date": "2 Feb 1930",
-    "place": "7124 Juniper Valley Rd, Middle Village, Queens, New York",
+    "place": "7124 Juniper Valley Rd, Middle Village, Queens",
     "lat": 40.72,
     "lng": -73.84,
     "sources": [
-     "S219"
+     "S237"
     ],
-    "notes": "Death notice: age 75, father of Joseph Pfriender. Single source; agy cites death certificate 843 (not seen by Claude).",
+    "notes": "Death notice names son Joseph among six children; age 75 matches birth 1854.",
     "kind": "death",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "burial": {
     "date": null,
@@ -14637,6 +14639,13 @@
    "type": "burial_index",
    "citation": "Death 14 Apr 1950; same block, reference and line as Max Stone. No photo. Created from cemetery records by a volunteer.",
    "url": "https://www.findagrave.com/memorial/190048793/annie-stone"
+  },
+  "S237": {
+   "id": "S237",
+   "title": "Brooklyn Times Union, 4 Feb 1930, p. 13: death notice of Stephen Pfriender",
+   "type": "newspaper",
+   "citation": "PFRIENDER - On Sunday, Feb. 2, Stephen Pfriender, age 75 years, dearly beloved father of Henry, William, Joseph Pfriender, Edith Keller, Martha Schweizer and Bertha Denninger. Funeral on Wednesday at 2 P.M. from his residence, 7124 Juniper Valley rd., Middle Village. Interment Lutheran Cemetery. Read from the page image by Claude 2026-12-28.",
+   "url": "https://bklyn.newspapers.com/image/543414473/"
   }
  },
  "stories": [],
@@ -16190,11 +16199,11 @@
        "confidence": "proven"
       },
       {
-       "text": "Died on 2 Feb 1930 at 7124 Juniper Valley Rd, Middle Village, Queens, New York.",
+       "text": "Died on 2 Feb 1930 at 7124 Juniper Valley Rd, Middle Village, Queens.",
        "sources": [
-        "S219"
+        "S237"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       },
       {
        "text": "Buried in Lutheran Cemetery, Middle Village, Queens, New York.",
@@ -17084,7 +17093,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 185,
+  "total_sources": 186,
   "total_stories": 0,
   "total_mysteries": 9
  }
