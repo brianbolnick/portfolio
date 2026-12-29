@@ -10292,12 +10292,13 @@
    "parent_id": "vincenzoIndelicato",
    "role": "father",
    "confidence": "proven",
-   "basis": "original record, one reader certain; indexes agree",
+   "basis": "original record, two independent readings",
    "sources": [
+    "S253",
     "S244",
     "S66"
    ],
-   "gap": "1865 banns no. 47 (original): 'son of the late Vincenzo', my reading; the second reader was unsure (Clemente?, 60%). The 1865 marriage index and 1905 death index both name Vincenzo."
+   "gap": "Campobello Matrimoni 1865, the register's own index, act 53: Pietro Indelicato and Maria Accardo, his parents Vincenzo and Domenica Guccione; the first reading and a blind a second reading reading agree on his father Vincenzo. The 29 Oct 1865 banns notice names the same parents in the first reading's reading. A different Pietro Indelicato, son of Antonino, married Paola Carrozza the same year (act 61)."
   },
   {
    "id": "domenicaGuccione--pietroIndelicato",
@@ -10305,12 +10306,13 @@
    "parent_id": "domenicaGuccione",
    "role": "mother",
    "confidence": "proven",
-   "basis": "original record, one reader certain; indexes agree",
+   "basis": "original record, two independent readings",
    "sources": [
+    "S253",
     "S244",
     "S66"
    ],
-   "gap": "1865 banns no. 47 (original): mother Domenica Guccione; both readers agree on Guccione, the second reader read the given name as Francesca. The marriage and death indexes name Domenica Guccione."
+   "gap": "Campobello Matrimoni 1865, the register's own index, act 53: Pietro Indelicato and Maria Accardo, his parents Vincenzo and Domenica Guccione; the first reading and a blind a second reading reading agree on his mother Domenica Guccione. The 29 Oct 1865 banns notice names the same parents in the first reading's reading. A different Pietro Indelicato, son of Antonino, married Paola Carrozza the same year (act 61)."
   },
   {
    "id": "pietroIndelicatoSr--vincenzoIndelicato",
@@ -10474,6 +10476,7 @@
    "basis": "original record, two independent readings",
    "sources": [
     "S244",
+    "S253",
     "S66"
    ],
    "gap": "1865 banns no. 47 (original, two readings agree): Maria Accardo, daughter of the late Andrea and the late Anna Gentile; her 1845 birth index and 1865 marriage index agree. Andrea's 1856 death act fits 'the late'."
@@ -10487,6 +10490,7 @@
    "basis": "original record, two independent readings",
    "sources": [
     "S244",
+    "S253",
     "S66"
    ],
    "gap": "1865 banns no. 47 (original, two readings agree) names her mother as the late Anna Gentile; birth and marriage indexes agree; Anna died 1861 (index)."
@@ -14799,6 +14803,13 @@
    "citation": "Archivio di Stato di Trapani, Stato civile italiano, Castelvetrano, Morti 1891 (Antenati an_ua16129141, 181 images, four acts per image), image 102, act 393 (top left). 6 August 1891, 9:45 a.m., before Giacomo Romano, first assessor acting for the mayor. Declarants Luigi Ciulla(?), 42, shoemaker, and Giuseppe Gallo, miller. Died that day at 2 a.m. in via Galline(?): Francesca Scirica, 70, housewife, born and living in Castelvetrano, daughter of the late Vito, butcher, and the late Rosa Zurturici, housewife; widow of Vincenzo Agoglitta (the first reading's reading).",
    "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua16129141"
   },
+  "S253": {
+   "id": "S253",
+   "title": "Campobello di Mazara, Stato civile della restaurazione, Matrimoni 1865 (Antenati an_ua1389691), annual index: act 53, Indelicato Pietro and Accardo Maria, church marriage 21 Nov 1865",
+   "type": "civil register",
+   "citation": "Archivio di Stato di Trapani, Stato civile della restaurazione, Campobello di Mazara, Matrimoni 1865, alphabetical index (image 104), letter I, act 53.",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1389691/0nmox2q"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -18116,7 +18127,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 232,
+  "total_sources": 233,
   "total_stories": 16,
   "total_mysteries": 9
  }
