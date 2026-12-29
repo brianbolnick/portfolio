@@ -10239,24 +10239,26 @@
    "child_id": "francescaScirica",
    "parent_id": "vitoScirica",
    "role": "father",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
+    "S252",
     "S66"
    ],
-   "gap": "1891 death index."
+   "gap": "1891 death act 393, Castelvetrano (original): Francesca Scirica, 70, housewife, born and living in Castelvetrano, widow of Vincenzo Agoglitta; daughter of the late Vito, butcher, and the late Rosa Zurturici. Blind a second reading reading agrees on Francesca Scirica (90%), 70, widow of Vincenzo, and 'fu Vito' (98%), butcher."
   },
   {
    "id": "rosaZurturrici--francescaScirica",
    "child_id": "francescaScirica",
    "parent_id": "rosaZurturrici",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, one certain reading",
    "sources": [
+    "S252",
     "S66"
    ],
-   "gap": "1891 death index."
+   "gap": "1891 death act 393, Castelvetrano (original): my reading of the mother is the late Rosa Zurturici, matching the FamilySearch index (Zurturrici). Blind a second reading reading agrees on 'fu Rosa' (97%) but reads the surname 'Fontana[?]' at 65%."
   },
   {
    "id": "pietroIndelicato--domenicaInteligato",
@@ -14790,6 +14792,13 @@
    "citation": "Archivio di Stato di Trapani, Stato civile della restaurazione, Castelvetrano, Morti 1864 (continuation volume, Antenati an_ua1422885), image 139, act 610 (left page). 21 December 1864, 16 o'clock, before Francesco Dottor Signorelli, mayor. Declarants Giovanni Giorgio(?), 40, and Giovanni Canino, 38, gravediggers. Died that day at 14 o'clock in his house: Vincenzo Agoglitta, 50, butcher (macellaio), husband of Francesca Scirica, born in Castelvetrano, living in via San Leonardo; son of the late Damiano and the late Giuseppa Ferro (the first reading's reading).",
    "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1422885"
   },
+  "S252": {
+   "id": "S252",
+   "title": "Castelvetrano, Atti di morte 1891, act 393: Francesca Scirica",
+   "type": "civil record",
+   "citation": "Archivio di Stato di Trapani, Stato civile italiano, Castelvetrano, Morti 1891 (Antenati an_ua16129141, 181 images, four acts per image), image 102, act 393 (top left). 6 August 1891, 9:45 a.m., before Giacomo Romano, first assessor acting for the mayor. Declarants Luigi Ciulla(?), 42, shoemaker, and Giuseppe Gallo, miller. Died that day at 2 a.m. in via Galline(?): Francesca Scirica, 70, housewife, born and living in Castelvetrano, daughter of the late Vito, butcher, and the late Rosa Zurturici, housewife; widow of Vincenzo Agoglitta (the first reading's reading).",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua16129141"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -18107,7 +18116,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 231,
+  "total_sources": 232,
   "total_stories": 16,
   "total_mysteries": 9
  }
