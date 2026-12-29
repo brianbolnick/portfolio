@@ -9117,11 +9117,22 @@
    "status": "deceased",
    "variants": [],
    "birth": null,
-   "death": null,
+   "death": {
+    "date": "12 Mar 1684",
+    "place": "Dotternhausen, Wuerttemberg",
+    "lat": 48.23,
+    "lng": 8.78,
+    "sources": [
+     "S242"
+    ],
+    "notes": "Burial entry: 'octogenarius' (b. about 1600-1604), lived through 'many calamities'; his son G[allus] saw to his last sacraments.",
+    "kind": "death",
+    "confidence": "proven"
+   },
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Lead from the Codex and agy archives (S218); not yet re-checked by Claude."
+   "biography": "Died on 12 Mar 1684 in Dotternhausen, Wuerttemberg.",
+   "notes": "Of Dotternhausen; died 12 Mar 1684 in his eighties, so born about 1600-1604. The burial names a son G[allus], who cared for him (C367)."
   }
  },
  "links": [
@@ -11954,12 +11965,13 @@
    "child_id": "gallusEffinger",
    "parent_id": "jacobusEffinger",
    "role": "father",
-   "confidence": "lead",
+   "confidence": "probable",
    "basis": "agent_lead",
    "sources": [
-    "S218"
+    "S218",
+    "S242"
    ],
-   "gap": "Codex and agy lead; re-check before upgrading (rule 8)."
+   "gap": "1684 burial of Jacobus names his son G[alli?] (faint; agy reads Galli). Gallus was of Dotternhausen and married there in 1669. C367."
   }
  ],
  "sources": {
@@ -14685,6 +14697,13 @@
    "citation": "Joseph Pfriender, 29, 257 Stanhope St, Brooklyn; b. 19 July 1887, New York City, natural born; electrical machinist, Automatic Switch Co., 41 White St, NYC; supports wife and child; married; claims exemption for wife and child. Registrar: medium height, slender, blue eyes, brown hair. Image read by Claude 2026-12-28.",
    "url": "https://www.familysearch.org/ark:/61903/1:1:WXY6-8FMM"
   },
+  "S242": {
+   "id": "S242",
+   "title": "Dotternhausen burials 1684, M 0323 B 001 image 52: Jacobus Effinger",
+   "type": "church",
+   "citation": "'Jacobus Effinger octogenarius inter multas calamitates et calamitosus ad aeternitatem vocatus 12 Martij 1684. Veruntamen obedientia filij G[alli?] saepius sacrosancto viatico providebatur.' Image read by Claude 2026-12-28; the son's name is faint (agy reads Galli).",
+   "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/dotternhausen/M+0323%252C+B+001/?pg=52"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -15314,7 +15333,7 @@
    "person_id": "andreaPileri",
    "branch": "larosa-pileri",
    "title": "Andrea Pileri's death and parents",
-   "question": "Andrea Pileri's death (Parco, June 1903) and his own parents need the Palermo civil records on Antenati, which returned 403 on 28 Dec 2026.",
+   "question": "Andrea Pileri's death (Parco, June 1903) and his own parents need the Palermo civil records on Antenati, which returned 403 on 28 Dec 2026. Parco 1903 deaths checked (C368): not there. 1904-1906 registers not yet located among the undated comune registers.",
    "priority": "high",
    "status": "open",
    "next_record": "Antenati, Archivio di Stato di Palermo, Parco (Altofonte) stato civile."
@@ -15810,6 +15829,19 @@
    "branch": "pfriender",
    "span": "1661 to 2017",
    "entries": [
+    {
+     "person_id": "jacobusEffinger",
+     "generation": 13,
+     "sentences": [
+      {
+       "text": "Died on 12 Mar 1684 in Dotternhausen, Wuerttemberg.",
+       "sources": [
+        "S242"
+       ],
+       "confidence": "proven"
+      }
+     ]
+    },
     {
      "person_id": "gallusEffinger",
      "generation": 12,
@@ -17989,7 +18021,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 221,
+  "total_sources": 222,
   "total_stories": 16,
   "total_mysteries": 9
  }
