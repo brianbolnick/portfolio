@@ -10213,24 +10213,26 @@
    "child_id": "vincenzoAgugliotta",
    "parent_id": "damianoAgugliotta",
    "role": "father",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
+    "S251",
     "S66"
    ],
-   "gap": "1864 death index."
+   "gap": "1864 death act 610, Castelvetrano (original): Vincenzo Agoglitta, 50, butcher, husband of Francesca Scirica, born Castelvetrano, via San Leonardo; son of the late Damiano and the late Giuseppa Ferro. Blind a second reading reading agrees on Vincenzo Agoglietta (93%), 50, husband of Francesca, and 'fu Damiano' (98%)."
   },
   {
    "id": "giuseppaFerro--vincenzoAgugliotta",
    "child_id": "vincenzoAgugliotta",
    "parent_id": "giuseppaFerro",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, one certain reading",
    "sources": [
+    "S251",
     "S66"
    ],
-   "gap": "1864 death index."
+   "gap": "1864 death act 610, Castelvetrano (original): my reading of the mother is the late Giuseppa Ferro, matching the FamilySearch index. Blind a second reading reading agrees on 'fu Giuseppa' but reads the surname 'Porto' (93%); the first letter is an F/P form in this hand."
   },
   {
    "id": "vitoScirica--francescaScirica",
@@ -14781,6 +14783,13 @@
    "citation": "Archivio di Stato di Trapani, Stato civile della restaurazione, Campobello di Mazara, Morti 1837 (Antenati an_ua1392033), image 29, act 54 (left page). 9 November 1837, 17 o'clock, before Martino Bertolini, mayor. Declarants Mastro Salvatore La Rosa, 41, mason, of via Maestra, and Matteo Mazzo, 52, farmer. Died that day at 8 o'clock in her house: Donna Marianna Tamborello, 46, wife of Mastro Gioachino La Rosa, born in Campobello, living in via Maestra; daughter of the late Don Antonino, civile, and the late Donna Vita Stallone (the first reading's reading). A marginal note of 1855 records a rectification of the act ordered by the Trapani tribunal; its content is not yet transcribed.",
    "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1392033"
   },
+  "S251": {
+   "id": "S251",
+   "title": "Castelvetrano, Atti di morte 1864, act 610: Vincenzo Agoglitta",
+   "type": "civil record",
+   "citation": "Archivio di Stato di Trapani, Stato civile della restaurazione, Castelvetrano, Morti 1864 (continuation volume, Antenati an_ua1422885), image 139, act 610 (left page). 21 December 1864, 16 o'clock, before Francesco Dottor Signorelli, mayor. Declarants Giovanni Giorgio(?), 40, and Giovanni Canino, 38, gravediggers. Died that day at 14 o'clock in his house: Vincenzo Agoglitta, 50, butcher (macellaio), husband of Francesca Scirica, born in Castelvetrano, living in via San Leonardo; son of the late Damiano and the late Giuseppa Ferro (the first reading's reading).",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1422885"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -18098,7 +18107,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 230,
+  "total_sources": 231,
   "total_stories": 16,
   "total_mysteries": 9
  }
