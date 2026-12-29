@@ -294,13 +294,13 @@
     },
     {
      "date": "12 Sep 1918",
-     "place": "53 E. 109th St, Manhattan, New York",
+     "place": "E. 109th St, Manhattan, New York",
      "lat": 40.78,
      "lng": -73.97,
      "sources": [
       "S240"
      ],
-     "notes": "WWI draft card: self-employed painter, naturalized; nearest relative Ida. Gives b. Dec 1877, age 40.",
+     "notes": "WWI draft card: house number 53 or 73 (first digit unclear), East 109th St; self-employed painter, naturalized; nearest relative Ida. Gives b. Dec 1877, age 40.",
      "kind": "residence",
      "confidence": "proven"
     }
@@ -1558,7 +1558,7 @@
      "sources": [
       "S241"
      ],
-     "notes": "WWI draft card: electrical machinist at Automatic Switch Co., 41 White St; married, one child; blue eyes, brown hair.",
+     "notes": "WWI draft card: electrical machinist at Automatic Switch Co., 46 White St; married, one child; blue eyes, brown hair.",
      "kind": "residence",
      "confidence": "proven"
     }
@@ -14688,14 +14688,14 @@
    "id": "S240",
    "title": "WWI draft registration, Rubin Bolnick, 12 Sep 1918, Local Board 156, New York City (FamilySearch 1:1:7FYG-3BMM)",
    "type": "military",
-   "citation": "Rubin Bolnick, 53 E. 109th St, New York; age 40, b. December 1877; white; naturalized citizen; painter, self-employed, at 53 E. 109th St; nearest relative Ida Bolnick, same address. Registrar: medium height, medium build, brown eyes, black hair. Order no. 1300. Image read by the first reading 2026-12-28 (house number read 53; the first digit of the home address could be 7).",
+   "citation": "Rubin Bolnick, 53 [or 73] E. 109th St, New York; age 40, b. December 1877; white; naturalized citizen; painter, self-employed, at 53 [or 73] E. 109th St; nearest relative Ida Bolnick, same address. Registrar: medium height, medium build, brown eyes, black hair. Order no. 1300. Image read by the first reading 2026-12-28 (house number read 53; the first digit of the home address could be 7).",
    "url": "https://www.familysearch.org/ark:/61903/1:1:7FYG-3BMM"
   },
   "S241": {
    "id": "S241",
    "title": "WWI draft registration, Joseph Pfriender, 5 Jun 1917, Precinct 164, Kings County (FamilySearch 1:1:WXY6-8FMM)",
    "type": "military",
-   "citation": "Joseph Pfriender, 29, 257 Stanhope St, Brooklyn; b. 19 July 1887, New York City, natural born; electrical machinist, Automatic Switch Co., 41 White St, NYC; supports wife and child; married; claims exemption for wife and child. Registrar: medium height, slender, blue eyes, brown hair. Image read by the first reading 2026-12-28.",
+   "citation": "Joseph Pfriender, 29, 257 Stanhope St, Brooklyn; b. 19 July 1887, New York City, natural born; electrical machinist, Automatic Switch Co., 46 White St, NYC; supports wife and child; married; claims exemption for wife and child. Registrar: medium height, slender, blue eyes, brown hair. Image read by the first reading 2026-12-28.",
    "url": "https://www.familysearch.org/ark:/61903/1:1:WXY6-8FMM"
   },
   "S242": {
