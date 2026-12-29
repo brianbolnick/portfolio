@@ -10333,24 +10333,26 @@
    "child_id": "domenicaGuccione",
    "parent_id": "giovanniGuccione",
    "role": "father",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
+    "S246",
     "S66"
    ],
-   "gap": "1875 death index."
+   "gap": "1875 death act 16 (original, two readings agree): Domenica Guccione, 65, spinner, born Campobello, daughter of the late Giovanni, farm worker, and the late Antonina Moceri, widow of Vincenzo Indelicato. Death index agrees."
   },
   {
    "id": "antoninaMoceri--domenicaGuccione",
    "child_id": "domenicaGuccione",
    "parent_id": "antoninaMoceri",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
+    "S246",
     "S66"
    ],
-   "gap": "1875 death index."
+   "gap": "1875 death act 16 (original, two readings agree): Domenica Guccione, 65, spinner, born Campobello, daughter of the late Giovanni, farm worker, and the late Antonina Moceri, widow of Vincenzo Indelicato. Death index agrees."
   },
   {
    "id": "rubinBolnick--maxBolnick",
@@ -14736,6 +14738,13 @@
    "citation": "Archivio di Stato di Trapani, Stato civile della restaurazione, Campobello di Mazara, Nati 1826 (Antenati an_ua1392198), image 91, act 81. 3 September 1826, 22 o'clock, before mayor Carlo Marziglia. Declarant Antonina R[?]olina, 44, midwife. A boy born 3 September at 4 o'clock in the parents' house to Donna Maria Anna Tamborello, 26, and Mastro Gioachino la Rosa, 31, mason; named Giovanni. Baptised the same day in the Chiesa Madre (folio 119).",
    "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1392198"
   },
+  "S246": {
+   "id": "S246",
+   "title": "Campobello di Mazara, Atti di morte 1875, act 16: Domenica Guccione",
+   "type": "civil record",
+   "citation": "Archivio di Stato di Trapani, Stato civile italiano, Campobello di Mazara, Morti 1875 (Antenati an_ua16095920), image 7, act 16. 21 January 1875, 9:10 am, before Gioachino Cusumano, secretary delegated by the mayor. Declarants Giorgio Passanante, 46, and Michele Garamella, 33, farm workers. Domenica Guccione died at 10:30 pm the day before (20 January) in the house at via Russa no. 1; aged 65, spinner, born and resident in Campobello, daughter of the late Giovanni, farm worker, and the late Antonina Moceri, housewife; widow of Vincenzo Indelicato.",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua16095920"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -18053,7 +18062,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 225,
+  "total_sources": 226,
   "total_stories": 16,
   "total_mysteries": 9
  }
