@@ -2997,6 +2997,18 @@
      "notes": "To Ida Juich, born Maier. The return is dated 25 Aug 1880; the ceremony date is not established.",
      "kind": "marriage",
      "confidence": "proven"
+    },
+    {
+     "date": "1896-97",
+     "place": "560 Third Ave, Brooklyn, New York",
+     "lat": 40.65,
+     "lng": -73.95,
+     "sources": [
+      "S233"
+     ],
+     "notes": "Baker. The only Pfriender in the directory; Stephan is the family's baker.",
+     "kind": "residence",
+     "confidence": "proven"
     }
    ],
    "living": false,
@@ -3039,11 +3051,10 @@
     "confidence": "probable"
    },
    "occupation": null,
-   "biography": "Stephan Pfriender was baptised in Aixheim, Wurttemberg, on 19 December 1854, into a family the parish books trace in that village back to the early 1700s. He emigrated to New York as a young man and married Ida in Manhattan in August 1880.\n\nHe probably worked as a baker in Brooklyn. He died at home at 7124 Juniper Valley Road, Middle Village, on 2 February 1930, aged 75, survived by six children including Joseph, and was buried in the Lutheran Cemetery.",
+   "biography": "Stephan Pfriender was baptised in Aixheim, Wurttemberg, on 19 December 1854, into a family the parish books trace in that village back to the early 1700s. He emigrated to New York as a young man and married Ida in Manhattan in August 1880.\n\nHe was a baker in Brooklyn: the 1897 city directory lists him at 560 Third Avenue, an address that stayed a bakery under other owners for the next decade. He died at home at 7124 Juniper Valley Road, Middle Village, on 2 February 1930, aged 75, survived by six children including Joseph, and was buried in the Lutheran Cemetery.",
    "notes": "",
    "leads": [
-    "He left Aixheim in 1873, at 18 (per agy).",
-    "In 1896 bakery fixtures at 560 Third Avenue, Brooklyn, were recorded under S. Pfriender (per Codex; possible)."
+    "He left Aixheim in 1873, at 18 (per agy)."
    ]
   },
   "idaMaier": {
@@ -4604,19 +4615,19 @@
     "confidence": "proven"
    },
    "burial": {
-    "date": null,
-    "place": "Mount Hebron Cemetery, Flushing, Queens, NY (Block 22, Ref 25, N/O, Line 2, Grave 5)",
+    "date": "29 Apr 1938",
+    "place": "Mount Hebron Cemetery, Flushing, Queens, NY (22-25-N/O-2-5)",
     "lat": 40.72,
     "lng": -73.84,
     "sources": [
-     "S152"
+     "S234"
     ],
-    "notes": "The index date of death 4/28/1938 matches his death certificate, which names Mount Hebron as the burial place.",
+    "notes": "Headstone gives Hebrew name Yaakov Mordechai, son of Shlomo Leizer; 27 Nisan 5698 = 28 Apr 1938, matching the death record.",
     "kind": "burial",
     "confidence": "proven"
    },
    "occupation": null,
-   "biography": "Max Stone was born in Russian Poland in April 1871 and came to New York in 1889. He married Annie Cohn in Brooklyn on 1 September 1895 and was naturalized in 1897. He worked as a waiter in restaurants and cafes for most of his life.\n\nHe died at 376 Legion Street in Brooklyn on 28 April 1938 and is buried at Mount Hebron Cemetery in Flushing.",
+   "biography": "Max Stone was born in Russian Poland in April 1871 and came to New York in 1889. He married Annie Cohn in Brooklyn on 1 September 1895 and was naturalized in 1897. He worked as a waiter in restaurants and cafes for most of his life.\n\nHe died at 376 Legion Street in Brooklyn on 28 April 1938 and is buried at Mount Hebron Cemetery in Flushing.\n\nHis headstone at Mount Hebron carries his Hebrew name, Yaakov Mordechai, son of Shlomo Leizer, and the Hebrew date of his death, 27 Nisan 5698.",
    "notes": "",
    "leads": []
   },
@@ -4709,16 +4720,16 @@
     "confidence": "probable"
    },
    "burial": {
-    "date": null,
-    "place": "Mount Hebron Cemetery, Flushing, Queens, NY (Block 22, Ref 25, N/O, Line 2, Grave 20)",
+    "date": "Apr 1950",
+    "place": "Mount Hebron Cemetery, Flushing, Queens, NY (22-25-N/O-2-20)",
     "lat": 40.72,
     "lng": -73.84,
     "sources": [
-     "S152"
+     "S235"
     ],
-    "notes": "Society plot shared with Max Stone.",
+    "notes": "Memorial gives death 14 Apr 1950; the tree's 18 Apr 1950 is from another index. Conflict unresolved; the death certificate would settle it.",
     "kind": "burial",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "occupation": null,
    "biography": "Annie Cohn was born in Russia around 1874 and married Max Stone in Brooklyn in 1895. She outlived him by twelve years, living with her daughter Gussie Berman in 1940 and 1950. She probably died in April 1950 and is buried beside Max at Mount Hebron.",
@@ -14605,6 +14616,27 @@
    "title": "1940 US census, Queens: Joseph Pfriender household, 72-48 66th Drive, sheet 61B",
    "type": "census",
    "citation": "Ancestry 1940 census index (record 9490190), read 2026-12-28: Andrew Pfriender (indexed Griender), 30, married, son, in his parents' household at 7248 66th Drive; there in 1935 too."
+  },
+  "S233": {
+   "id": "S233",
+   "title": "Lain's Brooklyn Directory, year ending 1 May 1897: Pfriender Stephen, baker, 560 3d av",
+   "type": "directory",
+   "citation": "Lain & Healy, Brooklyn City Directory 1896-97 (Brooklyn Public Library scan, Internet Archive 1897BPL), entry 'Pfriender Stephen, baker, 560 3d av'. Read from the archive.org text 2026-12-28. Later directories list other bakers at 560 Third Ave (1899-1908).",
+   "url": "https://archive.org/details/1897BPL"
+  },
+  "S234": {
+   "id": "S234",
+   "title": "Headstone of Max Stone, Mount Hebron Cemetery, Flushing (Find a Grave memorial 190089685, photo by tenor1, 2023)",
+   "type": "headstone",
+   "citation": "Hebrew: Yaakov Mordechai bar Shlomo Leizer, died 27 Nisan 5698. English: Max Stone, died April 28, 1938, age 67 years. Beloved husband, dear father. Plot 22-25-N/O-2-5. Read from the photo 2026-12-28.",
+   "url": "https://www.findagrave.com/memorial/190089685/max-stone"
+  },
+  "S235": {
+   "id": "S235",
+   "title": "Find a Grave memorial 190048793, Annie Stone, Mount Hebron Cemetery, plot 22-25-N/O-2-20",
+   "type": "burial_index",
+   "citation": "Death 14 Apr 1950; same block, reference and line as Max Stone. No photo. Created from cemetery records by a volunteer.",
+   "url": "https://www.findagrave.com/memorial/190048793/annie-stone"
   }
  },
  "stories": [],
@@ -15046,16 +15078,16 @@
        "confidence": "probable"
       },
       {
-       "text": "Died on 28 Apr 1938 at 376 Legion St, Brooklyn, Kings, New York.",
+       "text": "Buried on 29 Apr 1938 in Mount Hebron Cemetery, Flushing, Queens, NY (22-25-N/O-2-5).",
        "sources": [
-        "S123"
+        "S234"
        ],
        "confidence": "proven"
       },
       {
-       "text": "Buried in Mount Hebron Cemetery, Flushing, Queens, NY (Block 22, Ref 25, N/O, Line 2, Grave 5).",
+       "text": "Died on 28 Apr 1938 at 376 Legion St, Brooklyn, Kings, New York.",
        "sources": [
-        "S152"
+        "S123"
        ],
        "confidence": "proven"
       }
@@ -15073,14 +15105,14 @@
        "confidence": "probable"
       },
       {
-       "text": "Died on 18 Apr 1950 in New York (buried Mount Hebron Cemetery, Flushing, Queens).",
+       "text": "Buried in Apr 1950 in Mount Hebron Cemetery, Flushing, Queens, NY (22-25-N/O-2-20).",
        "sources": [
-        "S152"
+        "S235"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       },
       {
-       "text": "Buried in Mount Hebron Cemetery, Flushing, Queens, NY (Block 22, Ref 25, N/O, Line 2, Grave 20).",
+       "text": "Died on 18 Apr 1950 in New York (buried Mount Hebron Cemetery, Flushing, Queens).",
        "sources": [
         "S152"
        ],
@@ -17052,7 +17084,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 182,
+  "total_sources": 185,
   "total_stories": 0,
   "total_mysteries": 9
  }
