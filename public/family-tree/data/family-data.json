@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28",
+ "generated_at": "2026-12-29",
  "redacted_living": true,
  "title": "The Bolnick family: consolidated tree",
  "branches": {
@@ -8158,7 +8158,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "Gallus Effinger of Dotternhausen married Anna Moser in 1669. In 1688 they had twin daughters, Anna and Regina. Regina married Christian Sengle in 1707, and the Pfriender line descends from her.\n\nWhen his father Jacobus died in 1684, in his eighties, the burial entry singled out a son's obedient care for him; the faded name reads as Gallus.",
+   "biography": "Gallus Effinger of Dotternhausen married Anna Moser in 1669. In 1688 they had twin daughters, Anna and Regina. Regina married Christian Sengle in 1707, and the Pfriender line descends from her.\n\nGallus was probably a son of Jacobus Effinger, the old man of Dotternhausen buried in 1684, but no surviving record names his parents.",
    "notes": "Of Dotternhausen; married Anna Moser 1669; father of the twins Anna and Regina (1688).",
    "leads": []
   },
@@ -9126,14 +9126,14 @@
     "sources": [
      "S242"
     ],
-    "notes": "Burial entry: 'octogenarius' (b. About 1600-1604), lived through 'many calamities'; his son G[allus] saw to his last sacraments.",
+    "notes": "Burial entry: 'octogenarius' (b. About 1600-1604), called to eternity 'amid many calamities'; as an obedient son of the Church he often received the last sacrament.",
     "kind": "death",
     "confidence": "proven"
    },
    "burial": null,
    "occupation": null,
-   "biography": "Jacobus Effinger is the earliest ancestor on any line of this tree. He lived in Dotternhausen, a village below the Swabian Jura, and was born about 1600, before the Thirty Years' War swept through Württemberg. The parish books there begin only in 1651, so his birth, marriage and his own parents fall in the years the war destroyed.\n\nThe priest who buried him on 12 March 1684 called him an octogenarian, a man in his eighties called to eternity amid many calamities. The entry adds that his son, almost certainly Gallus, had cared for him to the end.",
-   "notes": "Of Dotternhausen; died 12 Mar 1684 in his eighties, so born about 1600-1604. The burial names a son G[allus], who cared for him.",
+   "biography": "Jacobus Effinger is the earliest ancestor on any line of this tree. He lived in Dotternhausen, a village below the Swabian Jura, and was born about 1600, before the Thirty Years' War swept through Württemberg. The parish books there begin only in 1651, so his birth and marriage fall in the years the war destroyed.\n\nThe priest Johann Sauter buried him on 12 March 1684 and called him an octogenarian, a man in his eighties called to eternity amid many calamities. As an obedient son of the Church, the entry adds, he often took the last sacrament.\n\nGallus Effinger, also of Dotternhausen, is probably his son, but no surviving record says so.",
+   "notes": "Of Dotternhausen; died 12 Mar 1684 in his eighties, so born about 1600-1604. Surname read Effinger; a second reading was unsure of it.",
    "leads": []
   }
  },
@@ -11967,13 +11967,12 @@
    "child_id": "gallusEffinger",
    "parent_id": "jacobusEffinger",
    "role": "father",
-   "confidence": "probable",
+   "confidence": "lead",
    "basis": "agent_lead",
    "sources": [
-    "S218",
-    "S242"
+    "S218"
    ],
-   "gap": "1684 burial of Jacobus names his son G[alli?] (faint; another researcher reads Galli). Gallus was of Dotternhausen and married there in 1669."
+   "gap": "Lead from another researcher's tree. Jacobus's 1684 burial does not name a son: the phrase read as 'filii Galli' is 'filius Ecclesiae' (son of the Church). Both men are of Dotternhausen and of the right ages, but no record yet links them."
   }
  ],
  "sources": {
@@ -14703,7 +14702,7 @@
    "id": "S242",
    "title": "Dotternhausen burials 1684, M 0323 B 001 image 52: Jacobus Effinger",
    "type": "church",
-   "citation": "'Jacobus Effinger octogenarius inter multas calamitates et calamitosus ad aeternitatem vocatus 12 Martij 1684. Veruntamen obedientia filij G[alli?] saepius sacrosancto viatico providebatur.' Image read by the first reading 2026-12-28; the son's name is faint (another researcher reads Galli).",
+   "citation": "'Jacobus Effinger octogenarius inter multas calamitates et calamitosus ad aeternitatem vocatus 12 Martij 1684. Verumtamen obediens filius Ecclesiae saepius sacro se Viatico providebat.' Under parish priest Joannes Sauter.",
    "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/dotternhausen/M+0323%252C+B+001/?pg=52"
   },
   "H-pale-of-settlement-vilna-1": {
