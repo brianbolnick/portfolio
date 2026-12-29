@@ -342,29 +342,38 @@ export function PersonDrawer({
               </div>
             )}
 
-            {/* Artifacts Horizontal Strip */}
+            {/* Photos and stories */}
             {artifacts.length > 0 && (
               <div>
-                <div className="mb-2.5 flex items-center justify-between">
-                  <h3
-                    style={{ fontFamily: "'Instrument Serif', Georgia, serif" }}
-                    className="text-[21px] text-[#1D1C1A]"
-                  >
-                    Artifacts
-                  </h3>
-                  <span className="text-xs text-[#7A756C]">
-                    {artifacts.length} {artifacts.length === 1 ? "image" : "images"}
-                  </span>
-                </div>
-                <div className="flex gap-2.5 overflow-x-auto pb-1">
+                <h3
+                  style={{ fontFamily: "'Instrument Serif', Georgia, serif" }}
+                  className="mb-3 text-[21px] text-[#1D1C1A]"
+                >
+                  Photos and stories
+                </h3>
+                <div className="space-y-4">
                   {artifacts.map((m, idx) => (
-                    <button
-                      key={idx}
-                      onClick={() => onOpenArtifactFile(m.file)}
-                      className="group relative h-24 w-28 shrink-0 overflow-hidden rounded-xl border border-black/[0.08] bg-white p-1 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
-                    >
-                      <img src={m.file} alt={m.caption} className="h-full w-full rounded-lg object-cover" />
-                    </button>
+                    <figure key={idx} className="overflow-hidden rounded-2xl border border-black/[0.08] bg-white shadow-sm">
+                      <button
+                        onClick={() => onOpenArtifactFile(m.file)}
+                        className="block w-full bg-[#F1EFE8]"
+                        aria-label={`Open ${m.title || m.caption}`}
+                      >
+                        <img src={m.file} alt={m.caption} loading="lazy" className="max-h-56 w-full object-contain" />
+                      </button>
+                      <figcaption className="px-4 py-3">
+                        <div className="text-[14px] font-semibold text-[#1D1C1A]">
+                          {m.title || m.caption}
+                          {m.confidence && m.confidence !== "proven" && (
+                            <span className="ml-2 text-[11px] font-normal text-[#8A867C]">
+                              {m.confidence === "probable" ? "Probable" : "Lead, unconfirmed"}
+                            </span>
+                          )}
+                        </div>
+                        {m.story && <p className="mt-1 text-[13px] leading-relaxed text-[#4F4B44]">{m.story}</p>}
+                        {m.credit && <p className="mt-2 text-[11px] leading-snug text-[#8A867C]">{m.credit}</p>}
+                      </figcaption>
+                    </figure>
                   ))}
                 </div>
               </div>

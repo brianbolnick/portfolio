@@ -16,6 +16,10 @@ export interface MediaItem {
   caption: string;
   type: string;
   source_id?: string;
+  title?: string;
+  story?: string;
+  credit?: string;
+  confidence?: Confidence;
   transcription?: string;
   translation?: string;
 }

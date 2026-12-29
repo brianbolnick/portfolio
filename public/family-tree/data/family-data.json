@@ -56,7 +56,17 @@
    "branch": "bolnick",
    "name": "Charles Bolnick",
    "sex": "M",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/charles-bolnick-headstone.jpg",
+     "caption": "Headstone, Star of David Memorial Gardens",
+     "title": "Headstone, Star of David Memorial Gardens",
+     "story": "Charles Bolnick, 1930-2009, \"Beloved husband, dad, grandpa\", Garden of Jacob, North Lauderdale, Florida.",
+     "credit": "Photo by Jon Andersen, 2011, Record A Grave 44125, CC BY 4.0.",
+     "type": "headstone",
+     "confidence": "probable"
+    }
+   ],
    "residences": [
     {
      "date": "1935-1993",
@@ -145,7 +155,17 @@
    "branch": "bolnick",
    "name": "Rubin Bolnick",
    "sex": "M",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/1836-48th-st-1940.jpg",
+     "caption": "1836 48th Street, Brooklyn",
+     "title": "1836 48th Street, Brooklyn",
+     "story": "Rubin Bolnick gave this address on his 1942 draft registration and named Alexander Charles Bolnick, at the same address, as his contact.",
+     "credit": "NYC Municipal Archives, Tax Department photographs (c. 1940), block 5450 lot 19, via 1940s.nyc.",
+     "type": "home",
+     "confidence": "proven"
+    }
+   ],
    "residences": [
     {
      "date": "1917-1918",
@@ -418,7 +438,17 @@
    "branch": "bolnick",
    "name": "Florence \"Flora\" Gross",
    "sex": "F",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/max-florence-bolnick-headstone.jpg",
+     "caption": "Headstone, Star of David Memorial Gardens",
+     "title": "Headstone, Star of David Memorial Gardens",
+     "story": "Max Bolnick, 1902-1994, and Florence Bolnick, 1904-1996, share one stone in the Garden of Jacob, North Lauderdale, Florida, near their son Charles.",
+     "credit": "Photo by Jon Andersen, 2011, Record A Grave 44126, CC BY 4.0.",
+     "type": "headstone",
+     "confidence": "probable"
+    }
+   ],
    "residences": [
     {
      "date": "1910",
@@ -568,7 +598,17 @@
    "branch": "pfriender",
    "name": "John A. Pfriender",
    "sex": "M",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/pfriender-1985-cat-house-patent.png",
+     "caption": "A cat house from one sheet",
+     "title": "A cat house from one sheet",
+     "story": "A John A. Pfriender of Jericho, New York, patented a folding cat shelter in 1985: a single sheet that folds into a small tower with a round door and a perch on the roof. The same name and town appear on another animal house design in 1993.",
+     "credit": "US Patent 4,520,758, filed 22 Feb 1983, granted 4 Jun 1985. US government publication.",
+     "type": "story",
+     "confidence": "probable"
+    }
+   ],
    "residences": [
     {
      "date": "1935",
@@ -1511,7 +1551,35 @@
    "branch": "larosa-pileri",
    "name": "Francesca La Rosa",
    "sex": "F",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/frances-1936-declaration-photo.jpg",
+     "caption": "Signed portrait, 1936",
+     "title": "Signed portrait, 1936",
+     "story": "Frances signed this photograph on her declaration of intention in Brooklyn in November 1936, at 27. On the same page she gave her birthday as 30 January 1909. Her daughter Nina was born on 30 January 1930, Frances's 21st birthday.",
+     "credit": "US District Court, Eastern District of New York, declaration of intention 281949 (Nov 1936), via FamilySearch. US government record.",
+     "type": "portrait",
+     "confidence": "proven"
+    },
+    {
+     "file": "/family-tree/media/256-heyward-st-1940.jpg",
+     "caption": "256 Heyward Street, Brooklyn",
+     "title": "256 Heyward Street, Brooklyn",
+     "story": "Frances gave 256 Heyward Street as her home on her 1936 declaration and her 1940 petition. The city tax photographer shot the building around 1940. Nobody in the picture is identified.",
+     "credit": "NYC Municipal Archives, Tax Department photographs (c. 1940), block 2234 lot 12, via 1940s.nyc.",
+     "type": "home",
+     "confidence": "proven"
+    },
+    {
+     "file": "/family-tree/media/307-troutman-st-1940.jpg",
+     "caption": "Troutman Street, Brooklyn",
+     "title": "Troutman Street, Brooklyn",
+     "story": "Andrew (Andrea) Pileri gave 307 Troutman Street as home on his 1934 declaration, where he called himself a chandelier maker. The 1930 census found the young family at 309. This is the c. 1940 city photograph of the row; the current building on the lot dates from 1960.",
+     "credit": "NYC Municipal Archives, Tax Department photographs (c. 1940), block 3175 lot 42, via 1940s.nyc.",
+     "type": "home",
+     "confidence": "proven"
+    }
+   ],
    "residences": [
     {
      "date": null,
@@ -1592,7 +1660,26 @@
    "branch": "larosa-pileri",
    "name": "Andrew Pileri",
    "sex": "M",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/256-heyward-st-1940.jpg",
+     "caption": "256 Heyward Street, Brooklyn",
+     "title": "256 Heyward Street, Brooklyn",
+     "story": "Frances gave 256 Heyward Street as her home on her 1936 declaration and her 1940 petition. The city tax photographer shot the building around 1940. Nobody in the picture is identified.",
+     "credit": "NYC Municipal Archives, Tax Department photographs (c. 1940), block 2234 lot 12, via 1940s.nyc.",
+     "type": "home",
+     "confidence": "proven"
+    },
+    {
+     "file": "/family-tree/media/307-troutman-st-1940.jpg",
+     "caption": "Troutman Street, Brooklyn",
+     "title": "Troutman Street, Brooklyn",
+     "story": "Andrew (Andrea) Pileri gave 307 Troutman Street as home on his 1934 declaration, where he called himself a chandelier maker. The 1930 census found the young family at 309. This is the c. 1940 city photograph of the row; the current building on the lot dates from 1960.",
+     "credit": "NYC Municipal Archives, Tax Department photographs (c. 1940), block 3175 lot 42, via 1940s.nyc.",
+     "type": "home",
+     "confidence": "proven"
+    }
+   ],
    "residences": [
     {
      "date": "24 Jan 1921",
@@ -1822,7 +1909,17 @@
    "branch": "bolnick",
    "name": "Max Bolnick",
    "sex": "M",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/max-florence-bolnick-headstone.jpg",
+     "caption": "Headstone, Star of David Memorial Gardens",
+     "title": "Headstone, Star of David Memorial Gardens",
+     "story": "Max Bolnick, 1902-1994, and Florence Bolnick, 1904-1996, share one stone in the Garden of Jacob, North Lauderdale, Florida, near their son Charles.",
+     "credit": "Photo by Jon Andersen, 2011, Record A Grave 44126, CC BY 4.0.",
+     "type": "headstone",
+     "confidence": "probable"
+    }
+   ],
    "residences": [
     {
      "date": "17 Jun 1928",
@@ -1944,7 +2041,35 @@
    "branch": "stone",
    "name": "Joseph Stone",
    "sex": "M",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/7017-18th-ave-candy-store.jpg",
+     "caption": "The candy store at 7017 18th Avenue",
+     "title": "The candy store at 7017 18th Avenue",
+     "story": "Joseph Stone registered for the draft in February 1942 and gave his employer as \"Self, Candy Store\" at 7017 18th Avenue. The city photograph of that address shows a shop signed Soda-Candy and Stationery. It may predate his business and does not name the operator.",
+     "credit": "NYC Municipal Archives, Tax Department photographs (c. 1940), block 6172 lot 3, via 1940s.nyc.",
+     "type": "home",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/479-warwick-st-1940.jpg",
+     "caption": "479 Warwick Street, Brooklyn",
+     "title": "479 Warwick Street, Brooklyn",
+     "story": "The Stone family rented here in 1940, when Rose reported $35 a month in rent. The number 479 is over the door. The people on the steps are unidentified.",
+     "credit": "NYC Municipal Archives, Tax Department photographs (c. 1940), block 4031 lot 16, via 1940s.nyc.",
+     "type": "home",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/1320-east-9th-st-1940.jpg",
+     "caption": "1320 East 9th Street, Brooklyn",
+     "title": "1320 East 9th Street, Brooklyn",
+     "story": "In April 1930 Joseph and Rose Stone lived in this apartment building with their first daughter. Joseph drove a taxi. Rose's brother Murray Herman lived in the same building and also drove for the taxi company.",
+     "credit": "NYC Municipal Archives, Tax Department photographs (c. 1940), block 6571 lot 11, via 1940s.nyc.",
+     "type": "home",
+     "confidence": "proven"
+    }
+   ],
    "residences": [
     {
      "date": "1930",
@@ -2058,7 +2183,26 @@
    "branch": "stone",
    "name": "Rose Herman",
    "sex": "F",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/479-warwick-st-1940.jpg",
+     "caption": "479 Warwick Street, Brooklyn",
+     "title": "479 Warwick Street, Brooklyn",
+     "story": "The Stone family rented here in 1940, when Rose reported $35 a month in rent. The number 479 is over the door. The people on the steps are unidentified.",
+     "credit": "NYC Municipal Archives, Tax Department photographs (c. 1940), block 4031 lot 16, via 1940s.nyc.",
+     "type": "home",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/1320-east-9th-st-1940.jpg",
+     "caption": "1320 East 9th Street, Brooklyn",
+     "title": "1320 East 9th Street, Brooklyn",
+     "story": "In April 1930 Joseph and Rose Stone lived in this apartment building with their first daughter. Joseph drove a taxi. Rose's brother Murray Herman lived in the same building and also drove for the taxi company.",
+     "credit": "NYC Municipal Archives, Tax Department photographs (c. 1940), block 6571 lot 11, via 1940s.nyc.",
+     "type": "home",
+     "confidence": "proven"
+    }
+   ],
    "residences": [
     {
      "date": "1920",
@@ -2455,7 +2599,26 @@
    "branch": "pfriender",
    "name": "Stephan Pfriender",
    "sex": "M",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/stephen-pfriender-1930-obituary.jpg",
+     "caption": "Death notice, February 1930",
+     "title": "Death notice, February 1930",
+     "story": "Stephen Pfriender died on Sunday, 2 February 1930, aged 75, at home at 7124 Juniper Valley Road, Middle Village. The notice names his children Henry, William and Joseph Pfriender, Edith Keller, Martha Schweizer and Bertha Denninger. He was buried in the Lutheran Cemetery.",
+     "credit": "Brooklyn newspaper death notice, February 1930 (clipping from the agy archive; publication title per agy, not re-checked). Published 1930, public domain.",
+     "type": "newspaper",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/pfriender-1904-tribune-ad.jpg",
+     "caption": "Looking for work, July 1904",
+     "title": "Looking for work, July 1904",
+     "story": "In July 1904 a young married man advertised for work helping a baker, giving the Pfriender name and 735 Metropolitan Avenue, Brooklyn. The 1905 census places Stephen, a baker, and his son Joseph there. The ad does not give a first name.",
+     "credit": "New-York Tribune, 19 July 1904, p. 8, Library of Congress, Chronicling America. Public domain.",
+     "type": "newspaper",
+     "confidence": "lead"
+    }
+   ],
    "residences": [
     {
      "date": "Aug 1880",
@@ -2485,10 +2648,32 @@
     "kind": "baptism",
     "confidence": "probable"
    },
-   "death": null,
-   "burial": null,
+   "death": {
+    "date": "2 Feb 1930",
+    "place": "7124 Juniper Valley Rd, Middle Village, Queens, New York",
+    "lat": 40.72,
+    "lng": -73.84,
+    "sources": [
+     "S219"
+    ],
+    "notes": "Death notice: age 75, father of Joseph Pfriender. Single source; agy cites death certificate 843 (not seen by Claude).",
+    "kind": "death",
+    "confidence": "probable"
+   },
+   "burial": {
+    "date": null,
+    "place": "Lutheran Cemetery, Middle Village, Queens, New York",
+    "lat": 40.72,
+    "lng": -73.84,
+    "sources": [
+     "S219"
+    ],
+    "notes": null,
+    "kind": "burial",
+    "confidence": "probable"
+   },
    "occupation": null,
-   "biography": "Baptised on 19 Dec 1854 in Aixheim, Wuerttemberg, Germany (probable). Married Ida Juich, born Maier in Aug 1880 in Manhattan, New York.",
+   "biography": "Baptised on 19 Dec 1854 in Aixheim, Wuerttemberg, Germany (probable). Married Ida Juich, born Maier in Aug 1880 in Manhattan, New York. Died on 2 Feb 1930 at 7124 Juniper Valley Rd, Middle Village, Queens, New York (probable). Buried in Lutheran Cemetery, Middle Village, Queens, New York (probable).",
    "notes": ""
   },
   "idaMaier": {
@@ -12463,6 +12648,12 @@
    "title": "Codex and agy research archives (28 Dec 2026): leads not yet re-checked by Claude",
    "type": "agent lead",
    "citation": "Codex and agy research archives (28 Dec 2026): leads not yet re-checked by Claude"
+  },
+  "S219": {
+   "id": "S219",
+   "title": "Death notice of Stephen Pfriender, Brooklyn newspaper, Feb 1930",
+   "type": "newspaper",
+   "citation": "Pfriender, Stephen: died Sunday 2 Feb 1930, age 75, father of Henry, William, Joseph Pfriender, Edith Keller, Martha Schweizer, Bertha Denninger; funeral from residence 7124 Juniper Valley Rd, Middle Village; interment Lutheran Cemetery. Clipping image from the agy archive (publication per agy: Brooklyn Standard Union / Times Union); read by Claude 2026-12-28."
   }
  },
  "stories": [],
@@ -14014,6 +14205,20 @@
         "S49"
        ],
        "confidence": "proven"
+      },
+      {
+       "text": "Died on 2 Feb 1930 at 7124 Juniper Valley Rd, Middle Village, Queens, New York.",
+       "sources": [
+        "S219"
+       ],
+       "confidence": "probable"
+      },
+      {
+       "text": "Buried in Lutheran Cemetery, Middle Village, Queens, New York.",
+       "sources": [
+        "S219"
+       ],
+       "confidence": "probable"
       }
      ]
     },
@@ -14882,7 +15087,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 169,
+  "total_sources": 170,
   "total_stories": 0,
   "total_mysteries": 9
  }
