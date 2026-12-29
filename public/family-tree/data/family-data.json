@@ -148,9 +148,9 @@
    "biography": "Charles was born in New York on 23 March 1930, the only child we know of for Max Bolnick and Florence Gross. In the 1940 census he was ten, living with his parents on East 3rd Street in Brooklyn, where his father worked as a beautician.\n\nHe married Beverly Stone, whose family lived a few miles away on Avenue P. Later records place him in Colorado around 1993 and then in Florida. He died in Fort Lauderdale on 18 September 2009, aged 79, and is buried in the Garden of Jacob at Star of David Memorial Gardens in North Lauderdale, near his parents.",
    "notes": "",
    "leads": [
-    "A Brooklyn marriage license for Charles Bolnick and Beverly Stone in 1952 (license 6200, per agy).",
-    "Telephone directories list a Chas Bolnick at 2070 20th Lane, Brooklyn, in 1953 to 1955 (per Codex).",
-    "The family lived in Glen Cove, Long Island, before moving to the Denver area (per agy)."
+    "A Brooklyn marriage license for Charles Bolnick and Beverly Stone in 1952 (license 6200, per another researcher's tree).",
+    "Telephone directories list a Chas Bolnick at 2070 20th Lane, Brooklyn, in 1953 to 1955 (per a second reading).",
+    "The family lived in Glen Cove, Long Island, before moving to the Denver area (per another researcher's tree)."
    ]
   },
   "rubinBolnick": {
@@ -216,7 +216,7 @@
      "sources": [
       "S009"
      ],
-     "notes": "Last residence on the 1900 manifest: indexed 'Yelwann'; read 'Gelwan' (Claude) or 'Janow' (blind reader). Unresolved.",
+     "notes": "Last residence on the 1900 manifest: indexed 'Yelwann'; read 'Gelwan' (the first reading) or 'Janow' (a second reading). Unresolved.",
      "kind": "residence",
      "confidence": "probable"
     },
@@ -252,7 +252,7 @@
      "sources": [
       "S72"
      ],
-     "notes": "Manifest (age 21, painter; blind reader: joiner; going to a cousin in Brooklyn) and the naturalization index (C77) give this date. The 1920 census gives immigration 1902",
+     "notes": "Manifest (age 21, painter; a second reading: joiner; going to a cousin in Brooklyn) and the naturalization index give this date. The 1920 census gives immigration 1902",
      "kind": "immigration",
      "confidence": "proven"
     },
@@ -288,7 +288,7 @@
      "sources": [
       "S154"
      ],
-     "notes": "Julian-calendar date. Vilna Jewish marriage register 1900, no. 158; original read plus blind read (C289).",
+     "notes": "Julian-calendar date. Vilna Jewish marriage register 1900, no. 158; original read plus blind read.",
      "kind": "marriage",
      "confidence": "proven"
     },
@@ -354,7 +354,7 @@
    "notes": "b. 4 Dec 1879 Wilna, Russia (age evidence varies, 1876-1879); arr. New York 4 Dec 1900; painter; m. Ida (d. 1923), then Minnie Slatkowitz 1926; d. 8 Feb 1950 Brooklyn. Father Samuel (Shmuel). Merged with the duplicate import entry (b. 1876, d. 1950) on the 1942 draft card, the 1950 death index and the gravestone. Max's 1902 birth names the father 'Sylster'.",
    "leads": [
     "He was naturalized in New York in May 1906 (index only).",
-    "He worked as a printer in 1920 (per agy); other records call him a painter."
+    "He worked as a printer in 1920 (per another researcher's tree); other records call him a painter."
    ]
   },
   "idaBolnick": {
@@ -398,7 +398,7 @@
      "sources": [
       "S154"
      ],
-     "notes": "Julian-calendar date. Vilna Jewish marriage register 1900, no. 158; original read plus blind read (C289).",
+     "notes": "Julian-calendar date. Vilna Jewish marriage register 1900, no. 158; original read plus blind read.",
      "kind": "marriage",
      "confidence": "proven"
     }
@@ -444,13 +444,13 @@
     "sources": [
      "S75"
     ],
-    "notes": "Headstone photograph. The memorial (C78) gives the Workmen's society plot, Path 43R, Row 45, Grave 3",
+    "notes": "Headstone photograph. The memorial gives the Workmen's society plot, Path 43R, Row 45, Grave 3",
     "kind": "burial",
     "confidence": "proven"
    },
    "occupation": null,
    "biography": "Ida, Chaya Gitel in Hebrew, was born around 22 August 1881 in the Russian Empire, the daughter of Eliyahu. She married Rubin Bolnick in Vilna in March 1900 and followed him to New York, arriving on the Rijndam from Rotterdam on 21 October 1901 to join her husband.\n\nShe raised her children in Manhattan. She died at home at 1593 Madison Avenue on 23 August 1923, the day after her 42nd birthday, and was buried at Mount Zion Cemetery in Maspeth, Queens. A porcelain portrait of her is set into her headstone.",
-   "notes": "Maiden surname: Strashunsky is the preferred but unresolved reading of the 1923 certificate (Claude; FamilySearch's index of the same certificate agrees; the blind reader read Anoshinsky). Other spellings: Strass (1928), Stra-/Stwa-linski (1902). Hebrew name Chaya Gitel, daughter of Eliyahu (headstone). Married Rubin Bolnick in Vilna on 21 Mar 1900 as Khaya Eliyashevna Stripunskaya (original register read, C289), which gives a fourth surname form.",
+   "notes": "Maiden surname: Strashunsky is the preferred but unresolved reading of the 1923 certificate (the first reading; FamilySearch's index of the same certificate agrees; a second reading read Anoshinsky). Other spellings: Strass (1928), Stra-/Stwa-linski (1902). Hebrew name Chaya Gitel, daughter of Eliyahu (headstone). Married Rubin Bolnick in Vilna on 21 Mar 1900 as Khaya Eliyashevna Stripunskaya (original register read), which gives a fourth surname form.",
    "leads": [
     "Her maiden name is read as Strashunsky on her death certificate; other records spell it differently."
    ]
@@ -612,7 +612,7 @@
    "biography": "Flora Gross was born at 334 East 11th Street in Manhattan on 13 December 1904, a younger daughter of Jacob Gross and Lena Bleier, Hungarian Jewish immigrants. The family soon moved to Brooklyn, where the censuses of 1910 to 1925 find her at home with her mother and siblings. Her father, a metal polisher, died of lead poisoning in 1917 when she was twelve.\n\nShe married Max Bolnick in June 1928. Their son Charles was born in 1930, and in 1940 Flora's widowed mother Lena lived with them. Flora died in Denver in January 1996 and is buried beside Max in North Lauderdale, Florida.",
    "notes": "",
    "leads": [
-    "In 1910 her father polished gold and her brother Samuel, 15, worked as an office boy for goldsmiths (per Codex)."
+    "In 1910 her father polished gold and her brother Samuel, 15, worked as an office boy for goldsmiths (per a second reading)."
    ]
   },
   "beverlyStone": {
@@ -763,7 +763,7 @@
     "sources": [
      "S229"
     ],
-    "notes": "Gravesite register and obituary index (S230) agree on 28 Mar; the imported 27 Mar is a day early.",
+    "notes": "Gravesite register and obituary index agree on 28 Mar; the imported 27 Mar is a day early.",
     "kind": "death",
     "confidence": "proven"
    },
@@ -783,9 +783,9 @@
    "biography": "John Andrew Pfriender was born in Queens on 4 September 1928, the oldest child of Andrew Pfriender and Genevieve Reissman. He grew up in Middle Village with his grandparents Joseph and Anna in the same house. In 1940 the family lived at 72-48 66th Drive, and in 1950 on 79th Place.\n\nAt 21, in April 1950, John was working as a commercial artist in advertising. That same spring he married Nina Pileri, who lived a few blocks away with her mother and stepfather.\n\nHe served in the US Army in the Korean War and left as a corporal. John and Nina raised their family in Jericho, Long Island. He died there on 28 March 2017, aged 88, and was buried with military honors at Calverton National Cemetery on 6 April.",
    "notes": "",
    "leads": [
-    "His obituary describes him as a promotions executive for Family Circle and the New York Times Magazine Group (per Codex and agy; obituary text not read by Claude).",
+    "His obituary describes him as a promotions executive for Family Circle and the New York Times Magazine Group (per other researchers' trees; obituary text not read by the first reading).",
     "His Korean service was with the 25th Infantry Division, 21st Anti-Aircraft Artillery Automatic Weapons Battalion, 1952-53 (family memorial card).",
-    "He served in the New York National Guard (Troop C, 101st Mechanized Cavalry) from 1948 (per agy).",
+    "He served in the New York National Guard (Troop C, 101st Mechanized Cavalry) from 1948 (per another researcher's tree).",
     "A John A. Pfriender of Jericho patented a folding cat house in 1985."
    ]
   },
@@ -916,7 +916,7 @@
     "sources": [
      "S44"
     ],
-    "notes": "Hungary on 1893 and 1904 births and 1910 census; Russia on his 1941 death; the 1941 'Russia' was another man (C257); Another record gives abt 1869",
+    "notes": "Hungary on 1893 and 1904 births and 1910 census; Russia on his 1941 death; the 1941 'Russia' was another man; Another record gives abt 1869",
     "kind": "birth",
     "confidence": "proven"
    },
@@ -940,13 +940,13 @@
     "sources": [
      "S141"
     ],
-    "notes": "Per his death certificate. The cemetery index has a Jacob Gross at 1-D-11-6-4 (New York Lodge #40, date not shown), next to Lena Gross d. 1951. That this grave is his is possible, not confirmed (C263).",
+    "notes": "Per his death certificate. The cemetery index has a Jacob Gross at 1-D-11-6-4 (New York Lodge #40, date not shown), next to Lena Gross d. 1951. That this grave is his is possible, not confirmed.",
     "kind": "burial",
     "confidence": "proven"
    },
    "occupation": null,
    "biography": "Jacob Gross was born in Hungary on 23 November 1868 and came to New York on 19 July 1890. He married Lena Bleier, and the family went back and forth across the Atlantic for a time: their daughter Frida was born in Czeke, Hungary, in 1901, and Lena came back with the children in 1903.\n\nJacob was naturalized in Brooklyn in 1906. He worked as a metal polisher, and in 1910 polished gold for goldsmiths. He died at 389 Atkins Avenue in Brooklyn on 20 November 1917, of pneumonia following chronic lead poisoning from his work. He was buried at Mount Carmel Cemetery.",
-   "notes": "The 1941 Brooklyn death (D-K-1941-0010408) once attached here belongs to another Jacob Gross, b. Russia, of 108 Hopkins St, whose wife Lena was b. Austria (1940 census, C257). His own death is D-K-1917-0022487: 20 Nov 1917 at 389 Atkins Ave, the address his daughter Celia gave in May 1916 (C260). Naturalized 21 Sep 1906 in Brooklyn (C261), b. 23 Nov 1868 Austria, arrived 19 Jul 1890.",
+   "notes": "The 1941 Brooklyn death (D-K-1941-0010408) once attached here belongs to another Jacob Gross, b. Russia, of 108 Hopkins St, whose wife Lena was b. Austria (1940 census). His own death is D-K-1917-0022487: 20 Nov 1917 at 389 Atkins Ave, the address his daughter Celia gave in May 1916. Naturalized 21 Sep 1906 in Brooklyn, b. 23 Nov 1868 Austria, arrived 19 Jul 1890.",
    "leads": []
   },
   "lenaBleierOr": {
@@ -1096,7 +1096,7 @@
      "sources": [
       "S98"
      ],
-     "notes": "First marriage, to Julius (Harry) Brull. Identity with Lena Gross rests on matching age, Hungarian birth, maiden name, Stanton St addresses, and the child count on Cecilie's 1893 birth (C163).",
+     "notes": "First marriage, to Julius (Harry) Brull. Identity with Lena Gross rests on matching age, Hungarian birth, maiden name, Stanton St addresses, and the child count on Cecilie's 1893 birth.",
      "kind": "marriage",
      "confidence": "probable"
     },
@@ -1157,7 +1157,7 @@
     "sources": [
      "S143"
     ],
-    "notes": "Mount Carmel Cemetery interment index: Lena Gross, d. 6 Feb 1951, Section 1, Block D, Map 11, Line 6, Grave 5, New York Lodge #40, next to a Jacob Gross in grave 4 (same society, death date not shown). Our Jacob was buried at Mount Carmel on 20 Nov 1917. Not yet confirmed by a death certificate (C263).",
+    "notes": "Mount Carmel Cemetery interment index: Lena Gross, d. 6 Feb 1951, Section 1, Block D, Map 11, Line 6, Grave 5, New York Lodge #40, next to a Jacob Gross in grave 4 (same society, death date not shown). Our Jacob was buried at Mount Carmel on 20 Nov 1917. Not yet confirmed by a death certificate.",
     "kind": "death",
     "confidence": "lead"
    },
@@ -1175,7 +1175,7 @@
    },
    "occupation": null,
    "biography": "Lena Bleier was born around 1871 in Hungary, probably in Czeke in Zemplen county. She was widowed in 1917 and raised her younger children in Brooklyn as head of the household through the 1920s.\n\nIn 1940 she lived with her daughter Flora and Max Bolnick, and in 1950 with her daughter Celia Fisher on Avenue J.",
-   "notes": "Widowed by Jan 1920 (1920, 1930, 1940 censuses); the Lena Gross who was informant for a Jacob Gross's death in 1941 was another woman, b. Austria (C257). Likely the Lena Bleier (b. ~1873 Hungary, daughter of Herman Bleier and Regi Keller) who married Julius/Harry Brull in 1889 and had Davis (1890) and Fany (1892) before marrying Jacob Gross. The tree's March 1904 death belonged to another Lena Gross: she bore Flora in Dec 1904.",
+   "notes": "Widowed by Jan 1920 (1920, 1930, 1940 censuses); the Lena Gross who was informant for a Jacob Gross's death in 1941 was another woman, b. Austria. Likely the Lena Bleier (b. ~1873 Hungary, daughter of Herman Bleier and Regi Keller) who married Julius/Harry Brull in 1889 and had Davis (1890) and Fany (1892) before marrying Jacob Gross. The tree's March 1904 death belonged to another Lena Gross: she bore Flora in Dec 1904.",
    "leads": [
     "She probably married Julius Brull in Manhattan in 1889, before Jacob.",
     "She probably died on 6 February 1951 and is buried at Mount Carmel Cemetery beside a Jacob Gross."
@@ -1319,9 +1319,9 @@
    "biography": "Andrew Pfriender was born on Troutman Street in Brooklyn on 15 April 1909, the son of Joseph Pfriender, a machinist, and Anna Holler, who had come from Baden as a small child. The family moved to Middle Village in Queens in the 1920s.\n\nHe married Genevieve Reissman at the Church of the Holy Child Jesus in Queens on 19 February 1928, when both were eighteen. Their son John was born that September. The young couple lived in his parents' house on 66th Drive, and later his parents lived with them. In 1950 Andrew ran his own gardening business.\n\nAndrew and Genevieve retired to Loch Sheldrake in the Catskills. He died in January 1987.\n\nThe Chat, a Queens society paper, covered the wedding at Holy Child Jesus in Richmond Hill. Genevieve wore white satin and tulle with a veil of duchess lace held by a coronet of orange blossoms, and carried calla lilies. Her cousin Joseph Bayer gave her away and stood as best man. After a wedding supper at Trommers' in Brooklyn the couple left on a trip to the South, then settled in Richmond Hill.",
    "notes": "",
    "leads": [
-    "In 1940 he worked for the New York City Parks Department; his draft card describes him as 5 feet 11, 210 pounds, with blue eyes (per agy).",
-    "A wedding report in The Chat (Brooklyn) describes Genevieve's white satin gown and a reception at Trommers' (per agy).",
-    "In retirement he made folk art from found materials, later written about by the painter Ken Buhler (per Codex; identification likely, not confirmed).",
+    "In 1940 he worked for the New York City Parks Department; his draft card describes him as 5 feet 11, 210 pounds, with blue eyes (per another researcher's tree).",
+    "A wedding report in The Chat (Brooklyn) describes Genevieve's white satin gown and a reception at Trommers' (per another researcher's tree).",
+    "In retirement he made folk art from found materials, later written about by the painter Ken Buhler (per a second reading; identification likely, not confirmed).",
     "Joseph Bayer, called Genevieve's cousin in the 1928 wedding notice, also witnessed the marriage. An Andrew Bayer witnessed the Pfriender-Holler wedding in 1908, so the Bayer tie may run through the Pfriender side instead. Not yet traced."
    ]
   },
@@ -1408,7 +1408,7 @@
     "sources": [
      "S112"
     ],
-    "notes": "Born Genevieve Bering (B-K-1909-0015146); Codex blind read agrees.",
+    "notes": "Born Genevieve Bering (B-K-1909-0015146); a second reading blind read agrees.",
     "kind": "birth",
     "confidence": "proven"
    },
@@ -1429,7 +1429,7 @@
    "biography": "Genevieve was born Genevieve Bering at 227 Stanhope Street in Brooklyn on 8 May 1909. Her father William, a wagon driver, died of tuberculosis when she was thirteen months old. Her mother Jennie later married Arthur Reissman, and Genevieve grew up under his surname.\n\nShe married Andrew Pfriender in February 1928. In 1950 she was making sweaters in a knitting mill while raising her children in Middle Village. She died in Loch Sheldrake in May 1987, a few months after Andrew.\n\nThe Chat, a Queens society paper, covered the wedding at Holy Child Jesus in Richmond Hill. Genevieve wore white satin and tulle with a veil of duchess lace held by a coronet of orange blossoms, and carried calla lilies. Her cousin Joseph Bayer gave her away and stood as best man. After a wedding supper at Trommers' in Brooklyn the couple left on a trip to the South, then settled in Richmond Hill.",
    "notes": "",
    "leads": [
-    "In 1940 she worked as a mender (per agy).",
+    "In 1940 she worked as a mender (per another researcher's tree).",
     "Joseph Bayer, called Genevieve's cousin in the 1928 wedding notice, also witnessed the marriage. An Andrew Bayer witnessed the Pfriender-Holler wedding in 1908, so the Bayer tie may run through the Pfriender side instead. Not yet traced."
    ]
   },
@@ -1584,8 +1584,8 @@
    "biography": "Joseph Pfriender was born in New York on 19 July 1887, the son of Stephan Pfriender, a baker from Wurttemberg, and Ida. He married Anna Holler at St. Leonard's Church in Brooklyn on 21 November 1908. He worked as a machinist.\n\nIn the 1920s the family moved from Brooklyn to Middle Village, Queens, living on 66th Drive by 1935. In old age he and Anna lived with their son Andrew's family on 79th Place.",
    "notes": "",
    "leads": [
-    "He worked at the Empire Switchboard Company (per agy).",
-    "He died in Huntington, Long Island, on 20 April 1961 (per agy)."
+    "He worked at the Empire Switchboard Company (per another researcher's tree).",
+    "He died in Huntington, Long Island, on 20 April 1961 (per another researcher's tree)."
    ]
   },
   "annaPfriender": {
@@ -1848,8 +1848,8 @@
    "biography": "Francesca was born on Via Cavour in Campobello di Mazara, Sicily, on 30 January 1909, the daughter of Gioacchino La Rosa and Domenica Indelicato. At five she sailed with her parents from Palermo on the Hamburg, arriving in New York on 13 May 1914.\n\nShe married Andrew Pileri in Brooklyn. Their only child, Nina, was born on 30 January 1930, Francesca's 21st birthday. In 1936 she lived at 256 Heyward Street and filed her naturalization papers, signing the photograph that survives on them.\n\nAfter her marriage to Andrew ended, she married Peter La Rosa, a musician. In 1950 they lived at 64-71 82nd Street in Middle Village with Nina and Francesca's mother Domenica. She died in July 1993.",
    "notes": "The tree's 1910, 1915 and 1930 census entries were an adult Frances La Rosa (b. ~1885); events and citations detached.",
    "leads": [
-    "She married Peter La Rosa in June 1944 and worked as a dressmaker (per Codex).",
-    "She died in Mineola on 16 July 1993 (per agy)."
+    "She married Peter La Rosa in June 1944 and worked as a dressmaker (per a second reading).",
+    "She died in Mineola on 16 July 1993 (per another researcher's tree)."
    ]
   },
   "lawrenceHowardBolnick": {
@@ -1943,7 +1943,7 @@
     "sources": [
      "S108"
     ],
-    "notes": "Born 1 pm at Via Sabbionara 37, San Biagio (Sobborgo Saffi), Ravenna, as Andrea Baroncelli, natural son of Giuseppa Baroncelli; birth act 46/1904 (S110), declared 27 Jan by his mother; legitimated by the 19 Apr 1906 marriage (margin note). US records give 21 Jan 1904.",
+    "notes": "Born 1 pm at Via Sabbionara 37, San Biagio (Sobborgo Saffi), Ravenna, as Andrea Baroncelli, natural son of Giuseppa Baroncelli; birth act 46/1904, declared 27 Jan by his mother; legitimated by the 19 Apr 1906 marriage (margin note). US records give 21 Jan 1904.",
     "kind": "birth",
     "confidence": "proven"
    },
@@ -1964,7 +1964,7 @@
    "biography": "Andrew was born Andrea Baroncelli in Ravenna, Italy, on 23 January 1904, the son of Giuseppa Baroncelli. When his mother married Giuseppe Pileri in 1906, Giuseppe declared Andrea his son, and he took the Pileri name. The family later moved to Giuseppe's home town of Parco, near Palermo.\n\nAt seventeen he sailed alone from Palermo on the Argentina and arrived in New York on 24 January 1921. He married Francesca La Rosa in Brooklyn, and their daughter Nina was born in 1930. Andrew made chandeliers, and in 1942 he worked for the Globe Lighting Company in Brooklyn.\n\nHe and Francesca separated. By 1950 Andrew had remarried and was living in Hempstead, Long Island, working as a tool and die maker. He died in Elmont in October 1991.",
    "notes": "",
    "leads": [
-    "He later ran his own machine shop on Lehrer Avenue (per agy).",
+    "He later ran his own machine shop on Lehrer Avenue (per another researcher's tree).",
     "Brooklyn issued a marriage license to Andrew and Francesca on 21 August 1928; both of their naturalization papers give the wedding as 27 April 1929."
    ]
   },
@@ -2007,7 +2007,7 @@
      "sources": [
       "S48"
      ],
-     "notes": "Ferdinando Palasciano from Naples. Arrival year read 1901 by the blind reader; 1921 per the residence clause, the 1921 passenger index and the 1930 census",
+     "notes": "Ferdinando Palasciano from Naples. Arrival year read 1901 by a second reading; 1921 per the residence clause, the 1921 passenger index and the 1930 census",
      "kind": "immigration",
      "confidence": "proven"
     },
@@ -2143,7 +2143,7 @@
    "biography": "Giuseppa Maria Francesca Baroncelli was born on Via Sabbionara in the San Biagio quarter of Ravenna on 1 March 1885, the daughter of Gaetano Baroncelli and Giulia Vernocchi. Her son Andrea was born in 1904, and she married Giuseppe Pileri in 1906. They had two more children, Alfredo, who died as a baby, and Gaetana.\n\nShe arrived in New York on the Pesaro from Naples on 20 July 1921 with eleven-year-old Gaetana. In 1950 she and Giuseppe lived in Elmont, Long Island.",
    "notes": "Born Giuseppa Maria Francesca Baroncelli at San Biagio, Ravenna, 1 Mar 1885, daughter of Gaetano Baroncelli and Giulia Vernocchi. Mother of Andrea (b. 1904 under her name, legitimated at her marriage) and married Giuseppe Pileri of Parco at Ravenna 19 Apr 1906; children Alfredo (1907, died an infant) and Gaetana (1909-1927). Arrived New York 20 Jul 1921 with Gaetana.",
    "leads": [
-    "Gaetana died in Manhattan in April 1927, aged 18 (per agy).",
+    "Gaetana died in Manhattan in April 1927, aged 18 (per another researcher's tree).",
     "She died in Nassau County in February 1982, aged 96 (index only)."
    ]
   },
@@ -2215,7 +2215,7 @@
    "biography": "Domenica Indelicato was born in Campobello di Mazara around 1875 to 1879. She married Gioacchino La Rosa in 1899 and came to New York with him and their daughter in 1914. In 1950, aged 71, she lived with her daughter Frances in Middle Village.",
    "notes": "",
    "leads": [
-    "Her brother Angelo was waiting for them in Brooklyn (per Codex's reading of the manifest)."
+    "Her brother Angelo was waiting for them in Brooklyn (per a second reading's reading of the manifest)."
    ]
   },
   "maxBolnick": {
@@ -2317,8 +2317,8 @@
    "biography": "Max was born at 53 Rutgers Street on Manhattan's Lower East Side on 27 December 1902, the oldest son of Rubin Bolnick and Ida, immigrants from the Vilna region. His mother died when he was 20.\n\nOn 17 June 1928 he married Florence \"Flora\" Gross at the Hotel St. George in Brooklyn. Max made his living in the beauty trade. The 1940 census calls him a beautician, and in February 1942 his draft card gives his employer as the Emerald Beauty Shop in Manhattan. The card describes him as 5 feet 7, 170 pounds, with brown eyes and black hair.\n\nMax died in Denver on 9 January 1994, aged 91. He shares a headstone with Flora in North Lauderdale, Florida, inscribed \"Beloved husband, father, grandfather, great-grandfather.\"",
    "notes": "",
    "leads": [
-    "In 1920, aged 17, he worked in a broker's office (per agy).",
-    "He was already a hairdresser when he married in 1928 (per Codex)."
+    "In 1920, aged 17, he worked in a broker's office (per another researcher's tree).",
+    "He was already a hairdresser when he married in 1928 (per a second reading)."
    ]
   },
   "giacomoLaRosa": {
@@ -2545,8 +2545,8 @@
    "biography": "Joe Stone was born at 19 Boerum Street in Brooklyn on 17 January 1902, probably the son of Max Stone, a restaurant waiter, and Annie Cohn. He married Rose Herman in Brooklyn in January 1927.\n\nJoe earned his living behind the wheel. In 1930 he and Rose lived at 1320 East 9th Street with their first daughter, and Joe drove for a taxi company, as did Rose's brother Murray in the same building. By 1940 the family rented at 479 Warwick Street. In February 1942 Joe ran his own candy store at 7017 18th Avenue. In 1950 he was driving a taxicab again, living at 380 Avenue P.\n\nHe died in Brooklyn in July 1977.",
    "notes": "The tree's 21 Apr 1944 death was Joseph J. Stone (wife Elsie, Irish parents), a different man. Ours was alive in 1950.",
    "leads": [
-    "In 1940 he worked as a truckman, and in 1950 drove a cab 60 hours a week (per agy).",
-    "A second marriage record for Joseph and Rose is dated 9 April 1927 and names a rabbi (per Codex)."
+    "In 1940 he worked as a truckman, and in 1950 drove a cab 60 hours a week (per another researcher's tree).",
+    "A second marriage record for Joseph and Rose is dated 9 April 1927 and names a rabbi (per a second reading)."
    ]
   },
   "roseHerman": {
@@ -2723,7 +2723,7 @@
    "biography": "Rose was born on the Lower East Side of Manhattan on 12 November 1899, one of twins born to Hill Herman, a cloak maker, and his wife Annie. She was registered as Beckie; in 1966 the certificate was amended to Rose. Her twin brother Bennie died the next summer. Her later records give her age as if she were born around 1903.\n\nShe grew up in Brooklyn, around Siegel Street, while her father ran a clothing and cloak business. Her father died in 1919. In January 1927 she married Joseph Stone, a chauffeur. They raised two daughters in Brooklyn, living on East 9th Street in 1930, Warwick Street in 1940 and Avenue P in 1950.",
    "notes": "Father's name on the 1927 marriage starts with H (Hirsch/Hillel/Herbert); unread. The tree's Hil Herman and 1910 census were Solomon Berman's household, and the 1903 Manhattan birth was a different Rosie: both detached. 1925 census house number 3064 matches her 1927 address.",
    "leads": [
-    "She worked as a stenographer in 1925 (per Codex)."
+    "She worked as a stenographer in 1925 (per a second reading)."
    ]
   },
   "annaHerman": {
@@ -2815,7 +2815,7 @@
      "sources": [
       "S94"
      ],
-     "notes": "Maiden name on twins' birth certificate: Tcharka/Tchaika (Codex: Scharka).",
+     "notes": "Maiden name on twins' birth certificate: Tcharka/Tchaika (a second reading: Scharka).",
      "kind": "record",
      "confidence": "proven"
     },
@@ -2858,7 +2858,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Annie was born in Russia around 1867 and came to New York around 1885. She married Hil Herman and gave birth to ten children, six of whom were living in 1910. Widowed in 1919, she ran the household on Siegel Street in Brooklyn and owned the home. She could not read or write and signed the probate papers with her mark.",
-   "notes": "Birth in Warsaw and 1910 residence came from Solomon Berman's census entry (wrong family); removed. Maiden name Finkelstein from her daughter Rose's 1927 marriage certificate. Maiden name conflict: Finkelstein on Rose's 1927 marriage; Ch[e/a]rycho on the 1904 Morris birth (S85); Chernik on the 1923 Sam marriage (S88); Tcharka on a 1899 Manhattan birth index (unread); Charkey in six Ancestry member trees (unsourced). Four of five point to a Ch-/Tch- name (C147). C154: twins' 1899 birth certificate gives Tcharka/Tchaika (Codex Scharka). C155: 10 children born, 6 living in 1910.",
+   "notes": "Birth in Warsaw and 1910 residence came from Solomon Berman's census entry (wrong family); removed. Maiden name Finkelstein from her daughter Rose's 1927 marriage certificate. Maiden name conflict: Finkelstein on Rose's 1927 marriage; Ch[e/a]rycho on the 1904 Morris birth; Chernik on the 1923 Sam marriage; Tcharka on a 1899 Manhattan birth index (unread); Charkey in six Ancestry member trees (unsourced). Four of five point to a Ch-/Tch- name. twins' 1899 birth certificate gives Tcharka/Tchaika (a second reading Scharka). 10 children born, 6 living in 1910.",
    "leads": [
     "Her maiden name is uncertain: Finkelstein on Rose's 1927 marriage, but Tcharka or a similar name on three other records."
    ]
@@ -2974,14 +2974,14 @@
     "sources": [
      "S86"
     ],
-    "notes": "Candidate: death certificate of a Hill Herman, married, 52, merchant, b. Russia, son of Hyman and Florence, of 2599 Atlantic Ave, buried Bayside Cemetery. Fits name and timing; not yet tied to Anna (C142). Upgraded C149: the 1905 census lists him as Hill Hyman (his father's name on this certificate), a merchant then as in 1919; age fits (40 in 1905, 52 in 1919). C153: son Benjamin (1900) also buried at Bayside. C252: his estate file (S138) ties this Hill Herman (d. 26 Oct 1919, business at 2599 Atlantic Ave) to widow Annie at 118 Siegel St and children Sam, Morris, Jennie, Rosie and Flora.; Another record gives before 1920",
+    "notes": "Candidate: death certificate of a Hill Herman, married, 52, merchant, b. Russia, son of Hyman and Florence, of 2599 Atlantic Ave, buried Bayside Cemetery. Fits name and timing; not yet tied to Anna. Upgraded the 1905 census lists him as Hill Hyman (his father's name on this certificate), a merchant then as in 1919; age fits (40 in 1905, 52 in 1919). son Benjamin (1900) also buried at Bayside. his estate file ties this Hill Herman (d. 26 Oct 1919, business at 2599 Atlantic Ave) to widow Annie at 118 Siegel St and children Sam, Morris, Jennie, Rosie and Flora.; Another record gives before 1920",
     "kind": "death",
     "confidence": "proven"
    },
    "burial": null,
    "occupation": null,
    "biography": "Chiel, known as Hil, Herman was born in Russian Poland around May 1867 and came to New York around 1886. He started as a cloak maker on the Lower East Side and by 1900 kept a clothing store in Brooklyn; census takers often wrote his name as Hill Hyman.\n\nHe died at Methodist Episcopal Hospital in Brooklyn on 26 October 1919, aged 52, a merchant with a business at 2599 Atlantic Avenue. His will left his estate to his widow Annie.",
-   "notes": "Father of Rose and Murray Herman. His son Murray's 1927 marriage certificate names him Chiel (a Yiddish form of Yechiel, often shortened to Hil), with mother Anna and the family address 3064 E. 6th St. Anna was a widow by 1920, so he died before then. The old tree's 1858 Warsaw birth and 1910 census came from a different family (Solomon Berman) and are not his. His 1919 estate file (S138) names his widow Annie Herman of 118 Siegel St as executrix, and Sam, Morris L., Jennie, Rosie and Flora Herman and Rachel Finkelstein as interested parties. The probate petition says he lived and died at 2599 Atlantic Ave (his death certificate gives Methodist Episcopal Hospital as the place of death). His will was dated 27 Apr 1918, with a codicil of 18 Oct 1919 witnessed by, among others, Joseph Finkelstein, Beny Herman and Joe Herman; the codicil names his brother Baruch Herman. The probate petition names two brothers, Benjamin M. Herman of 214 Meserole St, Brooklyn, and Joseph H. Herman of West 33rd St, Coney Island (the codicil's 'Baruch' is probably Benjamin's Hebrew name; 'Beny Herman' and 'Joe Herman' witnessed the codicil).",
+   "notes": "Father of Rose and Murray Herman. His son Murray's 1927 marriage certificate names him Chiel (a Yiddish form of Yechiel, often shortened to Hil), with mother Anna and the family address 3064 E. 6th St. Anna was a widow by 1920, so he died before then. The old tree's 1858 Warsaw birth and 1910 census came from a different family (Solomon Berman) and are not his. His 1919 estate file names his widow Annie Herman of 118 Siegel St as executrix, and Sam, Morris L., Jennie, Rosie and Flora Herman and Rachel Finkelstein as interested parties. The probate petition says he lived and died at 2599 Atlantic Ave (his death certificate gives Methodist Episcopal Hospital as the place of death). His will was dated 27 Apr 1918, with a codicil of 18 Oct 1919 witnessed by, among others, Joseph Finkelstein, Beny Herman and Joe Herman; the codicil names his brother Baruch Herman. The probate petition names two brothers, Benjamin M. Herman of 214 Meserole St, Brooklyn, and Joseph H. Herman of West 33rd St, Coney Island (the codicil's 'Baruch' is probably Benjamin's Hebrew name; 'Beny Herman' and 'Joe Herman' witnessed the codicil).",
    "leads": []
   },
   "stephanPfriender": {
@@ -2997,7 +2997,7 @@
      "caption": "Death notice, February 1930",
      "title": "Death notice, February 1930",
      "story": "Stephen Pfriender died on Sunday, 2 February 1930, aged 75, at home at 7124 Juniper Valley Road, Middle Village. The notice names his children Henry, William and Joseph Pfriender, Edith Keller, Martha Schweizer and Bertha Denninger. He was buried in the Lutheran Cemetery.",
-     "credit": "Brooklyn newspaper death notice, February 1930 (clipping from the agy archive; publication title per agy, not re-checked). Published 1930, public domain.",
+     "credit": "Brooklyn newspaper death notice, February 1930 (clipping from another researcher's archive; publication title per another researcher's tree, not yet checked against the original). Published 1930, public domain.",
      "type": "newspaper",
      "confidence": "probable"
     },
@@ -3080,7 +3080,7 @@
    "biography": "Stephan Pfriender was baptised in Aixheim, Wurttemberg, on 19 December 1854, into a family the parish books trace in that village back to the early 1700s. He emigrated to New York as a young man and married Ida in Manhattan in August 1880.\n\nHe was a baker in Brooklyn: the 1897 city directory lists him at 560 Third Avenue, an address that stayed a bakery under other owners for the next decade. He died at home at 7124 Juniper Valley Road, Middle Village, on 2 February 1930, aged 75, survived by six children including Joseph, and was buried in the Lutheran Cemetery.",
    "notes": "",
    "leads": [
-    "He left Aixheim in 1873, at 18 (per agy)."
+    "He left Aixheim in 1873, at 18 (per another researcher's tree)."
    ]
   },
   "idaMaier": {
@@ -3262,7 +3262,7 @@
    "status": "deceased",
    "variants": [],
    "birth": {
-    "date": "Jul 1788 (6th, Codex 8th)",
+    "date": "Jul 1788 (6th, a second reading 8th)",
     "place": "Aixheim, Württemberg, Germany",
     "lat": 48.1,
     "lng": 8.73,
@@ -3276,7 +3276,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "Born on Jul 1788 (6th, Codex 8th) in Aixheim, Württemberg, Germany.",
+   "biography": "Born on Jul 1788 (6th, a second reading 8th) in Aixheim, Württemberg, Germany.",
    "notes": ""
   },
   "jakobPfriender1744": {
@@ -3296,7 +3296,7 @@
      "sources": [
       "S162"
      ],
-     "notes": "To Agnes Pfrienderin. Original read (C316): betrothal 14 May, banns 16, 24 and 30 May 1768; the marriage day is not written. The index's 30 May is the last banns date. The family register (S179, C337) gives 15 May 1768 (C354).",
+     "notes": "To Agnes Pfrienderin. Original read: betrothal 14 May, banns 16, 24 and 30 May 1768; the marriage day is not written. The index's 30 May is the last banns date. The family register gives 15 May 1768.",
      "kind": "marriage",
      "confidence": "proven"
     },
@@ -3326,7 +3326,7 @@
     "sources": [
      "S161"
     ],
-    "notes": "Original read + blind read (C316).",
+    "notes": "Original read + blind read.",
     "kind": "baptism",
     "confidence": "proven"
    },
@@ -3367,7 +3367,7 @@
     "sources": [
      "S163"
     ],
-    "notes": "Identified by elimination (C317): two Aixheim Agnes Pfrienders (bapt. 1740 and 1749) were both married wives in 1774; Jakob's Agnes bore a child in Jan 1791, at 42 if born 1749 and 51 if born 1740. The cross on the 1749 entry is unexplained.",
+    "notes": "Identified by elimination: two Aixheim Agnes Pfrienders (bapt. 1740 and 1749) were both married wives in 1774; Jakob's Agnes bore a child in Jan 1791, at 42 if born 1749 and 51 if born 1740. The cross on the 1749 entry is unexplained.",
     "kind": "baptism",
     "confidence": "probable"
    },
@@ -3386,7 +3386,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Baptised on 14 Jan 1749 in Aixheim, Wuerttemberg, Germany (probable). Died on 4 Mar 1808 in Aixheim, Wuerttemberg.",
-   "notes": "Wife of Jakob Pfriender (m. 1768). Pfrienderin is her own surname: she was born a Pfriender, daughter of Conrad Pfriender and Maria Schneckenburger (likely, by elimination, C317)."
+   "notes": "Wife of Jakob Pfriender (m. 1768). Pfrienderin is her own surname: she was born a Pfriender, daughter of Conrad Pfriender and Maria Schneckenburger (likely, by elimination)."
   },
   "georgPfriender1709": {
    "id": "georgPfriender1709",
@@ -3405,7 +3405,7 @@
      "sources": [
       "S158"
      ],
-     "notes": "To Francisca Schneider; original read (C311), bachelor (H.J.)",
+     "notes": "To Francisca Schneider; original read, bachelor (H.J.)",
      "kind": "marriage",
      "confidence": "proven"
     }
@@ -3423,7 +3423,7 @@
     "sources": [
      "S157"
     ],
-    "notes": "Original read (C310). Only Georg Pfriender baptized in Aixheim Aug 1708-Jan 1716 (C312); books begin 1708, so an earlier-born Georg cannot be excluded.",
+    "notes": "Original read. Only Georg Pfriender baptized in Aixheim Aug 1708-Jan 1716; books begin 1708, so an earlier-born Georg cannot be excluded.",
     "kind": "baptism",
     "confidence": "probable"
    },
@@ -3449,7 +3449,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Francisca Schneider was the mother of Jakob Pfriender.",
    "notes": ""
   },
   "matthiasPfriender": {
@@ -3474,7 +3474,7 @@
     "sources": [
      "S160"
     ],
-    "notes": "'Mathias Pfriender pater Georgii Pfriender'; day 16 or 26 unresolved; wives Maria Schneckenburger and Agatha Lehmann noted above (Claude's reading only). C314.",
+    "notes": "'Mathias Pfriender pater Georgii Pfriender'; day 16 or 26 unresolved; wives Maria Schneckenburger and Agatha Lehmann noted above (the first reading's reading only).",
     "kind": "burial",
     "confidence": "probable"
    },
@@ -3504,7 +3504,7 @@
     "sources": [
      "S159"
     ],
-    "notes": "Burial list gives 'Matthias Pfriender' above her name (husband); no age. Fits the widower Matthias Pfriender's remarriage 12 Feb 1739 (C311). C313.",
+    "notes": "Burial list gives 'Matthias Pfriender' above her name (husband); no age. Fits the widower Matthias Pfriender's remarriage 12 Feb 1739.",
     "kind": "burial",
     "confidence": "probable"
    },
@@ -3541,7 +3541,7 @@
      "sources": [
       "S172"
      ],
-     "notes": "Day 20 (index) or 31 (Codex).",
+     "notes": "Day 20 (index) or 31 (a second reading).",
      "kind": "marriage",
      "confidence": "proven"
     }
@@ -3710,7 +3710,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Alexander Maier was the father of Ida Maier. Named Alexander Maier on the 1880 marriage and John Meyer on the 1928 death. Given name unresolved.",
    "notes": "Named Alexander Maier on the 1880 marriage and John Meyer on the 1928 death. Given name unresolved."
   },
   "christinaMetzger": {
@@ -3731,7 +3731,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Christina Metzger was the mother of Ida Maier.",
    "notes": ""
   },
   "rudolphHoller": {
@@ -4068,7 +4068,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Justina Sprang was the mother of Christian Holler. She was the daughter of Jacob Sprang and Catharina Richter.",
    "notes": ""
   },
   "michaelHoller": {
@@ -4121,7 +4121,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Anna Maria Galleer was the mother of Benedict Holler. She was the daughter of Mathiss Galleer and Maria Mertzwiler.",
    "notes": ""
   },
   "sebastianFleig": {
@@ -4341,7 +4341,7 @@
     "sources": [
      "S115"
     ],
-    "notes": "Brooklyn birth certificate for the unnamed first child of William Bering and Annie Strecker (S115); the 1900 census gives Jan 1884 and he is the eldest child (S118). Age at death implies ~5 Jan; the certificate is preferred. Day '13' read with some doubt.",
+    "notes": "Brooklyn birth certificate for the unnamed first child of William Bering and Annie Strecker; the 1900 census gives Jan 1884 and he is the eldest child. Age at death implies ~5 Jan; the certificate is preferred. Day '13' read with some doubt.",
     "kind": "birth",
     "confidence": "proven"
    },
@@ -4404,7 +4404,7 @@
     "sources": [
      "S96"
     ],
-    "notes": "Informant was her daughter Genevieve. A Manhattan birth return (S117) for Jennie Weiman, b. 20 Oct 1883 at 21 Forsyth St, daughter of John Weiman and Minnie Brennes, is very likely hers (C181); the 1908 marriage gives Brooklyn.",
+    "notes": "Informant was her daughter Genevieve. A Manhattan birth return for Jennie Weiman, b. 20 Oct 1883 at 21 Forsyth St, daughter of John Weiman and Minnie Brennes, is very likely hers; the 1908 marriage gives Brooklyn.",
     "kind": "birth",
     "confidence": "probable"
    },
@@ -4457,7 +4457,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Samuel Bolnick was the father of Rubin Bolnick. Rubin's father: Samuel on Rubin's 1926 marriage; Shmuel on Rubin's gravestone as transcribed by Find a Grave and JOWBR. Rubin reported birth in Wilna; Samuel's own place is not established.",
    "notes": "Rubin's father: Samuel on Rubin's 1926 marriage; Shmuel on Rubin's gravestone as transcribed by Find a Grave and JOWBR. Rubin reported birth in Wilna; Samuel's own place is not established."
   },
   "gitelBolnick": {
@@ -4477,7 +4477,7 @@
      "sources": [
       "S153"
      ],
-     "notes": "Mother of Ruvin in the 1878 Gelvonai birth register. Her patronymic is read as Iovnovna (Yona) by Claude and the index, and as Dov-ovna by the blind read: unsettled.",
+     "notes": "Mother of Ruvin in the 1878 Gelvonai birth register. Her patronymic is read as Iovnovna (Yona) by the first reading and the index, and as Dov-ovna by the blind read: unsettled.",
      "kind": "residence",
      "confidence": "proven"
     },
@@ -4489,7 +4489,7 @@
      "sources": [
       "S156"
      ],
-     "notes": "Second marriage, as a divorcee 'by her first husband Bolnik', to Borukh Leibovich Gopshtein of Mikhalishki. She was 25 (b. ~1857), of Podberezhe; maiden surname Tapuakh (reading uncertain). So she and Samuel Bolnik divorced between Rubin's birth (Mar 1878) and Aug 1882. Her father's name is unsettled: Yona (Claude, both sides; LitvakSIG index) vs Yakov or Moshe (blind reads).",
+     "notes": "Second marriage, as a divorcee 'by her first husband Bolnik', to Borukh Leibovich Gopshtein of Mikhalishki. She was 25 (b. ~1857), of Podberezhe; maiden surname Tapuakh (reading uncertain). So she and Samuel Bolnik divorced between Rubin's birth (Mar 1878) and Aug 1882. Her father's name is unsettled: Yona (the first reading, both sides; LitvakSIG index) vs Yakov or Moshe (blind reads).",
      "kind": "marriage",
      "confidence": "proven"
     }
@@ -4530,7 +4530,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Eli Strashunsky was the father of Ida Bolnick. Ida's father. 'Eli' on her death certificate (surname read Strashunsky or Anoshinsky; FamilySearch's index of the same certificate gives Strashunsky); 'Eliyahu' on her headstone. Surname unresolved.",
    "notes": "Ida's father. 'Eli' on her death certificate (surname read Strashunsky or Anoshinsky; FamilySearch's index of the same certificate gives Strashunsky); 'Eliyahu' on her headstone. Surname unresolved."
   },
   "miriamCohen": {
@@ -4552,7 +4552,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Miriam Cohen was the mother of Ida Bolnick.",
    "notes": ""
   },
   "maxStone": {
@@ -4596,7 +4596,7 @@
      "sources": [
       "S124"
      ],
-     "notes": "Waiter in a restaurant (C195).",
+     "notes": "Waiter in a restaurant.",
      "kind": "residence",
      "confidence": "proven"
     },
@@ -4624,7 +4624,7 @@
     "sources": [
      "S53"
     ],
-    "notes": "Apr 1871 on death certificate (C193).",
+    "notes": "Apr 1871 on death certificate.",
     "kind": "birth",
     "confidence": "proven"
    },
@@ -4636,7 +4636,7 @@
     "sources": [
      "S123"
     ],
-    "notes": "Waiter. Buried Mount Hebron Cemetery, 29 Apr 1938 (C193).",
+    "notes": "Waiter. Buried Mount Hebron Cemetery, 29 Apr 1938.",
     "kind": "death",
     "confidence": "proven"
    },
@@ -4674,7 +4674,7 @@
      "sources": [
       "S124"
      ],
-     "notes": "Wife of Max, 42, 23 years in US (C195).",
+     "notes": "Wife of Max, 42, 23 years in US.",
      "kind": "residence",
      "confidence": "proven"
     },
@@ -4686,7 +4686,7 @@
      "sources": [
       "S123"
      ],
-     "notes": "Informant (wife) on Max's death certificate (C193).",
+     "notes": "Informant (wife) on Max's death certificate.",
      "kind": "residence",
      "confidence": "proven"
     },
@@ -4698,7 +4698,7 @@
      "sources": [
       "S128"
      ],
-     "notes": "Widowed, 65, b. Russia, mother-in-law in her daughter Gussie Berman's household. Not in NYC death index through 1949 (C198).",
+     "notes": "Widowed, 65, b. Russia, mother-in-law in her daughter Gussie Berman's household. Not in NYC death index through 1949.",
      "kind": "residence",
      "confidence": "proven"
     },
@@ -4778,7 +4778,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Salomon Stone was the father of Max Stone.",
    "notes": ""
   },
   "esterCitrenberg": {
@@ -4800,7 +4800,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Ester Citrenberg was the mother of Max Stone.",
    "notes": ""
   },
   "benjaminCohn": {
@@ -4819,7 +4819,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Benjamin Cohn was the father of Annie Cohn.",
    "notes": ""
   },
   "gischeBlum": {
@@ -4838,7 +4838,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Gische Blum was the mother of Annie Cohn.",
    "notes": ""
   },
   "andreaPileri": {
@@ -4858,7 +4858,7 @@
      "sources": [
       "S171"
      ],
-     "notes": "Living (\"residente in Parco\") at his son Salvatore's marriage, act 39 of 1895 (C330). Codex agrees on Andrea and residence.",
+     "notes": "Living (\"residente in Parco\") at his son Salvatore's marriage, act 39 of 1895. an independent second reading agrees on Andrea and residence.",
      "kind": "residence",
      "confidence": "proven"
     },
@@ -4870,7 +4870,7 @@
      "sources": [
       "S170"
      ],
-     "notes": "Living (\"residente in Parco\") at his daughter Serafina's marriage (C329); he is \"fu Andrea\" by 19 Apr 1906 (C170). Not in the Parco 1902 death index.",
+     "notes": "Living (\"residente in Parco\") at his daughter Serafina's marriage; he is \"fu Andrea\" by 19 Apr 1906. Not in the Parco 1902 death index.",
      "kind": "residence",
      "confidence": "proven"
     }
@@ -4886,7 +4886,7 @@
     "sources": [
      "S170"
     ],
-    "notes": "From ages given for an Andrea Pileri, contadino of Parco, as witness 1889-1902 (FS full-text, C328); the witness is not tied to this Andrea by any document.",
+    "notes": "From ages given for an Andrea Pileri, contadino of Parco, as witness 1889-1902 (FS full-text); the witness is not tied to this Andrea by any document.",
     "kind": "birth",
     "confidence": "lead"
    },
@@ -4894,7 +4894,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Born about 1831-1839 in Parco, Palermo, Sicily, Italy (presumed) (lead).",
-   "notes": "Father of Giuseppe (Parco 1880 index) and, with Concetta Terranova, of Salvatore (1872), Giuseppa (1875) and Serafina (~1864) per the Parco indexes. Marriage date unknown (not found in 1855; Parco marriages 1846-1854 are not online); a marriage before ~1855 is suggested only by a Serafina b. ~1855 whose identity is uncertain. A witness of the same name, farmer of Parco, in Jan 1904 (age unreadable) is a lead only. Alive in Parco on 5 Jun 1899 (daughter Serafina's marriage, C329); dead by 19 Apr 1906; not in the 1902 Parco death index, so he died about 1903-1906."
+   "notes": "Father of Giuseppe (Parco 1880 index) and, with Concetta Terranova, of Salvatore (1872), Giuseppa (1875) and Serafina (~1864) per the Parco indexes. Marriage date unknown (not found in 1855; Parco marriages 1846-1854 are not online); a marriage before ~1855 is suggested only by a Serafina b. ~1855 whose identity is uncertain. A witness of the same name, farmer of Parco, in Jan 1904 (age unreadable) is a lead only. Alive in Parco on 5 Jun 1899 (daughter Serafina's marriage); dead by 19 Apr 1906; not in the 1902 Parco death index, so he died about 1903-1906."
   },
   "giovanniLaRosa": {
    "id": "giovanniLaRosa",
@@ -5084,7 +5084,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Gaspare La Rosa was the father of Gioachino La Rosa. Earliest La Rosa reached; named with his wife Epifania Corsa as Gioachino's parents in Gioachino's 1855 death index.",
    "notes": "Earliest La Rosa reached; named with his wife Epifania Corsa as Gioachino's parents in Gioachino's 1855 death index."
   },
   "epifaniaCorsa": {
@@ -5103,7 +5103,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Epifania Corsa was the mother of Gioachino La Rosa.",
    "notes": ""
   },
   "antoninoTamborello": {
@@ -5122,7 +5122,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Antonino Tamborello was the father of Marianna Tamburello.",
    "notes": ""
   },
   "vitaStallone": {
@@ -5141,7 +5141,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Vita Stallone was the mother of Marianna Tamburello.",
    "notes": ""
   },
   "vincenzoAgugliotta": {
@@ -5246,7 +5246,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Damiano Agugliotta was the father of Vincenzo Agugliotta.",
    "notes": ""
   },
   "giuseppaFerro": {
@@ -5265,7 +5265,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Giuseppa Ferro was the mother of Vincenzo Agugliotta.",
    "notes": ""
   },
   "vitoScirica": {
@@ -5537,7 +5537,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Pietro Indelicato was the father of Vincenzo Indelicato.",
    "notes": ""
   },
   "filippaTamburello": {
@@ -5556,7 +5556,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Filippa Tamburello was the mother of Vincenzo Indelicato.",
    "notes": ""
   },
   "giovanniGuccione": {
@@ -5575,7 +5575,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Giovanni Guccione was the father of Domenica Guccione.",
    "notes": ""
   },
   "antoninaMoceri": {
@@ -5594,7 +5594,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Antonina Moceri was the mother of Domenica Guccione.",
    "notes": ""
   },
   "concettaTerranova": {
@@ -5613,7 +5613,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Wife of Andrea Pileri of Parco; mother of Salvatore (1872) and Giuseppa (1875) per the birth indexes. Candidate mother of Giuseppe (1880): see the link note.",
    "notes": "Wife of Andrea Pileri of Parco; mother of Salvatore (1872) and Giuseppa (1875) per the birth indexes. Candidate mother of Giuseppe (1880): see the link note."
   },
   "giuseppeScirica": {
@@ -5632,7 +5632,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Giuseppe Scirica was the father of Vito Scirica.",
    "notes": ""
   },
   "annaCragara": {
@@ -5651,7 +5651,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Anna Cragara was the mother of Vito Scirica. Dead by 1840. Her surname is hard to read in the act (Cragara or Fragara).",
    "notes": "Dead by 1840. Her surname is hard to read in the act (Cragara or Fragara)."
   },
   "antoninoTortorici": {
@@ -5670,7 +5670,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Antonino Tortorici was the father of Rosa Zurturrici. Farmer of Menfi; dead by 1842.",
    "notes": "Farmer of Menfi; dead by 1842."
   },
   "catarinaVivona": {
@@ -5689,7 +5689,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Catarina Vivona was the mother of Rosa Zurturrici.",
    "notes": ""
   },
   "andreaAccardo": {
@@ -5818,7 +5818,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Antonino Accardo was the father of Andrea Accardo.",
    "notes": ""
   },
   "lauraGiorgio": {
@@ -5837,7 +5837,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Laura Giorgio was the mother of Andrea Accardo.",
    "notes": ""
   },
   "giuseppeGentile": {
@@ -5856,7 +5856,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Giuseppe Gentile was the father of Anna Gentile.",
    "notes": ""
   },
   "ninfaAccardo": {
@@ -5875,7 +5875,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Ninfa Accardo was the mother of Anna Gentile.",
    "notes": ""
   },
   "johnFinmann": {
@@ -5957,7 +5957,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Born on 17 Feb 1857 in Germany. Arrived about 1882 at New York. Married Minnie Brenneis on 11 Jul 1885 in New York City (Manhattan), by Rev. Chas. E. F. Berger. Died on 1 Aug 1924 at 1716 Himrod St, Ridgewood, Queens, New York.",
-   "notes": "Jennie's father. Johann Weinmann, b. 17 Feb 1857 in Baden (Schwetzingen?), machinist, son of Johann Weinmann and Gertrude Gaupp (1885 marriage, S137)."
+   "notes": "Jennie's father. Johann Weinmann, b. 17 Feb 1857 in Baden (Schwetzingen?), machinist, son of Johann Weinmann and Gertrude Gaupp (1885 marriage)."
   },
   "josephineBreineis": {
    "id": "josephineBreineis",
@@ -6010,7 +6010,7 @@
     "sources": [
      "S137"
     ],
-    "notes": "Marriage return: 26 next birthday on Jan 28 (1885); agrees with 24 in Oct 1883 (S117) and 30 in June 1889.",
+    "notes": "Marriage return: 26 next birthday on Jan 28 (1885); agrees with 24 in Oct 1883 and 30 in June 1889.",
     "kind": "birth",
     "confidence": "proven"
    },
@@ -6029,7 +6029,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Born on 28 Jan 1859 in Wagenschwend, Baden, Germany. Married John Weinmann on 11 Jul 1885 in New York City (Manhattan). Died on 23 Jun 1932 in Kings County Hospital, Brooklyn, New York (usual residence 1716 Himrod St, Ridgewood, Queens).",
-   "notes": "Jennie's mother. Minnie Brenneis, b. 28 Jan 1859 Wagenschwend, Baden, daughter of Andreas Brenneis and Catharine Fink [or Link] (1885 marriage, S137); d. 1932 Brooklyn."
+   "notes": "Jennie's mother. Minnie Brenneis, b. 28 Jan 1859 Wagenschwend, Baden, daughter of Andreas Brenneis and Catharine Fink [or Link] (1885 marriage); d. 1932 Brooklyn."
   },
   "hermanBleier": {
    "id": "hermanBleier",
@@ -6049,7 +6049,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Father of Lena (1889) and Sarah (1891) Bleier, both born in Hungary.",
    "notes": "Father of Lena (1889) and Sarah (1891) Bleier, both born in Hungary."
   },
   "regiKeller": {
@@ -6070,7 +6070,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Mother of Lena and Sarah Bleier.",
    "notes": "Mother of Lena and Sarah Bleier."
   },
   "gaetanoBaroncelli": {
@@ -6162,7 +6162,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Father of Gaetano; living at Ravenna in 1875.",
    "notes": "Father of Gaetano; living at Ravenna in 1875."
   },
   "teresaMelandri": {
@@ -6181,7 +6181,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Mother of Gaetano Baroncelli; living at Ravenna in 1875.",
    "notes": "Mother of Gaetano Baroncelli; living at Ravenna in 1875."
   },
   "andreaVernocchi": {
@@ -6200,7 +6200,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Father of Giulia; dead by Jul 1875.",
    "notes": "Father of Giulia; dead by Jul 1875."
   },
   "luigiaZanotti": {
@@ -6219,7 +6219,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Mother of Giulia Vernocchi; living at Ravenna in 1875.",
    "notes": "Mother of Giulia Vernocchi; living at Ravenna in 1875."
   },
   "williamBeringSr": {
@@ -6239,7 +6239,7 @@
      "sources": [
       "S116"
      ],
-     "notes": "To Anna Strecker; Codex agrees.",
+     "notes": "To Anna Strecker; an independent second reading agrees.",
      "kind": "marriage",
      "confidence": "proven"
     },
@@ -6279,7 +6279,7 @@
     "sources": [
      "S116"
     ],
-    "notes": "33 at marriage Jun 1883; 35 in Jan 1884; Germany on son's 1910 death. Birthplace read 'Benrath Preussen' (Codex 95%). 1900 census: b. Jan 1850, Germany.",
+    "notes": "33 at marriage Jun 1883; 35 in Jan 1884; Germany on son's 1910 death. Birthplace read 'Benrath Preussen' (a second reading 95%). 1900 census: b. Jan 1850, Germany.",
     "kind": "birth",
     "confidence": "probable"
    },
@@ -6345,7 +6345,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Born about 1861 in Bavaria, Germany (probable). Arrived in 1881 at United States (probable).",
-   "notes": "Mother of William Bering (b. abt 1884), per his son's 1908 marriage; maiden name reading uncertain."
+   "notes": "Mother of William Bering (b. Abt 1884), per his son's 1908 marriage; maiden name reading uncertain."
   },
   "theodorBering": {
    "id": "theodorBering",
@@ -6363,8 +6363,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Father of William Bering (b. abt 1850, Prussia), per the 1883 marriage."
+   "biography": "Father of William Bering (b. Abt 1850, Prussia), per the 1883 marriage.",
+   "notes": "Father of William Bering (b. Abt 1850, Prussia), per the 1883 marriage."
   },
   "christineMuller": {
    "id": "christineMuller",
@@ -6385,8 +6385,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Mother of William Bering (b. abt 1850, Benrath, Prussia), per the 1883 marriage; surname reading uncertain (Mühlen 70%, alt. Müller, Mühler)."
+   "biography": "Mother of William Bering (b. Abt 1850, Benrath, Prussia), per the 1883 marriage; surname reading uncertain (Mühlen 70%, alt. Müller, Mühler).",
+   "notes": "Mother of William Bering (b. Abt 1850, Benrath, Prussia), per the 1883 marriage; surname reading uncertain (Mühlen 70%, alt. Müller, Mühler)."
   },
   "michaelStrecker": {
    "id": "michaelStrecker",
@@ -6404,8 +6404,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Father of Anna Strecker (b. abt 1861, Bavaria), per the 1883 marriage."
+   "biography": "Father of Anna Strecker (b. Abt 1861, Bavaria), per the 1883 marriage.",
+   "notes": "Father of Anna Strecker (b. Abt 1861, Bavaria), per the 1883 marriage."
   },
   "barbaraHofner": {
    "id": "barbaraHofner",
@@ -6426,7 +6426,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Mother of Anna Strecker, per the 1883 marriage; surname reading uncertain (Häfner 80%, alt. Höfner, Hafner).",
    "notes": "Mother of Anna Strecker, per the 1883 marriage; surname reading uncertain (Häfner 80%, alt. Höfner, Hafner)."
   },
   "johannWeinmannSr": {
@@ -6541,7 +6541,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Born on 22 Oct 1828 (probable). Married Johann Weinmann on 13 Feb 1854 in Waldkirch, Baden, Germany (probable).",
-   "notes": "Mother of the groom (maiden name) on the 1885 marriage return; Codex reads 'Gaupp' at 85%."
+   "notes": "Mother of the groom (maiden name) on the 1885 marriage return; a second reading reads 'Gaupp' at 85%."
   },
   "andreasBrenneis": {
    "id": "andreasBrenneis",
@@ -6559,7 +6559,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Father of the bride on the 1885 marriage return; presumably of Wagenschwend, Baden. Her 1932 death record indexes her father as 'John Brenners', a conflict on the given name.",
    "notes": "Father of the bride on the 1885 marriage return; presumably of Wagenschwend, Baden. Her 1932 death record indexes her father as 'John Brenners', a conflict on the given name."
   },
   "catharineFink": {
@@ -6580,8 +6580,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Mother of the bride (maiden name) on the 1885 marriage return; surname read Fink (Codex, 95%) or Link (Claude)."
+   "biography": "Mother of the bride (maiden name) on the 1885 marriage return; surname read Fink (a second reading, 95%) or Link (the first reading).",
+   "notes": "Mother of the bride (maiden name) on the 1885 marriage return; surname read Fink (a second reading, 95%) or Link (the first reading)."
   },
   "josephGrossSr": {
    "id": "josephGrossSr",
@@ -6611,7 +6611,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Born in Austria-Hungary (probable).",
-   "notes": "Father of Jacob Gross, per Jacob's 1917 death certificate (C260). Single document."
+   "notes": "Father of Jacob Gross, per Jacob's 1917 death certificate. Single document."
   },
   "selmaFriedman": {
    "id": "selmaFriedman",
@@ -6643,7 +6643,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Born in Austria-Hungary (probable).",
-   "notes": "Mother of Jacob Gross (maiden name), per Jacob's 1917 death certificate (C260). Single document."
+   "notes": "Mother of Jacob Gross (maiden name), per Jacob's 1917 death certificate. Single document."
   },
   "josephWeinmann": {
    "id": "josephWeinmann",
@@ -6661,8 +6661,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Named as a parent in the 1854 Waldkirch marriage index (S148). Index only; image restricted; graded possible (C276)."
+   "biography": "Joseph Weinmann was the father of Johann Weinmann. Named as a parent in the 1854 Waldkirch marriage index. Index only; image restricted; graded possible.",
+   "notes": "Named as a parent in the 1854 Waldkirch marriage index. Index only; image restricted; graded possible."
   },
   "mariaAnnaGung": {
    "id": "mariaAnnaGung",
@@ -6682,8 +6682,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Named as a parent in the 1854 Waldkirch marriage index (S148). Index only; image restricted; graded possible (C276)."
+   "biography": "Maria Anna Gung was the mother of Johann Weinmann. Named as a parent in the 1854 Waldkirch marriage index. Index only; image restricted; graded possible.",
+   "notes": "Named as a parent in the 1854 Waldkirch marriage index. Index only; image restricted; graded possible."
   },
   "ulrichGampp": {
    "id": "ulrichGampp",
@@ -6701,8 +6701,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Named as a parent in the 1854 Waldkirch marriage index (S148). Index only; image restricted; graded possible (C276)."
+   "biography": "Ulrich Gampp was the father of Gertrude Gaupp. Named as a parent in the 1854 Waldkirch marriage index. Index only; image restricted; graded possible.",
+   "notes": "Named as a parent in the 1854 Waldkirch marriage index. Index only; image restricted; graded possible."
   },
   "kreszentiaHilpert": {
    "id": "kreszentiaHilpert",
@@ -6722,8 +6722,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Named as a parent in the 1854 Waldkirch marriage index (S148). Index only; image restricted; graded possible (C276)."
+   "biography": "Kreszentia Hilpert was the mother of Gertrude Gaupp. Named as a parent in the 1854 Waldkirch marriage index. Index only; image restricted; graded possible.",
+   "notes": "Named as a parent in the 1854 Waldkirch marriage index. Index only; image restricted; graded possible."
   },
   "conradPfriender": {
    "id": "conradPfriender",
@@ -6742,7 +6742,7 @@
      "sources": [
       "S158"
      ],
-     "notes": "To Maria Schneckenburgerin; seen on marriage image 130 (C311). Not the Maria Schneckenburger who was Matthias's wife.",
+     "notes": "To Maria Schneckenburgerin; seen on marriage image 130. Not the Maria Schneckenburger who was Matthias's wife.",
      "kind": "marriage",
      "confidence": "probable"
     },
@@ -6800,7 +6800,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Maria Schneckenburger was the mother of Agnes Pfriender. Wife of Conrad Pfriender (m. 1736). A different woman from Matthias Pfriender's wife of the same name, who was buried 1738. Probably the 1768 wedding witness.",
    "notes": "Wife of Conrad Pfriender (m. 1736). A different woman from Matthias Pfriender's wife of the same name, who was buried 1738. Probably the 1768 wedding witness."
   },
   "josefHeld": {
@@ -6820,7 +6820,7 @@
      "sources": [
       "S172"
      ],
-     "notes": "Josef Held, Schuster; parents of the bride, \"von Weigheim\" (C332).",
+     "notes": "Josef Held, Schuster; parents of the bride, \"von Weigheim\".",
      "kind": "residence",
      "confidence": "proven"
     }
@@ -6874,7 +6874,7 @@
      "sources": [
       "S172"
      ],
-     "notes": "Josef Held, Schuster; parents of the bride, \"von Weigheim\" (C332).",
+     "notes": "Josef Held, Schuster; parents of the bride, \"von Weigheim\".",
      "kind": "residence",
      "confidence": "proven"
     }
@@ -6911,7 +6911,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Born on 26 Oct 1762 in Weigheim, Wuerttemberg. Died on 21 Dec 1823 in Weigheim, Wuerttemberg.",
-   "notes": "Josef Held's second wife (m. 26 Apr 1785). 'Anna Schneider' in the 1819 marriage and the Aixheim register is her father's trade: the Weigheim register names her father Johann Bertsche, Schneider (C335)."
+   "notes": "Josef Held's second wife (m. 26 Apr 1785). 'Anna Schneider' in the 1819 marriage and the Aixheim register is her father's trade: the Weigheim register names her father Johann Bertsche, Schneider."
   },
   "aloysEffinger": {
    "id": "aloysEffinger",
@@ -6985,7 +6985,7 @@
      "sources": [
       "S174"
      ],
-     "notes": "Maiden name uncertain: Claude reads Bader, Codex Täuber (50%).",
+     "notes": "Maiden name uncertain: the first reading reads Bader, a second reading Täuber (50%).",
      "kind": "residence",
      "confidence": "proven"
     }
@@ -7022,7 +7022,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Baptised on 6 Jul 1759 in Dotternhausen, Wuerttemberg. Died on 12 Nov 1812 in Aixheim, Wuerttemberg.",
-   "notes": "Parent of Anna Effinger (b. 1788), named in her 1810 Aixheim marriage. Maiden name uncertain: Claude reads Bader, Codex Täuber (50%)."
+   "notes": "Parent of Anna Effinger (b. 1788), named in her 1810 Aixheim marriage. Maiden name uncertain: the first reading reads Bader, a second reading Täuber (50%)."
   },
   "philippGulden": {
    "id": "philippGulden",
@@ -7127,7 +7127,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Farmer in Aixheim; father of Maria Effinger, wife of Jakob Gulden (fol. 125).",
    "notes": "Farmer in Aixheim; father of Maria Effinger, wife of Jakob Gulden (fol. 125)."
   },
   "mariaHuber": {
@@ -7146,7 +7146,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Mother of Maria Effinger, wife of Jakob Gulden (fol. 125).",
    "notes": "Mother of Maria Effinger, wife of Jakob Gulden (fol. 125)."
   },
   "josephEffinger": {
@@ -7258,7 +7258,7 @@
     "sources": [
      "S186"
     ],
-    "notes": "Burial, B 002 image 80, age 63, widower (C342).",
+    "notes": "Burial, B 002 image 80, age 63, widower.",
     "kind": "death",
     "confidence": "probable"
    },
@@ -7466,7 +7466,7 @@
     "sources": [
      "S183"
     ],
-    "notes": "Corrected from 1805 on re-reading (C345).",
+    "notes": "Corrected from 1805 on re-reading.",
     "kind": "death",
     "confidence": "proven"
    },
@@ -7532,8 +7532,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Father of Conrad Pfriender (bapt. 25 Nov 1712, Aixheim; C339)."
+   "biography": "Father of Conrad Pfriender (bapt. 25 Nov 1712, Aixheim).",
+   "notes": "Father of Conrad Pfriender (bapt. 25 Nov 1712, Aixheim)."
   },
   "catharinaEffingerPfriender": {
    "id": "catharinaEffingerPfriender",
@@ -7551,8 +7551,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Mother of Conrad Pfriender (bapt. 1712; C339)."
+   "biography": "Mother of Conrad Pfriender (bapt. 1712).",
+   "notes": "Mother of Conrad Pfriender (bapt. 1712)."
   },
   "wilhelmGuldin": {
    "id": "wilhelmGuldin",
@@ -7570,8 +7570,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Father of Philipp Jakob Gulden (bapt. 29 Apr 1717, Aixheim; C339)."
+   "biography": "Father of Philipp Jakob Gulden (bapt. 29 Apr 1717, Aixheim).",
+   "notes": "Father of Philipp Jakob Gulden (bapt. 29 Apr 1717, Aixheim)."
   },
   "mariaVeeser": {
    "id": "mariaVeeser",
@@ -7589,8 +7589,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Mother of Philipp Jakob Gulden (bapt. 1717; C339)."
+   "biography": "Mother of Philipp Jakob Gulden (bapt. 1717).",
+   "notes": "Mother of Philipp Jakob Gulden (bapt. 1717)."
   },
   "franzBertsche": {
    "id": "franzBertsche",
@@ -7674,7 +7674,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Died on 2 Jul 1742 in Weigheim, Wuerttemberg (probable).",
-   "notes": "Mother of Johann Bertsche (fol. 39). Pencil: b. ca 1692, d. 2 Jul 1742."
+   "notes": "Mother of Johann Bertsche (fol. 39). Pencil: b. Ca 1692, d. 2 Jul 1742."
   },
   "philippBuehler": {
    "id": "philippBuehler",
@@ -7692,7 +7692,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Of Spaichingen; father of Magdalena Buehler (fol. 39).",
    "notes": "Of Spaichingen; father of Magdalena Buehler (fol. 39)."
   },
   "mariaBuegler": {
@@ -7711,7 +7711,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Mother of Magdalena Buehler (fol. 39).",
    "notes": "Mother of Magdalena Buehler (fol. 39)."
   },
   "joannesHeld": {
@@ -7744,7 +7744,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Married Anna Lauffer on 11 Nov 1714 in Dauchingen (betrothal), entered at Weigheim.",
-   "notes": "Father of Michael Held (bapt. 29 Sep 1717, Weigheim; C340)."
+   "notes": "Father of Michael Held (bapt. 29 Sep 1717, Weigheim)."
   },
   "annaLauffer": {
    "id": "annaLauffer",
@@ -7776,7 +7776,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Married Joannes Held on 11 Nov 1714 in Dauchingen (betrothal), entered at Weigheim.",
-   "notes": "Mother of Michael Held (bapt. 1717; C340). Of Dauchingen (1714 marriage, C349)."
+   "notes": "Mother of Michael Held (bapt. 1717). Of Dauchingen (1714 marriage)."
   },
   "josephSauter": {
    "id": "josephSauter",
@@ -7819,7 +7819,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Baptised on 17 Mar 1681 in Dotternhausen, Wuerttemberg (probable). Married Regina Kleiber on 5 Jul 1705 in Dotternhausen, Wuerttemberg (probable).",
-   "notes": "Father of Joannes Sauter (bapt. 2 Feb 1719, Dotternhausen; C341)."
+   "notes": "Father of Joannes Sauter (bapt. 2 Feb 1719, Dotternhausen)."
   },
   "reginaKleiber": {
    "id": "reginaKleiber",
@@ -7862,7 +7862,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Baptised on 4 Mar 1685 in Dotternhausen, Wuerttemberg (probable). Married Joseph Sauter on 5 Jul 1705 in Dotternhausen, Wuerttemberg (probable).",
-   "notes": "Mother of Joannes Sauter (bapt. 1719; C341)."
+   "notes": "Mother of Joannes Sauter (bapt. 1719)."
   },
   "christianSengle": {
    "id": "christianSengle",
@@ -7894,7 +7894,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Married Regina Effinger on 21 or 27 Nov 1707 in Dotternhausen, Wuerttemberg (probable).",
-   "notes": "Father of Anna Sengle (bapt. 17 Feb 1722, Dotternhausen; C341)."
+   "notes": "Father of Anna Sengle (bapt. 17 Feb 1722, Dotternhausen)."
   },
   "reginaEffinger": {
    "id": "reginaEffinger",
@@ -7937,7 +7937,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Baptised on 15 Dec 1688 in Dotternhausen, Wuerttemberg (probable). Married Christian Sengle on 21 or 27 Nov 1707 in Dotternhausen, Wuerttemberg (probable).",
-   "notes": "Mother of Anna Sengle (bapt. 1722). Married Christian Singlin 21 Nov 1707 as \"Regina Evingerin\", which settles the surname (C347)."
+   "notes": "Mother of Anna Sengle (bapt. 1722). Married Christian Singlin 21 Nov 1707 as \"Regina Evingerin\", which settles the surname."
   },
   "johannKurz": {
    "id": "johannKurz",
@@ -7955,8 +7955,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Father of Jakob Kurz (1806 marriage index; C343)."
+   "biography": "He was the son of Joannes Georgius Kurtz and Anna Maria Ludihauser. Father of Jakob Kurz (1806 marriage index).",
+   "notes": "Father of Jakob Kurz (1806 marriage index)."
   },
   "catharinaRichterKurz": {
    "id": "catharinaRichterKurz",
@@ -7974,8 +7974,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Mother of Jakob Kurz (1806 marriage index; C343)."
+   "biography": "She was the daughter of Joseph Richter and Barbara Ludwig. Mother of Jakob Kurz (1806 marriage index).",
+   "notes": "Mother of Jakob Kurz (1806 marriage index)."
   },
   "benedictWachenheim": {
    "id": "benedictWachenheim",
@@ -7993,8 +7993,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Of Kuerzell; father of Agatha Wachenheim (1784 baptism, 1806 marriage indexes; C343)."
+   "biography": "He was the son of Joannes Georgius Wachenheim and Anna Maria Kopff. Of Kuerzell; father of Agatha Wachenheim (1784 baptism, 1806 marriage indexes).",
+   "notes": "Of Kuerzell; father of Agatha Wachenheim (1784 baptism, 1806 marriage indexes)."
   },
   "barbaraKempf": {
    "id": "barbaraKempf",
@@ -8012,8 +8012,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Mother of Agatha Wachenheim (Kempff / Keuepf in the indexes; C343)."
+   "biography": "She was the daughter of Franz Kempf and Anna Maria Seelweger. Mother of Agatha Wachenheim (Kempff / Keuepf in the indexes).",
+   "notes": "Mother of Agatha Wachenheim (Kempff / Keuepf in the indexes)."
   },
   "sebastianHofstetter": {
    "id": "sebastianHofstetter",
@@ -8031,8 +8031,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Father of Victoria Hofstetter (1786 baptism, 1812 marriage indexes; C344)."
+   "biography": "He was the son of Anton Hofstetter and Rosina Motz. Father of Victoria Hofstetter (1786 baptism, 1812 marriage indexes).",
+   "notes": "Father of Victoria Hofstetter (1786 baptism, 1812 marriage indexes)."
   },
   "barbaraOberle": {
    "id": "barbaraOberle",
@@ -8050,8 +8050,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Mother of Victoria Hofstetter (C344)."
+   "biography": "She was the daughter of Michael Oberle and Theresia Koelbler. Mother of Victoria Hofstetter.",
+   "notes": "Mother of Victoria Hofstetter."
   },
   "melchiorSauter": {
    "id": "melchiorSauter",
@@ -8069,8 +8069,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Of Dotternhausen; father of Josephus (bapt. 1681; C346)."
+   "biography": "Of Dotternhausen; father of Josephus (bapt. 1681).",
+   "notes": "Of Dotternhausen; father of Josephus (bapt. 1681)."
   },
   "annaBayer": {
    "id": "annaBayer",
@@ -8088,8 +8088,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Mother of Josephus Sauter (bapt. 1681; \"Bayrin\"; C346)."
+   "biography": "Mother of Josephus Sauter (bapt. 1681; \"Bayrin\").",
+   "notes": "Mother of Josephus Sauter (bapt. 1681; \"Bayrin\")."
   },
   "michaelKleiber": {
    "id": "michaelKleiber",
@@ -8107,8 +8107,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Of Dotternhausen; father of Regina (bapt. 1685; C346)."
+   "biography": "Of Dotternhausen; father of Regina (bapt. 1685).",
+   "notes": "Of Dotternhausen; father of Regina (bapt. 1685)."
   },
   "annaWeinmann": {
    "id": "annaWeinmann",
@@ -8126,8 +8126,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Mother of Regina Kleiber (bapt. 1685; \"Weinmännin\"; C346). Surname read by Claude only; Codex could not read it (C351)."
+   "biography": "Mother of Regina Kleiber (bapt. 1685; \"Weinmännin\"). Surname read in one reading only; a second reading could not read it.",
+   "notes": "Mother of Regina Kleiber (bapt. 1685; \"Weinmännin\"). Surname read in one reading only; a second reading could not read it."
   },
   "gallusEffinger": {
    "id": "gallusEffinger",
@@ -8158,8 +8158,9 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "Married Anna Moser on 22 Nov 1669 in Dotternhausen, Wuerttemberg (probable).",
-   "notes": "Of Dotternhausen; married Anna Moser 1669; father of the twins Anna and Regina (1688; C347)."
+   "biography": "Gallus Effinger of Dotternhausen married Anna Moser in 1669. In 1688 they had twin daughters, Anna and Regina. Regina married Christian Sengle in 1707, and the Pfriender line descends from her.\n\nWhen his father Jacobus died in 1684, in his eighties, the burial entry singled out a son's obedient care for him; the faded name reads as Gallus.",
+   "notes": "Of Dotternhausen; married Anna Moser 1669; father of the twins Anna and Regina (1688).",
+   "leads": []
   },
   "annaMoser": {
    "id": "annaMoser",
@@ -8191,7 +8192,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Married Gallus Effinger on 22 Nov 1669 in Dotternhausen, Wuerttemberg (probable).",
-   "notes": "Wife of Gallus Effinger (m. 1669); mother of Regina (1688; C347)."
+   "notes": "Wife of Gallus Effinger (m. 1669); mother of Regina (1688)."
   },
   "paulusBertsche": {
    "id": "paulusBertsche",
@@ -8234,7 +8235,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Baptised on 8 Jan 1661 in Weigheim, Wuerttemberg (probable). Married Anna Häusser on 18 Nov 1685 in Weigheim, Wuerttemberg.",
-   "notes": "Of Weigheim; bapt. 8 Jan 1661; married Anna Häusser 18 Nov 1685; father of Franz (1692). C350."
+   "notes": "Of Weigheim; bapt. 8 Jan 1661; married Anna Häusser 18 Nov 1685; father of Franz (1692)."
   },
   "annaHaeusser": {
    "id": "annaHaeusser",
@@ -8266,7 +8267,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Married Paulus Bertsche on 18 Nov 1685 in Weigheim, Wuerttemberg.",
-   "notes": "From Hofen[?]; married Paulus Bertsche 1685; mother of Franz (1692). C350."
+   "notes": "From Hofen[?]; married Paulus Bertsche 1685; mother of Franz (1692)."
   },
   "joannesBertsche1661": {
    "id": "joannesBertsche1661",
@@ -8284,8 +8285,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Father of Paulus Bertsche (bapt. 1661). C350."
+   "biography": "Father of Paulus Bertsche (bapt. 1661).",
+   "notes": "Father of Paulus Bertsche (bapt. 1661)."
   },
   "mariaBurkhart": {
    "id": "mariaBurkhart",
@@ -8303,8 +8304,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Mother of Paulus Bertsche (bapt. 1661). C350."
+   "biography": "Mother of Paulus Bertsche (bapt. 1661).",
+   "notes": "Mother of Paulus Bertsche (bapt. 1661)."
   },
   "joannGeorgWachenheim": {
    "id": "joannGeorgWachenheim",
@@ -8322,8 +8323,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Married Anna Maria Kopff at Kuerzell 5 Aug 1737 (S209)."
+   "biography": "Joannes Georgius Wachenheim was the father of Benedict Wachenheim. He was the son of Jacob Wachenheim and Maria Schneider. Married Anna Maria Kopff at Kuerzell 5 Aug 1737.",
+   "notes": "Married Anna Maria Kopff at Kuerzell 5 Aug 1737."
   },
   "annaMariaKopff": {
    "id": "annaMariaKopff",
@@ -8341,7 +8342,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
+   "biography": "Anna Maria Kopff was the mother of Benedict Wachenheim. She was the daughter of Jacob Kopff and Christina Kopff. Wife of J. Georg Wachenheim; buried Kuerzell 12 Mar 1789 (index).",
    "notes": "Wife of J. Georg Wachenheim; buried Kuerzell 12 Mar 1789 (index)."
   },
   "jacobWachenheim": {
@@ -8360,8 +8361,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Father of the groom in the 1737 marriage (S209)."
+   "biography": "Father of the groom in the 1737 marriage.",
+   "notes": "Father of the groom in the 1737 marriage."
   },
   "mariaSchneiderW": {
    "id": "mariaSchneiderW",
@@ -8379,8 +8380,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Mother of the groom in the 1737 marriage (S209)."
+   "biography": "Mother of the groom in the 1737 marriage.",
+   "notes": "Mother of the groom in the 1737 marriage."
   },
   "jacobKopff": {
    "id": "jacobKopff",
@@ -8398,8 +8399,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Father of the bride in the 1737 marriage (S209)."
+   "biography": "Father of the bride in the 1737 marriage.",
+   "notes": "Father of the bride in the 1737 marriage."
   },
   "christinaKopff": {
    "id": "christinaKopff",
@@ -8417,8 +8418,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Mother of the bride in the 1737 marriage (S209); maiden name not given in the index."
+   "biography": "Mother of the bride in the 1737 marriage; maiden name not given in the index.",
+   "notes": "Mother of the bride in the 1737 marriage; maiden name not given in the index."
   },
   "franzKempf": {
    "id": "franzKempf",
@@ -8436,8 +8437,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Father of the bride in the 1768 marriage (S207)."
+   "biography": "Father of the bride in the 1768 marriage.",
+   "notes": "Father of the bride in the 1768 marriage."
   },
   "annaMariaSeelweger": {
    "id": "annaMariaSeelweger",
@@ -8455,8 +8456,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Mother of the bride in the 1768 marriage (S207)."
+   "biography": "Mother of the bride in the 1768 marriage.",
+   "notes": "Mother of the bride in the 1768 marriage."
   },
   "josephRichter1726": {
    "id": "josephRichter1726",
@@ -8474,8 +8475,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Married Barbara Ludwig 18 Nov 1726 (S211); father of Catharina (S210)."
+   "biography": "He was the son of Joseph Richter (elder) and Anna Maria Lang. Married Barbara Ludwig 18 Nov 1726; father of Catharina.",
+   "notes": "Married Barbara Ludwig 18 Nov 1726; father of Catharina."
   },
   "barbaraLudwig": {
    "id": "barbaraLudwig",
@@ -8493,8 +8494,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Married Joseph Richter 1726 (S211)."
+   "biography": "Barbara Ludwig was the mother of Catharina Richter. She was the daughter of Kaspar Ludwig. Married Joseph Richter 1726.",
+   "notes": "Married Joseph Richter 1726."
   },
   "josephRichterSr": {
    "id": "josephRichterSr",
@@ -8512,8 +8513,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Father of the groom in the 1726 marriage (S211)."
+   "biography": "Father of the groom in the 1726 marriage.",
+   "notes": "Father of the groom in the 1726 marriage."
   },
   "annaMariaLang": {
    "id": "annaMariaLang",
@@ -8531,8 +8532,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Mother of the groom in the 1726 marriage (S211)."
+   "biography": "Mother of the groom in the 1726 marriage.",
+   "notes": "Mother of the groom in the 1726 marriage."
   },
   "kasparLudwig": {
    "id": "kasparLudwig",
@@ -8550,8 +8551,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Named as Barbara Ludwig's father by the Codex and agy archives (S218); not re-checked."
+   "biography": "Kaspar Ludwig was the father of Barbara Ludwig. Named as Barbara Ludwig's father in other researchers' trees; not yet checked against the original.",
+   "notes": "Named as Barbara Ludwig's father in other researchers' trees; not yet checked against the original."
   },
   "johannGeorgKurtz": {
    "id": "johannGeorgKurtz",
@@ -8569,8 +8570,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Father in the 1747 baptism of a Joannes Kurtz (S212). Identity with the 1773 groom is a bridge, not proven."
+   "biography": "Joannes Georgius Kurtz was the father of Johann Kurz. Father in the 1747 baptism of a Joannes Kurtz. Identity with the 1773 groom is a bridge, not proven.",
+   "notes": "Father in the 1747 baptism of a Joannes Kurtz. Identity with the 1773 groom is a bridge, not proven."
   },
   "annaMariaLudihauser": {
    "id": "annaMariaLudihauser",
@@ -8588,8 +8589,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Mother in the 1747 baptism (S212)."
+   "biography": "Anna Maria Ludihauser was the mother of Johann Kurz. Mother in the 1747 baptism.",
+   "notes": "Mother in the 1747 baptism."
   },
   "josephKienz": {
    "id": "josephKienz",
@@ -8607,8 +8608,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Married Maria Eva Baldinger at Grafenhausen 30 Apr 1781 (S213)."
+   "biography": "Joseph Kienz was the father of Maria Anna Kienz. He was the son of Sebastian Kienz and Barbara Hoehn. Married Maria Eva Baldinger at Grafenhausen 30 Apr 1781.",
+   "notes": "Married Maria Eva Baldinger at Grafenhausen 30 Apr 1781."
   },
   "mariaEvaBaldinger": {
    "id": "mariaEvaBaldinger",
@@ -8626,8 +8627,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Wife of Joseph Kienz (S213); died 18 Jan 1806 (index)."
+   "biography": "Maria Eva Baldinger was the mother of Maria Anna Kienz. She was the daughter of Antonius Baldinger and Anna Maria Clauss. Wife of Joseph Kienz; died 18 Jan 1806 (index).",
+   "notes": "Wife of Joseph Kienz; died 18 Jan 1806 (index)."
   },
   "sebastianKienz": {
    "id": "sebastianKienz",
@@ -8645,8 +8646,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Father of the groom in the 1781 marriage (S213)."
+   "biography": "He was the son of Joseph Kuenz and Anna Maria Haemerler. Father of the groom in the 1781 marriage.",
+   "notes": "Father of the groom in the 1781 marriage."
   },
   "barbaraHoehn": {
    "id": "barbaraHoehn",
@@ -8664,8 +8665,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Mother of the groom in the 1781 marriage (S213)."
+   "biography": "She was the daughter of Jacob Haeen and Christina Burger. Mother of the groom in the 1781 marriage.",
+   "notes": "Mother of the groom in the 1781 marriage."
   },
   "antoniusBaldinger": {
    "id": "antoniusBaldinger",
@@ -8683,8 +8684,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Father in the 1749 baptism of a Maria Eva Baldinger (S215). Identity with the 1781 bride is a bridge."
+   "biography": "Antonius Baldinger was the father of Maria Eva Baldinger. He was the son of Joseph Baldinger and Elisabeth Koebele. Father in the 1749 baptism of a Maria Eva Baldinger. Identity with the 1781 bride is a bridge.",
+   "notes": "Father in the 1749 baptism of a Maria Eva Baldinger. Identity with the 1781 bride is a bridge."
   },
   "annaMariaClauss": {
    "id": "annaMariaClauss",
@@ -8702,8 +8703,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Mother in the 1749 baptism (S215)."
+   "biography": "Anna Maria Clauss was the mother of Maria Eva Baldinger. Mother in the 1749 baptism.",
+   "notes": "Mother in the 1749 baptism."
   },
   "michaelOberle": {
    "id": "michaelOberle",
@@ -8721,8 +8722,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Married Theresia Koelbler 1756 (S216). Barbara Oberle's parentage per Codex and agy (S218); her own record not re-checked."
+   "biography": "Michael Oberle was the father of Barbara Oberle. He was the son of Antonius Oberle. Married Theresia Koelbler 1756. Barbara Oberle's parentage per other researchers' trees; her own record not yet checked against the original.",
+   "notes": "Married Theresia Koelbler 1756. Barbara Oberle's parentage per other researchers' trees; her own record not yet checked against the original."
   },
   "theresiaKoelbler": {
    "id": "theresiaKoelbler",
@@ -8740,8 +8741,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Wife of Michael Oberle (S216)."
+   "biography": "Theresia Koelbler was the mother of Barbara Oberle. She was the daughter of Landelin Koelbler and Christina Mass. Wife of Michael Oberle.",
+   "notes": "Wife of Michael Oberle."
   },
   "antoniusOberle": {
    "id": "antoniusOberle",
@@ -8759,8 +8760,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Father of the groom in the 1756 marriage (S216)."
+   "biography": "Father of the groom in the 1756 marriage.",
+   "notes": "Father of the groom in the 1756 marriage."
   },
   "antonHofstetter": {
    "id": "antonHofstetter",
@@ -8778,8 +8779,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Named as Sebastian Hofstetter's father by Codex and agy (S218); not re-checked."
+   "biography": "Anton Hofstetter was the father of Sebastian Hofstetter. Named as Sebastian Hofstetter's father by a second reading and another researcher; not yet checked against the original.",
+   "notes": "Named as Sebastian Hofstetter's father by a second reading and another researcher; not yet checked against the original."
   },
   "rosinaMotz": {
    "id": "rosinaMotz",
@@ -8797,8 +8798,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Named as Sebastian Hofstetter's mother by Codex and agy (S218); not re-checked."
+   "biography": "Rosina Motz was the mother of Sebastian Hofstetter. Named as Sebastian Hofstetter's mother by a second reading and another researcher; not yet checked against the original.",
+   "notes": "Named as Sebastian Hofstetter's mother by a second reading and another researcher; not yet checked against the original."
   },
   "jacobSprang": {
    "id": "jacobSprang",
@@ -8816,8 +8817,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Father of the bride in the 1770/71 marriage (S217)."
+   "biography": "He was the son of Johann Sprang and Catharina Kurst. Father of the bride in the 1770/71 marriage.",
+   "notes": "Father of the bride in the 1770/71 marriage."
   },
   "catharinaRichterSprang": {
    "id": "catharinaRichterSprang",
@@ -8835,8 +8836,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Mother of the bride in the 1770/71 marriage (S217). Not the same person as Catharina Richter, wife of Johann Kurz."
+   "biography": "She was the daughter of Georg Richter. Mother of the bride in the 1770/71 marriage. Not the same person as Catharina Richter, wife of Johann Kurz.",
+   "notes": "Mother of the bride in the 1770/71 marriage. Not the same person as Catharina Richter, wife of Johann Kurz."
   },
   "jacobHaeen": {
    "id": "jacobHaeen",
@@ -8854,8 +8855,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Lead from the Codex and agy archives (S218); not yet re-checked by Claude."
+   "biography": "Jacob Haeen was the father of Barbara Hoehn. From other researchers' trees; not yet checked against the original records.",
+   "notes": "From other researchers' trees; not yet checked against the original records."
   },
   "christinaBurger": {
    "id": "christinaBurger",
@@ -8873,8 +8874,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Lead from the Codex and agy archives (S218); not yet re-checked by Claude."
+   "biography": "Christina Burger was the mother of Barbara Hoehn. From other researchers' trees; not yet checked against the original records.",
+   "notes": "From other researchers' trees; not yet checked against the original records."
   },
   "josephKuenz": {
    "id": "josephKuenz",
@@ -8892,8 +8893,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Lead from the Codex and agy archives (S218); not yet re-checked by Claude."
+   "biography": "Joseph Kuenz was the father of Sebastian Kienz. From other researchers' trees; not yet checked against the original records.",
+   "notes": "From other researchers' trees; not yet checked against the original records."
   },
   "annaMariaHaemerler": {
    "id": "annaMariaHaemerler",
@@ -8911,8 +8912,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Lead from the Codex and agy archives (S218); not yet re-checked by Claude."
+   "biography": "Anna Maria Haemerler was the mother of Sebastian Kienz. From other researchers' trees; not yet checked against the original records.",
+   "notes": "From other researchers' trees; not yet checked against the original records."
   },
   "josephBaldinger": {
    "id": "josephBaldinger",
@@ -8930,8 +8931,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Lead from the Codex and agy archives (S218); not yet re-checked by Claude."
+   "biography": "Joseph Baldinger was the father of Antonius Baldinger. From other researchers' trees; not yet checked against the original records.",
+   "notes": "From other researchers' trees; not yet checked against the original records."
   },
   "elisabethKoebele": {
    "id": "elisabethKoebele",
@@ -8949,8 +8950,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Lead from the Codex and agy archives (S218); not yet re-checked by Claude."
+   "biography": "Elisabeth Koebele was the mother of Antonius Baldinger. From other researchers' trees; not yet checked against the original records.",
+   "notes": "From other researchers' trees; not yet checked against the original records."
   },
   "landelinKoelbler": {
    "id": "landelinKoelbler",
@@ -8968,8 +8969,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Lead from the Codex and agy archives (S218); not yet re-checked by Claude."
+   "biography": "Landelin Koelbler was the father of Theresia Koelbler. From other researchers' trees; not yet checked against the original records.",
+   "notes": "From other researchers' trees; not yet checked against the original records."
   },
   "christinaMass": {
    "id": "christinaMass",
@@ -8987,8 +8988,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Lead from the Codex and agy archives (S218); not yet re-checked by Claude."
+   "biography": "Christina Mass was the mother of Theresia Koelbler. She was the daughter of Christoph Mass. From other researchers' trees; not yet checked against the original records.",
+   "notes": "From other researchers' trees; not yet checked against the original records."
   },
   "christophMass": {
    "id": "christophMass",
@@ -9006,8 +9007,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Lead from the Codex and agy archives (S218); not yet re-checked by Claude."
+   "biography": "Christoph Mass was the father of Christina Mass. From other researchers' trees; not yet checked against the original records.",
+   "notes": "From other researchers' trees; not yet checked against the original records."
   },
   "johannSprang": {
    "id": "johannSprang",
@@ -9025,8 +9026,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Lead from the Codex and agy archives (S218); not yet re-checked by Claude."
+   "biography": "Johann Sprang was the father of Jacob Sprang. From other researchers' trees; not yet checked against the original records.",
+   "notes": "From other researchers' trees; not yet checked against the original records."
   },
   "catharinaKurst": {
    "id": "catharinaKurst",
@@ -9044,8 +9045,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Lead from the Codex and agy archives (S218); not yet re-checked by Claude."
+   "biography": "Catharina Kurst was the mother of Jacob Sprang. From other researchers' trees; not yet checked against the original records.",
+   "notes": "From other researchers' trees; not yet checked against the original records."
   },
   "georgRichter": {
    "id": "georgRichter",
@@ -9063,8 +9064,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Lead from the Codex and agy archives (S218); not yet re-checked by Claude."
+   "biography": "Georg Richter was the father of Catharina Richter. From other researchers' trees; not yet checked against the original records.",
+   "notes": "From other researchers' trees; not yet checked against the original records."
   },
   "mathissGalleer": {
    "id": "mathissGalleer",
@@ -9082,8 +9083,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Lead from the Codex and agy archives (S218); not yet re-checked by Claude."
+   "biography": "Mathiss Galleer was the father of Anna Maria Galleer. From other researchers' trees; not yet checked against the original records.",
+   "notes": "From other researchers' trees; not yet checked against the original records."
   },
   "mariaMertzwiler": {
    "id": "mariaMertzwiler",
@@ -9101,8 +9102,8 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Lead from the Codex and agy archives (S218); not yet re-checked by Claude."
+   "biography": "Maria Mertzwiler was the mother of Anna Maria Galleer. From other researchers' trees; not yet checked against the original records.",
+   "notes": "From other researchers' trees; not yet checked against the original records."
   },
   "jacobusEffinger": {
    "id": "jacobusEffinger",
@@ -9125,14 +9126,15 @@
     "sources": [
      "S242"
     ],
-    "notes": "Burial entry: 'octogenarius' (b. about 1600-1604), lived through 'many calamities'; his son G[allus] saw to his last sacraments.",
+    "notes": "Burial entry: 'octogenarius' (b. About 1600-1604), lived through 'many calamities'; his son G[allus] saw to his last sacraments.",
     "kind": "death",
     "confidence": "proven"
    },
    "burial": null,
    "occupation": null,
-   "biography": "Died on 12 Mar 1684 in Dotternhausen, Wuerttemberg.",
-   "notes": "Of Dotternhausen; died 12 Mar 1684 in his eighties, so born about 1600-1604. The burial names a son G[allus], who cared for him (C367)."
+   "biography": "Jacobus Effinger is the earliest ancestor on any line of this tree. He lived in Dotternhausen, a village below the Swabian Jura, and was born about 1600, before the Thirty Years' War swept through Württemberg. The parish books there begin only in 1651, so his birth, marriage and his own parents fall in the years the war destroyed.\n\nThe priest who buried him on 12 March 1684 called him an octogenarian, a man in his eighties called to eternity amid many calamities. The entry adds that his son, almost certainly Gallus, had cared for him to the end.",
+   "notes": "Of Dotternhausen; died 12 Mar 1684 in his eighties, so born about 1600-1604. The burial names a son G[allus], who cared for him.",
+   "leads": []
   }
  },
  "links": [
@@ -9201,7 +9203,7 @@
     "S40",
     "S63"
    ],
-   "gap": "Petition names only son Andrea b. 21 Jan 1904; Andrea's 1921 arrival names father Giuseppe of Parco. UPDATE C170: born 21 Jan 1904 as natural son of Giuseppa Baroncelli; Giuseppe Pileri declared himself the father and recognized him in the 1906 marriage act (legitimation)."
+   "gap": "Petition names only son Andrea b. 21 Jan 1904; Andrea's 1921 arrival names father Giuseppe of Parco. Born 21 Jan 1904 as natural son of Giuseppa Baroncelli; Giuseppe Pileri declared himself the father and recognized him in the 1906 marriage act (legitimation)."
   },
   {
    "id": "giuseppinaPileri--andrewPileri",
@@ -9216,7 +9218,7 @@
     "S110",
     "S40"
    ],
-   "gap": "Petition names wife Giuseppina and only son Andrea. Andrea b. Jan 1904 'Ravena' (his naturalization index); his Ravenna birth is not indexed under Pileri or Baroncelli. UPDATE C170: born 21 Jan 1904 as natural son of Giuseppa Baroncelli; Giuseppe Pileri declared himself the father and recognized him in the 1906 marriage act (legitimation)."
+   "gap": "Petition names wife Giuseppina and only son Andrea. Andrea b. Jan 1904 'Ravena' (his naturalization index); his Ravenna birth is not indexed under Pileri or Baroncelli. Born 21 Jan 1904 as natural son of Giuseppa Baroncelli; Giuseppe Pileri declared himself the father and recognized him in the 1906 marriage act (legitimation)."
   },
   {
    "id": "idaBolnick--maxBolnick",
@@ -9311,7 +9313,7 @@
     "S41",
     "S66"
    ],
-   "gap": "1909 birth act names mother Domenica (surname read Indelicato by Claude, Imbriato by blind reader); birth and marriage indexes and 1914 manifest give Indelicato."
+   "gap": "1909 birth act names mother Domenica (surname read Indelicato by the first reading, Imbriato by a second reading); birth and marriage indexes and 1914 manifest give Indelicato."
   },
   {
    "id": "maxBolnick--charlesBolnick",
@@ -9534,7 +9536,7 @@
     "S65",
     "S173"
    ],
-   "gap": "Named as parent in the original 1846 Aixheim marriage entry (S173); blind Codex read agrees. Both parents dead by 1846 (\"weil.\")."
+   "gap": "Named as parent in the original 1846 Aixheim marriage entry; an independent second reading agrees. Both parents dead by 1846 (\"weil.\")."
   },
   {
    "id": "annaEffinger--wilhelmPfriender",
@@ -9547,7 +9549,7 @@
     "S65",
     "S173"
    ],
-   "gap": "Named as mother in the 1846 marriage (S173), and as the bride in the 1810 marriage to his father (S174); Codex agrees."
+   "gap": "Named as mother in the 1846 marriage, and as the bride in the 1810 marriage to his father; an independent second reading agrees."
   },
   {
    "id": "jakobPfriender1744--georgPfriender1783",
@@ -9561,7 +9563,7 @@
     "S65",
     "S174"
    ],
-   "gap": "Named as parent in the original 1810 Aixheim marriage entry (S174); blind Codex read agrees."
+   "gap": "Named as parent in the original 1810 Aixheim marriage entry; an independent second reading agrees."
   },
   {
    "id": "agnesPfriender--georgPfriender1783",
@@ -9575,7 +9577,7 @@
     "S65",
     "S174"
    ],
-   "gap": "Named as parent in the original 1810 Aixheim marriage entry (S174); blind Codex read agrees."
+   "gap": "Named as parent in the original 1810 Aixheim marriage entry; an independent second reading agrees."
   },
   {
    "id": "georgPfriender1709--jakobPfriender1744",
@@ -9589,7 +9591,7 @@
     "S64",
     "S161"
    ],
-   "gap": "1744 baptism original read (C316); only Jakob Pfriender in the Aixheim index 1735-52; marriage 1768 names no parents."
+   "gap": "1744 baptism original read; only Jakob Pfriender in the Aixheim index 1735-52; marriage 1768 names no parents."
   },
   {
    "id": "franciscaSchneider--jakobPfriender1744",
@@ -9603,7 +9605,7 @@
     "S64",
     "S161"
    ],
-   "gap": "1744 baptism original read (C316); only Jakob Pfriender in the Aixheim index 1735-52; marriage 1768 names no parents."
+   "gap": "1744 baptism original read; only Jakob Pfriender in the Aixheim index 1735-52; marriage 1768 names no parents."
   },
   {
    "id": "matthiasPfriender--georgPfriender1709",
@@ -9617,7 +9619,7 @@
     "S160",
     "S64"
    ],
-   "gap": "1709 baptism original read (C310). Identity of the baby with the 1736 groom: only Georg Pfriender baptized 1708-Jan 1716 (C312), bachelor at marriage, age 27; marriage names no parents. 1751 burial calls Matthias \"father of Georg Pfriender\" (C314)."
+   "gap": "1709 baptism original read. Identity of the baby with the 1736 groom: only Georg Pfriender baptized 1708-Jan 1716, bachelor at marriage, age 27; marriage names no parents. 1751 burial calls Matthias \"father of Georg Pfriender\"."
   },
   {
    "id": "mariaSchneckenburger--georgPfriender1709",
@@ -9630,7 +9632,7 @@
     "S157",
     "S64"
    ],
-   "gap": "1709 baptism original read (C310). Identity of the baby with the 1736 groom: only Georg Pfriender baptized 1708-Jan 1716 (C312), bachelor at marriage, age 27; marriage names no parents."
+   "gap": "1709 baptism original read. Identity of the baby with the 1736 groom: only Georg Pfriender baptized 1708-Jan 1716, bachelor at marriage, age 27; marriage names no parents."
   },
   {
    "id": "dominikusGulden--mariaGulden",
@@ -9643,7 +9645,7 @@
     "S65",
     "S173"
    ],
-   "gap": "Named as parent in the original 1846 Aixheim marriage entry (S173); blind Codex read agrees."
+   "gap": "Named as parent in the original 1846 Aixheim marriage entry; an independent second reading agrees."
   },
   {
    "id": "josephaHeld--mariaGulden",
@@ -9656,7 +9658,7 @@
     "S65",
     "S173"
    ],
-   "gap": "Named as parent in the original 1846 Aixheim marriage entry (S173); blind Codex read agrees."
+   "gap": "Named as parent in the original 1846 Aixheim marriage entry; an independent second reading agrees."
   },
   {
    "id": "jakobGulden--dominikusGulden",
@@ -9669,7 +9671,7 @@
     "S65",
     "S172"
    ],
-   "gap": "Named as parent in the original 1819 Aixheim marriage entry (S172); blind Codex read agrees."
+   "gap": "Named as parent in the original 1819 Aixheim marriage entry; an independent second reading agrees."
   },
   {
    "id": "mariaEffinger--dominikusGulden",
@@ -9682,7 +9684,7 @@
     "S65",
     "S172"
    ],
-   "gap": "Named as parent in the original 1819 Aixheim marriage entry (S172); blind Codex read agrees."
+   "gap": "Named as parent in the original 1819 Aixheim marriage entry; an independent second reading agrees."
   },
   {
    "id": "alexanderMaier--idaMaier",
@@ -9891,7 +9893,7 @@
     "S65",
     "S188"
    ],
-   "gap": "Only Euphrosina Kurz baptized in Grafenhausen 1800-35 (29 Jan 1815, parents Jacob Kurz + Agatha Wachenheim); she married Joseph Haemmerle 1843 and is the mother of Magdalena (1853). Index only (C343)."
+   "gap": "Only Euphrosina Kurz baptized in Grafenhausen 1800-35 (29 Jan 1815, parents Jacob Kurz + Agatha Wachenheim); she married Joseph Haemmerle 1843 and is the mother of Magdalena (1853). Index only."
   },
   {
    "id": "agathaWachenheim--euphrosinaKurz",
@@ -9904,7 +9906,7 @@
     "S65",
     "S188"
    ],
-   "gap": "Only Euphrosina Kurz baptized in Grafenhausen 1800-35 (29 Jan 1815, parents Jacob Kurz + Agatha Wachenheim); she married Joseph Haemmerle 1843 and is the mother of Magdalena (1853). Index only (C343)."
+   "gap": "Only Euphrosina Kurz baptized in Grafenhausen 1800-35 (29 Jan 1815, parents Jacob Kurz + Agatha Wachenheim); she married Joseph Haemmerle 1843 and is the mother of Magdalena (1853). Index only."
   },
   {
    "id": "williamReissman--genevieveReissman",
@@ -9917,7 +9919,7 @@
     "S112",
     "S46"
    ],
-   "gap": "1928 marriage names father William. Her 1909 birth certificate (C176) names William Bering and Genevive [Jennie] Wimman."
+   "gap": "1928 marriage names father William. Her 1909 birth certificate names William Bering and Genevive [Jennie] Wimman."
   },
   {
    "id": "jennieWeinman--genevieveReissman",
@@ -9930,7 +9932,7 @@
     "S112",
     "S46"
    ],
-   "gap": "1928 marriage names mother's maiden name Jennie Weinman. Her 1909 birth certificate (C176) names William Bering and Genevive [Jennie] Wimman."
+   "gap": "1928 marriage names mother's maiden name Jennie Weinman. Her 1909 birth certificate names William Bering and Genevive [Jennie] Wimman."
   },
   {
    "id": "samuelBolnick--rubinBolnick",
@@ -9969,7 +9971,7 @@
     "S74",
     "S75"
    ],
-   "gap": "Death certificate names father Eli (surname read Strashunsky by Claude, Anoshinsky by the blind reader; FamilySearch's index of the same certificate gives Strashunsky); the headstone independently gives 'bat R' Eliyahu' (given name only)."
+   "gap": "Death certificate names father Eli (surname read Strashunsky by the first reading, Anoshinsky by a second reading; FamilySearch's index of the same certificate gives Strashunsky); the headstone independently gives 'bat R' Eliyahu' (given name only)."
   },
   {
    "id": "miriamCohen--idaBolnick",
@@ -9997,7 +9999,7 @@
     "S61",
     "S38"
    ],
-   "gap": "1902 birth to Max and Annie (Cohn/Cohen) Stone; 1910 household; 1927 marriage mother Anna Cohen. Conflict: the 1927 groom's father reads Max (Claude) or Wolf (blind reader); no address bridge yet."
+   "gap": "1902 birth to Max and Annie (Cohn/Cohen) Stone; 1910 household; 1927 marriage mother Anna Cohen. Conflict: the 1927 groom's father reads Max (the first reading) or Wolf (a second reading); no address bridge yet."
   },
   {
    "id": "annieCohn--josephStone",
@@ -10075,7 +10077,7 @@
     "S76",
     "S78"
    ],
-   "gap": "Parco birth index 1876-85: 'Pileri Giuseppe di Andrea', 1880, act 22. The 1921 manifest's uncle Salvatore Pileri may be the Parco-born son (1872) of an Andrea Pileri, which would fit, but that identity is unproven. UPDATE C170: his 1906 Ravenna marriage act names him 'figlio di fu Andrea' and of 'Terranova Concetta, residente in Parco'."
+   "gap": "Parco birth index 1876-85: 'Pileri Giuseppe di Andrea', 1880, act 22. The 1921 manifest's uncle Salvatore Pileri may be the Parco-born son (1872) of an Andrea Pileri, which would fit, but that identity is unproven. His 1906 Ravenna marriage act names him 'figlio di fu Andrea' and of 'Terranova Concetta, residente in Parco'."
   },
   {
    "id": "giovanniLaRosa--giacomoLaRosa",
@@ -10370,7 +10372,7 @@
     "S77",
     "S78"
    ],
-   "gap": "Hypothesis: no record names Giuseppe's mother. Giuseppe is 'di Andrea' (Parco 1880 index); his son's 1921 manifest names an uncle Salvatore Pileri in New York. If that uncle is the Parco-born Salvatore (1872) of the indexes, son of Andrea Pileri and Concetta Terranova, Concetta is probably Giuseppe's mother. Two unproven steps: the uncle's identity (no matching address yet) and shared maternity. UPDATE C170: his 1906 Ravenna marriage act names him 'figlio di fu Andrea' and of 'Terranova Concetta, residente in Parco'."
+   "gap": "Hypothesis: no record names Giuseppe's mother. Giuseppe is 'di Andrea' (Parco 1880 index); his son's 1921 manifest names an uncle Salvatore Pileri in New York. If that uncle is the Parco-born Salvatore (1872) of the indexes, son of Andrea Pileri and Concetta Terranova, Concetta is probably Giuseppe's mother. Two unproven steps: the uncle's identity (no matching address yet) and shared maternity. His 1906 Ravenna marriage act names him 'figlio di fu Andrea' and of 'Terranova Concetta, residente in Parco'."
   },
   {
    "id": "hilHerman--roseHerman",
@@ -10389,7 +10391,7 @@
     "S138",
     "S139"
    ],
-   "gap": "1899 birth certificate (Beckie, amended ROSE 1966) names Hill and Annie Herman; she is in their household 1900, 1905, 1910, 1915; 1927 marriage names parents Chiel and Anna. Also named (Morris L.; Rosie, a minor) in his 1919 estate file (S138)."
+   "gap": "1899 birth certificate (Beckie, amended ROSE 1966) names Hill and Annie Herman; she is in their household 1900, 1905, 1910, 1915; 1927 marriage names parents Chiel and Anna. Also named (Morris L.; Rosie, a minor) in his 1919 estate file."
   },
   {
    "id": "giuseppeScirica--vitoScirica",
@@ -10402,7 +10404,7 @@
     "S66",
     "S82"
    ],
-   "gap": "Named in his own 1840 death act, image read with a blind second read (C132)."
+   "gap": "Named in his own 1840 death act, image read with a blind second read."
   },
   {
    "id": "annaCragara--vitoScirica",
@@ -10415,7 +10417,7 @@
     "S66",
     "S82"
    ],
-   "gap": "Named in his own 1840 death act, image read with a blind second read (C132)."
+   "gap": "Named in his own 1840 death act, image read with a blind second read."
   },
   {
    "id": "antoninoTortorici--rosaZurturrici",
@@ -10428,7 +10430,7 @@
     "S66",
     "S83"
    ],
-   "gap": "Named in her own 1842 death act, image read with a blind second read (C132)."
+   "gap": "Named in her own 1842 death act, image read with a blind second read."
   },
   {
    "id": "catarinaVivona--rosaZurturrici",
@@ -10441,7 +10443,7 @@
     "S66",
     "S83"
    ],
-   "gap": "Named in her own 1842 death act, image read with a blind second read (C132)."
+   "gap": "Named in her own 1842 death act, image read with a blind second read."
   },
   {
    "id": "andreaAccardo--mariaAccardo",
@@ -10453,7 +10455,7 @@
    "sources": [
     "S66"
    ],
-   "gap": "Named as her parents in her 1845 birth index and her 1865 marriage index (C134, C135)."
+   "gap": "Named as her parents in her 1845 birth index and her 1865 marriage index."
   },
   {
    "id": "annaGentile--mariaAccardo",
@@ -10465,7 +10467,7 @@
    "sources": [
     "S66"
    ],
-   "gap": "Named as her parents in her 1845 birth index and her 1865 marriage index (C134, C135)."
+   "gap": "Named as her parents in her 1845 birth index and her 1865 marriage index."
   },
   {
    "id": "antoninoAccardo--andreaAccardo",
@@ -10478,7 +10480,7 @@
     "S66",
     "S84"
    ],
-   "gap": "Named as father in Andrea's 1856 death act, image read with a blind second read (C135); also in his 1832 marriage index."
+   "gap": "Named as father in Andrea's 1856 death act, image read with a blind second read; also in his 1832 marriage index."
   },
   {
    "id": "lauraGiorgio--andreaAccardo",
@@ -10491,7 +10493,7 @@
     "S66",
     "S84"
    ],
-   "gap": "Named as mother in Andrea's 1856 death act, image read with a blind second read (C135); also in his 1832 marriage index."
+   "gap": "Named as mother in Andrea's 1856 death act, image read with a blind second read; also in his 1832 marriage index."
   },
   {
    "id": "giuseppeGentile--annaGentile",
@@ -10503,7 +10505,7 @@
    "sources": [
     "S66"
    ],
-   "gap": "Named as father in Anna's 1832 marriage and 1861 death indexes (C135)."
+   "gap": "Named as father in Anna's 1832 marriage and 1861 death indexes."
   },
   {
    "id": "ninfaAccardo--annaGentile",
@@ -10515,7 +10517,7 @@
    "sources": [
     "S66"
    ],
-   "gap": "Named as mother in Anna's 1832 marriage and 1861 death indexes (C135)."
+   "gap": "Named as mother in Anna's 1832 marriage and 1861 death indexes."
   },
   {
    "id": "johnFinmann--jennieWeinman",
@@ -10555,7 +10557,7 @@
    "sources": [
     "S98"
    ],
-   "gap": "Named on the 1889 Brull-Bleier marriage; that bride is likely our Lena (C163)."
+   "gap": "Named on the 1889 Brull-Bleier marriage; that bride is likely our Lena."
   },
   {
    "id": "regiKeller--lenaBleierOr",
@@ -10657,7 +10659,7 @@
     "S115",
     "S118"
    ],
-   "gap": "Named on his 1908 marriage (C177) and his 1910 death (C178); two independent records."
+   "gap": "Named on his 1908 marriage and his 1910 death; two independent records."
   },
   {
    "id": "annaStrecker--williamReissman",
@@ -10672,7 +10674,7 @@
     "S115",
     "S118"
    ],
-   "gap": "Named on his 1908 marriage (C177) and his 1910 death (C178); two independent records."
+   "gap": "Named on his 1908 marriage and his 1910 death; two independent records."
   },
   {
    "id": "theodorBering--williamBeringSr",
@@ -10684,7 +10686,7 @@
    "sources": [
     "S116"
    ],
-   "gap": "1883 marriage (C179b); Claude and Codex agree on the fathers' names; mothers' surnames uncertain. The marriage-to-family link is LIKELY."
+   "gap": "1883 marriage (C179b); the first reading and a second reading agree on the fathers' names; mothers' surnames uncertain. The marriage-to-family link is LIKELY."
   },
   {
    "id": "christineMuller--williamBeringSr",
@@ -10696,7 +10698,7 @@
    "sources": [
     "S116"
    ],
-   "gap": "1883 marriage (C179b); Claude and Codex agree on the fathers' names; mothers' surnames uncertain. The marriage-to-family link is LIKELY."
+   "gap": "1883 marriage (C179b); the first reading and a second reading agree on the fathers' names; mothers' surnames uncertain. The marriage-to-family link is LIKELY."
   },
   {
    "id": "michaelStrecker--annaStrecker",
@@ -10708,7 +10710,7 @@
    "sources": [
     "S116"
    ],
-   "gap": "1883 marriage (C179b); Claude and Codex agree on the fathers' names; mothers' surnames uncertain. The marriage-to-family link is LIKELY."
+   "gap": "1883 marriage (C179b); the first reading and a second reading agree on the fathers' names; mothers' surnames uncertain. The marriage-to-family link is LIKELY."
   },
   {
    "id": "barbaraHofner--annaStrecker",
@@ -10720,7 +10722,7 @@
    "sources": [
     "S116"
    ],
-   "gap": "1883 marriage (C179b); Claude and Codex agree on the fathers' names; mothers' surnames uncertain. The marriage-to-family link is LIKELY."
+   "gap": "1883 marriage (C179b); the first reading and a second reading agree on the fathers' names; mothers' surnames uncertain. The marriage-to-family link is LIKELY."
   },
   {
    "id": "johannWeinmannSr--johnFinmann",
@@ -10732,7 +10734,7 @@
    "sources": [
     "S137"
    ],
-   "gap": "Single original record (1885 marriage return), Codex blind read agrees. Likely rather than strongly supported until a second independent record (a German baptism) confirms."
+   "gap": "Single original record (1885 marriage return), a second reading blind read agrees. Likely rather than strongly supported until a second independent record (a German baptism) confirms."
   },
   {
    "id": "gertrudeGaupp--johnFinmann",
@@ -10744,7 +10746,7 @@
    "sources": [
     "S137"
    ],
-   "gap": "Single original record (1885 marriage return), Codex blind read agrees. Likely rather than strongly supported until a second independent record (a German baptism) confirms."
+   "gap": "Single original record (1885 marriage return), a second reading blind read agrees. Likely rather than strongly supported until a second independent record (a German baptism) confirms."
   },
   {
    "id": "andreasBrenneis--josephineBreineis",
@@ -10756,7 +10758,7 @@
    "sources": [
     "S137"
    ],
-   "gap": "Single original record (1885 marriage return), Codex blind read agrees. Likely rather than strongly supported until a second independent record (a German baptism) confirms."
+   "gap": "Single original record (1885 marriage return), a second reading blind read agrees. Likely rather than strongly supported until a second independent record (a German baptism) confirms."
   },
   {
    "id": "catharineFink--josephineBreineis",
@@ -10768,7 +10770,7 @@
    "sources": [
     "S137"
    ],
-   "gap": "Single original record (1885 marriage return), Codex blind read agrees. Likely rather than strongly supported until a second independent record (a German baptism) confirms."
+   "gap": "Single original record (1885 marriage return), a second reading blind read agrees. Likely rather than strongly supported until a second independent record (a German baptism) confirms."
   },
   {
    "id": "josephGrossSr--jacobGross",
@@ -10780,7 +10782,7 @@
    "sources": [
     "S141"
    ],
-   "gap": "Jacob's 1917 death certificate; single document, Codex blind read agrees (C260)."
+   "gap": "Jacob's 1917 death certificate; single document, a second reading blind read agrees."
   },
   {
    "id": "selmaFriedman--jacobGross",
@@ -10792,7 +10794,7 @@
    "sources": [
     "S141"
    ],
-   "gap": "Jacob's 1917 death certificate; single document, Codex blind read agrees (C260)."
+   "gap": "Jacob's 1917 death certificate; single document, a second reading blind read agrees."
   },
   {
    "id": "josephWeinmann--johannWeinmannSr",
@@ -10805,7 +10807,7 @@
     "S148",
     "S149"
    ],
-   "gap": "Two independent index entries agree: the 1854 marriage (S148) and the 1825 Freiburg baptism (S149). Images restricted."
+   "gap": "Two independent index entries agree: the 1854 marriage and the 1825 Freiburg baptism. Images restricted."
   },
   {
    "id": "mariaAnnaGung--johannWeinmannSr",
@@ -10818,7 +10820,7 @@
     "S148",
     "S149"
    ],
-   "gap": "Two independent index entries agree: the 1854 marriage (S148) and the 1825 Freiburg baptism (S149). Images restricted."
+   "gap": "Two independent index entries agree: the 1854 marriage and the 1825 Freiburg baptism. Images restricted."
   },
   {
    "id": "ulrichGampp--gertrudeGaupp",
@@ -10831,7 +10833,7 @@
     "S148",
     "S150"
    ],
-   "gap": "Two index entries agree on the father: the 1854 marriage (S148) and the 1828 Freiburg baptism (S150)."
+   "gap": "Two index entries agree on the father: the 1854 marriage and the 1828 Freiburg baptism."
   },
   {
    "id": "kreszentiaHilpert--gertrudeGaupp",
@@ -10844,7 +10846,7 @@
     "S148",
     "S150"
    ],
-   "gap": "Named Kreszentia Hilpert in the 1854 marriage (S148) and as Ulrich Gampp's wife in about 14 Freiburg baptism and marriage index entries for his children (C278). \"Crescentia Paul\" in Gertrud's own baptism index (S150) is a lone outlier, read as an index error."
+   "gap": "Named Kreszentia Hilpert in the 1854 marriage and as Ulrich Gampp's wife in about 14 Freiburg baptism and marriage index entries for his children. \"Crescentia Paul\" in Gertrud's own baptism index is a lone outlier, read as an index error."
   },
   {
    "id": "conradPfriender--agnesPfriender",
@@ -10859,7 +10861,7 @@
     "S163",
     "S179"
    ],
-   "gap": "1749 baptism original (C317). Link by elimination: only two Aixheim Agnes Pfrienders baptized 1735-62 (index control); both were married in 1774 (image 83), the other to Laurentius Häusler, who named a son Carolus after the 1740 Agnes's father; Jakob's Agnes had a child in 1791, ruling out the 1740-born one. 1768 witness Maria Schneckenburgerin fits. Cross on 1749 entry unexplained. Confirmed by Familienregister fol. 221 (C337): Agnes b. 14 Jan 1749, daughter of Konrad Pfriender and Maria Schneckenburger."
+   "gap": "1749 baptism original. Link by elimination: only two Aixheim Agnes Pfrienders baptized 1735-62 (index control); both were married in 1774 (image 83), the other to Laurentius Häusler, who named a son Carolus after the 1740 Agnes's father; Jakob's Agnes had a child in 1791, ruling out the 1740-born one. 1768 witness Maria Schneckenburgerin fits. Cross on 1749 entry unexplained. Confirmed by Familienregister fol. 221: Agnes b. 14 Jan 1749, daughter of Konrad Pfriender and Maria Schneckenburger."
   },
   {
    "id": "mariaSchneckenburger1736--agnesPfriender",
@@ -10874,7 +10876,7 @@
     "S163",
     "S179"
    ],
-   "gap": "1749 baptism original (C317). Link by elimination: only two Aixheim Agnes Pfrienders baptized 1735-62 (index control); both were married in 1774 (image 83), the other to Laurentius Häusler, who named a son Carolus after the 1740 Agnes's father; Jakob's Agnes had a child in 1791, ruling out the 1740-born one. 1768 witness Maria Schneckenburgerin fits. Cross on 1749 entry unexplained. Confirmed by Familienregister fol. 221 (C337): Agnes b. 14 Jan 1749, daughter of Konrad Pfriender and Maria Schneckenburger."
+   "gap": "1749 baptism original. Link by elimination: only two Aixheim Agnes Pfrienders baptized 1735-62 (index control); both were married in 1774 (image 83), the other to Laurentius Häusler, who named a son Carolus after the 1740 Agnes's father; Jakob's Agnes had a child in 1791, ruling out the 1740-born one. 1768 witness Maria Schneckenburgerin fits. Cross on 1749 entry unexplained. Confirmed by Familienregister fol. 221: Agnes b. 14 Jan 1749, daughter of Konrad Pfriender and Maria Schneckenburger."
   },
   {
    "id": "josefHeld--josephaHeld",
@@ -10888,7 +10890,7 @@
     "S172",
     "S178"
    ],
-   "gap": "1819 marriage (S172); Aixheim register fol. 126; Weigheim register fol. 166 lists Josepha b. 11 Apr 1798, married in Aixheim, child of the second marriage (C335)."
+   "gap": "1819 marriage; Aixheim register fol. 126; Weigheim register fol. 166 lists Josepha b. 11 Apr 1798, married in Aixheim, child of the second marriage."
   },
   {
    "id": "annaSchneiderHeld--josephaHeld",
@@ -10902,7 +10904,7 @@
     "S172",
     "S178"
    ],
-   "gap": "1819 marriage (S172); Aixheim register fol. 126; Weigheim register fol. 166 lists Josepha b. 11 Apr 1798, married in Aixheim, child of the second marriage (C335)."
+   "gap": "1819 marriage; Aixheim register fol. 126; Weigheim register fol. 166 lists Josepha b. 11 Apr 1798, married in Aixheim, child of the second marriage."
   },
   {
    "id": "aloysEffinger--annaEffinger",
@@ -10915,7 +10917,7 @@
     "S174",
     "S175"
    ],
-   "gap": "1810 marriage (S174) and Familienregister fol. 19 (C335). Surname read Bader in 1810; Sauter per the register."
+   "gap": "1810 marriage and Familienregister fol. 19. Surname read Bader in 1810; Sauter per the register."
   },
   {
    "id": "elisabethaEffinger--annaEffinger",
@@ -10928,7 +10930,7 @@
     "S174",
     "S175"
    ],
-   "gap": "1810 marriage (S174) and Familienregister fol. 19 (C335). Surname read Bader in 1810; Sauter per the register."
+   "gap": "1810 marriage and Familienregister fol. 19. Surname read Bader in 1810; Sauter per the register."
   },
   {
    "id": "philippGulden--jakobGulden",
@@ -10940,7 +10942,7 @@
    "sources": [
     "S176"
    ],
-   "gap": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+   "gap": "Familienregister, single compiled source; a second reading blind read pending. a second reading and another researcher name the same parents."
   },
   {
    "id": "mariaEffingerGulden--jakobGulden",
@@ -10952,7 +10954,7 @@
    "sources": [
     "S176"
    ],
-   "gap": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+   "gap": "Familienregister, single compiled source; a second reading blind read pending. a second reading and another researcher name the same parents."
   },
   {
    "id": "georgEffinger--mariaEffinger",
@@ -10964,7 +10966,7 @@
    "sources": [
     "S176"
    ],
-   "gap": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+   "gap": "Familienregister, single compiled source; a second reading blind read pending. a second reading and another researcher name the same parents."
   },
   {
    "id": "mariaHuber--mariaEffinger",
@@ -10976,7 +10978,7 @@
    "sources": [
     "S176"
    ],
-   "gap": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+   "gap": "Familienregister, single compiled source; a second reading blind read pending. a second reading and another researcher name the same parents."
   },
   {
    "id": "josephEffinger--aloysEffinger",
@@ -10988,7 +10990,7 @@
    "sources": [
     "S175"
    ],
-   "gap": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+   "gap": "Familienregister, single compiled source; a second reading blind read pending. a second reading and another researcher name the same parents."
   },
   {
    "id": "annaHoll--aloysEffinger",
@@ -11000,7 +11002,7 @@
    "sources": [
     "S175"
    ],
-   "gap": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+   "gap": "Familienregister, single compiled source; a second reading blind read pending. a second reading and another researcher name the same parents."
   },
   {
    "id": "johannSauter--elisabethaEffinger",
@@ -11013,7 +11015,7 @@
     "S175",
     "S185"
    ],
-   "gap": "1759 baptism and Aixheim register fol. 19 (C335, C341)."
+   "gap": "1759 baptism and Aixheim register fol. 19."
   },
   {
    "id": "annaSengle--elisabethaEffinger",
@@ -11026,7 +11028,7 @@
     "S175",
     "S185"
    ],
-   "gap": "1759 baptism and Aixheim register fol. 19 (C335, C341)."
+   "gap": "1759 baptism and Aixheim register fol. 19."
   },
   {
    "id": "michaelHeld--josefHeld",
@@ -11038,7 +11040,7 @@
    "sources": [
     "S178"
    ],
-   "gap": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+   "gap": "Familienregister, single compiled source; a second reading blind read pending. a second reading and another researcher name the same parents."
   },
   {
    "id": "katharinaSchnee--josefHeld",
@@ -11050,7 +11052,7 @@
    "sources": [
     "S178"
    ],
-   "gap": "Familienregister, single compiled source; Codex blind read pending (C335). Codex and agy name the same parents."
+   "gap": "Familienregister, single compiled source; a second reading blind read pending. a second reading and another researcher name the same parents."
   },
   {
    "id": "johannBertsche--annaSchneiderHeld",
@@ -11063,7 +11065,7 @@
     "S178",
     "S183"
    ],
-   "gap": "Weigheim register fol. 39 lists Anna b. 26 Oct 1762, married here 26 Apr 1785, see fol. 165; fol. 165 names her parents (C335, C340)."
+   "gap": "Weigheim register fol. 39 lists Anna b. 26 Oct 1762, married here 26 Apr 1785, see fol. 165; fol. 165 names her parents."
   },
   {
    "id": "magdalenaBuehler--annaSchneiderHeld",
@@ -11076,7 +11078,7 @@
     "S178",
     "S183"
    ],
-   "gap": "Weigheim register fol. 39 lists Anna b. 26 Oct 1762, married here 26 Apr 1785, see fol. 165; fol. 165 names her parents (C335, C340)."
+   "gap": "Weigheim register fol. 39 lists Anna b. 26 Oct 1762, married here 26 Apr 1785, see fol. 165; fol. 165 names her parents."
   },
   {
    "id": "joannesPfriender1711--conradPfriender",
@@ -11088,7 +11090,7 @@
    "sources": [
     "S180"
    ],
-   "gap": "1712 baptism read; identity with the 1736 groom by name, place and age; index control incomplete (C339)."
+   "gap": "1712 baptism read; identity with the 1736 groom by name, place and age; index control incomplete."
   },
   {
    "id": "catharinaEffingerPfriender--conradPfriender",
@@ -11100,7 +11102,7 @@
    "sources": [
     "S180"
    ],
-   "gap": "Same as father (C339)."
+   "gap": "Same as father."
   },
   {
    "id": "wilhelmGuldin--philippGulden",
@@ -11112,7 +11114,7 @@
    "sources": [
     "S181"
    ],
-   "gap": "1717 baptism read; date matches the family register note for Philipp (C335, C339)."
+   "gap": "1717 baptism read; date matches the family register note for Philipp."
   },
   {
    "id": "mariaVeeser--philippGulden",
@@ -11124,7 +11126,7 @@
    "sources": [
     "S181"
    ],
-   "gap": "Same as father (C339)."
+   "gap": "Same as father."
   },
   {
    "id": "franzBertsche--johannBertsche",
@@ -11136,7 +11138,7 @@
    "sources": [
     "S183"
    ],
-   "gap": "Familienregister fol. 39 (C340)."
+   "gap": "Familienregister fol. 39."
   },
   {
    "id": "mariaTritschler--johannBertsche",
@@ -11148,7 +11150,7 @@
    "sources": [
     "S183"
    ],
-   "gap": "Familienregister fol. 39 (C340)."
+   "gap": "Familienregister fol. 39."
   },
   {
    "id": "philippBuehler--magdalenaBuehler",
@@ -11160,7 +11162,7 @@
    "sources": [
     "S183"
    ],
-   "gap": "Familienregister fol. 39 (C340)."
+   "gap": "Familienregister fol. 39."
   },
   {
    "id": "mariaBuegler--magdalenaBuehler",
@@ -11172,7 +11174,7 @@
    "sources": [
     "S183"
    ],
-   "gap": "Familienregister fol. 39 (C340)."
+   "gap": "Familienregister fol. 39."
   },
   {
    "id": "joannesHeld--michaelHeld",
@@ -11185,7 +11187,7 @@
     "S184",
     "S203"
    ],
-   "gap": "1717 baptism, register pencil birth date, Joannes Held witness at the 1745 wedding (C340, C349)."
+   "gap": "1717 baptism, register pencil birth date, Joannes Held witness at the 1745 wedding."
   },
   {
    "id": "annaLauffer--michaelHeld",
@@ -11198,7 +11200,7 @@
     "S184",
     "S203"
    ],
-   "gap": "1717 baptism, register pencil birth date, Joannes Held witness at the 1745 wedding (C340, C349)."
+   "gap": "1717 baptism, register pencil birth date, Joannes Held witness at the 1745 wedding."
   },
   {
    "id": "josephSauter--johannSauter",
@@ -11210,7 +11212,7 @@
    "sources": [
     "S186"
    ],
-   "gap": "Baptism read; identity with the adult by name, place and the age at burial cited by agy, not yet read (C341)."
+   "gap": "Baptism read; identity with the adult by name, place and the age at burial cited by another researcher, not yet read."
   },
   {
    "id": "reginaKleiber--johannSauter",
@@ -11222,7 +11224,7 @@
    "sources": [
     "S186"
    ],
-   "gap": "Baptism read; identity with the adult by name, place and the age at burial cited by agy, not yet read (C341)."
+   "gap": "Baptism read; identity with the adult by name, place and the age at burial cited by another researcher, not yet read."
   },
   {
    "id": "christianSengle--annaSengle",
@@ -11235,7 +11237,7 @@
     "S198",
     "S187"
    ],
-   "gap": "Baptism read; identity with the adult by name, place and the age at burial cited by agy, not yet read (C341)."
+   "gap": "Baptism read; identity with the adult by name, place and the age at burial cited by another researcher, not yet read."
   },
   {
    "id": "reginaEffinger--annaSengle",
@@ -11248,7 +11250,7 @@
     "S198",
     "S187"
    ],
-   "gap": "Baptism read; identity with the adult by name, place and the age at burial cited by agy, not yet read (C341)."
+   "gap": "Baptism read; identity with the adult by name, place and the age at burial cited by another researcher, not yet read."
   },
   {
    "id": "johannKurz--jakobKurz",
@@ -11260,7 +11262,7 @@
    "sources": [
     "S189"
    ],
-   "gap": "FamilySearch index only; Codex and agy agree (C343)."
+   "gap": "FamilySearch index only; a second reading and another researcher agree."
   },
   {
    "id": "catharinaRichterKurz--jakobKurz",
@@ -11272,7 +11274,7 @@
    "sources": [
     "S189"
    ],
-   "gap": "FamilySearch index only; Codex and agy agree (C343)."
+   "gap": "FamilySearch index only; a second reading and another researcher agree."
   },
   {
    "id": "benedictWachenheim--agathaWachenheim",
@@ -11285,7 +11287,7 @@
     "S190",
     "S189"
    ],
-   "gap": "FamilySearch index only; Codex and agy agree (C343)."
+   "gap": "FamilySearch index only; a second reading and another researcher agree."
   },
   {
    "id": "barbaraKempf--agathaWachenheim",
@@ -11298,7 +11300,7 @@
     "S190",
     "S189"
    ],
-   "gap": "FamilySearch index only; Codex and agy agree (C343)."
+   "gap": "FamilySearch index only; a second reading and another researcher agree."
   },
   {
    "id": "sebastianHofstetter--victoriaHofstetter",
@@ -11310,7 +11312,7 @@
    "sources": [
     "S191"
    ],
-   "gap": "Baptism and marriage indexes agree (C344)."
+   "gap": "Baptism and marriage indexes agree."
   },
   {
    "id": "barbaraOberle--victoriaHofstetter",
@@ -11322,7 +11324,7 @@
    "sources": [
     "S191"
    ],
-   "gap": "Baptism and marriage indexes agree (C344)."
+   "gap": "Baptism and marriage indexes agree."
   },
   {
    "id": "melchiorSauter--josephSauter",
@@ -11335,7 +11337,7 @@
     "S194",
     "S195"
    ],
-   "gap": "Baptism read; identity with the 1705 bride/groom by name, parish and age (C346)."
+   "gap": "Baptism read; identity with the 1705 bride/groom by name, parish and age."
   },
   {
    "id": "annaBayer--josephSauter",
@@ -11348,7 +11350,7 @@
     "S194",
     "S195"
    ],
-   "gap": "Baptism read; identity with the 1705 bride/groom by name, parish and age (C346)."
+   "gap": "Baptism read; identity with the 1705 bride/groom by name, parish and age."
   },
   {
    "id": "michaelKleiber--reginaKleiber",
@@ -11361,7 +11363,7 @@
     "S196",
     "S195"
    ],
-   "gap": "Baptism read; identity with the 1705 bride/groom by name, parish and age (C346)."
+   "gap": "Baptism read; identity with the 1705 bride/groom by name, parish and age."
   },
   {
    "id": "annaWeinmann--reginaKleiber",
@@ -11374,7 +11376,7 @@
     "S196",
     "S195"
    ],
-   "gap": "Baptism read; identity with the 1705 bride/groom by name, parish and age (C346)."
+   "gap": "Baptism read; identity with the 1705 bride/groom by name, parish and age."
   },
   {
    "id": "gallusEffinger--reginaEffinger",
@@ -11387,7 +11389,7 @@
     "S197",
     "S199"
    ],
-   "gap": "1688 baptism read; identity with the 1707 bride by name, parish and age (C347)."
+   "gap": "1688 baptism read; identity with the 1707 bride by name, parish and age."
   },
   {
    "id": "annaMoser--reginaEffinger",
@@ -11400,7 +11402,7 @@
     "S197",
     "S199"
    ],
-   "gap": "1688 baptism read; identity with the 1707 bride by name, parish and age (C347)."
+   "gap": "1688 baptism read; identity with the 1707 bride by name, parish and age."
   },
   {
    "id": "paulusBertsche--franzBertsche",
@@ -11413,7 +11415,7 @@
     "S204",
     "S205"
    ],
-   "gap": "1692 baptism matches register birth date (C350)."
+   "gap": "1692 baptism matches register birth date."
   },
   {
    "id": "annaHaeusser--franzBertsche",
@@ -11426,7 +11428,7 @@
     "S204",
     "S205"
    ],
-   "gap": "1692 baptism matches register birth date (C350)."
+   "gap": "1692 baptism matches register birth date."
   },
   {
    "id": "joannesBertsche1661--paulusBertsche",
@@ -11438,7 +11440,7 @@
    "sources": [
     "S206"
    ],
-   "gap": "1661 baptism; identity with the 1685 groom by name, parish and age (C350)."
+   "gap": "1661 baptism; identity with the 1685 groom by name, parish and age."
   },
   {
    "id": "mariaBurkhart--paulusBertsche",
@@ -11450,7 +11452,7 @@
    "sources": [
     "S206"
    ],
-   "gap": "1661 baptism; identity with the 1685 groom by name, parish and age (C350)."
+   "gap": "1661 baptism; identity with the 1685 groom by name, parish and age."
   },
   {
    "id": "joannGeorgWachenheim--benedictWachenheim",
@@ -11463,7 +11465,7 @@
     "S207",
     "S208"
    ],
-   "gap": "Both his baptism and marriage index entries name the parents. Index only (C352)."
+   "gap": "Both his baptism and marriage index entries name the parents. Index only."
   },
   {
    "id": "annaMariaKopff--benedictWachenheim",
@@ -11476,7 +11478,7 @@
     "S207",
     "S208"
    ],
-   "gap": "Index only (C352)."
+   "gap": "Index only."
   },
   {
    "id": "jacobWachenheim--joannGeorgWachenheim",
@@ -11488,7 +11490,7 @@
    "sources": [
     "S209"
    ],
-   "gap": "1737 marriage index (C352)."
+   "gap": "1737 marriage index."
   },
   {
    "id": "mariaSchneiderW--joannGeorgWachenheim",
@@ -11500,7 +11502,7 @@
    "sources": [
     "S209"
    ],
-   "gap": "1737 marriage index (C352)."
+   "gap": "1737 marriage index."
   },
   {
    "id": "jacobKopff--annaMariaKopff",
@@ -11512,7 +11514,7 @@
    "sources": [
     "S209"
    ],
-   "gap": "1737 marriage index (C352)."
+   "gap": "1737 marriage index."
   },
   {
    "id": "christinaKopff--annaMariaKopff",
@@ -11524,7 +11526,7 @@
    "sources": [
     "S209"
    ],
-   "gap": "1737 marriage index (C352)."
+   "gap": "1737 marriage index."
   },
   {
    "id": "franzKempf--barbaraKempf",
@@ -11536,7 +11538,7 @@
    "sources": [
     "S207"
    ],
-   "gap": "1768 marriage index (C352)."
+   "gap": "1768 marriage index."
   },
   {
    "id": "annaMariaSeelweger--barbaraKempf",
@@ -11548,7 +11550,7 @@
    "sources": [
     "S207"
    ],
-   "gap": "1768 marriage index (C352)."
+   "gap": "1768 marriage index."
   },
   {
    "id": "josephRichter1726--catharinaRichterKurz",
@@ -11560,7 +11562,7 @@
    "sources": [
     "S210"
    ],
-   "gap": "1773 marriage index (C352)."
+   "gap": "1773 marriage index."
   },
   {
    "id": "barbaraLudwig--catharinaRichterKurz",
@@ -11572,7 +11574,7 @@
    "sources": [
     "S210"
    ],
-   "gap": "1773 marriage index (C352)."
+   "gap": "1773 marriage index."
   },
   {
    "id": "josephRichterSr--josephRichter1726",
@@ -11584,7 +11586,7 @@
    "sources": [
     "S211"
    ],
-   "gap": "1726 marriage index (C352)."
+   "gap": "1726 marriage index."
   },
   {
    "id": "annaMariaLang--josephRichter1726",
@@ -11596,7 +11598,7 @@
    "sources": [
     "S211"
    ],
-   "gap": "1726 marriage index (C352)."
+   "gap": "1726 marriage index."
   },
   {
    "id": "kasparLudwig--barbaraLudwig",
@@ -11608,7 +11610,7 @@
    "sources": [
     "S218"
    ],
-   "gap": "Codex and agy lead; not re-checked."
+   "gap": "a second reading and another researcher lead; not yet checked against the original."
   },
   {
    "id": "johannGeorgKurtz--johannKurz",
@@ -11620,7 +11622,7 @@
    "sources": [
     "S212"
    ],
-   "gap": "Identity bridge: 1747 baptism taken to be the 1773 groom (C352)."
+   "gap": "Identity bridge: 1747 baptism taken to be the 1773 groom."
   },
   {
    "id": "annaMariaLudihauser--johannKurz",
@@ -11632,7 +11634,7 @@
    "sources": [
     "S212"
    ],
-   "gap": "Identity bridge (C352)."
+   "gap": "Identity bridge."
   },
   {
    "id": "josephKienz--mAnnaFleig",
@@ -11644,7 +11646,7 @@
    "sources": [
     "S214"
    ],
-   "gap": "Baptism and 1814 marriage index both name the parents (C352)."
+   "gap": "Baptism and 1814 marriage index both name the parents."
   },
   {
    "id": "mariaEvaBaldinger--mAnnaFleig",
@@ -11656,7 +11658,7 @@
    "sources": [
     "S214"
    ],
-   "gap": "Index only (C352)."
+   "gap": "Index only."
   },
   {
    "id": "sebastianKienz--josephKienz",
@@ -11668,7 +11670,7 @@
    "sources": [
     "S213"
    ],
-   "gap": "1781 marriage index (C352)."
+   "gap": "1781 marriage index."
   },
   {
    "id": "barbaraHoehn--josephKienz",
@@ -11680,7 +11682,7 @@
    "sources": [
     "S213"
    ],
-   "gap": "1781 marriage index (C352)."
+   "gap": "1781 marriage index."
   },
   {
    "id": "antoniusBaldinger--mariaEvaBaldinger",
@@ -11692,7 +11694,7 @@
    "sources": [
     "S215"
    ],
-   "gap": "Identity bridge: 1749 baptism taken to be the 1781 bride (C352)."
+   "gap": "Identity bridge: 1749 baptism taken to be the 1781 bride."
   },
   {
    "id": "annaMariaClauss--mariaEvaBaldinger",
@@ -11704,7 +11706,7 @@
    "sources": [
     "S215"
    ],
-   "gap": "Identity bridge (C352)."
+   "gap": "Identity bridge."
   },
   {
    "id": "michaelOberle--barbaraOberle",
@@ -11717,7 +11719,7 @@
     "S218",
     "S216"
    ],
-   "gap": "Codex and agy lead; her own marriage index not found by Claude (C352)."
+   "gap": "a second reading and another researcher lead; her own marriage index not found by the first reading."
   },
   {
    "id": "theresiaKoelbler--barbaraOberle",
@@ -11742,7 +11744,7 @@
    "sources": [
     "S216"
    ],
-   "gap": "1756 marriage index (C352)."
+   "gap": "1756 marriage index."
   },
   {
    "id": "antonHofstetter--sebastianHofstetter",
@@ -11754,7 +11756,7 @@
    "sources": [
     "S218"
    ],
-   "gap": "Codex and agy lead; not re-checked."
+   "gap": "a second reading and another researcher lead; not yet checked against the original."
   },
   {
    "id": "rosinaMotz--sebastianHofstetter",
@@ -11766,7 +11768,7 @@
    "sources": [
     "S218"
    ],
-   "gap": "Codex and agy lead; not re-checked."
+   "gap": "a second reading and another researcher lead; not yet checked against the original."
   },
   {
    "id": "jacobSprang--justinaSprang",
@@ -11778,7 +11780,7 @@
    "sources": [
     "S217"
    ],
-   "gap": "Marriage index (C352)."
+   "gap": "Marriage index."
   },
   {
    "id": "catharinaRichterSprang--justinaSprang",
@@ -11790,7 +11792,7 @@
    "sources": [
     "S217"
    ],
-   "gap": "Marriage index (C352)."
+   "gap": "Marriage index."
   },
   {
    "id": "jacobHaeen--barbaraHoehn",
@@ -11802,7 +11804,7 @@
    "sources": [
     "S218"
    ],
-   "gap": "Codex and agy lead; re-check before upgrading (rule 8)."
+   "gap": "a second reading and another researcher lead; re-check before upgrading (rule 8)."
   },
   {
    "id": "christinaBurger--barbaraHoehn",
@@ -11814,7 +11816,7 @@
    "sources": [
     "S218"
    ],
-   "gap": "Codex and agy lead; re-check before upgrading (rule 8)."
+   "gap": "a second reading and another researcher lead; re-check before upgrading (rule 8)."
   },
   {
    "id": "josephKuenz--sebastianKienz",
@@ -11826,7 +11828,7 @@
    "sources": [
     "S218"
    ],
-   "gap": "Codex and agy lead; re-check before upgrading (rule 8)."
+   "gap": "a second reading and another researcher lead; re-check before upgrading (rule 8)."
   },
   {
    "id": "annaMariaHaemerler--sebastianKienz",
@@ -11838,7 +11840,7 @@
    "sources": [
     "S218"
    ],
-   "gap": "Codex and agy lead; re-check before upgrading (rule 8)."
+   "gap": "a second reading and another researcher lead; re-check before upgrading (rule 8)."
   },
   {
    "id": "josephBaldinger--antoniusBaldinger",
@@ -11850,7 +11852,7 @@
    "sources": [
     "S218"
    ],
-   "gap": "Codex and agy lead; re-check before upgrading (rule 8)."
+   "gap": "a second reading and another researcher lead; re-check before upgrading (rule 8)."
   },
   {
    "id": "elisabethKoebele--antoniusBaldinger",
@@ -11862,7 +11864,7 @@
    "sources": [
     "S218"
    ],
-   "gap": "Codex and agy lead; re-check before upgrading (rule 8)."
+   "gap": "a second reading and another researcher lead; re-check before upgrading (rule 8)."
   },
   {
    "id": "landelinKoelbler--theresiaKoelbler",
@@ -11874,7 +11876,7 @@
    "sources": [
     "S218"
    ],
-   "gap": "Codex and agy lead; re-check before upgrading (rule 8)."
+   "gap": "a second reading and another researcher lead; re-check before upgrading (rule 8)."
   },
   {
    "id": "christinaMass--theresiaKoelbler",
@@ -11886,7 +11888,7 @@
    "sources": [
     "S218"
    ],
-   "gap": "Codex and agy lead; re-check before upgrading (rule 8)."
+   "gap": "a second reading and another researcher lead; re-check before upgrading (rule 8)."
   },
   {
    "id": "christophMass--christinaMass",
@@ -11898,7 +11900,7 @@
    "sources": [
     "S218"
    ],
-   "gap": "Codex and agy lead; re-check before upgrading (rule 8)."
+   "gap": "a second reading and another researcher lead; re-check before upgrading (rule 8)."
   },
   {
    "id": "johannSprang--jacobSprang",
@@ -11910,7 +11912,7 @@
    "sources": [
     "S218"
    ],
-   "gap": "Codex and agy lead; re-check before upgrading (rule 8)."
+   "gap": "a second reading and another researcher lead; re-check before upgrading (rule 8)."
   },
   {
    "id": "catharinaKurst--jacobSprang",
@@ -11922,7 +11924,7 @@
    "sources": [
     "S218"
    ],
-   "gap": "Codex and agy lead; re-check before upgrading (rule 8)."
+   "gap": "a second reading and another researcher lead; re-check before upgrading (rule 8)."
   },
   {
    "id": "georgRichter--catharinaRichterSprang",
@@ -11934,7 +11936,7 @@
    "sources": [
     "S218"
    ],
-   "gap": "Codex and agy lead; re-check before upgrading (rule 8)."
+   "gap": "a second reading and another researcher lead; re-check before upgrading (rule 8)."
   },
   {
    "id": "mathissGalleer--annaMariaGalleer",
@@ -11946,7 +11948,7 @@
    "sources": [
     "S218"
    ],
-   "gap": "Codex and agy lead; re-check before upgrading (rule 8)."
+   "gap": "a second reading and another researcher lead; re-check before upgrading (rule 8)."
   },
   {
    "id": "mariaMertzwiler--annaMariaGalleer",
@@ -11958,7 +11960,7 @@
    "sources": [
     "S218"
    ],
-   "gap": "Codex and agy lead; re-check before upgrading (rule 8)."
+   "gap": "a second reading and another researcher lead; re-check before upgrading (rule 8)."
   },
   {
    "id": "jacobusEffinger--gallusEffinger",
@@ -11971,7 +11973,7 @@
     "S218",
     "S242"
    ],
-   "gap": "1684 burial of Jacobus names his son G[alli?] (faint; agy reads Galli). Gallus was of Dotternhausen and married there in 1669. C367."
+   "gap": "1684 burial of Jacobus names his son G[alli?] (faint; another researcher reads Galli). Gallus was of Dotternhausen and married there in 1669."
   }
  ],
  "sources": {
@@ -14573,15 +14575,15 @@
   },
   "S218": {
    "id": "S218",
-   "title": "Codex and agy research archives (28 Dec 2026): leads not yet re-checked by Claude",
-   "type": "agent lead",
-   "citation": "Codex and agy research archives (28 Dec 2026): leads not yet re-checked by Claude"
+   "title": "Other researchers' trees (28 Dec 2026): leads not yet checked against the original records",
+   "type": "research lead",
+   "citation": "Other researchers' trees (28 Dec 2026): leads not yet checked against the original records"
   },
   "S219": {
    "id": "S219",
    "title": "Death notice of Stephen Pfriender, Brooklyn newspaper, Feb 1930",
    "type": "newspaper",
-   "citation": "Pfriender, Stephen: died Sunday 2 Feb 1930, age 75, father of Henry, William, Joseph Pfriender, Edith Keller, Martha Schweizer, Bertha Denninger; funeral from residence 7124 Juniper Valley Rd, Middle Village; interment Lutheran Cemetery. Clipping image from the agy archive (publication per agy: Brooklyn Standard Union / Times Union); read by Claude 2026-12-28."
+   "citation": "Pfriender, Stephen: died Sunday 2 Feb 1930, age 75, father of Henry, William, Joseph Pfriender, Edith Keller, Martha Schweizer, Bertha Denninger; funeral from residence 7124 Juniper Valley Rd, Middle Village; interment Lutheran Cemetery. Clipping image from another researcher's archive (publication per another researcher's tree: Brooklyn Standard Union / Times Union); read by the first reading 2026-12-28."
   },
   "S220": {
    "id": "S220",
@@ -14623,13 +14625,13 @@
    "id": "S226",
    "title": "US WWII draft registration, Max Bolnick, serial T649, Local Board 199, Brooklyn, 15 Feb 1942",
    "type": "military",
-   "citation": "Card image read 2026-12-28 (from the Codex archive): b. 27 Dec 1902 New York City; 1959 East 2nd St, Brooklyn (later 1790 E. 8th St); employer Emerald Beauty Shop, 687 8th [or 5th] Ave, New York City; contact Florence Bolnick; 5 ft 7, 170 lb, brown eyes, black hair."
+   "citation": "Card image read 2026-12-28 (from another researcher's archive): b. 27 Dec 1902 New York City; 1959 East 2nd St, Brooklyn (later 1790 E. 8th St); employer Emerald Beauty Shop, 687 8th [or 5th] Ave, New York City; contact Florence Bolnick; 5 ft 7, 170 lb, brown eyes, black hair."
   },
   "S227": {
    "id": "S227",
    "title": "US WWII draft registration, Andrew Pileri, serial T1277, Local Board 229, Brooklyn, 15 Feb 1942",
    "type": "military",
-   "citation": "Card image read 2026-12-28 (from the Codex archive): b. Ravenna, Italy, 24 Jan 1904; 385 Jerome St, Brooklyn (later 51 Sweetman Ave, Elmont); employer Globe Lighting Co., 12th St and 7th Ave, Brooklyn; contact Mrs. Francis Pileri; 5 ft 11, 185 lb, brown eyes, black hair, scar on right side of neck."
+   "citation": "Card image read 2026-12-28 (from another researcher's archive): b. Ravenna, Italy, 24 Jan 1904; 385 Jerome St, Brooklyn (later 51 Sweetman Ave, Elmont); employer Globe Lighting Co., 12th St and 7th Ave, Brooklyn; contact Mrs. Francis Pileri; 5 ft 11, 185 lb, brown eyes, black hair, scar on right side of neck."
   },
   "S228": {
    "id": "S228",
@@ -14680,28 +14682,28 @@
    "id": "S237",
    "title": "Brooklyn Times Union, 4 Feb 1930, p. 13: death notice of Stephen Pfriender",
    "type": "newspaper",
-   "citation": "PFRIENDER - On Sunday, Feb. 2, Stephen Pfriender, age 75 years, dearly beloved father of Henry, William, Joseph Pfriender, Edith Keller, Martha Schweizer and Bertha Denninger. Funeral on Wednesday at 2 P.M. from his residence, 7124 Juniper Valley rd., Middle Village. Interment Lutheran Cemetery. Read from the page image by Claude 2026-12-28.",
+   "citation": "PFRIENDER - On Sunday, Feb. 2, Stephen Pfriender, age 75 years, dearly beloved father of Henry, William, Joseph Pfriender, Edith Keller, Martha Schweizer and Bertha Denninger. Funeral on Wednesday at 2 P.M. from his residence, 7124 Juniper Valley rd., Middle Village. Interment Lutheran Cemetery. Read from the page image by the first reading 2026-12-28.",
    "url": "https://bklyn.newspapers.com/image/543414473/"
   },
   "S240": {
    "id": "S240",
    "title": "WWI draft registration, Rubin Bolnick, 12 Sep 1918, Local Board 156, New York City (FamilySearch 1:1:7FYG-3BMM)",
    "type": "military",
-   "citation": "Rubin Bolnick, 53 E. 109th St, New York; age 40, b. December 1877; white; naturalized citizen; painter, self-employed, at 53 E. 109th St; nearest relative Ida Bolnick, same address. Registrar: medium height, medium build, brown eyes, black hair. Order no. 1300. Image read by Claude 2026-12-28 (house number read 53; the first digit of the home address could be 7).",
+   "citation": "Rubin Bolnick, 53 E. 109th St, New York; age 40, b. December 1877; white; naturalized citizen; painter, self-employed, at 53 E. 109th St; nearest relative Ida Bolnick, same address. Registrar: medium height, medium build, brown eyes, black hair. Order no. 1300. Image read by the first reading 2026-12-28 (house number read 53; the first digit of the home address could be 7).",
    "url": "https://www.familysearch.org/ark:/61903/1:1:7FYG-3BMM"
   },
   "S241": {
    "id": "S241",
    "title": "WWI draft registration, Joseph Pfriender, 5 Jun 1917, Precinct 164, Kings County (FamilySearch 1:1:WXY6-8FMM)",
    "type": "military",
-   "citation": "Joseph Pfriender, 29, 257 Stanhope St, Brooklyn; b. 19 July 1887, New York City, natural born; electrical machinist, Automatic Switch Co., 41 White St, NYC; supports wife and child; married; claims exemption for wife and child. Registrar: medium height, slender, blue eyes, brown hair. Image read by Claude 2026-12-28.",
+   "citation": "Joseph Pfriender, 29, 257 Stanhope St, Brooklyn; b. 19 July 1887, New York City, natural born; electrical machinist, Automatic Switch Co., 41 White St, NYC; supports wife and child; married; claims exemption for wife and child. Registrar: medium height, slender, blue eyes, brown hair. Image read by the first reading 2026-12-28.",
    "url": "https://www.familysearch.org/ark:/61903/1:1:WXY6-8FMM"
   },
   "S242": {
    "id": "S242",
    "title": "Dotternhausen burials 1684, M 0323 B 001 image 52: Jacobus Effinger",
    "type": "church",
-   "citation": "'Jacobus Effinger octogenarius inter multas calamitates et calamitosus ad aeternitatem vocatus 12 Martij 1684. Veruntamen obedientia filij G[alli?] saepius sacrosancto viatico providebatur.' Image read by Claude 2026-12-28; the son's name is faint (agy reads Galli).",
+   "citation": "'Jacobus Effinger octogenarius inter multas calamitates et calamitosus ad aeternitatem vocatus 12 Martij 1684. Veruntamen obedientia filij G[alli?] saepius sacrosancto viatico providebatur.' Image read by the first reading 2026-12-28; the son's name is faint (another researcher reads Galli).",
    "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/dotternhausen/M+0323%252C+B+001/?pg=52"
   },
   "H-pale-of-settlement-vilna-1": {
@@ -15333,7 +15335,7 @@
    "person_id": "andreaPileri",
    "branch": "larosa-pileri",
    "title": "Andrea Pileri's death and parents",
-   "question": "Andrea Pileri's death (Parco, June 1903) and his own parents need the Palermo civil records on Antenati, which returned 403 on 28 Dec 2026. Parco 1903 deaths checked (C368): not there. 1904-1906 registers not yet located among the undated comune registers.",
+   "question": "When did Andrea Pileri die, and who were his parents? He was alive in Parco in June 1899 and dead by April 1906, but he is not in the Parco death registers for 1902 or 1903. The 1904 to 1906 registers are on Antenati but not yet identified among the undated volumes.",
    "priority": "high",
    "status": "open",
    "next_record": "Antenati, Archivio di Stato di Palermo, Parco (Altofonte) stato civile."
@@ -15353,10 +15355,10 @@
    "person_id": "mariaEvaBaldinger",
    "branch": "pfriender",
    "title": "Baden index leads from the other agents",
-   "question": "About 31 Kuerzell and Grafenhausen ancestors from the Codex and agy archives are graded possible: either the link depends on matching a baptism to a later marriage, or it has not been re-checked yet.",
+   "question": "About 31 Kuerzell and Grafenhausen ancestors from the a second reading and another researcher archives are graded possible: either the link depends on matching a baptism to a later marriage, or it has not been re-checked yet.",
    "priority": "low",
    "status": "open",
-   "next_record": "The Kuerzell and Grafenhausen baptism registers, read against each index entry (C352)."
+   "next_record": "The Kuerzell and Grafenhausen baptism registers, read against each index entry."
   }
  ],
  "chapters": [
@@ -16538,7 +16540,7 @@
      "generation": 8,
      "sentences": [
       {
-       "text": "Born on Jul 1788 (6th, Codex 8th) in Aixheim, Württemberg, Germany.",
+       "text": "Born on Jul 1788 (6th, a second reading 8th) in Aixheim, Württemberg, Germany.",
        "sources": [
         "S174"
        ],
