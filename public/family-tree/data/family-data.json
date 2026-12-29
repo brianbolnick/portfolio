@@ -10084,12 +10084,13 @@
    "child_id": "giacomoLaRosa",
    "parent_id": "giovanniLaRosa",
    "role": "father",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
+    "S243",
     "S66"
    ],
-   "gap": "1899 marriage index names father Giovanni La Rosa (index only)."
+   "gap": "1899 marriage act 33 (original read twice): groom Gioacchino La Rosa, son of Giovanni, living in Campobello."
   },
   {
    "id": "giuseppaAgugliotta--giacomoLaRosa",
@@ -10097,12 +10098,13 @@
    "parent_id": "giuseppaAgugliotta",
    "role": "mother",
    "confidence": "proven",
-   "basis": "indirect_records",
+   "basis": "original record, two independent readings",
    "sources": [
+    "S243",
     "S66",
     "S41"
    ],
-   "gap": "1899 marriage index names mother Giuseppa Agugliotta; 1914 manifest (image read) names Gioacchino's mother Agoglitta Giuseppa."
+   "gap": "1899 marriage act 33 (original read twice) names the groom's mother Giuseppa Agugliotta; the 1914 manifest agrees."
   },
   {
    "id": "gioachinoLaRosa--giovanniLaRosa",
@@ -10253,24 +10255,26 @@
    "child_id": "domenicaInteligato",
    "parent_id": "pietroIndelicato",
    "role": "father",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
+    "S243",
     "S66"
    ],
-   "gap": "1899 marriage index names Pietro Indelicato + Maria Accardo."
+   "gap": "1899 marriage act 33 (original read twice): bride Domenica Indelicato, daughter of Pietro, living in Campobello."
   },
   {
    "id": "mariaAccardo--domenicaInteligato",
    "child_id": "domenicaInteligato",
    "parent_id": "mariaAccardo",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
+    "S243",
     "S66"
    ],
-   "gap": "1899 marriage index."
+   "gap": "1899 marriage act 33 (original read twice): the bride's mother is Maria Accardo, living in Campobello."
   },
   {
    "id": "vincenzoIndelicato--pietroIndelicato",
@@ -14705,6 +14709,13 @@
    "citation": "'Jacobus Effinger octogenarius inter multas calamitates et calamitosus ad aeternitatem vocatus 12 Martij 1684. Verumtamen obediens filius Ecclesiae saepius sacro se Viatico providebat.' Under parish priest Joannes Sauter.",
    "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/dotternhausen/M+0323%252C+B+001/?pg=52"
   },
+  "S243": {
+   "id": "S243",
+   "title": "Campobello di Mazara, Atti di matrimonio 1899, act 33: Gioacchino La Rosa and Domenica Indelicato",
+   "type": "civil record",
+   "citation": "Archivio di Stato di Trapani, Stato civile italiano, Campobello di Mazara, Matrimoni 1899 (Antenati an_ua16091143), image 18, act 33. 29 May 1899, 11 o'clock, Casa Comunale, Campobello, before Dr Enrico Scuderi, assessore acting as mayor. Gioacchino La Rosa, 30, muratore, born and resident in Campobello, son of Giovanni and of Giuseppa Agugliotta, both resident in Campobello; Domenica Indelicato, 24, casalinga, born and resident in Campobello, daughter of Pietro and of Maria Accardo, both resident in Campobello. No parent marked deceased.",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua16091143"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -15343,8 +15354,8 @@
    "id": "Q08",
    "person_id": "giacomoLaRosa",
    "branch": "larosa-pileri",
-   "title": "Campobello di Mazara marriages of 1899 and 1865",
-   "question": "The Campobello chain is index-only. Reading the 1899 and 1865 marriage acts would confirm eight links at once.",
+   "title": "Campobello di Mazara marriage of 1865",
+   "question": "The 1899 marriage act is now read and confirms Gioacchino La Rosa's and Domenica Indelicato's parents. The 1865 marriage of Pietro Indelicato and Maria Accardo (act 53) was not found in the main 1865 volume; reading it would confirm Maria's and Pietro's parents.",
    "priority": "high",
    "status": "open",
    "next_record": "Antenati, Archivio di Stato di Trapani, Campobello di Mazara; or FamilySearch films 1438754-56 (restricted)."
@@ -18022,7 +18033,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 222,
+  "total_sources": 223,
   "total_stories": 16,
   "total_mysteries": 9
  }
