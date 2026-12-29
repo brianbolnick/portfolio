@@ -13832,55 +13832,143 @@
    "id": "S157",
    "title": "Aixheim Catholic parish register M 0523 B 001 (baptisms 1708-1809), image 7: baptism 27 Mar 1709 of Georgius, legitimate son of Matthias Pfriender and Maria Schneckenburgerin; godparents Joannes Strom and Catharina Gaissin",
    "type": "record",
-   "citation": "Aixheim Catholic parish register M 0523 B 001 (baptisms 1708-1809), image 7: baptism 27 Mar 1709 of Georgius, legitimate son of Matthias Pfriender and Maria Schneckenburgerin; godparents Joannes Strom and Catharina Gaissin"
+   "citation": "Aixheim Catholic parish register M 0523 B 001 (baptisms 1708-1809), image 7: baptism 27 Mar 1709 of Georgius, legitimate son of Matthias Pfriender and Maria Schneckenburgerin; godparents Joannes Strom and Catharina Gaissin",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-T-1709-03-27_georg-pfriender.jpg",
+     "box": null,
+     "note": "baptism Georgius 27 Mar 1709, parents Matthias Pfriender & Maria Schnessenburgerin"
+    }
+   ]
   },
   "S158": {
    "id": "S158",
    "title": "Aixheim Catholic parish register M 0523 B 001 (marriages 1708-1809), image 130: marriage 24 Nov 1736 of H.J. Georgius Pfriender and Francisca Schneiderin; witness Martinus Pfriender",
    "type": "record",
-   "citation": "Aixheim Catholic parish register M 0523 B 001 (marriages 1708-1809), image 130: marriage 24 Nov 1736 of H.J. Georgius Pfriender and Francisca Schneiderin; witness Martinus Pfriender"
+   "citation": "Aixheim Catholic parish register M 0523 B 001 (marriages 1708-1809), image 130: marriage 24 Nov 1736 of H.J. Georgius Pfriender and Francisca Schneiderin; witness Martinus Pfriender",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-M-1736-11-24_georg-pfriender-francisca-schneider.jpg",
+     "box": [
+      0.07,
+      0.0,
+      0.88,
+      0.86
+     ],
+     "note": "Conradus Pfriender et Maria Schneckenburger (4 Nov 1736) and Georgius Pfriender et Francisca Schneider (24 Nov 1736) entries"
+    }
+   ]
   },
   "S159": {
    "id": "S159",
    "title": "Aixheim Catholic parish register M 0523 B 001 (burials, 'Nomina in Christo defunctorum'), image 162: 6 Jun 1738 Maria Schneckenburgerin, with 'Matthias Pfriender' written above the name",
    "type": "record",
-   "citation": "Aixheim Catholic parish register M 0523 B 001 (burials, 'Nomina in Christo defunctorum'), image 162: 6 Jun 1738 Maria Schneckenburgerin, with 'Matthias Pfriender' written above the name"
+   "citation": "Aixheim Catholic parish register M 0523 B 001 (burials, 'Nomina in Christo defunctorum'), image 162: 6 Jun 1738 Maria Schneckenburgerin, with 'Matthias Pfriender' written above the name",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-B-1738-06-06_maria-schneckenburger.jpg",
+     "box": null,
+     "note": "burial 6 Jun 1738 Maria Schneckenburger, tight crop"
+    }
+   ]
   },
   "S160": {
    "id": "S160",
    "title": "Aixheim Catholic parish register M 0523 B 001, burials ('Liber eorum qui ... dormierunt', from 14 Jan 1749), image 164: 'Mathias Pfriender pater Georgii Pfriender', [16 or 26] January 1751; note above: 'Maria Schneckenburger[in], Agatha Lehmann[in]'",
    "type": "record",
-   "citation": "Aixheim Catholic parish register M 0523 B 001, burials ('Liber eorum qui ... dormierunt', from 14 Jan 1749), image 164: 'Mathias Pfriender pater Georgii Pfriender', [16 or 26] January 1751; note above: 'Maria Schneckenburger[in], Agatha Lehmann[in]'"
+   "citation": "Aixheim Catholic parish register M 0523 B 001, burials ('Liber eorum qui ... dormierunt', from 14 Jan 1749), image 164: 'Mathias Pfriender pater Georgii Pfriender', [16 or 26] January 1751; note above: 'Maria Schneckenburger[in], Agatha Lehmann[in]'",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-B-1751-01_matthias-pfriender-zoom.jpg",
+     "box": null,
+     "note": "Matthias Pfriender pater Georgii, 16 Jan 1751, tight crop"
+    },
+    {
+     "file": "/family-tree/records/Aixheim-B-1751-01_matthias-pfriender.jpg",
+     "box": [
+      0.03,
+      0.38,
+      0.94,
+      0.62
+     ],
+     "note": "Matthias Pfriender pater Georgii 1751 16 January line (above: a different 1732 entry)"
+    }
+   ]
   },
   "S161": {
    "id": "S161",
    "title": "Aixheim Catholic parish register M 0523 B 001 (baptisms), image 49: 24 Jul 1744 Jacobus, legitimate son of Georgius Pfriender and Francisca Schneiderin; godparents Joannes Effinger and Margaretha Liebermännin",
    "type": "record",
-   "citation": "Aixheim Catholic parish register M 0523 B 001 (baptisms), image 49: 24 Jul 1744 Jacobus, legitimate son of Georgius Pfriender and Francisca Schneiderin; godparents Joannes Effinger and Margaretha Liebermännin"
+   "citation": "Aixheim Catholic parish register M 0523 B 001 (baptisms), image 49: 24 Jul 1744 Jacobus, legitimate son of Georgius Pfriender and Francisca Schneiderin; godparents Joannes Effinger and Margaretha Liebermännin",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-T-1744-07-24_jakob-pfriender.jpg",
+     "box": null,
+     "note": "baptism Jacobus 24 Jul 1744, parents Georgius Pfriender & Francisca Schneiderin"
+    }
+   ]
   },
   "S162": {
    "id": "S162",
    "title": "Aixheim Catholic parish register M 0523 B 001 (marriages), image 143: honestus juvenis Jacobus Pfriender and pudica virgo Agnes Pfrienderin; sponsalia 14 May, banns 16, 24, 30 [May] 1768; priest Franciscus Mayer; witnesses Matthaeus Pfriender and Maria Schneckenburgerin",
    "type": "record",
-   "citation": "Aixheim Catholic parish register M 0523 B 001 (marriages), image 143: honestus juvenis Jacobus Pfriender and pudica virgo Agnes Pfrienderin; sponsalia 14 May, banns 16, 24, 30 [May] 1768; priest Franciscus Mayer; witnesses Matthaeus Pfriender and Maria Schneckenburgerin"
+   "citation": "Aixheim Catholic parish register M 0523 B 001 (marriages), image 143: honestus juvenis Jacobus Pfriender and pudica virgo Agnes Pfrienderin; sponsalia 14 May, banns 16, 24, 30 [May] 1768; priest Franciscus Mayer; witnesses Matthaeus Pfriender and Maria Schneckenburgerin",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-M-1768_jakob-pfriender-agnes-pfriender.jpg",
+     "box": null,
+     "note": "marriage entry Jakob Pfriender & Agnes Pfriender 1768, tight crop"
+    }
+   ]
   },
   "S163": {
    "id": "S163",
    "title": "Aixheim baptisms, image 56: 14 Jan 1749 Agnes, legitimate daughter of Conradus Pfriender and Maria Schneckenburgerin; godparents Felix Gulden and Brigitta Gruler[in]; a cross before 'filia legitima'",
    "type": "record",
-   "citation": "Aixheim baptisms, image 56: 14 Jan 1749 Agnes, legitimate daughter of Conradus Pfriender and Maria Schneckenburgerin; godparents Felix Gulden and Brigitta Gruler[in]; a cross before 'filia legitima'"
+   "citation": "Aixheim baptisms, image 56: 14 Jan 1749 Agnes, legitimate daughter of Conradus Pfriender and Maria Schneckenburgerin; godparents Felix Gulden and Brigitta Gruler[in]; a cross before 'filia legitima'",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-T-1749-01-14_agnes-pfriender-dau-conrad.jpg",
+     "box": null,
+     "note": "baptism Agnes 14 Jan 1749, parents Conradus Pfriender & Maria Schneckenburgerin"
+    }
+   ]
   },
   "S164": {
    "id": "S164",
    "title": "Aixheim baptisms, image 83: 11 Apr 1774 Marcus, son of Laurentius Häusler and Agnes Pfrienderin; 2 May 1774 Joannes Nep., son of Jacobus Pfriender and Agnes Pfrienderin",
    "type": "record",
-   "citation": "Aixheim baptisms, image 83: 11 Apr 1774 Marcus, son of Laurentius Häusler and Agnes Pfrienderin; 2 May 1774 Joannes Nep., son of Jacobus Pfriender and Agnes Pfrienderin"
+   "citation": "Aixheim baptisms, image 83: 11 Apr 1774 Marcus, son of Laurentius Häusler and Agnes Pfrienderin; 2 May 1774 Joannes Nep., son of Jacobus Pfriender and Agnes Pfrienderin",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-T-1774-04-11_two-agnes-pfriender-wives.jpg",
+     "box": [
+      0.0,
+      0.17,
+      0.88,
+      0.8
+     ],
+     "note": "Rows with Agnes Pfruenderin as parent: Marcus Laurentius Haufler (Laurentius & Agnes Pfruenderin) and Joannes Nepom. (Jacobus Pfruender & Agnes Pfruenderin), April-May 1774; identification of the two Agnes uncertain"
+    }
+   ]
   },
   "S165": {
    "id": "S165",
    "title": "Aixheim baptisms, image 93: 20 Jan 1791 Agnes, legitimate daughter of Jacobus Pfriender and Agnes Pfrienderin; godparents Matthaeus Danegger and Maria Anna Effingerin",
    "type": "record",
-   "citation": "Aixheim baptisms, image 93: 20 Jan 1791 Agnes, legitimate daughter of Jacobus Pfriender and Agnes Pfrienderin; godparents Matthaeus Danegger and Maria Anna Effingerin"
+   "citation": "Aixheim baptisms, image 93: 20 Jan 1791 Agnes, legitimate daughter of Jacobus Pfriender and Agnes Pfrienderin; godparents Matthaeus Danegger and Maria Anna Effingerin",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-T-1791-01-20_agnes-pfriender-dau-jakob.jpg",
+     "box": [
+      0.0,
+      0.0,
+      0.97,
+      0.72
+     ],
+     "note": "Agnes filia legit., parents Jacobus Pfruender & Agnes Pfruenderin, 20 Jan 1791 (next row is different)"
+    }
+   ]
   },
   "S170": {
    "id": "S170",
@@ -13922,97 +14010,234 @@
    "id": "S172",
    "title": "Marriage, Dominikus Gulden and Josepha Held, Aixheim, July 1819 (entry 3)",
    "type": "record",
-   "citation": "Marriage, Dominikus Gulden and Josepha Held, Aixheim, July 1819 (entry 3)"
+   "citation": "Marriage, Dominikus Gulden and Josepha Held, Aixheim, July 1819 (entry 3)",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-M-1819-3_gulden-held.jpg",
+     "box": null,
+     "note": "Marriage register row Dominikus Gulden & Josepha Held 1819"
+    }
+   ]
   },
   "S173": {
    "id": "S173",
    "title": "Marriage, Wilhelm Pfriender and Maria Gulden, Aixheim, Oct 1846 (entry 6)",
    "type": "record",
-   "citation": "Marriage, Wilhelm Pfriender and Maria Gulden, Aixheim, Oct 1846 (entry 6)"
+   "citation": "Marriage, Wilhelm Pfriender and Maria Gulden, Aixheim, Oct 1846 (entry 6)",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-M-1846-6_pfriender-gulden.jpg",
+     "box": null,
+     "note": "Marriage register row Wilhelm Pfriender & Maria Gulden 1846"
+    }
+   ]
   },
   "S174": {
    "id": "S174",
    "title": "Marriage, Georg Pfriender and Anna Effinger, Aixheim, 18 Jun 1810 (entry 4)",
    "type": "record",
-   "citation": "Marriage, Georg Pfriender and Anna Effinger, Aixheim, 18 Jun 1810 (entry 4)"
+   "citation": "Marriage, Georg Pfriender and Anna Effinger, Aixheim, 18 Jun 1810 (entry 4)",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-M-1810-4_pfriender-effinger.jpg",
+     "box": null,
+     "note": "Marriage register row Georg Pfriender & Anna Effinger 1810, parents listed"
+    }
+   ]
   },
   "S175": {
    "id": "S175",
    "title": "Familienregister I fol. 19, Aloys Effinger and Elisabeth Sauter, Aixheim",
    "type": "record",
-   "citation": "Familienregister I fol. 19, Aloys Effinger and Elisabeth Sauter, Aixheim"
+   "citation": "Familienregister I fol. 19, Aloys Effinger and Elisabeth Sauter, Aixheim",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-FamReg-I-19_effinger-sauter.jpg",
+     "box": null,
+     "note": "Familienregister Effinger/Sauter family page crop"
+    }
+   ]
   },
   "S176": {
    "id": "S176",
    "title": "Familienregister I fol. 125, Jakob Gulden and Maria Effinger, Aixheim",
    "type": "record",
-   "citation": "Familienregister I fol. 125, Jakob Gulden and Maria Effinger, Aixheim"
+   "citation": "Familienregister I fol. 125, Jakob Gulden and Maria Effinger, Aixheim",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-FamReg-I-125_gulden-effinger.jpg",
+     "box": null,
+     "note": "Familienregister Jakob Gulden/Maria Effinger family, 25 Jul 1758, 26 Apr 1785, 2 Jan 1766"
+    }
+   ]
   },
   "S177": {
    "id": "S177",
    "title": "Familienregister I fol. 126, Dominikus Gulden and Josepha Held, Aixheim",
    "type": "record",
-   "citation": "Familienregister I fol. 126, Dominikus Gulden and Josepha Held, Aixheim"
+   "citation": "Familienregister I fol. 126, Dominikus Gulden and Josepha Held, Aixheim",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-FamReg-I-126_gulden-held.jpg",
+     "box": null,
+     "note": "Familienregister Held/Gulden family page crop"
+    }
+   ]
   },
   "S178": {
    "id": "S178",
    "title": "Familienregister I fol. 165-166, Joseph Held, Maria N. and Anna Bertsche, Weigheim",
    "type": "record",
-   "citation": "Familienregister I fol. 165-166, Joseph Held, Maria N. and Anna Bertsche, Weigheim"
+   "citation": "Familienregister I fol. 165-166, Joseph Held, Maria N. and Anna Bertsche, Weigheim",
+   "images": [
+    {
+     "file": "/family-tree/records/Weigheim-FamReg-I-165_held-parents.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    },
+    {
+     "file": "/family-tree/records/Weigheim-FamReg-I-165_held-top.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    },
+    {
+     "file": "/family-tree/records/Weigheim-FamReg-I-166_held-children.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    }
+   ]
   },
   "S179": {
    "id": "S179",
    "title": "Familienregister I fol. 221, Jakob Pfriender and Agnes Pfriender, Aixheim",
    "type": "record",
-   "citation": "Familienregister I fol. 221, Jakob Pfriender and Agnes Pfriender, Aixheim"
+   "citation": "Familienregister I fol. 221, Jakob Pfriender and Agnes Pfriender, Aixheim",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-FamReg-I-221_pfriender-pfriender.jpg",
+     "box": null,
+     "note": "Familienregister Jakob Pfriender & Agnes, 24 Jul 1744, 15 May 1768"
+    }
+   ]
   },
   "S180": {
    "id": "S180",
    "title": "Baptism, Conradus Pfriender, Aixheim, 25 Nov 1712",
    "type": "record",
-   "citation": "Baptism, Conradus Pfriender, Aixheim, 25 Nov 1712"
+   "citation": "Baptism, Conradus Pfriender, Aixheim, 25 Nov 1712",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-B001-img11_1712-conradus-pfriender.jpg",
+     "box": null,
+     "note": "baptism Conradus, parents Joannes Pfriender & Catharina Efingerin, 25 Nov 1712"
+    }
+   ]
   },
   "S181": {
    "id": "S181",
    "title": "Baptism, Philippus Jacobus Guldin, Aixheim, 29 Apr 1717",
    "type": "record",
-   "citation": "Baptism, Philippus Jacobus Guldin, Aixheim, 29 Apr 1717"
+   "citation": "Baptism, Philippus Jacobus Guldin, Aixheim, 29 Apr 1717",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-B001-img16_1717-philippus-jacobus-guldin.jpg",
+     "box": null,
+     "note": "baptism Philippus Jacobus, parents Wilhelmus Guldin & Maria Veeserin, 29 Apr 1717"
+    }
+   ]
   },
   "S182": {
    "id": "S182",
    "title": "Marriages, Conradus Pfriender + Maria Schneckenburgerin (4 Nov 1736) and Georgius Pfriender + Francisca Schneiderin (24 Nov 1736), Aixheim",
    "type": "record",
-   "citation": "Marriages, Conradus Pfriender + Maria Schneckenburgerin (4 Nov 1736) and Georgius Pfriender + Francisca Schneiderin (24 Nov 1736), Aixheim"
+   "citation": "Marriages, Conradus Pfriender + Maria Schneckenburgerin (4 Nov 1736) and Georgius Pfriender + Francisca Schneiderin (24 Nov 1736), Aixheim",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-B001-img130_1736-pfriender-marriages.jpg",
+     "box": [
+      0.0,
+      0.0,
+      0.92,
+      0.14
+     ],
+     "note": "Only witnesses line of Conrad Pfriender & Maria Schneckenburger 4 Nov 1736 entry visible; names line cut off above crop. Georg Pfriender/Francisca entry (24 Nov) below"
+    }
+   ]
   },
   "S183": {
    "id": "S183",
    "title": "Familienregister I fol. 39, Johann Bertsche and Magdalena Buehler, Weigheim",
    "type": "record",
-   "citation": "Familienregister I fol. 39, Johann Bertsche and Magdalena Buehler, Weigheim"
+   "citation": "Familienregister I fol. 39, Johann Bertsche and Magdalena Buehler, Weigheim",
+   "images": [
+    {
+     "file": "/family-tree/records/Weigheim-FamReg-I-39_bertsche-buehler.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    }
+   ]
   },
   "S184": {
    "id": "S184",
    "title": "Baptism, Michael Held, Weigheim, 29 Sep 1717",
    "type": "record",
-   "citation": "Baptism, Michael Held, Weigheim, 29 Sep 1717"
+   "citation": "Baptism, Michael Held, Weigheim, 29 Sep 1717",
+   "images": [
+    {
+     "file": "/family-tree/records/Weigheim-B001-img34_1717-michael-held.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    }
+   ]
   },
   "S185": {
    "id": "S185",
    "title": "Baptism, Elisabetha Sauter, Dotternhausen, 6 Jul 1759",
    "type": "record",
-   "citation": "Baptism, Elisabetha Sauter, Dotternhausen, 6 Jul 1759"
+   "citation": "Baptism, Elisabetha Sauter, Dotternhausen, 6 Jul 1759",
+   "images": [
+    {
+     "file": "/family-tree/records/Dotternhausen-B002-img56_1759-elisabetha-sauter.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    }
+   ]
   },
   "S186": {
    "id": "S186",
    "title": "Baptism, Joannes Sauter, Dotternhausen, 2 Feb 1719",
    "type": "record",
-   "citation": "Baptism, Joannes Sauter, Dotternhausen, 2 Feb 1719"
+   "citation": "Baptism, Joannes Sauter, Dotternhausen, 2 Feb 1719",
+   "images": [
+    {
+     "file": "/family-tree/records/Dotternhausen-B002-img11_1719-joannes-sauter-row.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    },
+    {
+     "file": "/family-tree/records/Dotternhausen-B002-img11_1719-joannes-sauter.jpg",
+     "box": [
+      0.03,
+      0.55,
+      0.95,
+      0.45
+     ],
+     "note": "Joannes Sauter, parents Joseph Sauter/Regina Kleiberin, 2 Feb 1719"
+    }
+   ]
   },
   "S187": {
    "id": "S187",
    "title": "Baptism, Anna Senglin, Dotternhausen, 17 Feb 1722",
    "type": "record",
-   "citation": "Baptism, Anna Senglin, Dotternhausen, 17 Feb 1722"
+   "citation": "Baptism, Anna Senglin, Dotternhausen, 17 Feb 1722",
+   "images": [
+    {
+     "file": "/family-tree/records/Dotternhausen-B002-img13_1722-anna-senglin.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    }
+   ]
   },
   "S188": {
    "id": "S188",
@@ -14048,85 +14273,188 @@
    "id": "S193",
    "title": "Marriage, Joannes Sauter (widower) and Anna Singlin, Dotternhausen, 23 Apr 1747",
    "type": "record",
-   "citation": "Marriage, Joannes Sauter (widower) and Anna Singlin, Dotternhausen, 23 Apr 1747"
+   "citation": "Marriage, Joannes Sauter (widower) and Anna Singlin, Dotternhausen, 23 Apr 1747",
+   "images": [
+    {
+     "file": "/family-tree/records/Dotternhausen-B002-img96_1747-sauter-singlin-marriage.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    }
+   ]
   },
   "S194": {
    "id": "S194",
    "title": "Baptism, Josephus Sauter, Dotternhausen, 17 Mar 1681",
    "type": "record",
-   "citation": "Baptism, Josephus Sauter, Dotternhausen, 17 Mar 1681"
+   "citation": "Baptism, Josephus Sauter, Dotternhausen, 17 Mar 1681",
+   "images": [
+    {
+     "file": "/family-tree/records/Dotternhausen-B001-img11_1681-josephus-sauter.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    }
+   ]
   },
   "S195": {
    "id": "S195",
    "title": "Marriage, Josephus Sauter and Regina Klaiberin, Dotternhausen, 5 Jul 1705",
    "type": "record",
-   "citation": "Marriage, Josephus Sauter and Regina Klaiberin, Dotternhausen, 5 Jul 1705"
+   "citation": "Marriage, Josephus Sauter and Regina Klaiberin, Dotternhausen, 5 Jul 1705",
+   "images": [
+    {
+     "file": "/family-tree/records/Dotternhausen-B001-img44_1705-sauter-klaiber-marriage.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    }
+   ]
   },
   "S196": {
    "id": "S196",
    "title": "Baptism, Regina Klaiber, Dotternhausen, 4 Mar 1685",
    "type": "record",
-   "citation": "Baptism, Regina Klaiber, Dotternhausen, 4 Mar 1685"
+   "citation": "Baptism, Regina Klaiber, Dotternhausen, 4 Mar 1685",
+   "images": [
+    {
+     "file": "/family-tree/records/Dotternhausen-B001-img15_1685-regina-klaiber.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    }
+   ]
   },
   "S197": {
    "id": "S197",
    "title": "Baptism, twins Anna and Regina Effinger, Dotternhausen, 15 Dec 1688",
    "type": "record",
-   "citation": "Baptism, twins Anna and Regina Effinger, Dotternhausen, 15 Dec 1688"
+   "citation": "Baptism, twins Anna and Regina Effinger, Dotternhausen, 15 Dec 1688",
+   "images": [
+    {
+     "file": "/family-tree/records/Dotternhausen-B001-img18_1688-anna-regina-effinger.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    }
+   ]
   },
   "S198": {
    "id": "S198",
    "title": "Marriage, Christianus Singlin and Regina Evingerin, Dotternhausen, 21 Nov 1707",
    "type": "record",
-   "citation": "Marriage, Christianus Singlin and Regina Evingerin, Dotternhausen, 21 Nov 1707"
+   "citation": "Marriage, Christianus Singlin and Regina Evingerin, Dotternhausen, 21 Nov 1707",
+   "images": [
+    {
+     "file": "/family-tree/records/Dotternhausen-B001-img44_1707-singlin-effinger-marriage.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    }
+   ]
   },
   "S199": {
    "id": "S199",
    "title": "Marriage, Gallus Effinger and Anna Moserin, Dotternhausen, 22 Nov 1669",
    "type": "record",
-   "citation": "Marriage, Gallus Effinger and Anna Moserin, Dotternhausen, 22 Nov 1669"
+   "citation": "Marriage, Gallus Effinger and Anna Moserin, Dotternhausen, 22 Nov 1669",
+   "images": [
+    {
+     "file": "/family-tree/records/Dotternhausen-B001-img41_1669-effinger-moser-marriage.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    }
+   ]
   },
   "S200": {
    "id": "S200",
    "title": "Marriage, Philippus Guldin and Maria Efingerin, Aixheim, 26 May 1743",
    "type": "record",
-   "citation": "Marriage, Philippus Guldin and Maria Efingerin, Aixheim, 26 May 1743"
+   "citation": "Marriage, Philippus Guldin and Maria Efingerin, Aixheim, 26 May 1743",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-B001-img132_1743-guldin-effinger-marriage.jpg",
+     "box": null,
+     "note": "marriage 26 May 1743 Philippus Guldin & Maria Efingerin"
+    }
+   ]
   },
   "S201": {
    "id": "S201",
    "title": "Marriage, Josephus Efinger and Anna Hollin, Aixheim, 16 Jul 1747",
    "type": "record",
-   "citation": "Marriage, Josephus Efinger and Anna Hollin, Aixheim, 16 Jul 1747"
+   "citation": "Marriage, Josephus Efinger and Anna Hollin, Aixheim, 16 Jul 1747",
+   "images": [
+    {
+     "file": "/family-tree/records/Aixheim-B001-img133_1747-effinger-holl-marriage.jpg",
+     "box": [
+      0.08,
+      0.36,
+      0.72,
+      0.64
+     ],
+     "note": "16 July (1747) Josephus Efinger et Anna Hollin; entry cut at bottom of crop"
+    }
+   ]
   },
   "S202": {
    "id": "S202",
    "title": "Marriage, Joannes Held and Anna Laufferin of Dauchingen, 11 Nov 1714",
    "type": "record",
-   "citation": "Marriage, Joannes Held and Anna Laufferin of Dauchingen, 11 Nov 1714"
+   "citation": "Marriage, Joannes Held and Anna Laufferin of Dauchingen, 11 Nov 1714",
+   "images": [
+    {
+     "file": "/family-tree/records/Weigheim-B001-img107_1714-held-lauffer-marriage.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    }
+   ]
   },
   "S203": {
    "id": "S203",
    "title": "Marriage, Michael Held and Catharina Sne[e]rin, Weigheim, 31 May 1745",
    "type": "record",
-   "citation": "Marriage, Michael Held and Catharina Sne[e]rin, Weigheim, 31 May 1745"
+   "citation": "Marriage, Michael Held and Catharina Sne[e]rin, Weigheim, 31 May 1745",
+   "images": [
+    {
+     "file": "/family-tree/records/Weigheim-B001-img118_1745-held-schnee-marriage.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    }
+   ]
   },
   "S204": {
    "id": "S204",
    "title": "Baptism, Franciscus Antonius Bertschi, Weigheim, 18 Jan 1692",
    "type": "record",
-   "citation": "Baptism, Franciscus Antonius Bertschi, Weigheim, 18 Jan 1692"
+   "citation": "Baptism, Franciscus Antonius Bertschi, Weigheim, 18 Jan 1692",
+   "images": [
+    {
+     "file": "/family-tree/records/Weigheim-B001-img18_1692-franz-bertsche.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    }
+   ]
   },
   "S205": {
    "id": "S205",
    "title": "Marriage, Paulus Bertsche and Anna Häusserin, Weigheim, 18 Nov 1685",
    "type": "record",
-   "citation": "Marriage, Paulus Bertsche and Anna Häusserin, Weigheim, 18 Nov 1685"
+   "citation": "Marriage, Paulus Bertsche and Anna Häusserin, Weigheim, 18 Nov 1685",
+   "images": [
+    {
+     "file": "/family-tree/records/Weigheim-B001-img103_1685-bertsche-haeuser-marriage.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    }
+   ]
   },
   "S206": {
    "id": "S206",
    "title": "Baptism, Paulus Bertsche, Weigheim, 8 Jan 1661",
    "type": "record",
-   "citation": "Baptism, Paulus Bertsche, Weigheim, 8 Jan 1661"
+   "citation": "Baptism, Paulus Bertsche, Weigheim, 8 Jan 1661",
+   "images": [
+    {
+     "file": "/family-tree/records/Weigheim-B001-img5_1661-paulus-bertsche.jpg",
+     "box": null,
+     "note": "Image is a tight crop of the supporting entry"
+    }
+   ]
   },
   "S207": {
    "id": "S207",
