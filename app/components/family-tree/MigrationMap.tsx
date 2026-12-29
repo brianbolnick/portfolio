@@ -60,6 +60,12 @@ interface JourneySegment {
 const MAP_W = 2000;
 const MAP_H = 1100;
 
+export function milesBetween(lat1: number, lng1: number, lat2: number, lng2: number): number {
+  const r = Math.PI / 180;
+  const a = Math.sin(((lat2 - lat1) * r) / 2) ** 2 + Math.cos(lat1 * r) * Math.cos(lat2 * r) * Math.sin(((lng2 - lng1) * r) / 2) ** 2;
+  return 3959 * 2 * Math.asin(Math.sqrt(a));
+}
+
 export function projectMiller(lng: number, lat: number): { x: number; y: number } {
   const cLat = Math.max(-58, Math.min(74, lat));
   const x = ((lng + 180) / 360) * MAP_W;
@@ -253,7 +259,7 @@ export function MigrationMap({
       for (let i = 1; i < path.length; i++) {
         const a = path[i - 1];
         const b = path[i];
-        if (Math.abs(a.lat - b.lat) < 0.05 && Math.abs(a.lng - b.lng) < 0.05) continue;
+        if (milesBetween(a.lat, a.lng, b.lat, b.lng) < 100) continue;
         const year = b.year ?? a.year;
         if (era !== "all" && (year == null || year < eraCfg.min || year > eraCfg.max)) continue;
         const key = `${a.town}|${b.town}|${palette.key}`;

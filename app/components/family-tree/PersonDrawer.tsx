@@ -10,6 +10,7 @@ import {
 } from "./helpers";
 import { ChevronDown, ChevronRight, ExternalLink, FileText, GitBranch, X } from "./icons";
 import type { Confidence, FamilyDataset, MediaItem, ParentLink, Person, RecordImage } from "./types";
+import { PlacesLived } from "./PlacesLived";
 import { RecordThumb, RecordViewer } from "./RecordViewer";
 
 interface PersonDrawerProps {
@@ -403,6 +404,8 @@ export function PersonDrawer({
                 </ol>
               </div>
             )}
+
+            <PlacesLived person={person} />
 
             {meeting && (
               <div className="rounded-2xl border border-black/[0.06] bg-white/60 px-4 py-3">

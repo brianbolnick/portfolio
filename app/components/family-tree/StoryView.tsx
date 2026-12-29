@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { extractYear, getBranchPalette, initialsOf } from "./helpers";
-import { normalizeTown, projectMiller } from "./MigrationMap";
+import { milesBetween, normalizeTown, projectMiller } from "./MigrationMap";
 import { RecordThumb, RecordViewer } from "./RecordViewer";
 import type { FamilyDataset, FactEvent, MediaItem, Person, RecordImage, Story, WorldPathsData } from "./types";
 
@@ -132,17 +132,17 @@ export function StoryView({
             .map((e) => ({ ...e, year: extractYear(e.date) }))
             .filter((e) => e.year == null || (e.year >= y0 - 3 && e.year <= y1 + 3))
             .sort((a, b) => (a.year ?? 0) - (b.year ?? 0));
-          let prev: { x: number; y: number } | null = null;
+          let prev: { x: number; y: number; lat: number; lng: number } | null = null;
           for (const e of evs) {
             const { town } = normalizeTown(e.place || "");
             const pt = projectMiller(e.lng as number, e.lat as number);
             if (!points.has(town)) {
               points.set(town, { key: town, town, x: pt.x, y: pt.y, color, label: e.label, year: e.year });
             }
-            if (prev && Math.hypot(prev.x - pt.x, prev.y - pt.y) > 0.4) {
+            if (prev && milesBetween(prev.lat, prev.lng, e.lat as number, e.lng as number) >= 100) {
               lines.push({ key: `${p.id}-${lines.length}`, x1: prev.x, y1: prev.y, x2: pt.x, y2: pt.y, color });
             }
-            prev = pt;
+            prev = { ...pt, lat: e.lat as number, lng: e.lng as number };
             for (const sid of e.sources || []) {
               if (seenSrc.has(sid)) continue;
               seenSrc.add(sid);
