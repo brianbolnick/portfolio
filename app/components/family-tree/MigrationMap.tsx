@@ -60,7 +60,7 @@ interface JourneySegment {
 const MAP_W = 2000;
 const MAP_H = 1100;
 
-function projectMiller(lng: number, lat: number): { x: number; y: number } {
+export function projectMiller(lng: number, lat: number): { x: number; y: number } {
   const cLat = Math.max(-58, Math.min(74, lat));
   const x = ((lng + 180) / 360) * MAP_W;
   const rad = (cLat * Math.PI) / 180;
@@ -71,7 +71,7 @@ function projectMiller(lng: number, lat: number): { x: number; y: number } {
   return { x, y };
 }
 
-function normalizeTown(rawPlace: string): { town: string; region: string } {
+export function normalizeTown(rawPlace: string): { town: string; region: string } {
   const cleaned = rawPlace
     .replace(/\(Cert\s*#[^)]+\)/gi, "")
     .replace(/\(Find a Grave[^)]+\)/gi, "")
@@ -174,6 +174,7 @@ export function MigrationMap({
       if (era !== "all") {
         if (!yr || yr < eraCfg.min || yr > eraCfg.max) return;
       }
+      if (playYear != null && (yr == null || yr > playYear)) return;
       const { town, region } = normalizeTown(place);
       const existing = byTown.get(town);
       const pt = projectMiller(lng, lat);
@@ -225,7 +226,7 @@ export function MigrationMap({
     }
 
     return Array.from(byTown.values()).sort((a, b) => b.events.length - a.events.length);
-  }, [data.people, era]);
+  }, [data.people, era, playYear]);
 
   // Life journeys: each person's birth -> residences -> death, in date order, as map segments.
   const journeySegments = useMemo(() => {

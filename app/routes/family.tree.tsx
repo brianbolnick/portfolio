@@ -16,6 +16,7 @@ import {
 import { MigrationMap } from "~/components/family-tree/MigrationMap";
 import { PedigreeGraph } from "~/components/family-tree/PedigreeGraph";
 import { PersonDrawer } from "~/components/family-tree/PersonDrawer";
+import { StoryView } from "~/components/family-tree/StoryView";
 import { SummaryBookView } from "~/components/family-tree/SummaryBookView";
 import { TimelineView } from "~/components/family-tree/TimelineView";
 import { TreeChart } from "~/components/family-tree/TreeChart";
@@ -26,7 +27,7 @@ export const meta: MetaFunction = () => [
   { name: "robots", content: "noindex, nofollow" },
 ];
 
-type Mode = "tree" | "artifacts" | "timeline" | "places" | "summary";
+type Mode = "story" | "tree" | "artifacts" | "timeline" | "places" | "summary";
 
 export default function FamilyTreeRoute() {
   const [data, setData] = useState<FamilyDataset | null>(null);
@@ -322,6 +323,10 @@ export default function FamilyTreeRoute() {
           />
         )}
 
+        {mode === "story" && (
+          <StoryView data={data} onSelectPerson={setSelectedId} onOpenArtifactFile={setLightboxFile} />
+        )}
+
         {mode === "places" && (
           <MigrationMap
             data={data}
@@ -351,6 +356,7 @@ export default function FamilyTreeRoute() {
         <div className="inline-flex items-center gap-0.5 rounded-full border border-black/[0.08] bg-white/92 p-1 text-xs font-medium text-[#6B675E] shadow-[0_10px_32px_rgba(24,22,18,0.09)] backdrop-blur-md">
           {(
             [
+              ["story", "Story"],
               ["tree", "Tree"],
               ["timeline", "Timeline"],
               ["places", "Places"],

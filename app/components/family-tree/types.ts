@@ -132,6 +132,7 @@ export interface FamilyDataset {
   stories: Story[];
   mysteries: Mystery[];
   chapters?: Chapter[];
+  journey?: JourneyScene[];
   stats: {
     total_people: number;
     total_sources: number;
@@ -169,4 +170,14 @@ export interface ResolvedArtifact {
   transcription?: string;
   translation?: string;
   hotspots: ArtifactHotspot[];
+}
+
+export interface JourneyScene {
+  id: string;
+  title: string;
+  years: [number, number];
+  focus: { lat: number; lng: number; zoom: number };
+  person_ids: string[];
+  body: string;
+  story_ids?: string[];
 }

@@ -17091,6 +17091,264 @@
    ]
   }
  ],
+ "journey": [
+  {
+   "id": "aixheim",
+   "title": "A village in Württemberg",
+   "years": [
+    1700,
+    1860
+   ],
+   "focus": {
+    "lat": 48.1,
+    "lng": 8.73,
+    "zoom": 9
+   },
+   "person_ids": [
+    "conradPfriender",
+    "georgPfriender1709",
+    "jakobPfriender1744",
+    "georgPfriender1783",
+    "stephanPfriender"
+   ],
+   "body": "The oldest records in the tree come from Aixheim, a small Catholic village on the edge of the Swabian Jura in Württemberg. Its parish books, kept in Latin by the priest, record Pfrienders being baptized, married and buried there for more than a century.\n\nConrad Pfriender was baptized in Aixheim in November 1712. Generations of Pfrienders after him stayed in the same village and married into neighboring families. Stephan Pfriender was born there on 19 December 1854. He was the one who left."
+  },
+  {
+   "id": "sicily",
+   "title": "Western Sicily",
+   "years": [
+    1840,
+    1910
+   ],
+   "focus": {
+    "lat": 37.85,
+    "lng": 13.0,
+    "zoom": 7
+   },
+   "person_ids": [
+    "giacomoLaRosa",
+    "domenicaInteligato",
+    "giuseppePileri",
+    "francescaLaRosa"
+   ],
+   "body": "Two Sicilian lines run through the family. The La Rosas and Indelicatos lived in Campobello di Mazara and nearby Castelvetrano, farming towns in the province of Trapani, where civil records trace them back to the 1840s. Gioacchino La Rosa was born in Campobello in 1868. His daughter Francesca was born on Via Cavour on 30 January 1909.\n\nGiuseppe Pileri came from Parco, now Altofonte, in the hills above Palermo, where he was born on 5 February 1880. He became a shoemaker and found his way north to Ravenna, where in 1906 he married Giuseppa Baroncelli and gave her two-year-old son Andrea his name."
+  },
+  {
+   "id": "vilna",
+   "title": "The Vilna region",
+   "years": [
+    1870,
+    1900
+   ],
+   "focus": {
+    "lat": 55.0,
+    "lng": 24.9,
+    "zoom": 8
+   },
+   "person_ids": [
+    "rubinBolnick",
+    "idaBolnick"
+   ],
+   "body": "The Bolnicks came from the Jewish market towns around Vilna, then part of the Russian Empire and now Vilnius, Lithuania. A Jewish birth register from Gelvonai records a Ruvin born in March 1878. In Europe the name was written Bolnik, in Cyrillic or Hebrew letters. The extra c and k came later, in America.\n\nRubin married Chaya Gitel, later Ida, in Vilna on 21 March 1900. He was a house painter. Within nine months he was on his way to America."
+  },
+  {
+   "id": "east",
+   "title": "Hungary and Russian Poland",
+   "years": [
+    1865,
+    1890
+   ],
+   "focus": {
+    "lat": 50.5,
+    "lng": 20.5,
+    "zoom": 5
+   },
+   "person_ids": [
+    "jacobGross",
+    "lenaBleierOr",
+    "maxStone",
+    "annieCohn",
+    "hilHerman",
+    "annaHerman"
+   ],
+   "body": "Three more Jewish lines began farther south and west. Jacob Gross was born in Hungary in November 1868, and Lena Bleier probably came from Czeke in Zemplén county, in the far northeast of the kingdom.\n\nMax Stone, whose Hebrew name was Yaakov Mordechai, son of Shlomo Leizer, was born in Russian Poland in 1871. Chiel Herman, called Hil, was born there in 1867, and his wife Annie around the same time. All of them left as young adults in the 1880s."
+  },
+  {
+   "id": "first-crossings",
+   "title": "The first crossings",
+   "years": [
+    1880,
+    1893
+   ],
+   "focus": {
+    "lat": 45.0,
+    "lng": -35.0,
+    "zoom": 3
+   },
+   "person_ids": [
+    "stephanPfriender",
+    "hilHerman",
+    "maxStone",
+    "jacobGross",
+    "lenaBleierOr",
+    "annaPfriender"
+   ],
+   "body": "Stephan Pfriender was in New York by 1880, when he married Ida in Manhattan. Hil Herman arrived around 1886, Max Stone in July 1889, and Jacob Gross on 19 July 1890. Jacob married Lena in Manhattan, and the couple crossed the Atlantic more than once in their first years.\n\nAnna Holler made the crossing at three years old, sailing from Le Havre on La Normandie with her family from Grafenhausen in Baden and landing in New York on 23 February 1893. Fifteen years later she would marry Stephan's son."
+  },
+  {
+   "id": "bakery",
+   "title": "A bakery on Third Avenue",
+   "years": [
+    1885,
+    1910
+   ],
+   "focus": {
+    "lat": 40.67,
+    "lng": -73.98,
+    "zoom": 12
+   },
+   "person_ids": [
+    "stephanPfriender",
+    "josephHermanPfriender",
+    "hilHerman",
+    "maxStone"
+   ],
+   "body": "Stephan Pfriender made his living as a baker in Brooklyn. The 1897 city directory lists him at 560 Third Avenue. The shop stayed a bakery for years after, under other owners. His son Joseph, born in 1887, became a machinist.\n\nThe Jewish families were settling in Brooklyn too. Hil Herman went from cloak maker on the Lower East Side to a clothing store in Williamsburg. Max Stone married Annie Cohn in Brooklyn in 1895 and spent his working life waiting tables."
+  },
+  {
+   "id": "rubin-ida",
+   "title": "From Bremen to the Lower East Side",
+   "years": [
+    1900,
+    1906
+   ],
+   "focus": {
+    "lat": 40.715,
+    "lng": -73.99,
+    "zoom": 13
+   },
+   "person_ids": [
+    "rubinBolnick",
+    "idaBolnick",
+    "maxBolnick",
+    "florenceFloraGross",
+    "roseHerman"
+   ],
+   "body": "Rubin Bolnick sailed from Bremen and reached New York on 4 December 1900. Ida followed ten months later on the Rijndam from Rotterdam, arriving on 21 October 1901 to join her husband. They settled on the Lower East Side, one of the most crowded neighborhoods on earth, and Rubin became a citizen in 1906.\n\nThree grandparents of the next generation were born within a mile of each other there: Rose Herman on Stanton Street in 1899, Max Bolnick at 53 Rutgers Street in 1902, and Flora Gross on East 11th Street in 1904."
+  },
+  {
+   "id": "hard-years",
+   "title": "Hard years",
+   "years": [
+    1908,
+    1919
+   ],
+   "focus": {
+    "lat": 40.69,
+    "lng": -73.93,
+    "zoom": 12
+   },
+   "person_ids": [
+    "josephHermanPfriender",
+    "annaPfriender",
+    "williamReissman",
+    "jennieWeinman",
+    "genevieveReissman",
+    "jacobGross",
+    "hilHerman"
+   ],
+   "body": "Joseph Pfriender married Anna Holler at St. Leonard's in Brooklyn in November 1908. Their son Andrew was born on Troutman Street the next spring.\n\nThe decade was hard on the families. William Bering, a wagon driver, died of tuberculosis on Stanhope Street in June 1910, when his daughter Genevieve was thirteen months old. Jacob Gross died in 1917, at 48, of pneumonia after years of lead poisoning from polishing metal. Hil Herman died in October 1919, leaving Annie to run the household on Siegel Street."
+  },
+  {
+   "id": "sicily-to-ny",
+   "title": "Sicily to New York",
+   "years": [
+    1914,
+    1921
+   ],
+   "focus": {
+    "lat": 40.0,
+    "lng": -30.0,
+    "zoom": 3
+   },
+   "person_ids": [
+    "francescaLaRosa",
+    "giacomoLaRosa",
+    "domenicaInteligato",
+    "andrewPileri",
+    "giuseppePileri",
+    "giuseppinaPileri"
+   ],
+   "body": "Francesca La Rosa was five when she sailed from Palermo with her parents on the Hamburg, arriving in New York on 13 May 1914, weeks before war broke out in Europe.\n\nThe Pileris waited until the war was over. Andrew, seventeen, crossed alone on the Argentina and landed in New York on 24 January 1921. His stepfather Giuseppe followed through Philadelphia in February, and his mother that July."
+  },
+  {
+   "id": "weddings",
+   "title": "Four weddings",
+   "years": [
+    1926,
+    1930
+   ],
+   "focus": {
+    "lat": 40.7,
+    "lng": -73.9,
+    "zoom": 11
+   },
+   "person_ids": [
+    "josephStone",
+    "roseHerman",
+    "andrewNPfriender",
+    "genevieveReissman",
+    "maxBolnick",
+    "florenceFloraGross",
+    "andrewPileri",
+    "francescaLaRosa"
+   ],
+   "body": "In the late 1920s the children of the immigrants married. Joe Stone, a driver, married Rose Herman in Brooklyn in January 1927. Andrew Pfriender and Genevieve Reissman married at Holy Child Jesus in Richmond Hill in February 1928, both eighteen. The society paper noted her duchess lace veil, the calla lilies, and a honeymoon in the South.\n\nMax Bolnick married Flora Gross at the Hotel St. George in Brooklyn that June. Andrew Pileri married Francesca La Rosa, and their daughter Nina was born on Francesca's 21st birthday, 30 January 1930."
+  },
+  {
+   "id": "depression-war",
+   "title": "Depression and war",
+   "years": [
+    1930,
+    1945
+   ],
+   "focus": {
+    "lat": 40.66,
+    "lng": -73.94,
+    "zoom": 11
+   },
+   "person_ids": [
+    "maxBolnick",
+    "rubinBolnick",
+    "josephStone",
+    "andrewPileri",
+    "andrewNPfriender",
+    "johnAPfriender",
+    "charlesBolnick"
+   ],
+   "body": "The census of 1940 finds the families scattered across Brooklyn and Queens: Max Bolnick a beautician on East 3rd Street, Joe Stone renting on Warwick Street, the Pfrienders three generations under one roof on 66th Drive in Middle Village.\n\nIn 1942 the government registered nearly every man from 20 to 64 for the draft. The cards survive for Max, for his father Rubin at about 62, for Joe Stone, who now ran a candy store, and for Andrew Pileri, who made chandeliers for the Globe Lighting Company."
+  },
+  {
+   "id": "converge",
+   "title": "The lines meet",
+   "years": [
+    1945,
+    1960
+   ],
+   "focus": {
+    "lat": 40.72,
+    "lng": -73.8,
+    "zoom": 10
+   },
+   "person_ids": [
+    "johnAPfriender",
+    "charlesBolnick",
+    "andrewNPfriender",
+    "francescaLaRosa"
+   ],
+   "body": "By 1950 the four branches were a few miles apart. John Pfriender, 21 and a commercial artist, lived on 79th Place in Middle Village. Nina Pileri lived a few blocks away with her mother on 82nd Street. They married that spring. John later served in the Army in Korea.\n\nCharles Bolnick married Beverly Stone, whose family lived on Avenue P. The Bolnick, Gross, Stone and Herman lines had joined. From these two marriages came the family that leads to today."
+  }
+ ],
  "stats": {
   "total_people": 223,
   "total_sources": 186,
