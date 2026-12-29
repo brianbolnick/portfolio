@@ -9,7 +9,8 @@ import {
   relationshipToRoot,
 } from "./helpers";
 import { ChevronDown, ChevronRight, ExternalLink, FileText, GitBranch, X } from "./icons";
-import type { Confidence, FamilyDataset, MediaItem, ParentLink, Person } from "./types";
+import type { Confidence, FamilyDataset, MediaItem, ParentLink, Person, RecordImage } from "./types";
+import { RecordThumb, RecordViewer } from "./RecordViewer";
 
 interface PersonDrawerProps {
   data: FamilyDataset;
@@ -32,6 +33,7 @@ export function PersonDrawer({
 }: PersonDrawerProps) {
   const [tab, setTab] = useState<DrawerTab>("story");
   const [showLineage, setShowLineage] = useState(false);
+  const [openRecord, setOpenRecord] = useState<{ image: RecordImage; title: string } | null>(null);
 
   const portrait = primaryPortraitOf(person);
   const pal = getBranchPalette(person);
@@ -614,11 +616,23 @@ export function PersonDrawer({
                         {s.verbatim}
                       </blockquote>
                     )}
+                    {(s.images || []).map((img) => (
+                      <RecordThumb
+                        key={img.file}
+                        image={img}
+                        title={s.title}
+                        onOpen={() => setOpenRecord({ image: img, title: s.title })}
+                      />
+                    ))}
                   </div>
                 );
               })
             )}
           </div>
+        )}
+
+        {openRecord && (
+          <RecordViewer image={openRecord.image} title={openRecord.title} onClose={() => setOpenRecord(null)} />
         )}
 
         {tab === "notes" && (

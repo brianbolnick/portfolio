@@ -12039,119 +12039,368 @@
    "title": "NYC marriage certificate M-K-1927-0000657: Joseph Stone and Rose Herman, Brooklyn, 5 Jan 1927",
    "type": "civil register",
    "citation": "NYC marriage certificate M-K-1927-0000657: Joseph Stone and Rose Herman, Brooklyn, 5 Jan 1927",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "images": [
+    {
+     "file": "/family-tree/records/M-K-1927-657_fathers-names_zoom.jpg",
+     "box": null,
+     "note": "tight strip: birthplace/father's name/mother's maiden name rows (groom Max, mother Anna Cohen; bride father Hirsch?, mother Anna)"
+    },
+    {
+     "file": "/family-tree/records/M-K-1927-657_stone-herman_p1.jpg",
+     "box": [
+      0.08,
+      0.12,
+      0.92,
+      0.66
+     ],
+     "note": "Joseph Stone groom 25, father Max, mother Anna Cohen; bride Rose He[rman]; received Jan 1927"
+    }
+   ]
   },
   "S39": {
    "id": "S39",
    "title": "NYC marriage certificate M-K-1928-0009580: Max Bolnick and Florence Gross, Brooklyn, 17 Jun 1928",
    "type": "civil register",
    "citation": "NYC marriage certificate M-K-1928-0009580: Max Bolnick and Florence Gross, Brooklyn, 17 Jun 1928",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "images": [
+    {
+     "file": "/family-tree/records/M-K-1928-9580_bolnick-gross_p1.jpg",
+     "box": [
+      0.06,
+      0.13,
+      0.94,
+      0.62
+     ],
+     "note": "Max Bolnick groom 25 hairdresser, father Reubin, mother Ida Strass; bride Florence, father Jacob, mother Lena B; 17 Jun"
+    }
+   ]
   },
   "S40": {
    "id": "S40",
    "title": "US District Court EDNY petition for naturalization no. 42649: Giuseppe Pileri (1924-27)",
    "type": "original archival / government record",
    "citation": "US District Court EDNY petition for naturalization no. 42649: Giuseppe Pileri (1924-27)",
-   "url": "https://www.ancestry.com/search/collections/2280/records/3375604"
+   "url": "https://www.ancestry.com/search/collections/2280/records/3375604",
+   "images": [
+    {
+     "file": "/family-tree/records/NY-naturalization-petition-1924_giuseppe-pileri.jpg",
+     "box": [
+      0.0,
+      0.03,
+      1.0,
+      0.97
+     ],
+     "note": "Petition excerpt: Giuseppe Pileri b. Feb 5 1880 Parco; wife Giuseppina b. Ravenna Mar 10 1885; child Andrea Jan 1904"
+    },
+    {
+     "file": "/family-tree/records/natz-EDNY-petition-42649_giuseppe-pileri.jpg",
+     "box": [
+      0.1,
+      0.05,
+      0.88,
+      0.66
+     ],
+     "note": "petition: Giuseppe Pileri b. Parco Palermo 5 Feb 1880; wife Giuseppina b. Ravenna 10 Mar 1885; child Andrea; entry 1921 vessel"
+    }
+   ]
   },
   "S41": {
    "id": "S41",
    "title": "Passenger manifest, SS Hamburg, Palermo to New York, arr. 13 May 1914 (La Rosa family)",
    "type": "original immigration manifest",
    "citation": "Passenger manifest, SS Hamburg, Palermo to New York, arr. 13 May 1914 (La Rosa family)",
-   "url": "https://www.ancestry.com/search/collections/7488/records/4014779804"
+   "url": "https://www.ancestry.com/search/collections/7488/records/4014779804",
+   "images": [
+    {
+     "file": "/family-tree/records/1914-05-13_Hamburg_manifest_p1_larosa.jpg",
+     "box": [
+      0,
+      0.03,
+      1,
+      0.6
+     ],
+     "note": "Manifest lines: La Rosa Gioachino, Domenica, Francesca, Giovanna, grandmother Agugliotta Giuseppa"
+    }
+   ]
   },
   "S42": {
    "id": "S42",
    "title": "NYC death certificate D-M-1923-0021543: Ida Bolnick, Manhattan, 23 Aug 1923",
    "type": "civil register",
    "citation": "NYC death certificate D-M-1923-0021543: Ida Bolnick, Manhattan, 23 Aug 1923",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "images": [
+    {
+     "file": "/family-tree/records/D-M-1923-21543_ida-bolnick_p1.jpg",
+     "box": [
+      0.23,
+      0.29,
+      0.72,
+      0.67
+     ],
+     "note": "Ida Bolnick, b. Aug 22 1881, age 42, father Eli Strashunsky, mother Miriam Cohen"
+    }
+   ]
   },
   "S43": {
    "id": "S43",
    "title": "NYC birth certificate B-M-1902-0052026: Max Bolnick, Manhattan, 27 Dec 1902",
    "type": "civil register",
    "citation": "NYC birth certificate B-M-1902-0052026: Max Bolnick, Manhattan, 27 Dec 1902",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "images": [
+    {
+     "file": "/family-tree/records/B-M-1902-52026_max-bolnick.jpg",
+     "box": [
+      0.04,
+      0.15,
+      0.96,
+      0.73
+     ],
+     "note": "Max Bolnick, male, b. Dec 27 1902, father Sylvester(Rubin) Bolnick painter, mother Ida Strashnisky"
+    }
+   ]
   },
   "S44": {
    "id": "S44",
    "title": "NYC birth certificate B-M-1904-0057531: Flora Gross, Manhattan, 13 Dec 1904",
    "type": "civil register",
    "citation": "NYC birth certificate B-M-1904-0057531: Flora Gross, Manhattan, 13 Dec 1904",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "images": [
+    {
+     "file": "/family-tree/records/B-M-1904-57531_flora-gross.jpg",
+     "box": [
+      0.07,
+      0.12,
+      0.93,
+      0.58
+     ],
+     "note": "Flora Gross, female, b. Dec 13 1904, father Jakob Gross tailor age 36, mother Lina Gross nee Bleier age 33"
+    }
+   ]
   },
   "S45": {
    "id": "S45",
    "title": "NYC birth certificate B-K-1909-0012598: Andrew Pfriender, Brooklyn, 15 Apr 1909",
    "type": "civil register",
    "citation": "NYC birth certificate B-K-1909-0012598: Andrew Pfriender, Brooklyn, 15 Apr 1909",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "images": [
+    {
+     "file": "/family-tree/records/B-K-1909-12598_andrew-pfriender.jpg",
+     "box": [
+      0.01,
+      0.18,
+      0.98,
+      0.6
+     ],
+     "note": "Andrew Pfriender b. April 15 1909, father Joseph Pfriender, mother Anna Holler"
+    }
+   ]
   },
   "S46": {
    "id": "S46",
    "title": "NYC marriage certificate M-Q-1928-0000428: Andrew Pfriender and Genevieve Reissman, Queens, 19 Feb 1928",
    "type": "civil register",
    "citation": "NYC marriage certificate M-Q-1928-0000428: Andrew Pfriender and Genevieve Reissman, Queens, 19 Feb 1928",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "images": [
+    {
+     "file": "/family-tree/records/M-Q-1928-428_pfriender-reissman_left.jpg",
+     "box": [
+      0.07,
+      0.13,
+      0.93,
+      0.55
+     ],
+     "note": "Groom Andrew Pfriender 18 butcher, father Joseph, mother Anna Holler; bride block cut off at right edge"
+    },
+    {
+     "file": "/family-tree/records/M-Q-1928-428_pfriender-reissman_right.jpg",
+     "box": [
+      0.0,
+      0.14,
+      1.0,
+      0.54
+     ],
+     "note": "Bride Genevieve Reissman 18, father William, mother Jennie Weinman; groom parents partly cut at left"
+    }
+   ]
   },
   "S47": {
    "id": "S47",
    "title": "NYC marriage certificate M-K-1908-0009303: Joseph Pfriender and Anna Holler, Brooklyn, 21 Nov 1908",
    "type": "civil register",
    "citation": "NYC marriage certificate M-K-1908-0009303: Joseph Pfriender and Anna Holler, Brooklyn, 21 Nov 1908",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "images": [
+    {
+     "file": "/family-tree/records/M-K-1908-9303_pfriender-holler_left.jpg",
+     "box": [
+      0.03,
+      0.1,
+      0.95,
+      0.67
+     ],
+     "note": "Groom Joseph Pfriender 21, machinist, father Stephan Pfriender, mother Ida Hafenfinger"
+    },
+    {
+     "file": "/family-tree/records/M-K-1908-9303_pfriender-holler_right.jpg",
+     "box": [
+      0.3,
+      0.12,
+      0.68,
+      0.76
+     ],
+     "note": "Bride Anna Holler 19, father Rudolf Holler, mother Magdalena Kurz; 21 Nov 1908"
+    }
+   ]
   },
   "S48": {
    "id": "S48",
    "title": "US District Court EDNY petition for naturalization no. 42649: Giuseppe Pileri, lower part (arrival and family)",
    "type": "original archival / government record",
    "citation": "US District Court EDNY petition for naturalization no. 42649: Giuseppe Pileri, lower part (arrival and family)",
-   "url": "https://www.ancestry.com/search/collections/2280/records/3375604"
+   "url": "https://www.ancestry.com/search/collections/2280/records/3375604",
+   "images": [
+    {
+     "file": "/family-tree/records/natz-EDNY-petition-42649_giuseppe-pileri.jpg",
+     "box": [
+      0.1,
+      0.05,
+      0.88,
+      0.66
+     ],
+     "note": "petition: Giuseppe Pileri b. Parco Palermo 5 Feb 1880; wife Giuseppina b. Ravenna 10 Mar 1885; child Andrea; entry 1921 vessel"
+    }
+   ]
   },
   "S49": {
    "id": "S49",
    "title": "NYC marriage return M-M-1880-0005498: Stephan Pfriender and Ida Juich (born Maier), Manhattan, return dated 25 Aug 1880",
    "type": "civil register",
    "citation": "NYC marriage return M-M-1880-0005498: Stephan Pfriender and Ida Juich (born Maier), Manhattan, return dated 25 Aug 1880",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "images": [
+    {
+     "file": "/family-tree/records/M-M-1880-5498_pfriender-juich_return.jpg",
+     "box": [
+      0.19,
+      0.09,
+      0.62,
+      0.59
+     ],
+     "note": "Return of Marriage: groom Stephen Pfriender 26 baker, father William, mother Maria Gulden; bride Ida Juich nee Maier, father Alexander Maier, mother Christine Metzger; dated Aug 1880"
+    }
+   ]
   },
   "S50": {
    "id": "S50",
    "title": "NYC death certificate D-K-1928-0009795: Ida Pfriender, Brooklyn, 28 Apr 1928",
    "type": "civil register",
    "citation": "NYC death certificate D-K-1928-0009795: Ida Pfriender, Brooklyn, 28 Apr 1928",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "images": [
+    {
+     "file": "/family-tree/records/D-K-1928-9795_ida-pfriender.jpg",
+     "box": [
+      0.04,
+      0.14,
+      0.94,
+      0.54
+     ],
+     "note": "Ida Pfriender b. Jan 18 1860, d. April 28 1928, father John Meyer, mother Crescentia Metzger"
+    }
+   ]
   },
   "S51": {
    "id": "S51",
    "title": "NYC marriage certificate M-M-1926-0033511: Rubin Bolnick and Minnie Slatkowitz, Manhattan, 30 Oct 1926",
    "type": "civil register",
    "citation": "NYC marriage certificate M-M-1926-0033511: Rubin Bolnick and Minnie Slatkowitz, Manhattan, 30 Oct 1926",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "images": [
+    {
+     "file": "/family-tree/records/M-M-1926-33511_bolnick-slatkowitz_left.jpg",
+     "box": [
+      0.06,
+      0.09,
+      0.8,
+      0.58
+     ],
+     "note": "Rubin Bolnick groom 48 widower painter b. Wilna, father Samuel, mother Gitel; Oct 30 1926"
+    },
+    {
+     "file": "/family-tree/records/M-M-1926-33511_bolnick-slatkowitz_right.jpg",
+     "box": [
+      0.0,
+      0.09,
+      0.72,
+      0.58
+     ],
+     "note": "Rubin Bolnick groom 48 widower, father Samuel, mother Gitel; Oct 30 1926"
+    }
+   ]
   },
   "S52": {
    "id": "S52",
    "title": "NYC birth certificate B-K-1902-0002903: Joe Stone, Brooklyn, 17 Jan 1902",
    "type": "civil register",
    "citation": "NYC birth certificate B-K-1902-0002903: Joe Stone, Brooklyn, 17 Jan 1902",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "images": [
+    {
+     "file": "/family-tree/records/B-K-1902-2903_joe-stone.jpg",
+     "box": [
+      0.04,
+      0.16,
+      0.96,
+      0.72
+     ],
+     "note": "Joe Stone, born Jan 17 1902, father Max Stone, mother Annie Cohn"
+    }
+   ]
   },
   "S53": {
    "id": "S53",
    "title": "NYC marriage return M-K-1895-0004035: Max Stone and Annie Cohn, Brooklyn, 1 Sep 1895",
    "type": "civil register",
    "citation": "NYC marriage return M-K-1895-0004035: Max Stone and Annie Cohn, Brooklyn, 1 Sep 1895",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "images": [
+    {
+     "file": "/family-tree/records/M-K-1895-4035_stone-cohn_return.jpg",
+     "box": [
+      0.0,
+      0.1,
+      1.0,
+      0.8
+     ],
+     "note": "groom Max Stone, father Salomon, mother Ester Citrenberg; bride Annie Cohn, father Benjamin, mother Gische Blum"
+    }
+   ]
   },
   "S56": {
    "id": "S56",
    "title": "NYC death certificate D-K-1899-0015303: Rudolph Holler, Brooklyn, 3 Sep 1899",
    "type": "civil register",
    "citation": "NYC death certificate D-K-1899-0015303: Rudolph Holler, Brooklyn, 3 Sep 1899",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/",
+   "images": [
+    {
+     "file": "/family-tree/records/D-K-1899-15303_rudolph-holler.jpg",
+     "box": [
+      0,
+      0.49,
+      1,
+      0.47
+     ],
+     "note": "Death table: Rudolph Holler, 3 Sep 1899, father Coelestin Holler, birthplace Germany"
+    }
+   ]
   },
   "S57": {
    "id": "S57",
@@ -12165,14 +12414,63 @@
    "title": "Campobello di Mazara, Nati 1909, act 59: Francesca La Rosa (Archivio di Stato di Trapani, Antenati)",
    "type": "civil register",
    "citation": "Campobello di Mazara, Nati 1909, act 59: Francesca La Rosa (Archivio di Stato di Trapani, Antenati)",
-   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua16096192/5dyk8yG"
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua16096192/5dyk8yG",
+   "images": [
+    {
+     "file": "/family-tree/records/Campobello-Nati-1909-atto59_francesca-la-rosa.jpg",
+     "box": null,
+     "note": "Act 59: La Rosa Francesca, born 3 Feb 1909 to Gioacchino La Rosa 40 and Indelicato Domenica"
+    }
+   ]
   },
   "S59": {
    "id": "S59",
    "title": "Parco (Altofonte), Nati, decennial index 1876-1885: 'Pileri Giuseppe di Andrea', 1880, act 22",
    "type": "civil register",
    "citation": "Parco (Altofonte), Nati, decennial index 1876-1885: 'Pileri Giuseppe di Andrea', 1880, act 22",
-   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua36076114"
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua36076114",
+   "images": [
+    {
+     "file": "/family-tree/records/Parco-Nati-1880-atto22_giuseppe-pileri.jpg",
+     "box": [
+      0.1,
+      0.17,
+      0.88,
+      0.62
+     ],
+     "note": "Act 22 birth 6 Feb 1880: Andrea Pileri 40 contadino declares son Giuseppe born to Concetta Terranova; marginal marriage note"
+    },
+    {
+     "file": "/family-tree/records/Parco-Nati-1880-atto22_giuseppe-pileri_zoom.jpg",
+     "box": [
+      0.07,
+      0.04,
+      0.9,
+      0.66
+     ],
+     "note": "Zoom of act 22 birth: Pileri Giuseppe; father Andrea Pileri age 40; mother Concetta Terranova; child Giuseppe"
+    },
+    {
+     "file": "/family-tree/records/Parco-indice-decennale-nati-1876-85_p39_overview.jpg",
+     "box": [
+      0.0,
+      0.935,
+      0.5,
+      0.045
+     ],
+     "note": "Overview of index page: row 'Pileri Giuseppe di Andrea ... 22' near bottom left column (low legibility)"
+    },
+    {
+     "file": "/family-tree/records/Parco-indice-decennale-nati-1876-85_p39_pileri-giuseppe.jpg",
+     "box": [
+      0.0,
+      0.37,
+      0.5,
+      0.12
+     ],
+     "note": "Row: Pileri Giuseppe di Andrea, 8 (year 1880), register no. 22"
+    }
+   ]
   },
   "S61": {
    "id": "S61",
@@ -12228,14 +12526,43 @@
    "title": "1920 US census, Manhattan ED 1191, sheets 17B-18A: Rubin Bolnick household",
    "type": "census",
    "citation": "1920 US census, Manhattan ED 1191, sheets 17B-18A: Rubin Bolnick household",
-   "url": "https://www.ancestry.com/search/collections/6061/"
+   "url": "https://www.ancestry.com/search/collections/6061/",
+   "images": [
+    {
+     "file": "/family-tree/records/1920-census-Manh-ED1191-17B_bolnick.jpg",
+     "box": null,
+     "note": "lines 98-100: Bolnick Rubin head 41 painter; Ida wife 39; Max son 12 office/broker"
+    },
+    {
+     "file": "/family-tree/records/1920-census-Manh-ED1191-18A_bolnick.jpg",
+     "box": [
+      0.0,
+      0.75,
+      0.97,
+      0.25
+     ],
+     "note": "lines 1-3 (continuation): Bolnick Mandel(Max?) son 16, Ray dau 14, Charles son 10, 73 [address]"
+    }
+   ]
   },
   "S69": {
    "id": "S69",
    "title": "US WWII draft registration card 1942, serial U2322, Local Board 169 Kings: Rubin Bolnick",
    "type": "original military record",
    "citation": "US WWII draft registration card 1942, serial U2322, Local Board 169 Kings: Rubin Bolnick",
-   "url": "https://www.ancestry.com/search/collections/1002/"
+   "url": "https://www.ancestry.com/search/collections/1002/",
+   "images": [
+    {
+     "file": "/family-tree/records/WWII-draft-1942-U2322_rubin-bolnick.jpg",
+     "box": [
+      0.04,
+      0.09,
+      0.93,
+      0.61
+     ],
+     "note": "Draft card: Rubin Bolnick, 1836-48 St Brooklyn, age 63, b. Dec 4 1879 Wilna Russia, contact Charles Alexander Bolnick"
+    }
+   ]
   },
   "S70": {
    "id": "S70",
@@ -12256,14 +12583,38 @@
    "title": "Passenger manifest, Bremen to New York, arr. 4 Dec 1900, sheet 229 line 11: Rubin Bolnik",
    "type": "original immigration manifest",
    "citation": "Passenger manifest, Bremen to New York, arr. 4 Dec 1900, sheet 229 line 11: Rubin Bolnik",
-   "url": "https://www.ancestry.com/search/collections/7488/"
+   "url": "https://www.ancestry.com/search/collections/7488/",
+   "images": [
+    {
+     "file": "/family-tree/records/NY-arrival-1900-12-04_bremen_line11_rubin-bolnik.jpg",
+     "box": [
+      0.0,
+      0.42,
+      1.0,
+      0.36
+     ],
+     "note": "line 11: Bolnik Rubin 21 painter, Gelvanc"
+    }
+   ]
   },
   "S73": {
    "id": "S73",
    "title": "Naturalization index: Rubin Blnick (Balnick), naturalized 24 May 1906, arrival 4 Dec 1900",
    "type": "published transcription / index",
    "citation": "Naturalization index: Rubin Blnick (Balnick), naturalized 24 May 1906, arrival 4 Dec 1900",
-   "url": "https://www.ancestry.com/search/collections/"
+   "url": "https://www.ancestry.com/search/collections/",
+   "images": [
+    {
+     "file": "/family-tree/records/EDNY-petition-1906-05-23_rubin-balnick.jpg",
+     "box": [
+      0.03,
+      0.1,
+      0.9,
+      0.17
+     ],
+     "note": "petition signed Rubin Balnick, sworn 23 May 1906; naturalization petition (lower portion gives birth/arrival Dec 1900)"
+    }
+   ]
   },
   "S74": {
    "id": "S74",
@@ -12284,14 +12635,48 @@
    "title": "Passenger manifest, ss Argentina, Palermo to New York, arr. 24 Jan 1921, list 36 line 25: Andrea Pileri",
    "type": "original immigration manifest",
    "citation": "Passenger manifest, ss Argentina, Palermo to New York, arr. 24 Jan 1921, list 36 line 25: Andrea Pileri",
-   "url": "https://www.ancestry.com/search/collections/7488/records/4024995722"
+   "url": "https://www.ancestry.com/search/collections/7488/records/4024995722",
+   "images": [
+    {
+     "file": "/family-tree/records/NY-arrival-1921-01-24_argentina_line25_andrea-pileri_p1.jpg",
+     "box": [
+      0.04,
+      0.22,
+      0.94,
+      0.5
+     ],
+     "note": "Line 25 Pileri, Andrea 17 m mechanic, Palermo Parco; father Giuseppe Pileri Via Pin... Parco"
+    },
+    {
+     "file": "/family-tree/records/NY-arrival-1921-01-24_argentina_line25_andrea-pileri_p2.jpg",
+     "box": [
+      0.0,
+      0.0,
+      1.0,
+      0.65
+     ],
+     "note": "Narrow strip: Uncle Pileri Salvatore 562 4th Street New York; row below cut; Ravenna column. Only loosely matches line 25 row"
+    }
+   ]
   },
   "S77": {
    "id": "S77",
    "title": "FamilySearch index, Italy, Palermo, Civil Registration (State Archive): Parco births of Salvatore (1872) and Giuseppa (1875) Pileri, children of Andrea Pileri and Concetta Terranova; Giuseppa's 1906 marriage",
    "type": "published transcription / index",
    "citation": "FamilySearch index, Italy, Palermo, Civil Registration (State Archive): Parco births of Salvatore (1872) and Giuseppa (1875) Pileri, children of Andrea Pileri and Concetta Terranova; Giuseppa's 1906 marriage",
-   "url": "https://www.familysearch.org/search/record/results"
+   "url": "https://www.familysearch.org/search/record/results",
+   "images": [
+    {
+     "file": "/family-tree/records/Parco-Nati-1872-index-p102_pileri-salvatore-149.jpg",
+     "box": [
+      0.03,
+      0.78,
+      0.95,
+      0.17
+     ],
+     "note": "Index line: Pileri Salvatore, number 149 (last row); only Salvatore's row visible, no parent names"
+    }
+   ]
   },
   "S78": {
    "id": "S78",
@@ -12305,7 +12690,19 @@
    "title": "NYC marriage certificate M-K-1927-0002684: Murray Herman and Rebecca Gottschalk, Brooklyn, 6 Feb 1927",
    "type": "civil registration image",
    "citation": "NYC marriage certificate M-K-1927-0002684: Murray Herman and Rebecca Gottschalk, Brooklyn, 6 Feb 1927",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/view/9746467"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/9746467",
+   "images": [
+    {
+     "file": "/family-tree/records/M-K-1927-2684_murray-herman_gottschalk.jpg",
+     "box": [
+      0,
+      0.14,
+      1,
+      0.66
+     ],
+     "note": "Groom Murray Herman 32, father Chiel, mother Anna; married 6 Feb 1927"
+    }
+   ]
   },
   "S80": {
    "id": "S80",
@@ -12319,168 +12716,591 @@
    "title": "1950 U.S. census, Brooklyn ED 24-125, sheet 10: Leo and Celia Fisher household with Lena Gross",
    "type": "census image",
    "citation": "1950 U.S. census, Brooklyn ED 24-125, sheet 10: Leo and Celia Fisher household with Lena Gross",
-   "url": "https://www.ancestry.com/search/collections/62308/"
+   "url": "https://www.ancestry.com/search/collections/62308/",
+   "images": [
+    {
+     "file": "/family-tree/records/1950-census_ED24-125_p10_fisher-gross.jpg",
+     "box": [
+      0.0,
+      0.58,
+      1.0,
+      0.3
+     ],
+     "note": "line 12: Gross, Lena, mother-in-law, 72, widowed, b. Hungary"
+    }
+   ]
   },
   "S82": {
    "id": "S82",
    "title": "Castelvetrano civil death register 1840, act 556: Vito Scirica",
    "type": "civil registration image",
    "citation": "Castelvetrano civil death register 1840, act 556: Vito Scirica",
-   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1422812/0A7EpOm"
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1422812/0A7EpOm",
+   "images": [
+    {
+     "file": "/family-tree/records/Castelvetrano-Morti-1840-p280-act556_vito-scirica.jpg",
+     "box": [
+      0.08,
+      0.5,
+      0.82,
+      0.4
+     ],
+     "note": "act 556: died Vito Scirica age 70, husband of Rosa Tortorici, son of late Giuseppe and Anna Cragara"
+    }
+   ]
   },
   "S83": {
    "id": "S83",
    "title": "Castelvetrano civil death register 1842, act 194: Rosa Tortorici",
    "type": "civil registration image",
    "citation": "Castelvetrano civil death register 1842, act 194: Rosa Tortorici",
-   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1422817/5GV2WP2"
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1422817/5GV2WP2",
+   "images": [
+    {
+     "file": "/family-tree/records/Castelvetrano-Morti-1842-p101-act194_rosa-tortorici.jpg",
+     "box": null,
+     "note": "act 194: 12 July 1842 death of Rosa Tortorici (Zurturrici), widow of Vito Scirica, dau of Antonino and Catarina Vivona"
+    }
+   ]
   },
   "S84": {
    "id": "S84",
    "title": "Campobello civil death register 1856, act 2: Andrea Accardo",
    "type": "civil registration image",
    "citation": "Campobello civil death register 1856, act 2: Andrea Accardo",
-   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1392136/02OJMWn"
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1392136/02OJMWn",
+   "images": [
+    {
+     "file": "/family-tree/records/Campobello-Morti-1856-p3-act2_andrea-accardo.jpg",
+     "box": [
+      0.02,
+      0.54,
+      0.88,
+      0.45
+     ],
+     "note": "Act 2: Andrea Medico? d. 4 Jan 1856, son of fu Antonino and fu Laura Giorgio"
+    }
+   ]
   },
   "S86": {
    "id": "S86",
    "title": "Brooklyn death certificate D-K-1919-0021000: Hill Herman, 26 Oct 1919",
    "type": "civil registration image",
    "citation": "Brooklyn death certificate D-K-1919-0021000: Hill Herman, 26 Oct 1919",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/view/5273055"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/5273055",
+   "images": [
+    {
+     "file": "/family-tree/records/D-K-1919-21000_hill-herman_left.jpg",
+     "box": [
+      0,
+      0.1,
+      1,
+      0.64
+     ],
+     "note": "Hill Herman, age 52, merchant, Russia, parents Hyman Herman / Florence"
+    },
+    {
+     "file": "/family-tree/records/D-K-1919-21000_hill-herman_right.jpg",
+     "box": [
+      0,
+      0.15,
+      1,
+      0.3
+     ],
+     "note": "Date of death Oct 26 1919, last seen alive, death 6:10 AM, carcinoma of stomach"
+    }
+   ]
   },
   "S87": {
    "id": "S87",
    "title": "1930 US census, Brooklyn, Kings, NY, ED 1911, sheet 12A, dwellings 227 and 229",
    "type": "census image",
    "citation": "1930 US census, Brooklyn, Kings, NY, ED 1911, sheet 12A, dwellings 227 and 229",
-   "url": "https://www.ancestry.com/search/collections/6224/records/39665780"
+   "url": "https://www.ancestry.com/search/collections/6224/records/39665780",
+   "images": [
+    {
+     "file": "/family-tree/records/1930-Brooklyn-ED1911-12A_murray-herman-rows32-35.jpg",
+     "box": [
+      0,
+      0.3,
+      1,
+      0.52
+     ],
+     "note": "rows 33-34: Murray Herman head, Rebecca wife, chauffeur"
+    }
+   ]
   },
   "S89": {
    "id": "S89",
    "title": "1905 New York State census, Brooklyn, A.D. 15, E.D. 15, 42 Humboldt St: household of Hill Hyman",
    "type": "census image",
    "citation": "1905 New York State census, Brooklyn, A.D. 15, E.D. 15, 42 Humboldt St: household of Hill Hyman",
-   "url": "https://www.familysearch.org/ark:/61903/1:1:MKSX-MB8"
+   "url": "https://www.familysearch.org/ark:/61903/1:1:MKSX-MB8",
+   "images": [
+    {
+     "file": "/family-tree/records/1905-NYSC-Brooklyn-AD15-ED15_hill-hyman-household.jpg",
+     "box": [
+      0.0,
+      0.0,
+      0.97,
+      0.9
+     ],
+     "note": "Hofman Hill head 40, Annie wife 40, Rachel, Jennetta, Samuel, Rose, Florence 2, Leo"
+    },
+    {
+     "file": "/family-tree/records/1905-NYSC-Brooklyn-AD15-ED15_next-households.jpg",
+     "box": [
+      0.05,
+      0.0,
+      0.92,
+      0.22
+     ],
+     "note": "Top rows only: Florence daughter 2 and Leo son (end of Hill household); remainder other households"
+    }
+   ]
   },
   "S91": {
    "id": "S91",
    "title": "1900 US census, Brooklyn Ward 19, ED 295, sheet 7, 146 Gwinnett St: household of Hill Hyman",
    "type": "census image",
    "citation": "1900 US census, Brooklyn Ward 19, ED 295, sheet 7, 146 Gwinnett St: household of Hill Hyman",
-   "url": "https://www.ancestry.com/search/collections/7602/records/48704617"
+   "url": "https://www.ancestry.com/search/collections/7602/records/48704617",
+   "images": [
+    {
+     "file": "/family-tree/records/1900-Brooklyn-ED295-7_hyman-left.jpg",
+     "box": [
+      0.0,
+      0.14,
+      1.0,
+      0.86
+     ],
+     "note": "Rows 71-77: Hyman head, Annie wife, Rachel, Jennie, Samuel, Beckie, Bernard"
+    },
+    {
+     "file": "/family-tree/records/1900-Brooklyn-ED295-7_hyman-right.jpg",
+     "box": [
+      0.0,
+      0.15,
+      1.0,
+      0.85
+     ],
+     "note": "Right columns for rows 71-77: birthplaces Russia/New York, occupation, immigration"
+    }
+   ]
   },
   "S92": {
    "id": "S92",
    "title": "1915 NY state census, Brooklyn A.D. 21, p. 35, 115 Siegel St: household of Hill Hyman",
    "type": "census image",
    "citation": "1915 NY state census, Brooklyn A.D. 21, p. 35, 115 Siegel St: household of Hill Hyman",
-   "url": "https://www.ancestry.com/search/collections/2703/records/11714184"
+   "url": "https://www.ancestry.com/search/collections/2703/records/11714184",
+   "images": [
+    {
+     "file": "/family-tree/records/1915-NYSC-Brooklyn-AD21_hill-hyman-115-siegel.jpg",
+     "box": [
+      0.05,
+      0.03,
+      0.9,
+      0.49
+     ],
+     "note": "Hyman, Hill head 48; Annie wife; Jennie, Samuel, Rose, Flora, Morris - Siegel St household"
+    }
+   ]
   },
   "S94": {
    "id": "S94",
    "title": "Manhattan birth certificate B-M-1899-0043487/43488, twins Bennie and Beckie (amended ROSE) Herman, 12 Nov 1899",
    "type": "birth certificate image",
    "citation": "Manhattan birth certificate B-M-1899-0043487/43488, twins Bennie and Beckie (amended ROSE) Herman, 12 Nov 1899",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/view/1110210"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/1110210",
+   "images": [
+    {
+     "file": "/family-tree/records/B-M-1899-43487-8_twins_columns.jpg",
+     "box": null,
+     "note": "Twins columns: sex, DOB 12 Nov 1899, father Hill Herman, mother Annie Chorka"
+    },
+    {
+     "file": "/family-tree/records/B-M-1899-43487-8_twins_top.jpg",
+     "box": null,
+     "note": "Name of child: Bennie & Beckie (ROSE) Herman twins"
+    }
+   ]
   },
   "S95": {
    "id": "S95",
    "title": "1910 US census, Brooklyn Ward 16, Siegel St, family 360: Herman Hill [Hill Herman] household",
    "type": "census image",
    "citation": "1910 US census, Brooklyn Ward 16, Siegel St, family 360: Herman Hill [Hill Herman] household",
-   "url": "https://www.familysearch.org/ark:/61903/1:1:M5Q8-S1Q"
+   "url": "https://www.familysearch.org/ark:/61903/1:1:M5Q8-S1Q",
+   "images": [
+    {
+     "file": "/family-tree/records/1910-Brooklyn-W16_hill-herman-left.jpg",
+     "box": [
+      0.49,
+      0.56,
+      0.51,
+      0.23
+     ],
+     "note": "Family 360 Hill Herman head 42, wife, Jennie 16, Sam 14, Rose 10"
+    },
+    {
+     "file": "/family-tree/records/1910-Brooklyn-W16_hill-herman-right.jpg",
+     "box": [
+      0,
+      0.37,
+      1,
+      0.43
+     ],
+     "note": "1910 census Herman head, wife, Jennie/Florence-age children; Hill Herman household lines"
+    }
+   ]
   },
   "S96": {
    "id": "S96",
    "title": "Death certificate D-Q-1945-0006340: Jennie Reissman, d. 12 Aug 1945 Queens",
    "type": "certificate",
    "citation": "Death certificate D-Q-1945-0006340: Jennie Reissman, d. 12 Aug 1945 Queens",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/view/7214473"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/7214473",
+   "images": [
+    {
+     "file": "/family-tree/records/D-Q-1945-6340_jennie-reissman_bottom.jpg",
+     "box": [
+      0.02,
+      0.38,
+      0.96,
+      0.38
+     ],
+     "note": "father John Finmann, mother Josephine Breineis, informant Genevieve Pfeiffer? daughter"
+    },
+    {
+     "file": "/family-tree/records/D-Q-1945-6340_jennie-reissman_top.jpg",
+     "box": [
+      0.0,
+      0.2,
+      1.0,
+      0.72
+     ],
+     "note": "Jennie Reissman, widow of Arthur Reissman, b. 18 Oct 1883, d. 12 Aug 1945"
+    }
+   ]
   },
   "S98": {
    "id": "S98",
    "title": "Marriage certificate M-M-1889-0013226: Julius Brull and Lena Bleier, Manhattan, 1 Dec 1889",
    "type": "certificate",
    "citation": "Marriage certificate M-M-1889-0013226: Julius Brull and Lena Bleier, Manhattan, 1 Dec 1889",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/view/7951369"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/7951369",
+   "images": [
+    {
+     "file": "/family-tree/records/B-M-1890-21365_davis-brull.jpg",
+     "box": [
+      0.03,
+      0.24,
+      0.94,
+      0.5
+     ],
+     "note": "Birth cert 21365: child Davis, b. July 11 1890, father Harry Brull, mother Lina Bleyer"
+    },
+    {
+     "file": "/family-tree/records/B-M-1892-5356_fany-brull.jpg",
+     "box": [
+      0.03,
+      0.17,
+      0.94,
+      0.76
+     ],
+     "note": "Birth record 5356: Fany, b. Feb 6 1892, father Harry Brull, mother Lina Bleyer"
+    },
+    {
+     "file": "/family-tree/records/M-M-1889-13226_brull-bleier_details.jpg",
+     "box": null,
+     "note": "Marriage cert 13226: Julius Brull and Lena Bleier, parents Leopold Brull/Herman Bleier, Regi Keller, 1 Dec 1889 (image rotated)"
+    }
+   ]
   },
   "S102": {
    "id": "S102",
    "title": "Ellis Island manifest, ss Pesaro from Naples, arr. 20 Jul 1921, list 23, lines 22-23 (FamilySearch J6GG-CYQ, images 162-163)",
    "type": "manifest",
    "citation": "Ellis Island manifest, ss Pesaro from Naples, arr. 20 Jul 1921, list 23, lines 22-23 (FamilySearch J6GG-CYQ, images 162-163)",
-   "url": "https://www.familysearch.org/ark:/61903/1:1:J6GG-CYQ"
+   "url": "https://www.familysearch.org/ark:/61903/1:1:J6GG-CYQ",
+   "images": [
+    {
+     "file": "/family-tree/records/1921-Pesaro-list23_baroncelli-p1.jpg",
+     "box": [
+      0.03,
+      0.35,
+      0.94,
+      0.45
+     ],
+     "note": "Lines 22-23: Baroncelli Giuseppa 36 F M, Parco, brother in law Pileri Maria; Pileri Gaetana 11 F, Parco, uncle as above"
+    },
+    {
+     "file": "/family-tree/records/1921-Pesaro-list23_baroncelli-p2.jpg",
+     "box": [
+      0.03,
+      0.34,
+      0.94,
+      0.42
+     ],
+     "note": "Lines 22-23: husband Pileri Giuseppe 562 E. ... New York (Giuseppina's husband); line 23 child, father as above, born Ravenna"
+    }
+   ]
   },
   "S106": {
    "id": "S106",
    "title": "Ravenna, Atti di nascita 1885, act 120: Giuseppa Maria Francesca Baroncelli, with marginal note of her 1906 marriage (FamilySearch, Ravenna Birth Records 1885, image 50)",
    "type": "civil_register",
    "citation": "Ravenna, Atti di nascita 1885, act 120: Giuseppa Maria Francesca Baroncelli, with marginal note of her 1906 marriage (FamilySearch, Ravenna Birth Records 1885, image 50)",
-   "url": "https://www.familysearch.org/ark:/61903/1:1:XQHV-T28J"
+   "url": "https://www.familysearch.org/ark:/61903/1:1:XQHV-T28J",
+   "images": [
+    {
+     "file": "/family-tree/records/Ravenna-N-1885-120_baroncelli_bottom.jpg",
+     "box": [
+      0.0,
+      0.0,
+      0.95,
+      0.2
+     ],
+     "note": "Name line 'Giuseppa Maria Francesca' (child's name) and witnesses; parents/date not visible in this crop"
+    },
+    {
+     "file": "/family-tree/records/Ravenna-N-1885-120_baroncelli_margin.jpg",
+     "box": null,
+     "note": "Margin note: Baroncelli Giuseppa di Gaetano married Pileri Giuseppe fu Andrea 19 Apr 1906, act 156; number 120"
+    },
+    {
+     "file": "/family-tree/records/Ravenna-N-1885-120_baroncelli_top.jpg",
+     "box": [
+      0.01,
+      0.38,
+      0.98,
+      0.5
+     ],
+     "note": "Baroncelli Gaetano di Francesco, 38, wife Vernocchi Giulia, female child born 1 (Mar) 1885"
+    }
+   ]
   },
   "S107": {
    "id": "S107",
    "title": "Ravenna, Atti di matrimonio 1875, act 236: Gaetano Baroncelli and Giulia Vernocchi, 31 Jul 1875 (FamilySearch, Ravenna Marriage Records 1875, image 130)",
    "type": "civil_register",
    "citation": "Ravenna, Atti di matrimonio 1875, act 236: Gaetano Baroncelli and Giulia Vernocchi, 31 Jul 1875 (FamilySearch, Ravenna Marriage Records 1875, image 130)",
-   "url": "https://www.familysearch.org/ark:/61903/1:1:XSNH-HCHP"
+   "url": "https://www.familysearch.org/ark:/61903/1:1:XSNH-HCHP",
+   "images": [
+    {
+     "file": "/family-tree/records/Ravenna-M-1875-236_baroncelli-vernocchi.jpg",
+     "box": [
+      0.09,
+      0.03,
+      0.69,
+      0.84
+     ],
+     "note": "Act 236, 31 Jul 1875: Baroncelli Gaetano 29, son of Francesco and Melandri Teresa; Vernocchi Giulia 28, daughter of fu Andrea and Zanotti Luigia"
+    }
+   ]
   },
   "S108": {
    "id": "S108",
    "title": "Ravenna, Atti di matrimonio 1906, act 156: Giuseppe Pileri and Giuseppa Baroncelli, 19 Apr 1906 (FamilySearch, Ravenna Marriage Records 1906, image 87; not indexed)",
    "type": "civil_register",
    "citation": "Ravenna, Atti di matrimonio 1906, act 156: Giuseppe Pileri and Giuseppa Baroncelli, 19 Apr 1906 (FamilySearch, Ravenna Marriage Records 1906, image 87; not indexed)",
-   "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-95N6-6P3"
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-95N6-6P3",
+   "images": [
+    {
+     "file": "/family-tree/records/Ravenna-M-1906-156_pileri-baroncelli_1.jpg",
+     "box": [
+      0.01,
+      0.05,
+      0.97,
+      0.93
+     ],
+     "note": "Act 156 opening: Pileri Giuseppe celibe b. Parco 5 Feb 1880, son of fu Andrea and Terranova Concetta; bride Baroncelli Giuseppa begins"
+    },
+    {
+     "file": "/family-tree/records/Ravenna-M-1906-156_pileri-baroncelli_2.jpg",
+     "box": [
+      0.01,
+      0.0,
+      0.65,
+      0.54
+     ],
+     "note": "Bride Baroncelli Giuseppa b. S. Biagio 1 Mar 1885, daughter of Gaetano and Vernocchi Giulia, Darsena"
+    },
+    {
+     "file": "/family-tree/records/Ravenna-M-1906-156_pileri-baroncelli_3.jpg",
+     "box": [
+      0.01,
+      0.38,
+      0.97,
+      0.34
+     ],
+     "note": "Legitimation: Baroncelli Andrea, natural son of Baroncelli Giuseppa, b. Jan 1904, recognised by father"
+    },
+    {
+     "file": "/family-tree/records/Ravenna-M-1906-156_pileri-baroncelli_margin.jpg",
+     "box": [
+      0.02,
+      0.15,
+      0.62,
+      0.17
+     ],
+     "note": "Margin index: Pileri Giuseppe / Baroncelli Giuseppa, number 156"
+    }
+   ]
   },
   "S110": {
    "id": "S110",
    "title": "Ravenna (Tribunale) births 1904, act 46, part I, office I: Andrea Baroncelli, with 1906 legitimation note (FamilySearch coll. 1947700, Nati 1903-1906, image 171)",
    "type": "civil_birth",
    "citation": "Ravenna (Tribunale) births 1904, act 46, part I, office I: Andrea Baroncelli, with 1906 legitimation note (FamilySearch coll. 1947700, Nati 1903-1906, image 171)",
-   "url": "https://www.familysearch.org/search/collection/1947700/browse"
+   "url": "https://www.familysearch.org/search/collection/1947700/browse",
+   "images": [
+    {
+     "file": "/family-tree/records/Ravenna-N-1904-46_baroncelli-andrea.jpg",
+     "box": [
+      0.36,
+      0.22,
+      0.63,
+      0.4
+     ],
+     "note": "act 46: Baroncelli Giuseppa di Gaetano declares birth of male child named Andrea; witness Ernesta Baroncelli"
+    }
+   ]
   },
   "S112": {
    "id": "S112",
    "title": "NYC birth certificate B-K-1909-0015146, Genevieve Bering (Brooklyn)",
    "type": "civil_birth",
    "citation": "NYC birth certificate B-K-1909-0015146, Genevieve Bering (Brooklyn)",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/view/2122431"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/2122431",
+   "images": [
+    {
+     "file": "/family-tree/records/B-K-1909-0015146_genevieve-bering.jpg",
+     "box": [
+      0.01,
+      0.18,
+      0.91,
+      0.6
+     ],
+     "note": "Genevieve Bering b. 8 May 1909, mother Genevieve Wimman, father William Bering, driver"
+    }
+   ]
   },
   "S113": {
    "id": "S113",
    "title": "NYC marriage certificate M-K-1908-0004158, William Bering and Jennie Weinmann (Brooklyn, 24 May 1908)",
    "type": "civil_marriage",
    "citation": "NYC marriage certificate M-K-1908-0004158, William Bering and Jennie Weinmann (Brooklyn, 24 May 1908)",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/view/8495004"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/8495004",
+   "images": [
+    {
+     "file": "/family-tree/records/M-K-1908-0004158_bering-weinmann.jpg",
+     "box": [
+      0.0,
+      0.12,
+      1.0,
+      0.82
+     ],
+     "note": "William Bering and Jennie Weinmann, 24 May 1908, parents William Bering/Anna Strecker, John Weinmann/Minnie Brenneis"
+    }
+   ]
   },
   "S114": {
    "id": "S114",
    "title": "NYC death certificate D-K-1910-0012412, William Bering (Brooklyn, 16 Jun 1910)",
    "type": "civil_death",
    "citation": "NYC death certificate D-K-1910-0012412, William Bering (Brooklyn, 16 Jun 1910)",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/view/4324311"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/4324311",
+   "images": [
+    {
+     "file": "/family-tree/records/D-K-1910-0012412_william-bering.jpg",
+     "box": [
+      0.02,
+      0.12,
+      0.94,
+      0.6
+     ],
+     "note": "William Bering d. 16 Jun 1910, age 26, mother Anna Stecker, father William Bering"
+    }
+   ]
   },
   "S115": {
    "id": "S115",
    "title": "Brooklyn birth certificate B-K-1884-0000057, unnamed Bering child (Jan 1884)",
    "type": "civil_birth",
    "citation": "Brooklyn birth certificate B-K-1884-0000057, unnamed Bering child (Jan 1884)",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/view/2544"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/2544",
+   "images": [
+    {
+     "file": "/family-tree/records/1900-Queens-ED641-6_bering.jpg",
+     "box": [
+      0.0,
+      0.38,
+      0.97,
+      0.45
+     ],
+     "note": "1900 Queens ED641 sheet 6 lines 61-67: Bering William head 50 brewer, Anna wife, William son bartender, Charles, Annie, Fredie, Jessie; immigr 1881"
+    },
+    {
+     "file": "/family-tree/records/B-K-1884-0000057_bering_left.jpg",
+     "box": [
+      0.02,
+      0.28,
+      0.96,
+      0.4
+     ],
+     "note": "Birth cert 13 Jan 1884: mother Annie Strecker Bering, father William Bering"
+    },
+    {
+     "file": "/family-tree/records/B-K-1884-0000057_bering_right.jpg",
+     "box": [
+      0.0,
+      0.28,
+      0.97,
+      0.4
+     ],
+     "note": "right half: ages, mother Bering/Strecker, father William Bering, Germany"
+    }
+   ]
   },
   "S116": {
    "id": "S116",
    "title": "Brooklyn marriage certificate M-K-1883-0001822, William Bering and Anna Strecker (23 Jun 1883)",
    "type": "civil_marriage",
    "citation": "Brooklyn marriage certificate M-K-1883-0001822, William Bering and Anna Strecker (23 Jun 1883)",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/view/7671979"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/7671979",
+   "images": [
+    {
+     "file": "/family-tree/records/M-K-1883-0001822_bering-strecker.jpg",
+     "box": [
+      0.01,
+      0.49,
+      0.94,
+      0.48
+     ],
+     "note": "groom/bride blanks: William Bering, parents Theodor Bering/Christine Mühlen; Anna Strecker, parents Michael Strecker/Barb. Häfner"
+    }
+   ]
   },
   "S117": {
    "id": "S117",
    "title": "NYC birth return B-M-1883-0380630, Jennie Weiman (Manhattan, 20 Oct 1883)",
    "type": "civil_birth",
    "citation": "NYC birth return B-M-1883-0380630, Jennie Weiman (Manhattan, 20 Oct 1883)",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/view/160709"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/160709",
+   "images": [
+    {
+     "file": "/family-tree/records/B-M-1883-0380630_jennie-weiman.jpg",
+     "box": [
+      0.0,
+      0.25,
+      1.0,
+      0.48
+     ],
+     "note": "Jennie Weiman b. 20 Oct 1883; father John Weiman; mother Minnie Brennes, Germany"
+    }
+   ]
   },
   "S118": {
    "id": "S118",
@@ -12494,21 +13314,82 @@
    "title": "1910 US census, Brooklyn Ward 26, ED 983, sheet 6B, Jacob Gross household",
    "type": "census",
    "citation": "1910 US census, Brooklyn Ward 26, ED 983, sheet 6B, Jacob Gross household",
-   "url": "https://www.familysearch.org/ark:/61903/1:1:MP19-6VQ"
+   "url": "https://www.familysearch.org/ark:/61903/1:1:MP19-6VQ",
+   "images": [
+    {
+     "file": "/family-tree/records/1910-Brooklyn-W26-ED983-6B_gross_left.jpg",
+     "box": [
+      0.18,
+      0.3,
+      0.82,
+      0.55
+     ],
+     "note": "Dwelling 104 Gross Jacob head 41 (Hun), Lena wife 31, Elsa, Samuel, Charles, Freida 9, Flora, Hattie"
+    },
+    {
+     "file": "/family-tree/records/1910-Brooklyn-W26-ED983-6B_gross_right.jpg",
+     "box": [
+      0.0,
+      0.3,
+      1.0,
+      0.55
+     ],
+     "note": "Right-hand columns for Gross household rows 81-88: immigration years 1889/1890, polisher/goldsmith"
+    }
+   ]
   },
   "S120": {
    "id": "S120",
    "title": "Ellis Island arrival, SS Zeeland, 23 Nov 1903, Lina Gross and children",
    "type": "passenger_list",
    "citation": "Ellis Island arrival, SS Zeeland, 23 Nov 1903, Lina Gross and children",
-   "url": "https://www.familysearch.org/ark:/61903/1:1:JFYG-3PT"
+   "url": "https://www.familysearch.org/ark:/61903/1:1:JFYG-3PT",
+   "images": [
+    {
+     "file": "/family-tree/records/EI-1903-11-23-Zeeland_gross_dest.jpg",
+     "box": null,
+     "note": "Manifest rows: husband James Gross c/o Luxemberg & Nadel, 139 Centre St NY"
+    },
+    {
+     "file": "/family-tree/records/EI-1903-11-23-Zeeland_gross_names.jpg",
+     "box": [
+      0.03,
+      0.0,
+      0.96,
+      0.87
+     ],
+     "note": "Manifest lines 20-25: Lina Gross 31, Benjamin 9, Jetta 8, Samuel 6, Charles 2, Frida 2"
+    }
+   ]
   },
   "S123": {
    "id": "S123",
    "title": "Death certificate D-K-1938-0009150, Max Stone, Brooklyn, 28 Apr 1938",
    "type": "death_certificate",
    "citation": "Death certificate D-K-1938-0009150, Max Stone, Brooklyn, 28 Apr 1938",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/view/6729356"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/6729356",
+   "images": [
+    {
+     "file": "/family-tree/records/1915-NYSC-Kings-AD6-ED25-p10_stone.jpg",
+     "box": [
+      0.0,
+      0.1,
+      1.0,
+      0.82
+     ],
+     "note": "Stone household lines: Max head 42, Annie wife 42, Margaret, Benjamin, Joseph, Augusta"
+    },
+    {
+     "file": "/family-tree/records/D-K-1938-9150_max-stone.jpg",
+     "box": [
+      0.0,
+      0.12,
+      1.0,
+      0.5
+     ],
+     "note": "Max Stone death, husband of Annie, April 28 1938, 376 Legion St, age 67"
+    }
+   ]
   },
   "S124": {
    "id": "S124",
@@ -12529,7 +13410,34 @@
    "title": "New York passenger list, SS Rijndam from Rotterdam, arrived 21 Oct 1901, list 140, line 23 (Chaje Bolnik)",
    "type": "immigration",
    "citation": "New York passenger list, SS Rijndam from Rotterdam, arrived 21 Oct 1901, list 140, line 23 (Chaje Bolnik)",
-   "url": "https://www.ancestry.com/search/collections/7488/records/4002726882"
+   "url": "https://www.ancestry.com/search/collections/7488/records/4002726882",
+   "images": [
+    {
+     "file": "/family-tree/records/NY-arrival-1901-10-21_Rijndam_chaje-bolnik_left.jpg",
+     "box": [
+      0.0,
+      0.57,
+      1.0,
+      0.17
+     ],
+     "note": "line 23: Chaje Bolnik 20 married, Austria?/Wilna"
+    },
+    {
+     "file": "/family-tree/records/NY-arrival-1901-10-21_Rijndam_chaje-bolnik_right.jpg",
+     "box": [
+      0.33,
+      0.3,
+      0.45,
+      0.18
+     ],
+     "note": "destination: husband R. Bolnick, 245 E 8?th St NY"
+    },
+    {
+     "file": "/family-tree/records/NY-arrival-1901-10-21_Rijndam_header.jpg",
+     "box": null,
+     "note": "manifest header: SS Rijndam sailing from Rotterdam Oct 1901, list 140"
+    }
+   ]
   },
   "S131": {
    "id": "S131",
@@ -12543,70 +13451,230 @@
    "title": "NYC death certificate D-Q-1924-0003347: John Weinmann, d. 1 Aug 1924, 1716 Himrod St, Queens",
    "type": "death",
    "citation": "NYC death certificate D-Q-1924-0003347: John Weinmann, d. 1 Aug 1924, 1716 Himrod St, Queens",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/view/10844874"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/10844874",
+   "images": [
+    {
+     "file": "/family-tree/records/D-Q-1924-3347_john-weinmann.jpg",
+     "box": [
+      0.01,
+      0.19,
+      0.97,
+      0.4
+     ],
+     "note": "John Weinmann d. 1 Aug 1924, b. 17 Feb 1857, 42 yrs US, 1716 Himrod"
+    }
+   ]
   },
   "S133": {
    "id": "S133",
    "title": "1910 US census, Brooklyn Ward 27, Kings, NY, ED 850, lines 17-19 (Weinmann household)",
    "type": "census",
    "citation": "1910 US census, Brooklyn Ward 27, Kings, NY, ED 850, lines 17-19 (Weinmann household)",
-   "url": "https://www.familysearch.org/ark:/61903/1:1:MP13-6S3"
+   "url": "https://www.familysearch.org/ark:/61903/1:1:MP13-6S3",
+   "images": [
+    {
+     "file": "/family-tree/records/1910-census_Bklyn-W27_weinmann.jpg",
+     "box": [
+      0.04,
+      0.24,
+      0.92,
+      0.62
+     ],
+     "note": "lines 17-19: Weinmann John Head 53, Minnie wife 51, Minnie? daughter"
+    }
+   ]
   },
   "S134": {
    "id": "S134",
    "title": "NYC death certificate D-K-1932-0013663: Minna Weinmann, d. 23 Jun 1932, Kings County Hospital, Brooklyn",
    "type": "death",
    "citation": "NYC death certificate D-K-1932-0013663: Minna Weinmann, d. 23 Jun 1932, Kings County Hospital, Brooklyn",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/view/6196550"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/6196550",
+   "images": [
+    {
+     "file": "/family-tree/records/D-K-1932-13663_minna-weinmann.jpg",
+     "box": [
+      0.03,
+      0.15,
+      0.94,
+      0.58
+     ],
+     "note": "Minna Weinmann d. 23 Jun 1932, age 73, widowed, father John Brenneis, Germany"
+    }
+   ]
   },
   "S135": {
    "id": "S135",
    "title": "NYC death certificate D-Q-1917-0004267: William Bering, d. 28 Sep 1917, 957 Seneca Ave, Queens",
    "type": "death",
    "citation": "NYC death certificate D-Q-1917-0004267: William Bering, d. 28 Sep 1917, 957 Seneca Ave, Queens",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/view/5080452"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/5080452",
+   "images": [
+    {
+     "file": "/family-tree/records/D-Q-1917-4267_william-bering.jpg",
+     "box": [
+      0.01,
+      0.19,
+      0.97,
+      0.22
+     ],
+     "note": "William Bering d. 28 Sep 1917, b. 1849, widowed, 957 Seneca Ave"
+    }
+   ]
   },
   "S136": {
    "id": "S136",
    "title": "1910 US census, Queens Ward 2, Queens, NY, image 118 of 1,115, lines 55-58 (Bering household)",
    "type": "census",
    "citation": "1910 US census, Queens Ward 2, Queens, NY, image 118 of 1,115, lines 55-58 (Bering household)",
-   "url": "https://www.familysearch.org/ark:/61903/1:1:M578-G4Q"
+   "url": "https://www.familysearch.org/ark:/61903/1:1:M578-G4Q",
+   "images": [
+    {
+     "file": "/family-tree/records/1910-census_Queens-W2_bering.jpg",
+     "box": [
+      0.04,
+      0.32,
+      0.92,
+      0.52
+     ],
+     "note": "lines 55-58: Bering William Head, Charles(wife), Frederick son, Theresa daughter"
+    }
+   ]
   },
   "S137": {
    "id": "S137",
    "title": "Marriage certificate and return, Johann Weinmann and Minnie Brenneis, Manhattan, 11 Jul 1885, NYC Municipal Archives M-M-1885-0047109",
    "type": "marriage_record",
    "citation": "Marriage certificate and return, Johann Weinmann and Minnie Brenneis, Manhattan, 11 Jul 1885, NYC Municipal Archives M-M-1885-0047109",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/view/8019898"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/8019898",
+   "images": [
+    {
+     "file": "/family-tree/records/M-M-1885-0047109_certificate.jpg",
+     "box": [
+      0.22,
+      0.25,
+      0.77,
+      0.4
+     ],
+     "note": "Johann Weinmann and Minnie Brenneis joined in marriage 11 July 1885"
+    },
+    {
+     "file": "/family-tree/records/M-M-1885-0047109_return.jpg",
+     "box": [
+      0.04,
+      0.2,
+      0.94,
+      0.78
+     ],
+     "note": "Return: Johann Weinmann, Feb 17, parents Johann Weinmann/Gertrude Gaupp; Minnie Brenneis parents Andreas Brenneis/Catharine Fink"
+    }
+   ]
   },
   "S138": {
    "id": "S138",
    "title": "Kings County Surrogate's Court estate file of Hill Herman, deceased, 1919 (petition of Annie Herman for probate and for construction of the will and codicil; admitted 8 Dec 1919, Liber 514 p. 302)",
    "type": "probate",
    "citation": "Kings County Surrogate's Court estate file of Hill Herman, deceased, 1919 (petition of Annie Herman for probate and for construction of the will and codicil; admitted 8 Dec 1919, Liber 514 p. 302)",
-   "url": "https://www.familysearch.org/ark:/61903/1:1:N7P9-XY7"
+   "url": "https://www.familysearch.org/ark:/61903/1:1:N7P9-XY7",
+   "images": [
+    {
+     "file": "/family-tree/records/Kings-probate-1919_hill-herman_parties.jpg",
+     "box": [
+      0.22,
+      0.59,
+      0.6,
+      0.1
+     ],
+     "note": "Parties list: Sam, Morris L., Rachel Finkelstein, Jennie, Rosie, Flora Herman with addresses"
+    },
+    {
+     "file": "/family-tree/records/Kings-probate-1919_hill-herman_petition-p1.jpg",
+     "box": [
+      0.05,
+      0.65,
+      0.88,
+      0.28
+     ],
+     "note": "Heirs: Morris L., Annie (widow), Samuel, Rachel Finkelstein (Ray), with addresses"
+    },
+    {
+     "file": "/family-tree/records/Kings-probate-1919_hill-herman_petition-p2.jpg",
+     "box": [
+      0.12,
+      0.04,
+      0.85,
+      0.68
+     ],
+     "note": "Heirs list: Jennie, Rosie, Flora daughters, Benjamin, Joseph H. brothers; 2599 Atlantic Ave (page is probate petition p2, not 1920 census)"
+    }
+   ]
   },
   "S139": {
    "id": "S139",
    "title": "1920 US census, Brooklyn AD 19, ED 1166, sheet 6A, Siegel Street: Annie Herman household (Ancestry record 87200170)",
    "type": "census",
    "citation": "1920 US census, Brooklyn AD 19, ED 1166, sheet 6A, Siegel Street: Annie Herman household (Ancestry record 87200170)",
-   "url": "https://www.ancestry.com/search/collections/6061/records/87200170"
+   "url": "https://www.ancestry.com/search/collections/6061/records/87200170",
+   "images": [
+    {
+     "file": "/family-tree/records/1920-Brooklyn-AD6-ED300_anne-herman-row.jpg",
+     "box": null,
+     "note": "Strip: 1920 census Anne Herman head 52, Rose 17, Benjamin 11 (image is census row, not probate as cited)"
+    },
+    {
+     "file": "/family-tree/records/1920-Brooklyn-ED1166_annie-herman-siegel-st.jpg",
+     "box": null,
+     "note": "Strip: Annie Herman head 52, Jennie, Samuel, Rose, Flora, Morris - Siegel St"
+    }
+   ]
   },
   "S141": {
    "id": "S141",
    "title": "NYC death certificate D-K-1917-0022487: Jacob Gross, Brooklyn, 20 Nov 1917",
    "type": "death_certificate",
    "citation": "NYC death certificate D-K-1917-0022487: Jacob Gross, Brooklyn, 20 Nov 1917",
-   "url": "https://a860-historicalvitalrecords.nyc.gov/view/5094828"
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/5094828",
+   "images": [
+    {
+     "file": "/family-tree/records/D-K-1917-22487_jacob-gross.jpg",
+     "box": [
+      0.03,
+      0.17,
+      0.94,
+      0.8
+     ],
+     "note": "Death cert 22487: Jacob Gross d. Nov 20 1917, b. Nov 23 1876, father Joseph Gross, mother Selma Friedman, burial Mt Carmel Nov 20"
+    }
+   ]
   },
   "S142": {
    "id": "S142",
    "title": "Naturalization petition, US District Court EDNY, Jacob (Jakob) Gross, sworn 21 Sep 1906, certificate 43",
    "type": "naturalization",
    "citation": "Naturalization petition, US District Court EDNY, Jacob (Jakob) Gross, sworn 21 Sep 1906, certificate 43",
-   "url": "https://www.familysearch.org/ark:/61903/1:1:6TVT-PBN4"
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6TVT-PBN4",
+   "images": [
+    {
+     "file": "/family-tree/records/nat-EDNY-1906-cert43_jacob-gross-bottom.jpg",
+     "box": [
+      0.03,
+      0.2,
+      0.94,
+      0.62
+     ],
+     "note": "Affidavit: Jacob Gross sworn Sept 21 1906, born Austria ~1868, emigrated landing NY 19 July 1890, 850 Myrtle Av"
+    },
+    {
+     "file": "/family-tree/records/nat-EDNY-1906-cert43_jacob-gross-top.jpg",
+     "box": [
+      0.03,
+      0.19,
+      0.94,
+      0.42
+     ],
+     "note": "Petition: Jacob Gross, polisher, filed Sept 28 1906, sworn Sept 21 1906"
+    }
+   ]
   },
   "S143": {
    "id": "S143",
@@ -12619,7 +13687,14 @@
    "id": "S146",
    "title": "Naturalization index card, Max Stone, County Court, Kings County, N.Y., 15 May 1897, vol. 281 p. 22",
    "type": "record",
-   "citation": "Naturalization index card, Max Stone, County Court, Kings County, N.Y., 15 May 1897, vol. 281 p. 22"
+   "citation": "Naturalization index card, Max Stone, County Court, Kings County, N.Y., 15 May 1897, vol. 281 p. 22",
+   "images": [
+    {
+     "file": "/family-tree/records/NAT-K-1897_max-stone-index-card.jpg",
+     "box": null,
+     "note": "index card Stone Max, May 15 1897, vol 281 p 22, arrived July 10 1889, age 24"
+    }
+   ]
   },
   "S147": {
    "id": "S147",
@@ -12655,25 +13730,103 @@
    "id": "S153",
    "title": "Gelvonai Jewish metrical book, births 1878, part I (male), entry 3: Ruvin, son of Shmuila Bolnik and Freyda Gutla",
    "type": "record",
-   "citation": "Gelvonai Jewish metrical book, births 1878, part I (male), entry 3: Ruvin, son of Shmuila Bolnik and Freyda Gutla"
+   "citation": "Gelvonai Jewish metrical book, births 1878, part I (male), entry 3: Ruvin, son of Shmuila Bolnik and Freyda Gutla",
+   "images": [
+    {
+     "file": "/family-tree/records/Gelvonai-1878-births-M3_ruvin-bolnik.jpg",
+     "box": null,
+     "note": "entry 3: Marta 7/15, Shmuila Bolnik and Freyda Gutla Dovnovna, son Ruvin"
+    },
+    {
+     "file": "/family-tree/records/Gelvonai-B-1878-M3_rubin.jpg",
+     "box": [
+      0.07,
+      0.6,
+      0.92,
+      0.27
+     ],
+     "note": "entry 3 male: 7/15 Marta (March), Shmuila Bolnik, Freyda Gutla, Ruvin"
+    }
+   ]
   },
   "S154": {
    "id": "S154",
    "title": "Vilna Jewish metrical book, marriages 1900, part II, no. 158: Ruvim son of Shmuyla Bolnik of Gelvan and Khaya daughter of Eliyash Stripunskaya of Vilna",
    "type": "record",
-   "citation": "Vilna Jewish metrical book, marriages 1900, part II, no. 158: Ruvim son of Shmuyla Bolnik of Gelvan and Khaya daughter of Eliyash Stripunskaya of Vilna"
+   "citation": "Vilna Jewish metrical book, marriages 1900, part II, no. 158: Ruvim son of Shmuyla Bolnik of Gelvan and Khaya daughter of Eliyash Stripunskaya of Vilna",
+   "images": [
+    {
+     "file": "/family-tree/records/Vilna-1900-marriages-158_bolnik-stripunsky.jpg",
+     "box": [
+      0.01,
+      0.48,
+      0.97,
+      0.48
+     ],
+     "note": "no. 158: Ruvim Shmuilovich Bolnik of Gelvan; Khaya Eliyashevna Stripunskaya of Vilna"
+    },
+    {
+     "file": "/family-tree/records/Vilna-1900-marriages-158_zoom-hebrew.jpg",
+     "box": null,
+     "note": "Hebrew entry text for no. 158"
+    },
+    {
+     "file": "/family-tree/records/Vilna-1900-marriages-158_zoom-russian.jpg",
+     "box": null,
+     "note": "Russian entry text for no. 158"
+    },
+    {
+     "file": "/family-tree/records/Vilna-M-1900-158_rubin-khaia.jpg",
+     "box": [
+      0.0,
+      0.735,
+      0.99,
+      0.195
+     ],
+     "note": "Marriage entry: Rubin Shmuilovich Bolnik (Gelvan) groom, Khaya Eliashevna Strimpunskaya (Vilna) bride, ages, date 21 Mar/4"
+    }
+   ]
   },
   "S155": {
    "id": "S155",
    "title": "Declaration of intention of Jakob Gross, US Circuit Court, Southern District of New York, sworn 28 Jul 1903 (certified copy filed as Exhibit A with his 1906 EDNY petition, cert. 43)",
    "type": "record",
-   "citation": "Declaration of intention of Jakob Gross, US Circuit Court, Southern District of New York, sworn 28 Jul 1903 (certified copy filed as Exhibit A with his 1906 EDNY petition, cert. 43)"
+   "citation": "Declaration of intention of Jakob Gross, US Circuit Court, Southern District of New York, sworn 28 Jul 1903 (certified copy filed as Exhibit A with his 1906 EDNY petition, cert. 43)",
+   "images": [
+    {
+     "file": "/family-tree/records/nat-EDNY-1906-cert43_jacob-gross-decl-1903.jpg",
+     "box": [
+      0.04,
+      0.16,
+      0.92,
+      0.58
+     ],
+     "note": "Declaration of intention 28 Jul 1903: Jakob Gross, born Hungary 1868, landed NY 19 July 1890; source title mismatch (supports mention 1910 census)"
+    }
+   ]
   },
   "S156": {
    "id": "S156",
    "title": "Vilna Jewish metrical book, marriages 1882, part II, no. 141: Borukh Leibovich Gopshtein of Mikhalishki and the divorcee Freyda-Gitlya [Ionovna?] Tapuakh of Podberezhe, 'by her first husband Bolnik'",
    "type": "record",
-   "citation": "Vilna Jewish metrical book, marriages 1882, part II, no. 141: Borukh Leibovich Gopshtein of Mikhalishki and the divorcee Freyda-Gitlya [Ionovna?] Tapuakh of Podberezhe, 'by her first husband Bolnik'"
+   "citation": "Vilna Jewish metrical book, marriages 1882, part II, no. 141: Borukh Leibovich Gopshtein of Mikhalishki and the divorcee Freyda-Gitlya [Ionovna?] Tapuakh of Podberezhe, 'by her first husband Bolnik'",
+   "images": [
+    {
+     "file": "/family-tree/records/Vilna-M-1882-141_freyda-gitlya-hebrew.jpg",
+     "box": null,
+     "note": "Hebrew entry no. 141 (Freyda-Gitlya)"
+    },
+    {
+     "file": "/family-tree/records/Vilna-M-1882-141_freyda-gitlya.jpg",
+     "box": [
+      0.07,
+      0.0,
+      0.86,
+      0.82
+     ],
+     "note": "no. 141: Borukh Leibovich Gopshtein and divorcee Freyda-Gitlya Ionovna Tapuakh by first husband Bolnik"
+    }
+   ]
   },
   "S157": {
    "id": "S157",
@@ -12733,13 +13886,37 @@
    "id": "S170",
    "title": "Marriage, Vincenzo Scortino and Serafina Pileri, Parco (Altofonte), 5 Jun 1899, act 20",
    "type": "record",
-   "citation": "Marriage, Vincenzo Scortino and Serafina Pileri, Parco (Altofonte), 5 Jun 1899, act 20"
+   "citation": "Marriage, Vincenzo Scortino and Serafina Pileri, Parco (Altofonte), 5 Jun 1899, act 20",
+   "images": [
+    {
+     "file": "/family-tree/records/Parco-M-1899-20_scortino-pileri.jpg",
+     "box": [
+      0.33,
+      0.04,
+      0.64,
+      0.56
+     ],
+     "note": "Act 20, 5 Jun 1899: Scortino Vincenzo and Pileri Serafina 35, daughter of Andrea residing in Parco and Terranova Concetta"
+    }
+   ]
   },
   "S171": {
    "id": "S171",
    "title": "Marriage, Salvatore Pileri and Maria Pagano, Parco (Altofonte), Nov 1895, act 39",
    "type": "record",
-   "citation": "Marriage, Salvatore Pileri and Maria Pagano, Parco (Altofonte), Nov 1895, act 39"
+   "citation": "Marriage, Salvatore Pileri and Maria Pagano, Parco (Altofonte), Nov 1895, act 39",
+   "images": [
+    {
+     "file": "/family-tree/records/Parco-M-1895-39_pileri-pagano.jpg",
+     "box": [
+      0.31,
+      0.02,
+      0.67,
+      0.45
+     ],
+     "note": "Act 39 Nov 1895: Pileri Salvatore 21 barbiere, son of Andrea residing in Parco and Terranova Concetta; bride Pagano Maria"
+    }
+   ]
   },
   "S172": {
    "id": "S172",

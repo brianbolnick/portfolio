@@ -58,6 +58,12 @@ export interface ParentLink {
   gap?: string | null;
 }
 
+export interface RecordImage {
+  file: string;
+  box?: [number, number, number, number] | null;
+  note?: string;
+}
+
 export interface SourceRecord {
   id: string;
   title: string;
@@ -68,6 +74,7 @@ export interface SourceRecord {
   url?: string;
   local_file?: string;
   verbatim?: string;
+  images?: RecordImage[];
 }
 
 export interface Story {
