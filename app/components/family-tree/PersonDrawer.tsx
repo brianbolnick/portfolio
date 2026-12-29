@@ -9,7 +9,7 @@ import {
   relationshipToRoot,
 } from "./helpers";
 import { ChevronDown, ChevronRight, ExternalLink, FileText, GitBranch, X } from "./icons";
-import type { FamilyDataset, MediaItem, ParentLink, Person } from "./types";
+import type { Confidence, FamilyDataset, MediaItem, ParentLink, Person } from "./types";
 
 interface PersonDrawerProps {
   data: FamilyDataset;
@@ -95,9 +95,10 @@ export function PersonDrawer({
       dateText: string;
       place: string;
       headline: string;
-      detail?: string;
+      detail?: string | null;
       sources: string[];
       media?: MediaItem;
+      confidence?: Confidence;
     }> = [];
 
     if (person.birth?.date || person.birth?.place) {
@@ -106,6 +107,8 @@ export function PersonDrawer({
         dateText: person.birth.date || "Birth",
         place: person.birth.place || "",
         headline: "Birth",
+        detail: person.birth.notes,
+        confidence: person.birth.confidence,
         sources: person.birth.sources || [],
       });
     }
@@ -120,8 +123,20 @@ export function PersonDrawer({
         year: yr,
         dateText: r.date || "Recorded residence",
         place: r.place || "",
-        headline: isArrival ? "Transatlantic arrival" : `Recorded in ${(r.place || "").split(",")[0]}`,
+        headline:
+          r.kind === "immigration" || isArrival
+            ? "Arrival"
+            : r.kind === "marriage"
+              ? "Marriage"
+              : r.kind === "naturalization"
+                ? "Naturalization"
+                : r.kind === "probate"
+                  ? "Estate"
+                  : r.kind === "record"
+                    ? "Record"
+                    : `Recorded in ${(r.place || "").split(",")[0]}`,
         detail: r.notes,
+        confidence: r.confidence,
         sources: r.sources || [],
         media: matchingMedia,
       });
@@ -144,7 +159,9 @@ export function PersonDrawer({
         year: extractYear(person.death.date) ?? 9999,
         dateText: person.death.date || "Death",
         place: person.death.place || "",
-        headline: "Passing",
+        headline: "Death",
+        detail: person.death.notes,
+        confidence: person.death.confidence,
         sources: person.death.sources || [],
         media: (person.media || []).find((m) => m.type === "vital_death" || m.type === "newspaper"),
       });
@@ -155,7 +172,9 @@ export function PersonDrawer({
         year: (extractYear(person.burial.date) ?? extractYear(person.death?.date) ?? 9999) + 0.1,
         dateText: person.burial.date || person.death?.date || "Burial",
         place: person.burial.place,
-        headline: "Interment",
+        headline: "Burial",
+        detail: person.burial.notes,
+        confidence: person.burial.confidence,
         sources: person.burial.sources || [],
         media: (person.media || []).find((m) => m.type === "headstone"),
       });
@@ -312,15 +331,13 @@ export function PersonDrawer({
         {tab === "story" && !person.living && (
           <>
             {/* Narrative Prose */}
-            {(person.biography || person.notes || person.occupation) && (
+            {(person.biography || person.occupation) && (
               <div className="space-y-2.5 leading-[1.68] text-[#2B2926]">
                 {person.occupation && (
                   <p className="text-xs font-medium uppercase tracking-[0.06em] text-[#7A756C]">{person.occupation}</p>
                 )}
                 {person.biography ? (
                   <p className="text-[14.5px]">{person.biography}</p>
-                ) : person.notes ? (
-                  <p className="text-[14.5px]">{person.notes}</p>
                 ) : null}
               </div>
             )}
@@ -371,7 +388,14 @@ export function PersonDrawer({
                           <div className="text-xs text-[#7A756C]">
                             {[ev.dateText, ev.place].filter(Boolean).join(", ")}
                           </div>
-                          <div className="mt-0.5 text-[14px] font-semibold text-[#1D1C1A]">{ev.headline}</div>
+                          <div className="mt-0.5 text-[14px] font-semibold text-[#1D1C1A]">
+                            {ev.headline}
+                            {ev.confidence && ev.confidence !== "proven" && (
+                              <span className="ml-2 text-[11px] font-normal text-[#8A867C]">
+                                {ev.confidence === "probable" ? "Probable" : "Lead, unconfirmed"}
+                              </span>
+                            )}
+                          </div>
                           {ev.detail && <p className="mt-1 text-xs leading-relaxed text-[#4F4B44]">{ev.detail}</p>}
                           {ev.sources.length > 0 && (
                             <div className="mt-1.5 space-y-1">
@@ -583,7 +607,7 @@ export function PersonDrawer({
             )}
             {!person.living && person.notes && (
               <div className="rounded-2xl border border-black/[0.07] bg-white/80 p-3.5">
-                <div className="font-semibold text-[#1D1C1A]">Archival research notes</div>
+                <div className="font-semibold text-[#1D1C1A]">Research notes</div>
                 <p className="mt-1 whitespace-pre-line text-[#4F4B44]">{person.notes}</p>
               </div>
             )}
@@ -597,6 +621,7 @@ export function PersonDrawer({
               <div key={m.id} className="rounded-2xl border border-[#D8C5A3] bg-[#FBF6EC] p-3.5">
                 <div className="font-semibold text-[#6E5123]">{m.title}</div>
                 <p className="mt-1 text-[#5E4722]">{m.question}</p>
+                {m.next_record && <p className="mt-1.5 text-[#5E4722]">Next record: {m.next_record}</p>}
               </div>
             ))}
             {person.living && <p className="text-[#7A756C]">No public notes for living relatives.</p>}

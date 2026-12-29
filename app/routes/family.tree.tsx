@@ -35,7 +35,7 @@ export default function FamilyTreeRoute() {
   // Sub-modes matching Tyler Beauchamp's top-center / bottom-right contextual pills
   const [treeDisplay, setTreeDisplay] = useState<"fan" | "chart" | "generations">("fan");
   const [artifactsSubMode, setArtifactsSubMode] = useState<"gallery" | "index">("gallery");
-  const [timelineSubMode, setTimelineSubMode] = useState<"stories" | "events">("stories");
+  const [timelineSubMode, setTimelineSubMode] = useState<"stories" | "events">("events");
 
   // Tree controls & menus
   const [maxGenLimit, setMaxGenLimit] = useState<number>(13);
@@ -228,7 +228,7 @@ export default function FamilyTreeRoute() {
         </div>
       )}
 
-      {mode === "timeline" && (
+      {mode === "timeline" && data.stories.length > 0 && (
         <div className="fixed left-1/2 top-5 z-20 -translate-x-1/2 print:hidden">
           <div className="inline-flex rounded-full border border-black/[0.08] bg-white/92 p-1 text-xs font-medium text-[#6B675E] shadow-[0_8px_28px_rgba(24,22,18,0.07)] backdrop-blur-md">
             {(
@@ -354,6 +354,7 @@ export default function FamilyTreeRoute() {
               ["tree", "Tree"],
               ["timeline", "Timeline"],
               ["places", "Places"],
+              ["summary", "Summary"],
             ] as const
           ).map(([id, label]) => (
             <button

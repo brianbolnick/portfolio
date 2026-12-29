@@ -72,7 +72,16 @@ export function TimelineView({
           list.push({
             year: rY,
             dateLabel: r.date || String(rY),
-            kind: isArrival ? "Arrival" : "Residence",
+            kind:
+              r.kind === "immigration" || isArrival
+                ? "Arrival"
+                : r.kind === "marriage"
+                  ? "Marriage"
+                  : r.kind === "naturalization"
+                    ? "Naturalization"
+                    : r.kind === "residence"
+                      ? "Residence"
+                      : "Record",
             place: r.place || "",
             person: p,
           });

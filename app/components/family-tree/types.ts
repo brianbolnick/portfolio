@@ -6,7 +6,9 @@ export interface FactEvent {
   lat?: number | null;
   lng?: number | null;
   sources?: string[];
-  notes?: string;
+  notes?: string | null;
+  kind?: string;
+  confidence?: Confidence;
 }
 
 export interface MediaItem {
@@ -87,6 +89,20 @@ export interface Mystery {
   next_record?: string;
 }
 
+export interface ChapterSentence {
+  text: string;
+  sources: string[];
+  confidence: Confidence;
+}
+
+export interface Chapter {
+  id: string;
+  title: string;
+  branch: string;
+  span: string;
+  entries: { person_id: string; generation: number; sentences: ChapterSentence[] }[];
+}
+
 export interface BranchMeta {
   label: string;
   color: string;
@@ -103,6 +119,7 @@ export interface FamilyDataset {
   sources: Record<string, SourceRecord>;
   stories: Story[];
   mysteries: Mystery[];
+  chapters?: Chapter[];
   stats: {
     total_people: number;
     total_sources: number;
