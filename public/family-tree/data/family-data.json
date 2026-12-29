@@ -291,6 +291,18 @@
      "notes": "Julian-calendar date. Vilna Jewish marriage register 1900, no. 158; original read plus blind read (C289).",
      "kind": "marriage",
      "confidence": "proven"
+    },
+    {
+     "date": "12 Sep 1918",
+     "place": "53 E. 109th St, Manhattan, New York",
+     "lat": 40.78,
+     "lng": -73.97,
+     "sources": [
+      "S240"
+     ],
+     "notes": "WWI draft card: self-employed painter, naturalized; nearest relative Ida. Gives b. Dec 1877, age 40.",
+     "kind": "residence",
+     "confidence": "proven"
     }
    ],
    "living": false,
@@ -1535,6 +1547,18 @@
       "S220"
      ],
      "notes": "Living with son Andrew's family.",
+     "kind": "residence",
+     "confidence": "proven"
+    },
+    {
+     "date": "5 Jun 1917",
+     "place": "257 Stanhope St, Brooklyn, Kings, New York",
+     "lat": 40.65,
+     "lng": -73.95,
+     "sources": [
+      "S241"
+     ],
+     "notes": "WWI draft card: electrical machinist at Automatic Switch Co., 41 White St; married, one child; blue eyes, brown hair.",
      "kind": "residence",
      "confidence": "proven"
     }
@@ -14647,6 +14671,20 @@
    "citation": "PFRIENDER - On Sunday, Feb. 2, Stephen Pfriender, age 75 years, dearly beloved father of Henry, William, Joseph Pfriender, Edith Keller, Martha Schweizer and Bertha Denninger. Funeral on Wednesday at 2 P.M. from his residence, 7124 Juniper Valley rd., Middle Village. Interment Lutheran Cemetery. Read from the page image by Claude 2026-12-28.",
    "url": "https://bklyn.newspapers.com/image/543414473/"
   },
+  "S240": {
+   "id": "S240",
+   "title": "WWI draft registration, Rubin Bolnick, 12 Sep 1918, Local Board 156, New York City (FamilySearch 1:1:7FYG-3BMM)",
+   "type": "military",
+   "citation": "Rubin Bolnick, 53 E. 109th St, New York; age 40, b. December 1877; white; naturalized citizen; painter, self-employed, at 53 E. 109th St; nearest relative Ida Bolnick, same address. Registrar: medium height, medium build, brown eyes, black hair. Order no. 1300. Image read by Claude 2026-12-28 (house number read 53; the first digit of the home address could be 7).",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:7FYG-3BMM"
+  },
+  "S241": {
+   "id": "S241",
+   "title": "WWI draft registration, Joseph Pfriender, 5 Jun 1917, Precinct 164, Kings County (FamilySearch 1:1:WXY6-8FMM)",
+   "type": "military",
+   "citation": "Joseph Pfriender, 29, 257 Stanhope St, Brooklyn; b. 19 July 1887, New York City, natural born; electrical machinist, Automatic Switch Co., 41 White St, NYC; supports wife and child; married; claims exemption for wife and child. Registrar: medium height, slender, blue eyes, brown hair. Image read by Claude 2026-12-28.",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:WXY6-8FMM"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -17951,7 +17989,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 219,
+  "total_sources": 221,
   "total_stories": 16,
   "total_mysteries": 9
  }
