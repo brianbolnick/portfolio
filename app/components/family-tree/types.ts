@@ -42,6 +42,7 @@ export interface Person {
   residences?: FactEvent[];
   media?: MediaItem[];
   biography?: string;
+  leads?: string[];
   notes?: string;
 }
 

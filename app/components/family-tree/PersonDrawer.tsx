@@ -336,9 +336,24 @@ export function PersonDrawer({
                 {person.occupation && (
                   <p className="text-xs font-medium uppercase tracking-[0.06em] text-[#7A756C]">{person.occupation}</p>
                 )}
-                {person.biography ? (
-                  <p className="text-[14.5px]">{person.biography}</p>
-                ) : null}
+                {person.biography
+                  ? person.biography.split("\n\n").map((para, i) => (
+                      <p key={i} className="text-[14.5px]">
+                        {para}
+                      </p>
+                    ))
+                  : null}
+              </div>
+            )}
+
+            {person.leads && person.leads.length > 0 && (
+              <div className="rounded-2xl border border-black/[0.06] bg-white/60 px-4 py-3">
+                <h4 className="text-[11px] font-medium uppercase tracking-[0.06em] text-[#7A756C]">Not yet confirmed</h4>
+                <ul className="mt-2 space-y-1.5 text-[13px] leading-relaxed text-[#4F4B44]">
+                  {person.leads.map((l, i) => (
+                    <li key={i}>{l}</li>
+                  ))}
+                </ul>
               </div>
             )}
 

@@ -145,8 +145,13 @@
     "confidence": "probable"
    },
    "occupation": null,
-   "biography": "Born on 23 Mar 1930 in New York, USA (probable). Died on 18 Sep 2009 in Fort Lauderdale, Broward, Florida, USA (probable). Buried in North Lauderdale, Broward County, Florida, USA (probable).",
-   "notes": ""
+   "biography": "Charles was born in New York on 23 March 1930, the only child we know of for Max Bolnick and Florence Gross. In the 1940 census he was ten, living with his parents on East 3rd Street in Brooklyn, where his father worked as a beautician.\n\nHe married Beverly Stone, whose family lived a few miles away on Avenue P. Later records place him in Colorado around 1993 and then in Florida. He died in Fort Lauderdale on 18 September 2009, aged 79, and is buried in the Garden of Jacob at Star of David Memorial Gardens in North Lauderdale, near his parents.",
+   "notes": "",
+   "leads": [
+    "A Brooklyn marriage license for Charles Bolnick and Beverly Stone in 1952 (license 6200, per agy).",
+    "Telephone directories list a Chas Bolnick at 2070 20th Lane, Brooklyn, in 1953 to 1955 (per Codex).",
+    "The family lived in Glen Cove, Long Island, before moving to the Denver area (per agy)."
+   ]
   },
   "rubinBolnick": {
    "id": "rubinBolnick",
@@ -333,8 +338,12 @@
     "confidence": "probable"
    },
    "occupation": null,
-   "biography": "Born on 4 Dec 1879 in Wilna, Russia. Arrived on 4 Dec 1900 at New York, from Bremen. Married Ida Bolnick on 21 Mar 1900 in Vilna (Vilnius), Vilna gubernia. Naturalized on 24 May 1906 in New York (probable). Married on 30 Oct 1926 in Manhattan, New York. Died on 8 Feb 1950 in Brooklyn, New York (probable). Buried in Mount Zion Cemetery, Maspeth, Queens, New York (probable).",
-   "notes": "b. 4 Dec 1879 Wilna, Russia (age evidence varies, 1876-1879); arr. New York 4 Dec 1900; painter; m. Ida (d. 1923), then Minnie Slatkowitz 1926; d. 8 Feb 1950 Brooklyn. Father Samuel (Shmuel). Merged with the duplicate import entry (b. 1876, d. 1950) on the 1942 draft card, the 1950 death index and the gravestone. Max's 1902 birth names the father 'Sylster'."
+   "biography": "Rubin was born in the Vilna region of the Russian Empire, now Lithuania. A Jewish birth register from the market town of Gelvonai records a Ruvin born in March 1878; his American papers give 4 December 1879. He married Ida in Vilna on 21 March 1900.\n\nThat December he arrived in New York from Bremen, a 21-year-old painter. Ida followed in October 1901. They raised their children in Manhattan, in East Harlem by the 1920s. Ida died in 1923, and in 1926 Rubin married Minnie Slatkowitz.\n\nIn 1942, aged about 62, he lived with his son Alexander Charles's family at 1836 48th Street in Brooklyn. He died in Brooklyn on 8 February 1950 and is buried in the plot of the Wilkomirer society, a club for immigrants from Ukmerge, at Mount Zion Cemetery. His headstone calls him Reuvin, son of Shmuel.",
+   "notes": "b. 4 Dec 1879 Wilna, Russia (age evidence varies, 1876-1879); arr. New York 4 Dec 1900; painter; m. Ida (d. 1923), then Minnie Slatkowitz 1926; d. 8 Feb 1950 Brooklyn. Father Samuel (Shmuel). Merged with the duplicate import entry (b. 1876, d. 1950) on the 1942 draft card, the 1950 death index and the gravestone. Max's 1902 birth names the father 'Sylster'.",
+   "leads": [
+    "He was naturalized in New York in May 1906 (index only).",
+    "He worked as a printer in 1920 (per agy); other records call him a painter."
+   ]
   },
   "idaBolnick": {
    "id": "idaBolnick",
@@ -428,8 +437,11 @@
     "confidence": "proven"
    },
    "occupation": null,
-   "biography": "Born on 22 Aug 1881 in Russia. Married Rubin Bolnick on 21 Mar 1900 in Vilna (Vilnius), Vilna gubernia. Arrived on 21 Oct 1901 at New York, from Rotterdam (SS Rijndam). Died on 23 Aug 1923 at 1593 Madison Ave, Manhattan, New York. Buried in Mount Zion Cemetery, Maspeth, Queens, New York.",
-   "notes": "Maiden surname: Strashunsky is the preferred but unresolved reading of the 1923 certificate (Claude; FamilySearch's index of the same certificate agrees; the blind reader read Anoshinsky). Other spellings: Strass (1928), Stra-/Stwa-linski (1902). Hebrew name Chaya Gitel, daughter of Eliyahu (headstone). Married Rubin Bolnick in Vilna on 21 Mar 1900 as Khaya Eliyashevna Stripunskaya (original register read, C289), which gives a fourth surname form."
+   "biography": "Ida, Chaya Gitel in Hebrew, was born around 22 August 1881 in the Russian Empire, the daughter of Eliyahu. She married Rubin Bolnick in Vilna in March 1900 and followed him to New York, arriving on the Rijndam from Rotterdam on 21 October 1901 to join her husband.\n\nShe raised her children in Manhattan. She died at home at 1593 Madison Avenue on 23 August 1923, the day after her 42nd birthday, and was buried at Mount Zion Cemetery in Maspeth, Queens. A porcelain portrait of her is set into her headstone.",
+   "notes": "Maiden surname: Strashunsky is the preferred but unresolved reading of the 1923 certificate (Claude; FamilySearch's index of the same certificate agrees; the blind reader read Anoshinsky). Other spellings: Strass (1928), Stra-/Stwa-linski (1902). Hebrew name Chaya Gitel, daughter of Eliyahu (headstone). Married Rubin Bolnick in Vilna on 21 Mar 1900 as Khaya Eliyashevna Stripunskaya (original register read, C289), which gives a fourth surname form.",
+   "leads": [
+    "Her maiden name is read as Strashunsky on her death certificate; other records spell it differently."
+   ]
   },
   "florenceFloraGross": {
    "id": "florenceFloraGross",
@@ -576,8 +588,11 @@
    },
    "burial": null,
    "occupation": null,
-   "biography": "Born on 13 Dec 1904 at 334 E 11th St, Manhattan, New York. Died in Jan 1996 in Denver, Denver, Colorado, USA (probable).",
-   "notes": ""
+   "biography": "Flora Gross was born at 334 East 11th Street in Manhattan on 13 December 1904, a younger daughter of Jacob Gross and Lena Bleier, Hungarian Jewish immigrants. The family soon moved to Brooklyn, where the censuses of 1910 to 1925 find her at home with her mother and siblings. Her father, a metal polisher, died of lead poisoning in 1917 when she was twelve.\n\nShe married Max Bolnick in June 1928. Their son Charles was born in 1930, and in 1940 Flora's widowed mother Lena lived with them. Flora died in Denver in January 1996 and is buried beside Max in North Lauderdale, Florida.",
+   "notes": "",
+   "leads": [
+    "In 1910 her father polished gold and her brother Samuel, 15, worked as an office boy for goldsmiths (per Codex)."
+   ]
   },
   "beverlyStone": {
    "id": "beverlyStone",
@@ -681,6 +696,18 @@
      "notes": null,
      "kind": "residence",
      "confidence": "probable"
+    },
+    {
+     "date": "1950",
+     "place": "79th Place, Middle Village, Queens, New York",
+     "lat": 40.72,
+     "lng": -73.84,
+     "sources": [
+      "S220"
+     ],
+     "notes": "Commercial artist, advertising; in his parents' home.",
+     "kind": "residence",
+     "confidence": "proven"
     }
    ],
    "living": false,
@@ -699,21 +726,38 @@
     "confidence": "probable"
    },
    "death": {
-    "date": "March 27, 2017",
-    "place": "Jericho, Nassau, New York, USA",
+    "date": "28 Mar 2017",
+    "place": "Jericho, Nassau, New York",
     "lat": 40.79,
     "lng": -73.54,
     "sources": [
-     "S001"
+     "S229"
+    ],
+    "notes": "Gravesite register and obituary index (S230) agree on 28 Mar; the imported 27 Mar is a day early.",
+    "kind": "death",
+    "confidence": "proven"
+   },
+   "burial": {
+    "date": "6 Apr 2017",
+    "place": "Calverton National Cemetery, Calverton, New York (section 35, plot 3468)",
+    "lat": 40.71,
+    "lng": -74.0,
+    "sources": [
+     "S229"
     ],
     "notes": null,
-    "kind": "death",
-    "confidence": "probable"
+    "kind": "burial",
+    "confidence": "proven"
    },
-   "burial": null,
    "occupation": null,
-   "biography": "Born on 4 Sep 1928 in Queens, New York (probable). Died on March 27, 2017 in Jericho, Nassau, New York, USA (probable).",
-   "notes": ""
+   "biography": "John Andrew Pfriender was born in Queens on 4 September 1928, the oldest child of Andrew Pfriender and Genevieve Reissman. He grew up in Middle Village with his grandparents Joseph and Anna in the same house. In 1940 the family lived at 72-48 66th Drive, and in 1950 on 79th Place.\n\nAt 21, in April 1950, John was working as a commercial artist in advertising. That same spring he married Nina Pileri, who lived a few blocks away with her mother and stepfather.\n\nHe served in the US Army in the Korean War and left as a corporal. John and Nina raised their family in Jericho, Long Island. He died there on 28 March 2017, aged 88, and was buried with military honors at Calverton National Cemetery on 6 April.",
+   "notes": "",
+   "leads": [
+    "His obituary describes him as a promotions executive for Family Circle and the New York Times Magazine Group (per Codex and agy; obituary text not read by Claude).",
+    "His Korean service was with the 25th Infantry Division, 21st Anti-Aircraft Artillery Automatic Weapons Battalion, 1952-53 (family memorial card).",
+    "He served in the New York National Guard (Troop C, 101st Mechanized Cavalry) from 1948 (per agy).",
+    "A John A. Pfriender of Jericho patented a folding cat house in 1985."
+   ]
   },
   "ninaPfriender": {
    "id": "ninaPfriender",
@@ -861,8 +905,9 @@
     "confidence": "proven"
    },
    "occupation": null,
-   "biography": "Born about 1868 in Hungary. Arrived on 19 Jul 1890 at New York. Naturalized on 21 Sep 1906 in US District Court, Eastern District of New York, Brooklyn. Died on 20 Nov 1917 at 389 Atkins Ave, Brooklyn, New York. Buried on 20 Nov 1917 in Mount Carmel Cemetery, Glendale, Queens, New York.",
-   "notes": "The 1941 Brooklyn death (D-K-1941-0010408) once attached here belongs to another Jacob Gross, b. Russia, of 108 Hopkins St, whose wife Lena was b. Austria (1940 census, C257). His own death is D-K-1917-0022487: 20 Nov 1917 at 389 Atkins Ave, the address his daughter Celia gave in May 1916 (C260). Naturalized 21 Sep 1906 in Brooklyn (C261), b. 23 Nov 1868 Austria, arrived 19 Jul 1890."
+   "biography": "Jacob Gross was born in Hungary on 23 November 1868 and came to New York on 19 July 1890. He married Lena Bleier, and the family went back and forth across the Atlantic for a time: their daughter Frida was born in Czeke, Hungary, in 1901, and Lena came back with the children in 1903.\n\nJacob was naturalized in Brooklyn in 1906. He worked as a metal polisher, and in 1910 polished gold for goldsmiths. He died at 389 Atkins Avenue in Brooklyn on 20 November 1917, of pneumonia following chronic lead poisoning from his work. He was buried at Mount Carmel Cemetery.",
+   "notes": "The 1941 Brooklyn death (D-K-1941-0010408) once attached here belongs to another Jacob Gross, b. Russia, of 108 Hopkins St, whose wife Lena was b. Austria (1940 census, C257). His own death is D-K-1917-0022487: 20 Nov 1917 at 389 Atkins Ave, the address his daughter Celia gave in May 1916 (C260). Naturalized 21 Sep 1906 in Brooklyn (C261), b. 23 Nov 1868 Austria, arrived 19 Jul 1890.",
+   "leads": []
   },
   "lenaBleierOr": {
    "id": "lenaBleierOr",
@@ -1079,8 +1124,12 @@
     "confidence": "lead"
    },
    "occupation": null,
-   "biography": "Born about 1871 in Hungary (probable). Married on 1 Dec 1889 in Manhattan, New York (probable). Arrived in 1890 at New York (probable). Died on 6 Feb 1951 in New York City (probably Brooklyn) (lead). Buried in Feb 1951 in Mount Carmel Cemetery, Glendale, Queens, New York (1-D-11-6-5, New York Lodge #40) (lead).",
-   "notes": "Widowed by Jan 1920 (1920, 1930, 1940 censuses); the Lena Gross who was informant for a Jacob Gross's death in 1941 was another woman, b. Austria (C257). Likely the Lena Bleier (b. ~1873 Hungary, daughter of Herman Bleier and Regi Keller) who married Julius/Harry Brull in 1889 and had Davis (1890) and Fany (1892) before marrying Jacob Gross. The tree's March 1904 death belonged to another Lena Gross: she bore Flora in Dec 1904."
+   "biography": "Lena Bleier was born around 1871 in Hungary, probably in Czeke in Zemplen county. She was widowed in 1917 and raised her younger children in Brooklyn as head of the household through the 1920s.\n\nIn 1940 she lived with her daughter Flora and Max Bolnick, and in 1950 with her daughter Celia Fisher on Avenue J.",
+   "notes": "Widowed by Jan 1920 (1920, 1930, 1940 censuses); the Lena Gross who was informant for a Jacob Gross's death in 1941 was another woman, b. Austria (C257). Likely the Lena Bleier (b. ~1873 Hungary, daughter of Herman Bleier and Regi Keller) who married Julius/Harry Brull in 1889 and had Davis (1890) and Fany (1892) before marrying Jacob Gross. The tree's March 1904 death belonged to another Lena Gross: she bore Flora in Dec 1904.",
+   "leads": [
+    "She probably married Julius Brull in Manhattan in 1889, before Jacob.",
+    "She probably died on 6 February 1951 and is buried at Mount Carmel Cemetery beside a Jacob Gross."
+   ]
   },
   "andrewNPfriender": {
    "id": "andrewNPfriender",
@@ -1162,6 +1211,30 @@
      "notes": "To Genevieve Reissman",
      "kind": "marriage",
      "confidence": "proven"
+    },
+    {
+     "date": "1950",
+     "place": "79th Place, Middle Village, Queens, New York",
+     "lat": 40.72,
+     "lng": -73.84,
+     "sources": [
+      "S220"
+     ],
+     "notes": "Proprietor of his own gardening business; his parents lived with the family.",
+     "kind": "residence",
+     "confidence": "proven"
+    },
+    {
+     "date": "1940",
+     "place": "72-48 66th Drive, Middle Village, Queens, New York",
+     "lat": 40.72,
+     "lng": -73.84,
+     "sources": [
+      "S232"
+     ],
+     "notes": "Married son in his father Joseph's household.",
+     "kind": "residence",
+     "confidence": "probable"
     }
    ],
    "living": false,
@@ -1187,14 +1260,19 @@
     "sources": [
      "S001"
     ],
-    "notes": null,
+    "notes": "Another record gives Jan 1987",
     "kind": "death",
     "confidence": "probable"
    },
    "burial": null,
    "occupation": null,
-   "biography": "Born on 15 Apr 1909 at 295 Troutman St, Brooklyn, New York. Married Genevieve Reissman on 19 Feb 1928 in Church of the Holy Child Jesus, Queens, New York. Died in New York, USA (probable).",
-   "notes": ""
+   "biography": "Andrew Pfriender was born on Troutman Street in Brooklyn on 15 April 1909, the son of Joseph Pfriender, a machinist, and Anna Holler, who had come from Baden as a small child. The family moved to Middle Village in Queens in the 1920s.\n\nHe married Genevieve Reissman at the Church of the Holy Child Jesus in Queens on 19 February 1928, when both were eighteen. Their son John was born that September. The young couple lived in his parents' house on 66th Drive, and later his parents lived with them. In 1950 Andrew ran his own gardening business.\n\nAndrew and Genevieve retired to Loch Sheldrake in the Catskills. He died in January 1987.",
+   "notes": "",
+   "leads": [
+    "In 1940 he worked for the New York City Parks Department; his draft card describes him as 5 feet 11, 210 pounds, with blue eyes (per agy).",
+    "A wedding report in The Chat (Brooklyn) describes Genevieve's white satin gown and a reception at Trommers' (per agy).",
+    "In retirement he made folk art from found materials, later written about by the painter Ken Buhler (per Codex; identification likely, not confirmed)."
+   ]
   },
   "genevieveReissman": {
    "id": "genevieveReissman",
@@ -1252,6 +1330,18 @@
      "notes": null,
      "kind": "marriage",
      "confidence": "proven"
+    },
+    {
+     "date": "1950",
+     "place": "79th Place, Middle Village, Queens, New York",
+     "lat": 40.72,
+     "lng": -73.84,
+     "sources": [
+      "S220"
+     ],
+     "notes": "Made sweaters in a knitting mill.",
+     "kind": "residence",
+     "confidence": "proven"
     }
    ],
    "living": false,
@@ -1285,8 +1375,11 @@
    },
    "burial": null,
    "occupation": null,
-   "biography": "Born on 8 May 1909 at 227 Stanhope St, Brooklyn, New York. Married Andrew N Pfriender on 19 Feb 1928 in Queens, New York. Died in May 1987 in Loch Sheldrake, Sullivan, New York, USA (probable).",
-   "notes": ""
+   "biography": "Genevieve was born Genevieve Bering at 227 Stanhope Street in Brooklyn on 8 May 1909. Her father William, a wagon driver, died of tuberculosis when she was thirteen months old. Her mother Jennie later married Arthur Reissman, and Genevieve grew up under his surname.\n\nShe married Andrew Pfriender in February 1928. In 1950 she was making sweaters in a knitting mill while raising her children in Middle Village. She died in Loch Sheldrake in May 1987, a few months after Andrew.",
+   "notes": "",
+   "leads": [
+    "In 1940 she worked as a mender (per agy)."
+   ]
   },
   "josephHermanPfriender": {
    "id": "josephHermanPfriender",
@@ -1392,6 +1485,18 @@
      "notes": "To Anna Holler",
      "kind": "marriage",
      "confidence": "proven"
+    },
+    {
+     "date": "1950",
+     "place": "79th Place, Middle Village, Queens, New York",
+     "lat": 40.72,
+     "lng": -73.84,
+     "sources": [
+      "S220"
+     ],
+     "notes": "Living with son Andrew's family.",
+     "kind": "residence",
+     "confidence": "proven"
     }
    ],
    "living": false,
@@ -1412,8 +1517,12 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "Born on 19 Jul 1887 in New York City, New York (probable). Married Anna Holler on 21 Nov 1908 in Brooklyn, New York.",
-   "notes": ""
+   "biography": "Joseph Pfriender was born in New York on 19 July 1887, the son of Stephan Pfriender, a baker from Wurttemberg, and Ida. He married Anna Holler at St. Leonard's Church in Brooklyn on 21 November 1908. He worked as a machinist.\n\nIn the 1920s the family moved from Brooklyn to Middle Village, Queens, living on 66th Drive by 1935. In old age he and Anna lived with their son Andrew's family on 79th Place.",
+   "notes": "",
+   "leads": [
+    "He worked at the Empire Switchboard Company (per agy).",
+    "He died in Huntington, Long Island, on 20 April 1961 (per agy)."
+   ]
   },
   "annaPfriender": {
    "id": "annaPfriender",
@@ -1519,6 +1628,18 @@
      "notes": "To Joseph Pfriender",
      "kind": "marriage",
      "confidence": "proven"
+    },
+    {
+     "date": "1950",
+     "place": "79th Place, Middle Village, Queens, New York",
+     "lat": 40.72,
+     "lng": -73.84,
+     "sources": [
+      "S220"
+     ],
+     "notes": "Living with son Andrew's family.",
+     "kind": "residence",
+     "confidence": "proven"
     }
    ],
    "living": false,
@@ -1541,8 +1662,9 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "Born about 1889 in Grafenhausen, Baden, Germany. Arrived on 23 Feb 1893 at New York. Married Joseph Herman Pfriender on 21 Nov 1908 in St. Leonard's R.C. Church, Brooklyn, New York.",
-   "notes": ""
+   "biography": "Anna Holler was born around 1889 in Grafenhausen in Baden, Germany. At three she crossed from Le Havre on La Normandie, arriving in New York on 23 February 1893. She married Joseph Pfriender in Brooklyn in 1908, at nineteen, and lived with him into old age in Middle Village.",
+   "notes": "",
+   "leads": []
   },
   "francescaLaRosa": {
    "id": "francescaLaRosa",
@@ -1604,6 +1726,18 @@
      "notes": "SS Hamburg from Palermo, with parents",
      "kind": "immigration",
      "confidence": "proven"
+    },
+    {
+     "date": "1950",
+     "place": "64-71 82nd St, Middle Village, Queens, New York",
+     "lat": 40.72,
+     "lng": -73.84,
+     "sources": [
+      "S221"
+     ],
+     "notes": "Wife of Peter La Rosa, a musician; her daughter Nina and mother Domenica in the household.",
+     "kind": "residence",
+     "confidence": "proven"
     }
    ],
    "living": false,
@@ -1638,8 +1772,12 @@
    },
    "burial": null,
    "occupation": null,
-   "biography": "Born on 30 Jan 1909 in Via Cavour, Campobello di Mazara, Trapani, Sicily. Arrived on 13 May 1914 at New York. Died in 1993 in New York (probable).",
-   "notes": "The tree's 1910, 1915 and 1930 census entries were an adult Frances La Rosa (b. ~1885); events and citations detached."
+   "biography": "Francesca was born on Via Cavour in Campobello di Mazara, Sicily, on 30 January 1909, the daughter of Gioacchino La Rosa and Domenica Indelicato. At five she sailed with her parents from Palermo on the Hamburg, arriving in New York on 13 May 1914.\n\nShe married Andrew Pileri in Brooklyn. Their only child, Nina, was born on 30 January 1930, Francesca's 21st birthday. In 1936 she lived at 256 Heyward Street and filed her naturalization papers, signing the photograph that survives on them.\n\nAfter her marriage to Andrew ended, she married Peter La Rosa, a musician. In 1950 they lived at 64-71 82nd Street in Middle Village with Nina and Francesca's mother Domenica. She died in July 1993.",
+   "notes": "The tree's 1910, 1915 and 1930 census entries were an adult Frances La Rosa (b. ~1885); events and citations detached.",
+   "leads": [
+    "She married Peter La Rosa in June 1944 and worked as a dressmaker (per Codex).",
+    "She died in Mineola on 16 July 1993 (per agy)."
+   ]
   },
   "lawrenceHowardBolnick": {
    "id": "lawrenceHowardBolnick",
@@ -1692,6 +1830,30 @@
      "notes": "ss Argentina from Palermo; last residence Parco",
      "kind": "immigration",
      "confidence": "probable"
+    },
+    {
+     "date": "Feb 1942",
+     "place": "385 Jerome St, Brooklyn, New York",
+     "lat": 41.9,
+     "lng": 12.5,
+     "sources": [
+      "S227"
+     ],
+     "notes": "Worked for Globe Lighting Co.",
+     "kind": "residence",
+     "confidence": "proven"
+    },
+    {
+     "date": "1950",
+     "place": "Lehrer Ave, Hempstead, Nassau, New York",
+     "lat": 40.71,
+     "lng": -74.0,
+     "sources": [
+      "S222"
+     ],
+     "notes": "Tool and die maker in a machine shop; remarried, with a second family.",
+     "kind": "residence",
+     "confidence": "proven"
     }
    ],
    "living": false,
@@ -1726,8 +1888,12 @@
    },
    "burial": null,
    "occupation": null,
-   "biography": "Born on 23 Jan 1904 in San Biagio (Sobborgo Saffi), Ravenna, Italy. Arrived on 24 Jan 1921 at New York (probable). Died on 27 Oct 1991 in Elmont, Nassau, New York, USA (probable).",
-   "notes": ""
+   "biography": "Andrew was born Andrea Baroncelli in Ravenna, Italy, on 23 January 1904, the son of Giuseppa Baroncelli. When his mother married Giuseppe Pileri in 1906, Giuseppe declared Andrea his son, and he took the Pileri name. The family later moved to Giuseppe's home town of Parco, near Palermo.\n\nAt seventeen he sailed alone from Palermo on the Argentina and arrived in New York on 24 January 1921. He married Francesca La Rosa in Brooklyn, and their daughter Nina was born in 1930. Andrew made chandeliers, and in 1942 he worked for the Globe Lighting Company in Brooklyn.\n\nHe and Francesca separated. By 1950 Andrew had remarried and was living in Hempstead, Long Island, working as a tool and die maker. He died in Elmont in October 1991.",
+   "notes": "",
+   "leads": [
+    "He later ran his own machine shop on Lehrer Avenue (per agy).",
+    "Brooklyn issued a marriage license to Andrew and Francesca on 21 August 1928; both of their naturalization papers give the wedding as 27 April 1929."
+   ]
   },
   "giuseppePileri": {
    "id": "giuseppePileri",
@@ -1773,6 +1939,18 @@
      "notes": "Act 156; then a shoemaker living at Parco.",
      "kind": "marriage",
      "confidence": "proven"
+    },
+    {
+     "date": "1950",
+     "place": "51 Sweetman Ave, Elmont, Nassau, New York",
+     "lat": 40.7,
+     "lng": -73.71,
+     "sources": [
+      "S223"
+     ],
+     "notes": "Band saw operator at 70.",
+     "kind": "residence",
+     "confidence": "proven"
     }
    ],
    "living": false,
@@ -1790,11 +1968,25 @@
     "kind": "birth",
     "confidence": "proven"
    },
-   "death": null,
+   "death": {
+    "date": "Apr 1971",
+    "place": "Elmont, Nassau, New York (last residence)",
+    "lat": 40.7,
+    "lng": -73.71,
+    "sources": [
+     "S228"
+    ],
+    "notes": "SSDI; birth date matches his naturalization papers exactly.",
+    "kind": "death",
+    "confidence": "probable"
+   },
    "burial": null,
    "occupation": null,
-   "biography": "Born on 5 Feb 1880 in Parco (now Altofonte), Palermo, Sicily. Married Giuseppina Baroncelli on 19 Apr 1906 in Ravenna, Italy. Arrived on 18 Feb 1921 at Philadelphia, Pennsylvania.",
-   "notes": ""
+   "biography": "Giuseppe Pileri was born in Parco, now Altofonte, in the hills above Palermo, on 5 February 1880. A shoemaker, he married Giuseppa Baroncelli in Ravenna on 19 April 1906 and recognized her two-year-old son Andrea as his own.\n\nHe came to America in February 1921, landing at Philadelphia on the Ferdinando Palasciano. In 1950, aged 70, he still worked as a band saw operator and lived with his wife at 51 Sweetman Avenue in Elmont, Long Island. He died there in April 1971.",
+   "notes": "",
+   "leads": [
+    "He served in the Italian army before his marriage (family photograph in uniform)."
+   ]
   },
   "giuseppinaPileri": {
    "id": "giuseppinaPileri",
@@ -1828,6 +2020,18 @@
      "notes": "Act 156, to Giuseppe Pileri; also in the margin of her birth act. The petition's 'March 1906' was the banns month.",
      "kind": "marriage",
      "confidence": "proven"
+    },
+    {
+     "date": "1950",
+     "place": "51 Sweetman Ave, Elmont, Nassau, New York",
+     "lat": 40.7,
+     "lng": -73.71,
+     "sources": [
+      "S223"
+     ],
+     "notes": null,
+     "kind": "residence",
+     "confidence": "proven"
     }
    ],
    "living": false,
@@ -1853,8 +2057,12 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "Born on 1 Mar 1885 in Via Sabbionara 22, San Biagio, Ravenna, Italy. Married Giuseppe Pileri on 19 Apr 1906 in Ravenna, Italy. Arrived on 20 Jul 1921 at New York.",
-   "notes": "Born Giuseppa Maria Francesca Baroncelli at San Biagio, Ravenna, 1 Mar 1885, daughter of Gaetano Baroncelli and Giulia Vernocchi. Mother of Andrea (b. 1904 under her name, legitimated at her marriage) and married Giuseppe Pileri of Parco at Ravenna 19 Apr 1906; children Alfredo (1907, died an infant) and Gaetana (1909-1927). Arrived New York 20 Jul 1921 with Gaetana."
+   "biography": "Giuseppa Maria Francesca Baroncelli was born on Via Sabbionara in the San Biagio quarter of Ravenna on 1 March 1885, the daughter of Gaetano Baroncelli and Giulia Vernocchi. Her son Andrea was born in 1904, and she married Giuseppe Pileri in 1906. They had two more children, Alfredo, who died as a baby, and Gaetana.\n\nShe arrived in New York on the Pesaro from Naples on 20 July 1921 with eleven-year-old Gaetana. In 1950 she and Giuseppe lived in Elmont, Long Island.",
+   "notes": "Born Giuseppa Maria Francesca Baroncelli at San Biagio, Ravenna, 1 Mar 1885, daughter of Gaetano Baroncelli and Giulia Vernocchi. Mother of Andrea (b. 1904 under her name, legitimated at her marriage) and married Giuseppe Pileri of Parco at Ravenna 19 Apr 1906; children Alfredo (1907, died an infant) and Gaetana (1909-1927). Arrived New York 20 Jul 1921 with Gaetana.",
+   "leads": [
+    "Gaetana died in Manhattan in April 1927, aged 18 (per agy).",
+    "She died in Nassau County in February 1982, aged 96 (index only)."
+   ]
   },
   "domenicaInteligato": {
    "id": "domenicaInteligato",
@@ -1876,6 +2084,18 @@
      "notes": null,
      "kind": "immigration",
      "confidence": "proven"
+    },
+    {
+     "date": "1950",
+     "place": "64-71 82nd St, Middle Village, Queens, New York",
+     "lat": 40.72,
+     "lng": -73.84,
+     "sources": [
+      "S221"
+     ],
+     "notes": "Age 71, with her daughter Frances.",
+     "kind": "residence",
+     "confidence": "probable"
     }
    ],
    "living": false,
@@ -1899,8 +2119,11 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "Born about 1875 in Campobello di Mazara, Trapani, Sicily (probable). Arrived on 13 May 1914 at New York.",
-   "notes": ""
+   "biography": "Domenica Indelicato was born in Campobello di Mazara around 1875 to 1879. She married Gioacchino La Rosa in 1899 and came to New York with him and their daughter in 1914. In 1950, aged 71, she lived with her daughter Frances in Middle Village.",
+   "notes": "",
+   "leads": [
+    "Her brother Angelo was waiting for them in Brooklyn (per Codex's reading of the manifest)."
+   ]
   },
   "maxBolnick": {
    "id": "maxBolnick",
@@ -1931,6 +2154,30 @@
      ],
      "notes": "To Florence Gross",
      "kind": "marriage",
+     "confidence": "proven"
+    },
+    {
+     "date": "1940",
+     "place": "East 3rd Street, Brooklyn, New York",
+     "lat": 40.65,
+     "lng": -73.95,
+     "sources": [
+      "S225"
+     ],
+     "notes": "Beautician.",
+     "kind": "residence",
+     "confidence": "proven"
+    },
+    {
+     "date": "Feb 1942",
+     "place": "1959 East 2nd St, Brooklyn, New York",
+     "lat": 40.65,
+     "lng": -73.95,
+     "sources": [
+      "S226"
+     ],
+     "notes": "Worked at the Emerald Beauty Shop, Manhattan.",
+     "kind": "residence",
      "confidence": "proven"
     }
    ],
@@ -1974,8 +2221,12 @@
     "confidence": "probable"
    },
    "occupation": null,
-   "biography": "Born on 27 Dec 1902 at 53 Rutgers St, Manhattan, New York. Married Florence Gross on 17 Jun 1928 in Hotel St. George, Brooklyn, New York. Died on 9 Jan 1994 in Denver, Denver, Colorado, United States of America (probable). Buried in North Lauderdale, Broward County, Florida, USA (probable).",
-   "notes": ""
+   "biography": "Max was born at 53 Rutgers Street on Manhattan's Lower East Side on 27 December 1902, the oldest son of Rubin Bolnick and Ida, immigrants from the Vilna region. His mother died when he was 20.\n\nOn 17 June 1928 he married Florence \"Flora\" Gross at the Hotel St. George in Brooklyn. Max made his living in the beauty trade. The 1940 census calls him a beautician, and in February 1942 his draft card gives his employer as the Emerald Beauty Shop in Manhattan. The card describes him as 5 feet 7, 170 pounds, with brown eyes and black hair.\n\nMax died in Denver on 9 January 1994, aged 91. He shares a headstone with Flora in North Lauderdale, Florida, inscribed \"Beloved husband, father, grandfather, great-grandfather.\"",
+   "notes": "",
+   "leads": [
+    "In 1920, aged 17, he worked in a broker's office (per agy).",
+    "He was already a hairdresser when he married in 1928 (per Codex)."
+   ]
   },
   "giacomoLaRosa": {
    "id": "giacomoLaRosa",
@@ -2031,8 +2282,9 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "Born on 6 Jul 1868 in Campobello di Mazara, Trapani, Sicily (probable). Married Domenica Indelicato on 29 May 1899 in Campobello di Mazara, Trapani, Sicily (probable). Arrived on 13 May 1914 at New York.",
-   "notes": ""
+   "biography": "Gioacchino La Rosa was born in Campobello di Mazara in western Sicily on 6 July 1868. He married Domenica Indelicato there in 1899, and their daughter Francesca was born in 1909. In May 1914 the family sailed from Palermo on the Hamburg to join relatives in Brooklyn.",
+   "notes": "",
+   "leads": []
   },
   "josephStone": {
    "id": "josephStone",
@@ -2142,6 +2394,30 @@
      "notes": "To Rose Herman",
      "kind": "marriage",
      "confidence": "proven"
+    },
+    {
+     "date": "1940",
+     "place": "479 Warwick St, Brooklyn, New York",
+     "lat": 40.65,
+     "lng": -73.95,
+     "sources": [
+      "S231"
+     ],
+     "notes": null,
+     "kind": "residence",
+     "confidence": "proven"
+    },
+    {
+     "date": "1950",
+     "place": "380 Avenue P, Brooklyn, New York",
+     "lat": 40.65,
+     "lng": -73.95,
+     "sources": [
+      "S224"
+     ],
+     "notes": "Taxicab driver.",
+     "kind": "residence",
+     "confidence": "proven"
     }
    ],
    "living": false,
@@ -2173,8 +2449,12 @@
    },
    "burial": null,
    "occupation": null,
-   "biography": "Born on 17 Jan 1902 at 19 Boerum St, Brooklyn, New York. Married Rose Herman on 5 Jan 1927 in Brooklyn, New York. Died in Jul 1977 in Brooklyn, Kings, New York, USA (probable).",
-   "notes": "The tree's 21 Apr 1944 death was Joseph J. Stone (wife Elsie, Irish parents), a different man. Ours was alive in 1950."
+   "biography": "Joe Stone was born at 19 Boerum Street in Brooklyn on 17 January 1902, probably the son of Max Stone, a restaurant waiter, and Annie Cohn. He married Rose Herman in Brooklyn in January 1927.\n\nJoe earned his living behind the wheel. In 1930 he and Rose lived at 1320 East 9th Street with their first daughter, and Joe drove for a taxi company, as did Rose's brother Murray in the same building. By 1940 the family rented at 479 Warwick Street. In February 1942 Joe ran his own candy store at 7017 18th Avenue. In 1950 he was driving a taxicab again, living at 380 Avenue P.\n\nHe died in Brooklyn in July 1977.",
+   "notes": "The tree's 21 Apr 1944 death was Joseph J. Stone (wife Elsie, Irish parents), a different man. Ours was alive in 1950.",
+   "leads": [
+    "In 1940 he worked as a truckman, and in 1950 drove a cab 60 hours a week (per agy).",
+    "A second marriage record for Joseph and Rose is dated 9 April 1927 and names a rabbi (per Codex)."
+   ]
   },
   "roseHerman": {
    "id": "roseHerman",
@@ -2311,6 +2591,18 @@
      "notes": "In Hill and Annie Hyman's household.",
      "kind": "residence",
      "confidence": "probable"
+    },
+    {
+     "date": "1950",
+     "place": "380 Avenue P, Brooklyn, New York",
+     "lat": 40.65,
+     "lng": -73.95,
+     "sources": [
+      "S224"
+     ],
+     "notes": null,
+     "kind": "residence",
+     "confidence": "proven"
     }
    ],
    "living": false,
@@ -2335,8 +2627,11 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "Born about 1903 in Brooklyn, New York. Married Joseph Stone on 5 Jan 1927 in Brooklyn, New York.",
-   "notes": "Father's name on the 1927 marriage starts with H (Hirsch/Hillel/Herbert); unread. The tree's Hil Herman and 1910 census were Solomon Berman's household, and the 1903 Manhattan birth was a different Rosie: both detached. 1925 census house number 3064 matches her 1927 address."
+   "biography": "Rose was born on the Lower East Side of Manhattan on 12 November 1899, one of twins born to Hill Herman, a cloak maker, and his wife Annie. She was registered as Beckie; in 1966 the certificate was amended to Rose. Her twin brother Bennie died the next summer. Her later records give her age as if she were born around 1903.\n\nShe grew up in Brooklyn, around Siegel Street, while her father ran a clothing and cloak business. Her father died in 1919. In January 1927 she married Joseph Stone, a chauffeur. They raised two daughters in Brooklyn, living on East 9th Street in 1930, Warwick Street in 1940 and Avenue P in 1950.",
+   "notes": "Father's name on the 1927 marriage starts with H (Hirsch/Hillel/Herbert); unread. The tree's Hil Herman and 1910 census were Solomon Berman's household, and the 1903 Manhattan birth was a different Rosie: both detached. 1925 census house number 3064 matches her 1927 address.",
+   "leads": [
+    "She worked as a stenographer in 1925 (per Codex)."
+   ]
   },
   "annaHerman": {
    "id": "annaHerman",
@@ -2469,8 +2764,11 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "",
-   "notes": "Birth in Warsaw and 1910 residence came from Solomon Berman's census entry (wrong family); removed. Maiden name Finkelstein from her daughter Rose's 1927 marriage certificate. Maiden name conflict: Finkelstein on Rose's 1927 marriage; Ch[e/a]rycho on the 1904 Morris birth (S85); Chernik on the 1923 Sam marriage (S88); Tcharka on a 1899 Manhattan birth index (unread); Charkey in six Ancestry member trees (unsourced). Four of five point to a Ch-/Tch- name (C147). C154: twins' 1899 birth certificate gives Tcharka/Tchaika (Codex Scharka). C155: 10 children born, 6 living in 1910."
+   "biography": "Annie was born in Russia around 1867 and came to New York around 1885. She married Hil Herman and gave birth to ten children, six of whom were living in 1910. Widowed in 1919, she ran the household on Siegel Street in Brooklyn and owned the home. She could not read or write and signed the probate papers with her mark.",
+   "notes": "Birth in Warsaw and 1910 residence came from Solomon Berman's census entry (wrong family); removed. Maiden name Finkelstein from her daughter Rose's 1927 marriage certificate. Maiden name conflict: Finkelstein on Rose's 1927 marriage; Ch[e/a]rycho on the 1904 Morris birth (S85); Chernik on the 1923 Sam marriage (S88); Tcharka on a 1899 Manhattan birth index (unread); Charkey in six Ancestry member trees (unsourced). Four of five point to a Ch-/Tch- name (C147). C154: twins' 1899 birth certificate gives Tcharka/Tchaika (Codex Scharka). C155: 10 children born, 6 living in 1910.",
+   "leads": [
+    "Her maiden name is uncertain: Finkelstein on Rose's 1927 marriage, but Tcharka or a similar name on three other records."
+   ]
   },
   "hilHerman": {
    "id": "hilHerman",
@@ -2589,8 +2887,9 @@
    },
    "burial": null,
    "occupation": null,
-   "biography": "Born in May 1867 in Russian Poland (probable). Arrived in 1886 at New York (probable). Died on 26 Oct 1919 in Methodist Episcopal Hospital, Brooklyn, New York.",
-   "notes": "Father of Rose and Murray Herman. His son Murray's 1927 marriage certificate names him Chiel (a Yiddish form of Yechiel, often shortened to Hil), with mother Anna and the family address 3064 E. 6th St. Anna was a widow by 1920, so he died before then. The old tree's 1858 Warsaw birth and 1910 census came from a different family (Solomon Berman) and are not his. His 1919 estate file (S138) names his widow Annie Herman of 118 Siegel St as executrix, and Sam, Morris L., Jennie, Rosie and Flora Herman and Rachel Finkelstein as interested parties. The probate petition says he lived and died at 2599 Atlantic Ave (his death certificate gives Methodist Episcopal Hospital as the place of death). His will was dated 27 Apr 1918, with a codicil of 18 Oct 1919 witnessed by, among others, Joseph Finkelstein, Beny Herman and Joe Herman; the codicil names his brother Baruch Herman. The probate petition names two brothers, Benjamin M. Herman of 214 Meserole St, Brooklyn, and Joseph H. Herman of West 33rd St, Coney Island (the codicil's 'Baruch' is probably Benjamin's Hebrew name; 'Beny Herman' and 'Joe Herman' witnessed the codicil)."
+   "biography": "Chiel, known as Hil, Herman was born in Russian Poland around May 1867 and came to New York around 1886. He started as a cloak maker on the Lower East Side and by 1900 kept a clothing store in Brooklyn; census takers often wrote his name as Hill Hyman.\n\nHe died at Methodist Episcopal Hospital in Brooklyn on 26 October 1919, aged 52, a merchant with a business at 2599 Atlantic Avenue. His will left his estate to his widow Annie.",
+   "notes": "Father of Rose and Murray Herman. His son Murray's 1927 marriage certificate names him Chiel (a Yiddish form of Yechiel, often shortened to Hil), with mother Anna and the family address 3064 E. 6th St. Anna was a widow by 1920, so he died before then. The old tree's 1858 Warsaw birth and 1910 census came from a different family (Solomon Berman) and are not his. His 1919 estate file (S138) names his widow Annie Herman of 118 Siegel St as executrix, and Sam, Morris L., Jennie, Rosie and Flora Herman and Rachel Finkelstein as interested parties. The probate petition says he lived and died at 2599 Atlantic Ave (his death certificate gives Methodist Episcopal Hospital as the place of death). His will was dated 27 Apr 1918, with a codicil of 18 Oct 1919 witnessed by, among others, Joseph Finkelstein, Beny Herman and Joe Herman; the codicil names his brother Baruch Herman. The probate petition names two brothers, Benjamin M. Herman of 214 Meserole St, Brooklyn, and Joseph H. Herman of West 33rd St, Coney Island (the codicil's 'Baruch' is probably Benjamin's Hebrew name; 'Beny Herman' and 'Joe Herman' witnessed the codicil).",
+   "leads": []
   },
   "stephanPfriender": {
    "id": "stephanPfriender",
@@ -2673,8 +2972,12 @@
     "confidence": "probable"
    },
    "occupation": null,
-   "biography": "Baptised on 19 Dec 1854 in Aixheim, Wuerttemberg, Germany (probable). Married Ida Juich, born Maier in Aug 1880 in Manhattan, New York. Died on 2 Feb 1930 at 7124 Juniper Valley Rd, Middle Village, Queens, New York (probable). Buried in Lutheran Cemetery, Middle Village, Queens, New York (probable).",
-   "notes": ""
+   "biography": "Stephan Pfriender was baptised in Aixheim, Wurttemberg, on 19 December 1854, into a family the parish books trace in that village back to the early 1700s. He emigrated to New York as a young man and married Ida in Manhattan in August 1880.\n\nHe probably worked as a baker in Brooklyn. He died at home at 7124 Juniper Valley Road, Middle Village, on 2 February 1930, aged 75, survived by six children including Joseph, and was buried in the Lutheran Cemetery.",
+   "notes": "",
+   "leads": [
+    "He left Aixheim in 1873, at 18 (per agy).",
+    "In 1896 bakery fixtures at 560 Third Avenue, Brooklyn, were recorded under S. Pfriender (per Codex; possible)."
+   ]
   },
   "idaMaier": {
    "id": "idaMaier",
@@ -3952,8 +4255,9 @@
    },
    "burial": null,
    "occupation": null,
-   "biography": "Born on 13 Jan 1884 at 17[?] Graham Ave, 16th Ward, Brooklyn, New York. Married Jennie Weinman on 24 May 1908 in St. Brigid's Church, Brooklyn, New York. Died on 16 Jun 1910 at 227 Stanhope St, Brooklyn, New York.",
-   "notes": "Genevieve's father. Wagon driver, born Brooklyn about 1884, son of William Bering and Anna Strecker. Married Jennie Weinmann at St. Brigid's, Brooklyn, 24 May 1908; Genevieve born 8 May 1909 at 227 Stanhope St. Named 'William Reissman' on Genevieve's 1928 marriage, under the surname of her stepfather Arthur Reissman, Jennie's later husband. He died of tuberculosis at 227 Stanhope St on 16 Jun 1910, when Genevieve was 13 months old."
+   "biography": "William Bering was born in Brooklyn in January 1884, the son of German immigrants. A wagon driver, he married Jennie Weinmann at St. Brigid's Church in Brooklyn on 24 May 1908. Their daughter Genevieve was born the next May. William died of tuberculosis at home on Stanhope Street on 16 June 1910, aged 26.",
+   "notes": "Genevieve's father. Wagon driver, born Brooklyn about 1884, son of William Bering and Anna Strecker. Married Jennie Weinmann at St. Brigid's, Brooklyn, 24 May 1908; Genevieve born 8 May 1909 at 227 Stanhope St. Named 'William Reissman' on Genevieve's 1928 marriage, under the surname of her stepfather Arthur Reissman, Jennie's later husband. He died of tuberculosis at 227 Stanhope St on 16 Jun 1910, when Genevieve was 13 months old.",
+   "leads": []
   },
   "jennieWeinman": {
    "id": "jennieWeinman",
@@ -4014,8 +4318,9 @@
    },
    "burial": null,
    "occupation": null,
-   "biography": "Born on 18 Oct 1883 in New York (probable). Married William Bering on 24 May 1908 in St. Brigid's Church, Brooklyn, New York. Died on 12 Aug 1945 in Queens General Hospital, Queens, New York.",
-   "notes": "Genevieve's mother. Born 18 Oct 1883 in New York to German-born parents John Finmann (Weinmann?) and Josephine Breineis. Married Arthur Reissman; widowed 1941; died Queens 1945."
+   "biography": "Jennie was born in New York in October 1883 to German parents. She married William Bering in 1908 and was widowed two years later with a baby daughter. She lived with her parents for a time, then married Arthur Reissman, whose name her daughter took. She died at Queens General Hospital on 12 August 1945; Genevieve reported the death.",
+   "notes": "Genevieve's mother. Born 18 Oct 1883 in New York to German-born parents John Finmann (Weinmann?) and Josephine Breineis. Married Arthur Reissman; widowed 1941; died Queens 1945.",
+   "leads": []
   },
   "samuelBolnick": {
    "id": "samuelBolnick",
@@ -4244,8 +4549,9 @@
     "confidence": "proven"
    },
    "occupation": null,
-   "biography": "Born in Apr 1871 in Russian Poland. Arrived on 10 Jul 1889 at New York, New York (probable). Married Annie Cohn on 1 Sep 1895 in Brooklyn, New York. Naturalized on 15 May 1897 in County Court, Kings County, New York (probable). Died on 28 Apr 1938 at 376 Legion St, Brooklyn, Kings, New York. Buried in Mount Hebron Cemetery, Flushing, Queens, NY (Block 22, Ref 25, N/O, Line 2, Grave 5).",
-   "notes": ""
+   "biography": "Max Stone was born in Russian Poland in April 1871 and came to New York in 1889. He married Annie Cohn in Brooklyn on 1 September 1895 and was naturalized in 1897. He worked as a waiter in restaurants and cafes for most of his life.\n\nHe died at 376 Legion Street in Brooklyn on 28 April 1938 and is buried at Mount Hebron Cemetery in Flushing.",
+   "notes": "",
+   "leads": []
   },
   "annieCohn": {
    "id": "annieCohn",
@@ -4348,8 +4654,9 @@
     "confidence": "probable"
    },
    "occupation": null,
-   "biography": "Born about 1874 in Russia (probable). Died on 18 Apr 1950 in New York (buried Mount Hebron Cemetery, Flushing, Queens) (probable). Buried in Mount Hebron Cemetery, Flushing, Queens, NY (Block 22, Ref 25, N/O, Line 2, Grave 20) (probable).",
-   "notes": ""
+   "biography": "Annie Cohn was born in Russia around 1874 and married Max Stone in Brooklyn in 1895. She outlived him by twelve years, living with her daughter Gussie Berman in 1940 and 1950. She probably died in April 1950 and is buried beside Max at Mount Hebron.",
+   "notes": "",
+   "leads": []
   },
   "salomonStone": {
    "id": "salomonStone",
@@ -12654,6 +12961,78 @@
    "title": "Death notice of Stephen Pfriender, Brooklyn newspaper, Feb 1930",
    "type": "newspaper",
    "citation": "Pfriender, Stephen: died Sunday 2 Feb 1930, age 75, father of Henry, William, Joseph Pfriender, Edith Keller, Martha Schweizer, Bertha Denninger; funeral from residence 7124 Juniper Valley Rd, Middle Village; interment Lutheran Cemetery. Clipping image from the agy archive (publication per agy: Brooklyn Standard Union / Times Union); read by Claude 2026-12-28."
+  },
+  "S220": {
+   "id": "S220",
+   "title": "1950 US census, Queens, ED 41-1069, sheet 21: Andrew Pfriender household, 79th Place",
+   "type": "census",
+   "citation": "Ancestry 1950 census index (record 292261455), read 2026-12-28: Andrew 40, proprietor, gardener, own business; Genevieve 40, makes sweaters, knitting mills; John 21, commercial artist, advertising; Joan 17; Mary Ann 6; Joseph H 62 (father); Anna 60 (mother, b. Germany). Dwelling 220."
+  },
+  "S221": {
+   "id": "S221",
+   "title": "1950 US census, Queens: Peter Larosa household, 64-71 82nd St",
+   "type": "census",
+   "citation": "Ancestry 1950 census index (records 287608367-8), read 2026-12-28: Peter Larosa 50, head, musician, b. Italy; Frances 41, wife, b. Italy, keeping house; Nina B Pileri 20, daughter; Dominica Larose 71, grandmother."
+  },
+  "S222": {
+   "id": "S222",
+   "title": "1950 US census, Hempstead, Nassau: Andrew Pileri household, Lehrer Ave",
+   "type": "census",
+   "citation": "Ancestry 1950 census index (record 291300645), read 2026-12-28: Andrew Pileri 46, b. Italy, tool and die maker, machine shop; wife Frances 36; two young children."
+  },
+  "S223": {
+   "id": "S223",
+   "title": "1950 US census, Elmont (Hempstead), Nassau: Joseph Pileri household, 51 Sweetman Ave",
+   "type": "census",
+   "citation": "Ancestry 1950 census index (record 290732209), read 2026-12-28: Joseph Pileri 70, b. Italy, band saw operator; Josephine 65, wife."
+  },
+  "S224": {
+   "id": "S224",
+   "title": "1950 US census, Brooklyn: Joseph Stone household, 380 Avenue P",
+   "type": "census",
+   "citation": "Ancestry 1950 census index (record 279585788), read 2026-12-28: Joseph Stone 48, b. New York, taxicab driver; Rose 46, wife; one daughter."
+  },
+  "S225": {
+   "id": "S225",
+   "title": "1940 US census, Brooklyn: Max Bolnick household, East 3rd Street, sheet 11B",
+   "type": "census",
+   "citation": "Ancestry 1940 census index (record 2833587), read 2026-12-28: Max Bolnick 41, head, beautician; wife Flora; renting."
+  },
+  "S226": {
+   "id": "S226",
+   "title": "US WWII draft registration, Max Bolnick, serial T649, Local Board 199, Brooklyn, 15 Feb 1942",
+   "type": "military",
+   "citation": "Card image read 2026-12-28 (from the Codex archive): b. 27 Dec 1902 New York City; 1959 East 2nd St, Brooklyn (later 1790 E. 8th St); employer Emerald Beauty Shop, 687 8th [or 5th] Ave, New York City; contact Florence Bolnick; 5 ft 7, 170 lb, brown eyes, black hair."
+  },
+  "S227": {
+   "id": "S227",
+   "title": "US WWII draft registration, Andrew Pileri, serial T1277, Local Board 229, Brooklyn, 15 Feb 1942",
+   "type": "military",
+   "citation": "Card image read 2026-12-28 (from the Codex archive): b. Ravenna, Italy, 24 Jan 1904; 385 Jerome St, Brooklyn (later 51 Sweetman Ave, Elmont); employer Globe Lighting Co., 12th St and 7th Ave, Brooklyn; contact Mrs. Francis Pileri; 5 ft 11, 185 lb, brown eyes, black hair, scar on right side of neck."
+  },
+  "S228": {
+   "id": "S228",
+   "title": "US Social Security Death Index entries (Ancestry), read 2026-12-28",
+   "type": "index",
+   "citation": "Andrew Pfriender b. 15 Apr 1909 d. Jan 1987, last residence Loch Sheldrake NY; Genevieve Pfriender b. 8 May 1909 d. May 1987, Loch Sheldrake; Frances Larosa b. 30 Jan 1909 d. Jul 1993, Flushing, Queens; Giuseppe Pileri b. 5 Feb 1880 d. Apr 1971, Elmont NY. Each birth date matches the person's own birth record exactly."
+  },
+  "S229": {
+   "id": "S229",
+   "title": "US Veterans' Gravesites: John A Pfriender, Calverton National Cemetery",
+   "type": "burial",
+   "citation": "Ancestry index (record 7804552), read 2026-12-28: Corporal, US Army, Korea; b. 4 Sep 1928, d. 28 Mar 2017, age 88; Calverton National Cemetery, section 35, plot 3468."
+  },
+  "S231": {
+   "id": "S231",
+   "title": "1940 US census, Brooklyn: Joseph Stone household, 479 Warwick St, sheet 4A",
+   "type": "census",
+   "citation": "Ancestry 1940 census index (record 4003772), read 2026-12-28: Joseph Stone, wife Rose, 479 Warwick Street; same place in 1935."
+  },
+  "S232": {
+   "id": "S232",
+   "title": "1940 US census, Queens: Joseph Pfriender household, 72-48 66th Drive, sheet 61B",
+   "type": "census",
+   "citation": "Ancestry 1940 census index (record 9490190), read 2026-12-28: Andrew Pfriender (indexed Griender), 30, married, son, in his parents' household at 7248 66th Drive; there in 1935 too."
   }
  },
  "stories": [],
@@ -14571,11 +14950,18 @@
        "confidence": "probable"
       },
       {
-       "text": "Died on March 27, 2017 in Jericho, Nassau, New York, USA.",
+       "text": "Died on 28 Mar 2017 in Jericho, Nassau, New York.",
        "sources": [
-        "S001"
+        "S229"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
+      },
+      {
+       "text": "Buried on 6 Apr 2017 in Calverton National Cemetery, Calverton, New York (section 35, plot 3468).",
+       "sources": [
+        "S229"
+       ],
+       "confidence": "proven"
       }
      ]
     }
@@ -14951,6 +15337,13 @@
         "S48"
        ],
        "confidence": "proven"
+      },
+      {
+       "text": "Died in Apr 1971 in Elmont, Nassau, New York (last residence).",
+       "sources": [
+        "S228"
+       ],
+       "confidence": "probable"
       }
      ]
     },
@@ -15087,7 +15480,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 170,
+  "total_sources": 182,
   "total_stories": 0,
   "total_mysteries": 9
  }
