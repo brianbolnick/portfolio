@@ -44,6 +44,19 @@ interface ClusterBubble {
   peopleCount: number;
 }
 
+interface JourneySegment {
+  key: string;
+  from: string;
+  to: string;
+  x1: number;
+  y1: number;
+  x2: number;
+  y2: number;
+  year: number | null;
+  color: string;
+  people: string[];
+}
+
 const MAP_W = 2000;
 const MAP_H = 1100;
 
@@ -131,6 +144,9 @@ export function MigrationMap({
   const [placeFilter, setPlaceFilter] = useState("");
   const [transform, setTransform] = useState({ x: 0, y: 0, k: 1.15 });
   const [animating, setAnimating] = useState(false);
+  const [showJourneys, setShowJourneys] = useState(true);
+  const [playYear, setPlayYear] = useState<number | null>(null);
+  const playTimer = useRef<number | null>(null);
 
   const dragRef = useRef<{ dragging: boolean; moved: boolean; sx: number; sy: number; ox: number; oy: number }>({
     dragging: false,
@@ -210,6 +226,79 @@ export function MigrationMap({
 
     return Array.from(byTown.values()).sort((a, b) => b.events.length - a.events.length);
   }, [data.people, era]);
+
+  // Life journeys: each person's birth -> residences -> death, in date order, as map segments.
+  const journeySegments = useMemo(() => {
+    const eraCfg = ERA_OPTIONS.find((e) => e.key === era) || ERA_OPTIONS[0];
+    const merged = new Map<string, JourneySegment>();
+    for (const p of Object.values(data.people)) {
+      if (p.living) continue;
+      const pts: Array<{ town: string; lat: number; lng: number; year: number | null; order: number }> = [];
+      const push = (ev: { date?: string | null; place?: string | null; lat?: number | null; lng?: number | null } | null | undefined, order: number) => {
+        if (!ev || !ev.place || ev.lat == null || ev.lng == null) return;
+        pts.push({ town: normalizeTown(ev.place).town, lat: ev.lat, lng: ev.lng, year: extractYear(ev.date), order });
+      };
+      push(p.birth, 0);
+      (p.residences || []).forEach((r) => push(r, 1));
+      push(p.death, 2);
+      const birthYear = extractYear(p.birth?.date);
+      pts.sort((a, b) => {
+        const ya = a.year ?? (a.order === 0 ? birthYear ?? -1 : a.order === 2 ? 9999 : 5000);
+        const yb = b.year ?? (b.order === 0 ? birthYear ?? -1 : b.order === 2 ? 9999 : 5000);
+        return ya - yb || a.order - b.order;
+      });
+      const path = pts.filter((pt, i) => i === 0 || pt.town !== pts[i - 1].town);
+      const palette = getBranchPalette(p);
+      for (let i = 1; i < path.length; i++) {
+        const a = path[i - 1];
+        const b = path[i];
+        if (Math.abs(a.lat - b.lat) < 0.05 && Math.abs(a.lng - b.lng) < 0.05) continue;
+        const year = b.year ?? a.year;
+        if (era !== "all" && (year == null || year < eraCfg.min || year > eraCfg.max)) continue;
+        const key = `${a.town}|${b.town}|${palette.key}`;
+        const cur = merged.get(key);
+        if (cur) {
+          cur.people.push(p.name);
+          if (year != null) cur.year = cur.year == null ? year : Math.min(cur.year, year);
+        } else {
+          const pa = projectMiller(a.lng, a.lat);
+          const pb = projectMiller(b.lng, b.lat);
+          merged.set(key, { key, from: a.town, to: b.town, x1: pa.x, y1: pa.y, x2: pb.x, y2: pb.y, year, color: palette.accent, people: [p.name] });
+        }
+      }
+    }
+    return Array.from(merged.values());
+  }, [data.people, era]);
+
+  const journeyYears = useMemo(() => {
+    const ys = journeySegments.map((s) => s.year).filter((y): y is number => y != null);
+    return ys.length ? { min: Math.min(...ys), max: Math.max(...ys) } : null;
+  }, [journeySegments]);
+
+  const stopPlay = useCallback(() => {
+    if (playTimer.current != null) window.clearInterval(playTimer.current);
+    playTimer.current = null;
+  }, []);
+
+  const startPlay = useCallback(() => {
+    if (!journeyYears) return;
+    stopPlay();
+    setShowJourneys(true);
+    const from = Math.max(journeyYears.min, 1650);
+    setPlayYear(from);
+    playTimer.current = window.setInterval(() => {
+      setPlayYear((y) => {
+        const next = (y ?? from) + (y != null && y < 1850 ? 4 : 1);
+        if (next > Math.min(journeyYears.max, 2000)) {
+          stopPlay();
+          return null;
+        }
+        return next;
+      });
+    }, 110);
+  }, [journeyYears, stopPlay]);
+
+  useEffect(() => stopPlay, [stopPlay]);
 
   const fitAtlanticCorridor = useCallback((animate = true) => {
     const el = containerRef.current;
@@ -472,8 +561,41 @@ export function MigrationMap({
               ))}
             </g>
           )}
+
+          {showJourneys &&
+            journeySegments.map((seg) => {
+              if (playYear != null && (seg.year == null || seg.year > playYear)) return null;
+              const mx = (seg.x1 + seg.x2) / 2;
+              const my = (seg.y1 + seg.y2) / 2;
+              const dx = seg.x2 - seg.x1;
+              const dy = seg.y2 - seg.y1;
+              const bend = Math.min(0.28, 0.18 + Math.hypot(dx, dy) / 4000);
+              const cx = mx - dy * bend;
+              const cy = my + dx * bend * (dx > 0 ? -1 : 1) * 0.6 - Math.abs(dx) * 0.08;
+              const fresh = playYear != null && seg.year != null && playYear - seg.year < 6;
+              return (
+                <path
+                  key={seg.key}
+                  d={`M ${seg.x1} ${seg.y1} Q ${cx} ${cy} ${seg.x2} ${seg.y2}`}
+                  fill="none"
+                  stroke={seg.color}
+                  strokeOpacity={fresh ? 0.95 : 0.55}
+                  strokeWidth={Math.min(3.2, 1.1 + Math.sqrt(seg.people.length) * 0.5) * (fresh ? 1.6 : 1)}
+                  strokeLinecap="round"
+                  vectorEffect="non-scaling-stroke"
+                >
+                  <title>{`${seg.from} to ${seg.to}${seg.year ? `, ${seg.year}` : ""}: ${seg.people.slice(0, 6).join(", ")}${seg.people.length > 6 ? ` and ${seg.people.length - 6} more` : ""}`}</title>
+                </path>
+              );
+            })}
         </g>
       </svg>
+
+      {playYear != null && (
+        <div className="pointer-events-none absolute left-6 top-24 font-serif text-6xl font-semibold tracking-tight text-[#3F4E54]/70">
+          {playYear}
+        </div>
+      )}
 
       {/* Crisp HTML Overlay for Proportional Count Pins (never blurry at any zoom!) */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
@@ -545,6 +667,31 @@ export function MigrationMap({
           activePlaceData ? "right-[456px]" : "right-5"
         }`}
       >
+        <button
+          onClick={(e) => {
+            e.stopPropagation();
+            if (playYear != null) {
+              stopPlay();
+              setPlayYear(null);
+            } else {
+              startPlay();
+            }
+          }}
+          className="inline-flex items-center gap-2 rounded-full border border-black/[0.08] bg-white/92 px-4 py-2 text-xs font-medium text-[#1D1C1A] shadow-[0_8px_28px_rgba(24,22,18,0.08)] backdrop-blur-md hover:bg-white"
+        >
+          {playYear != null ? "Stop" : "Play migrations"}
+        </button>
+        <button
+          onClick={(e) => {
+            e.stopPropagation();
+            setShowJourneys((v) => !v);
+          }}
+          className={`inline-flex items-center gap-2 rounded-full border border-black/[0.08] px-4 py-2 text-xs font-medium shadow-[0_8px_28px_rgba(24,22,18,0.08)] backdrop-blur-md ${
+            showJourneys ? "bg-[#3F4E54] text-white" : "bg-white/92 text-[#1D1C1A] hover:bg-white"
+          }`}
+        >
+          Journeys
+        </button>
         <div className="relative">
           <button
             onClick={(e) => {

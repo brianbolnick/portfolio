@@ -211,8 +211,8 @@
     {
      "date": null,
      "place": "Yelwann",
-     "lat": null,
-     "lng": null,
+     "lat": 55.08,
+     "lng": 24.74,
      "sources": [
       "S009"
      ],
@@ -2640,8 +2640,8 @@
     {
      "date": "1930",
      "place": "Brooklyn, Kings, New York (ED 1911), next door to her brother Murray Herman",
-     "lat": 40.65,
-     "lng": -73.95,
+     "lat": 40.67,
+     "lng": -111.89,
      "sources": [
       "S87"
      ],
@@ -4414,8 +4414,8 @@
     {
      "date": "Mar 1878",
      "place": "Gelvonai, Vilnius uyezd, Vilna gubernia (Lithuania)",
-     "lat": 54.69,
-     "lng": 25.28,
+     "lat": 55.08,
+     "lng": 24.74,
      "sources": [
       "S153"
      ],
@@ -4448,8 +4448,8 @@
     {
      "date": "Mar 1878",
      "place": "Gelvonai, Vilnius uyezd, Vilna gubernia (Lithuania)",
-     "lat": 54.69,
-     "lng": 25.28,
+     "lat": 55.08,
+     "lng": 24.74,
      "sources": [
       "S153"
      ],
@@ -5303,8 +5303,8 @@
    "birth": {
     "date": "abt 1778",
     "place": "Menfi, Agrigento, Sicily",
-    "lat": null,
-    "lng": null,
+    "lat": 37.6,
+    "lng": 12.97,
     "sources": [
      "S83"
     ],
@@ -6250,8 +6250,8 @@
    "birth": {
     "date": "Jan 1850",
     "place": "Benrath, Prussia (now Düsseldorf, Germany)",
-    "lat": null,
-    "lng": null,
+    "lat": 51.16,
+    "lng": 6.87,
     "sources": [
      "S116"
     ],
@@ -7466,8 +7466,8 @@
    "birth": {
     "date": "21 Jul 1735",
     "place": "Spaichingen, Wuerttemberg",
-    "lat": null,
-    "lng": null,
+    "lat": 48.08,
+    "lng": 8.73,
     "sources": [
      "S183"
     ],

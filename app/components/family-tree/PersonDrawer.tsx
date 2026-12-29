@@ -62,6 +62,45 @@ export function PersonDrawer({
     return null;
   }, [childLinks, data.links, data.people, person.id]);
 
+  // Where each spouse was living around the wedding, and the wedding itself, from the records.
+  const meeting = useMemo(() => {
+    if (person.living || !spouse || spouse.living) return null;
+    const findMarriage = (p: Person) => (p.residences || []).find((r) => r.kind === "marriage");
+    const marriage = findMarriage(person) || findMarriage(spouse);
+    if (!marriage) return null;
+    const my = extractYear(marriage.date);
+    const before = (p: Person) => {
+      const cands = (p.residences || []).filter((r) => r.kind !== "marriage" && r.place);
+      let best: (typeof cands)[number] | null = null;
+      let bestYear = -1;
+      for (const r of cands) {
+        const y = extractYear(r.date);
+        if (y == null || my == null || y > my) continue;
+        if (y > bestYear) {
+          best = r;
+          bestYear = y;
+        }
+      }
+      if (!best && p.birth?.place) return { place: p.birth.place, date: p.birth.date || "", label: "Born" };
+      return best ? { place: best.place || "", date: best.date || "", label: "Living" } : null;
+    };
+    return { marriage, a: { person, where: before(person) }, b: { person: spouse, where: before(spouse) } };
+  }, [person, spouse]);
+
+  // The places a life passed through, in order, without repeats.
+  const journey = useMemo(() => {
+    if (person.living) return [];
+    const pts: Array<{ town: string; year: number | null; label: string }> = [];
+    const town = (pl: string) => pl.split(",")[0].replace(/\(.*\)/, "").trim();
+    if (person.birth?.place) pts.push({ town: town(person.birth.place), year: extractYear(person.birth.date), label: "Born" });
+    const res = [...(person.residences || [])]
+      .filter((r) => r.place && r.kind !== "record")
+      .sort((x, y) => (extractYear(x.date) ?? 5000) - (extractYear(y.date) ?? 5000));
+    for (const r of res) pts.push({ town: town(r.place || ""), year: extractYear(r.date), label: r.kind === "marriage" ? "Married" : /arrived|ellis/i.test(r.place || "") || r.kind === "immigration" ? "Arrived" : "Lived" });
+    if (person.death?.place) pts.push({ town: town(person.death.place), year: extractYear(person.death.date), label: "Died" });
+    return pts.filter((pt, i) => i === 0 || pt.town !== pts[i - 1].town || pt.label === "Died" || pt.label === "Married");
+  }, [person]);
+
   const lineagePath = useMemo(() => buildLineagePath(person.id, data), [person.id, data]);
 
   const relatedStories = useMemo(
@@ -345,6 +384,54 @@ export function PersonDrawer({
                       </p>
                     ))
                   : null}
+              </div>
+            )}
+
+            {journey.length > 1 && (
+              <div className="rounded-2xl border border-black/[0.06] bg-white/60 px-4 py-3">
+                <h4 className="text-[11px] font-medium uppercase tracking-[0.06em] text-[#7A756C]">Journey</h4>
+                <ol className="mt-2 flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[13px] leading-relaxed text-[#2B2926]">
+                  {journey.map((pt, i) => (
+                    <li key={i} className="flex items-center gap-1.5">
+                      {i > 0 && <ChevronRight className="h-3 w-3 text-[#A39E94]" />}
+                      <span>
+                        <span className="text-[#7A756C]">{pt.label}</span> {pt.town}
+                        {pt.year ? <span className="text-[#7A756C]"> {pt.year}</span> : null}
+                      </span>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            )}
+
+            {meeting && (
+              <div className="rounded-2xl border border-black/[0.06] bg-white/60 px-4 py-3">
+                <h4 className="text-[11px] font-medium uppercase tracking-[0.06em] text-[#7A756C]">
+                  How {person.name.split(" ")[0]} and {meeting.b.person.name.split(" ")[0]} came together
+                </h4>
+                <dl className="mt-2 space-y-1.5 text-[13px] leading-relaxed text-[#2B2926]">
+                  {[meeting.a, meeting.b].map((side) =>
+                    side.where ? (
+                      <div key={side.person.id}>
+                        <dt className="inline font-medium">{side.person.name.split(" ")[0]}: </dt>
+                        <dd className="inline text-[#4F4B44]">
+                          {side.where.label.toLowerCase()} in {side.where.place}
+                          {side.where.date ? ` (${side.where.date})` : ""}
+                        </dd>
+                      </div>
+                    ) : null
+                  )}
+                  <div>
+                    <dt className="inline font-medium">Married: </dt>
+                    <dd className="inline text-[#4F4B44]">
+                      {meeting.marriage.date}
+                      {meeting.marriage.place ? `, ${meeting.marriage.place}` : ""}
+                    </dd>
+                  </div>
+                </dl>
+                {person.notes && /wedding|married|marriage/i.test(person.notes) && (
+                  <p className="mt-2 text-[12.5px] leading-relaxed text-[#4F4B44]">{person.notes}</p>
+                )}
               </div>
             )}
 
