@@ -14646,9 +14646,569 @@
    "type": "newspaper",
    "citation": "PFRIENDER - On Sunday, Feb. 2, Stephen Pfriender, age 75 years, dearly beloved father of Henry, William, Joseph Pfriender, Edith Keller, Martha Schweizer and Bertha Denninger. Funeral on Wednesday at 2 P.M. from his residence, 7124 Juniper Valley rd., Middle Village. Interment Lutheran Cemetery. Read from the page image by Claude 2026-12-28.",
    "url": "https://bklyn.newspapers.com/image/543414473/"
+  },
+  "H-pale-of-settlement-vilna-1": {
+   "id": "H-pale-of-settlement-vilna-1",
+   "title": "The Pale of Settlement",
+   "type": "history",
+   "repository": "Jewish Virtual Library",
+   "citation": "Jewish Virtual Library, \"The Pale of Settlement\"",
+   "url": "https://www.jewishvirtuallibrary.org/the-pale-of-settlement"
+  },
+  "H-pale-of-settlement-vilna-2": {
+   "id": "H-pale-of-settlement-vilna-2",
+   "title": "Eastern European Jews (Research Starters)",
+   "type": "history",
+   "repository": "EBSCO",
+   "citation": "EBSCO, \"Eastern European Jews (Research Starters)\"",
+   "url": "https://www.ebsco.com/research-starters/social-sciences-and-humanities/eastern-european-jews"
+  },
+  "H-pogroms-may-laws-conscription-1": {
+   "id": "H-pogroms-may-laws-conscription-1",
+   "title": "Pogroms",
+   "type": "history",
+   "repository": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "citation": "United States Holocaust Memorial Museum, Holocaust Encyclopedia, \"Pogroms\"",
+   "url": "https://encyclopedia.ushmm.org/content/en/article/pogroms"
+  },
+  "H-pogroms-may-laws-conscription-2": {
+   "id": "H-pogroms-may-laws-conscription-2",
+   "title": "Military Conscription in 19th Century Russia",
+   "type": "history",
+   "repository": "JewishGen",
+   "citation": "JewishGen, \"Military Conscription in 19th Century Russia\"",
+   "url": "https://www.jewishgen.org/infofiles/ru-mil.txt"
+  },
+  "H-pogroms-may-laws-conscription-3": {
+   "id": "H-pogroms-may-laws-conscription-3",
+   "title": "Eastern European Jews (Research Starters)",
+   "type": "history",
+   "repository": "EBSCO",
+   "citation": "EBSCO, \"Eastern European Jews (Research Starters)\"",
+   "url": "https://www.ebsco.com/research-starters/social-sciences-and-humanities/eastern-european-jews"
+  },
+  "H-hungary-zemplen-1": {
+   "id": "H-hungary-zemplen-1",
+   "title": "The Great Immigration, 1870-1920",
+   "type": "history",
+   "repository": "Cleveland State University Library (Hungarian Americans and Their Communities of Cleveland)",
+   "citation": "Cleveland State University Library (Hungarian Americans and Their Communities of Cleveland), \"The Great Immigration, 1870-1920\"",
+   "url": "https://pressbooks.ulib.csuohio.edu/hungarian-americans-and-their-communities-of-cleveland/chapter/the-great-immigration-1870-1920/"
+  },
+  "H-hungary-zemplen-2": {
+   "id": "H-hungary-zemplen-2",
+   "title": "Hungary Virtual Jewish History Tour",
+   "type": "history",
+   "repository": "Jewish Virtual Library",
+   "citation": "Jewish Virtual Library, \"Hungary Virtual Jewish History Tour\"",
+   "url": "https://www.jewishvirtuallibrary.org/hungary-virtual-jewish-history-tour"
+  },
+  "H-wurttemberg-baden-emigration-1": {
+   "id": "H-wurttemberg-baden-emigration-1",
+   "title": "Climate and 19th-century emigration from Southwest Germany (Climate of the Past study summary)",
+   "type": "history",
+   "repository": "ScienceDaily",
+   "citation": "ScienceDaily, \"Climate and 19th-century emigration from Southwest Germany (Climate of the Past study summary)\"",
+   "url": "https://sciencedaily.com/releases/2017/11/171121095201.htm"
+  },
+  "H-sicily-emigration-1": {
+   "id": "H-sicily-emigration-1",
+   "title": "Destination America: Italian immigration",
+   "type": "history",
+   "repository": "PBS",
+   "citation": "PBS, \"Destination America: Italian immigration\"",
+   "url": "https://www.pbs.org/destinationamerica/usim_wn_noflash_5.html"
+  },
+  "H-sicily-emigration-2": {
+   "id": "H-sicily-emigration-2",
+   "title": "Italian Immigration",
+   "type": "history",
+   "repository": "Digital History, University of Houston",
+   "citation": "Digital History, University of Houston, \"Italian Immigration\"",
+   "url": "https://www.digitalhistory.uh.edu/voices/italian_immigration.cfm"
+  },
+  "H-sicily-emigration-3": {
+   "id": "H-sicily-emigration-3",
+   "title": "Ellis Island Chronology",
+   "type": "history",
+   "repository": "National Park Service",
+   "citation": "National Park Service, \"Ellis Island Chronology\"",
+   "url": "https://www.nps.gov/elis/learn/historyculture/ellis-island-chronology.htm"
+  },
+  "H-emigrant-ports-and-ships-1": {
+   "id": "H-emigrant-ports-and-ships-1",
+   "title": "Bremerhaven: Gateway to the New World",
+   "type": "history",
+   "repository": "Bremerhaven Tourism",
+   "citation": "Bremerhaven Tourism, \"Bremerhaven: Gateway to the New World\"",
+   "url": "https://bremerhaven.de/en/tourism/architecture-monuments/bremerhaven-gateway-to-the-new-world.107554.html"
+  },
+  "H-emigrant-ports-and-ships-2": {
+   "id": "H-emigrant-ports-and-ships-2",
+   "title": "TSS Rijndam Archival Collection",
+   "type": "history",
+   "repository": "GG Archives",
+   "citation": "GG Archives, \"TSS Rijndam Archival Collection\"",
+   "url": "https://www.ggarchives.com/OceanTravel/ImmigrantShips/Rijndam.html"
+  },
+  "H-castle-garden-and-ellis-island-1": {
+   "id": "H-castle-garden-and-ellis-island-1",
+   "title": "Ellis Island Overview and History",
+   "type": "history",
+   "repository": "Statue of Liberty-Ellis Island Foundation",
+   "citation": "Statue of Liberty-Ellis Island Foundation, \"Ellis Island Overview and History\"",
+   "url": "https://www.ellisisland.org/ellis-island/overview-history/"
+  },
+  "H-castle-garden-and-ellis-island-2": {
+   "id": "H-castle-garden-and-ellis-island-2",
+   "title": "Ellis Island Chronology",
+   "type": "history",
+   "repository": "National Park Service",
+   "citation": "National Park Service, \"Ellis Island Chronology\"",
+   "url": "https://www.nps.gov/elis/learn/historyculture/ellis-island-chronology.htm"
+  },
+  "H-names-and-spellings-1": {
+   "id": "H-names-and-spellings-1",
+   "title": "Names Changed at Ellis Island? (Ellis Island name myth)",
+   "type": "history",
+   "repository": "JewishGen",
+   "citation": "JewishGen, \"Names Changed at Ellis Island? (Ellis Island name myth)\"",
+   "url": "https://www.jewishgen.org/InfoFiles/ellismythnames.htm"
+  },
+  "H-names-and-spellings-2": {
+   "id": "H-names-and-spellings-2",
+   "title": "Name evolution (Henichesk records)",
+   "type": "history",
+   "repository": "JewishGen",
+   "citation": "JewishGen, \"Name evolution (Henichesk records)\"",
+   "url": "https://sites.google.com/jewishgen.org/henichesk/name-evolution"
+  },
+  "H-names-and-spellings-3": {
+   "id": "H-names-and-spellings-3",
+   "title": "Naming Practices for Countries Formerly in the Russian Empire and USSR",
+   "type": "history",
+   "repository": "Brigham Young University",
+   "citation": "Brigham Young University, \"Naming Practices for Countries Formerly in the Russian Empire and USSR\"",
+   "url": "https://script.byu.edu/russian-handwriting/tools/names"
+  },
+  "H-lower-east-side-to-brooklyn-1": {
+   "id": "H-lower-east-side-to-brooklyn-1",
+   "title": "Living in Brooklyn: The Jewish Experience",
+   "type": "history",
+   "repository": "Brooklyn Jewish Historical Initiative",
+   "citation": "Brooklyn Jewish Historical Initiative, \"Living in Brooklyn: The Jewish Experience\"",
+   "url": "https://brooklynjewish.org/explore-brooklyn/living-in-brooklyn-the-jewish-experience/"
+  },
+  "H-lower-east-side-to-brooklyn-2": {
+   "id": "H-lower-east-side-to-brooklyn-2",
+   "title": "Lower East Side to Brooklyn",
+   "type": "history",
+   "repository": "Museum of Family History",
+   "citation": "Museum of Family History, \"Lower East Side to Brooklyn\"",
+   "url": "https://www.museumoffamilyhistory.com/brooklyn/lesbb.htm"
+  },
+  "H-german-brooklyn-and-queens-1": {
+   "id": "H-german-brooklyn-and-queens-1",
+   "title": "History of Bushwick",
+   "type": "history",
+   "repository": "Brooklyn Community Board 4, City of New York",
+   "citation": "Brooklyn Community Board 4, City of New York, \"History of Bushwick\"",
+   "url": "https://www.nyc.gov/site/brooklyncb4/about/history-of-bushwick.page"
+  },
+  "H-lead-poisoning-jacob-gross-1": {
+   "id": "H-lead-poisoning-jacob-gross-1",
+   "title": "Alice Hamilton, early 1900s (This Lead Is Killing Us)",
+   "type": "history",
+   "repository": "U.S. National Library of Medicine",
+   "citation": "U.S. National Library of Medicine, \"Alice Hamilton, early 1900s (This Lead Is Killing Us)\"",
+   "url": "https://www.nlm.nih.gov/exhibition/thisleadiskillingus/collection-OB12701-nojs-detail.html"
+  },
+  "H-lead-poisoning-jacob-gross-2": {
+   "id": "H-lead-poisoning-jacob-gross-2",
+   "title": "Alice Hamilton (Research Starters)",
+   "type": "history",
+   "repository": "EBSCO",
+   "citation": "EBSCO, \"Alice Hamilton (Research Starters)\"",
+   "url": "https://www.ebsco.com/research-starters/history/alice-hamilton"
+  },
+  "H-landsmanshaftn-wilkomirer-society-1": {
+   "id": "H-landsmanshaftn-wilkomirer-society-1",
+   "title": "Landsmanshaftn of New York",
+   "type": "history",
+   "repository": "New York Family History",
+   "citation": "New York Family History, \"Landsmanshaftn of New York\"",
+   "url": "https://www.newyorkfamilyhistory.org/blog/landsmanshaftn-new-york"
+  },
+  "H-landsmanshaftn-wilkomirer-society-2": {
+   "id": "H-landsmanshaftn-wilkomirer-society-2",
+   "title": "Ukmerge (Pinkas HaKehillot Lita)",
+   "type": "history",
+   "repository": "JewishGen",
+   "citation": "JewishGen, \"Ukmerge (Pinkas HaKehillot Lita)\"",
+   "url": "https://jewishgen.org/yizkor/pinkas_lita/lit_00240.html"
+  },
+  "H-wwi-draft-and-1918-influenza-1": {
+   "id": "H-wwi-draft-and-1918-influenza-1",
+   "title": "World War I Draft Registration",
+   "type": "history",
+   "repository": "U.S. National Archives",
+   "citation": "U.S. National Archives, \"World War I Draft Registration\"",
+   "url": "https://www.archives.gov/research/military/ww1/draft-registration"
+  },
+  "H-wwi-draft-and-1918-influenza-2": {
+   "id": "H-wwi-draft-and-1918-influenza-2",
+   "title": "1918 Pandemic (H1N1 virus)",
+   "type": "history",
+   "repository": "Centers for Disease Control and Prevention",
+   "citation": "Centers for Disease Control and Prevention, \"1918 Pandemic (H1N1 virus)\"",
+   "url": "https://archive.cdc.gov/www_cdc_gov/flu/pandemic-resources/1918-pandemic-h1n1.html"
+  },
+  "H-wwi-draft-and-1918-influenza-3": {
+   "id": "H-wwi-draft-and-1918-influenza-3",
+   "title": "The Flu Epidemic of 1918",
+   "type": "history",
+   "repository": "NYC Municipal Archives",
+   "citation": "NYC Municipal Archives, \"The Flu Epidemic of 1918\"",
+   "url": "https://archives.nyc/blog/2018/3/1/the-flu-epidemic-of-1918"
+  },
+  "H-naturalization-1": {
+   "id": "H-naturalization-1",
+   "title": "History of Declarations of Intent and Naturalization",
+   "type": "history",
+   "repository": "U.S. National Archives",
+   "citation": "U.S. National Archives, \"History of Declarations of Intent and Naturalization\"",
+   "url": "https://www.archives.gov/research/immigration/naturalization/history-dec-of-intent"
+  },
+  "H-holocaust-ukmerge-1": {
+   "id": "H-holocaust-ukmerge-1",
+   "title": "Ukmerge (Pinkas HaKehillot Lita)",
+   "type": "history",
+   "repository": "JewishGen",
+   "citation": "JewishGen, \"Ukmerge (Pinkas HaKehillot Lita)\"",
+   "url": "https://jewishgen.org/yizkor/pinkas_lita/lit_00240.html"
+  },
+  "H-holocaust-ukmerge-2": {
+   "id": "H-holocaust-ukmerge-2",
+   "title": "Lithuania",
+   "type": "history",
+   "repository": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+   "citation": "United States Holocaust Memorial Museum, Holocaust Encyclopedia, \"Lithuania\"",
+   "url": "https://encyclopedia.ushmm.org/content/en/article/lithuania"
+  },
+  "H-depression-and-1942-draft-1": {
+   "id": "H-depression-and-1942-draft-1",
+   "title": "Great Depression in New York City",
+   "type": "history",
+   "repository": "NYC Municipal Archives",
+   "citation": "NYC Municipal Archives, \"Great Depression in New York City\"",
+   "url": "https://archives.nyc/blog/2020/10/9/9ovdpgn8lc5zxcild0ooltvzmfwx22"
+  },
+  "H-depression-and-1942-draft-2": {
+   "id": "H-depression-and-1942-draft-2",
+   "title": "Old Man's Registration",
+   "type": "history",
+   "repository": "Veterans Legacy Program, University of Central Florida",
+   "citation": "Veterans Legacy Program, University of Central Florida, \"Old Man's Registration\"",
+   "url": "https://vlp.cah.ucf.edu/popups/oldmandraft.html"
   }
  },
- "stories": [],
+ "stories": [
+  {
+   "id": "pale-of-settlement-vilna",
+   "title": "Rubin and Ida and the Pale of Settlement",
+   "person_ids": [
+    "rubinBolnick",
+    "idaBolnick"
+   ],
+   "branch": "bolnick",
+   "era": "1880-1901",
+   "summary": "Rubin and Ida Bolnick lived inside the Pale of Settlement, the zone where Jews could legally reside in the Russian Empire.",
+   "body": "Rubin and Ida Bolnick lived inside the Pale of Settlement, the western territory where Jews were legally allowed to reside. It ran from the Baltic to the Black Sea. The 1897 census counted 4.9 million Jews there, about 94 percent of Russia's Jewish population.\n\nThe Temporary Laws, called the May Laws, barred new Jewish settlement outside the towns and townlets of the Pale. Jews already in villages could be forced out. Pogroms came in waves, in 1881 to 1884 and again from 1903 to 1906. Together with the laws, they produced a steady emigration from the Pale.\n\nRubin and Ida married in Vilna on 21 March 1900. Rubin reached New York that December. Ida followed in October 1901, about ten months later.\n\nNo record says why they left. Historians describe economic pressure, discriminatory law and violence as overlapping causes, and the link between any single pogrom and any single emigrant was often more complicated than it looked. The Pale was formally abolished after the February 1917 revolution. By then Rubin had lived in Manhattan for sixteen years.",
+   "source_ids": [
+    "H-pale-of-settlement-vilna-1",
+    "H-pale-of-settlement-vilna-2"
+   ]
+  },
+  {
+   "id": "pogroms-may-laws-conscription",
+   "title": "Leaving Russian Poland after 1881",
+   "person_ids": [
+    "maxStone",
+    "hilHerman",
+    "annaHerman",
+    "annieCohn"
+   ],
+   "branch": "stone",
+   "era": "1881-1889",
+   "summary": "Max Stone, Hil Herman and Annie Herman left the Russian Empire in the years after the 1881 pogroms, a period when conscription also drove young men out.",
+   "body": "Max Stone was born in Russian Poland in 1871 and landed in New York in July 1889. Hil Herman, born there in 1867, came around 1886. Annie Herman, born in Russia, came around 1885. All three left within a few years of the anti-Jewish riots of 1881 to 1884 that swept the southern and western provinces of the empire after Tsar Alexander II was assassinated.\n\nConscription was a second pressure. Jewish communities had to supply recruits at 10 per 1,000 each year, against 7 per 1,000 every two years for other subjects. Between 1874 and 1892, 173,434 Jewish recruits were drafted, excluding 1883. A family whose son evaded service was fined 300 rubles. One account says emigration doubled or tripled after Alexander's death, as Jews feared the 25-year service term would return.\n\nMax was 18 when he arrived and Hil was about 19. No record says whether either was escaping the draft, the riots or poverty. Within a decade Hil was keeping a clothing store in Brooklyn by 1900, and Max, a waiter, had married Annie Cohn in Brooklyn in 1895.",
+   "source_ids": [
+    "H-pogroms-may-laws-conscription-1",
+    "H-pogroms-may-laws-conscription-2",
+    "H-pogroms-may-laws-conscription-3"
+   ]
+  },
+  {
+   "id": "hungary-zemplen",
+   "title": "Why Zemplén sent people to Brooklyn",
+   "person_ids": [
+    "jacobGross",
+    "lenaBleierOr"
+   ],
+   "branch": "bolnick",
+   "era": "1867-1903",
+   "summary": "Jacob Gross and Lena Bleier came from northeastern Hungary, one of the first regions to send emigrants to America.",
+   "body": "Jacob Gross was born in Hungary in 1868. Lena Bleier was born around 1871, probably in Czeke in Zemplén county. Emigration from Hungary to America began in four northern counties, Zemplén among them, where crop failure, unemployment and hunger were worst. One history counts about 1.08 million ethnic Magyars emigrating between 1870 and 1920, nearly ten percent of the country's population. Letters from relatives and recruiting agents pulled people across.\n\nJews in Hungary were emancipated in December 1867, the year before Jacob was born. Antisemitic propaganda still grew in the 1870s and 1880s, and a blood libel case arose at Tiszaeszlar in 1882. Jacob arrived in 1889 or 1890, depending on the record.\n\nThe family did not cross once and stay. Their daughter Frida was born in Czeke in 1901, and Lena returned to New York with the children in 1903. The same history says more than half of Hungarians who arrived before 1914 eventually went home. The Grosses fit the pattern of a family moving back and forth before settling in Brooklyn, where Jacob was naturalized in 1906.",
+   "source_ids": [
+    "H-hungary-zemplen-1",
+    "H-hungary-zemplen-2"
+   ]
+  },
+  {
+   "id": "wurttemberg-baden-emigration",
+   "title": "Southwest Germany and the roads to New York",
+   "person_ids": [
+    "stephanPfriender",
+    "annaPfriender"
+   ],
+   "branch": "pfriender",
+   "era": "1816-1893",
+   "summary": "Stephan Pfriender and Anna Holler came from farming country in Württemberg and Baden that sent waves of emigrants overseas.",
+   "body": "Stephan Pfriender was born in Aixheim, in Württemberg, on 19 December 1854, into a family the parish books place there since the early 1700s. By August 1880 he was married in Manhattan. Anna Holler was born around 1889 in Grafenhausen, in Baden, and reached New York at the age of three.\n\nSouthwest Germany sent emigrants across the century. A 2017 study by University of Freiburg researchers found that climate, working through poor harvests and higher grain prices, accounts for 20 to 30 percent of 19th-century emigration from the region to North America. Peaks followed the cold, wet year of 1816 and the hot, dry summer of 1846. The largest wave ran from 1850 to 1855. Climate played a smaller part in it. A French food export ban during the Crimean War mattered, and Baden authorities paid poor residents to leave.\n\nStephan was born at the end of that largest wave. No record gives his year of departure or either family's reason. The documents show only the result: a man in Manhattan in 1880 who would become a Brooklyn baker, and a three-year-old girl at New York in February 1893.",
+   "source_ids": [
+    "H-wurttemberg-baden-emigration-1"
+   ]
+  },
+  {
+   "id": "sicily-emigration",
+   "title": "Altofonte, Campobello and the Sicilian exodus",
+   "person_ids": [
+    "giuseppePileri",
+    "giacomoLaRosa",
+    "domenicaInteligato",
+    "francescaLaRosa",
+    "andrewPileri",
+    "giuseppinaPileri"
+   ],
+   "branch": "pileri",
+   "era": "1870-1924",
+   "summary": "The La Rosa and Pileri families left western Sicily during the great Italian emigration, 1914 and 1921.",
+   "body": "Gioacchino La Rosa was born in Campobello di Mazara in 1868 and married Domenica Indelicato there in 1899. Giuseppe Pileri was born in Parco, now Altofonte, in the hills above Palermo, in 1880. Between about 1880 and 1924, more than four million Italians emigrated to the United States. Half of them came between 1900 and 1910.\n\nLandless peasants in the south faced hardship, exploitation and violence. Farmland was scarce, the soil was poor, and forests had been cut. Birth rates had risen from the 1870s. A government dominated by northerners imposed high taxes and tariffs that hurt the south. In 1900 the illiteracy rate in southern Italy was 70 percent.\n\nThe La Rosas sailed from Palermo in May 1914 to join relatives in Brooklyn. The Pileris crossed in 1921. Andrea Pileri came alone at 17 in January. Giuseppe landed at Philadelphia in February. Giuseppina Baroncelli followed in July from Naples with their daughter.\n\nGiuseppe's path was not simple. He married in Ravenna in 1906, where Giuseppina's son Andrea was born, before the family returned to Parco. The three 1921 arrivals came three years before the 1924 National Origins Act cut immigration through quotas.",
+   "source_ids": [
+    "H-sicily-emigration-1",
+    "H-sicily-emigration-2",
+    "H-sicily-emigration-3"
+   ]
+  },
+  {
+   "id": "emigrant-ports-and-ships",
+   "title": "Bremen, Rotterdam, Le Havre and Palermo",
+   "person_ids": [
+    "rubinBolnick",
+    "idaBolnick",
+    "annaPfriender",
+    "francescaLaRosa",
+    "andrewPileri",
+    "giuseppePileri",
+    "giuseppinaPileri"
+   ],
+   "branch": "all",
+   "era": "1893-1921",
+   "summary": "The ports and ships of seven family crossings, from Le Havre in 1893 to Naples in 1921.",
+   "body": "Anna Holler sailed from Le Havre on La Normandie and arrived on 23 February 1893. Rubin Bolnick left from Bremen and arrived in December 1900. Ida sailed from Rotterdam on the Rijndam and arrived on 21 October 1901. Francesca La Rosa, aged five, sailed from Palermo on the Hamburg and arrived on 13 May 1914. In 1921 Andrew Pileri left Palermo on the Argentina, Giuseppe Pileri landed at Philadelphia on the Ferdinando Palasciano, and Giuseppina Baroncelli sailed from Naples on the Pesaro.\n\nBremerhaven, the outer port of Bremen, opened its New Harbor in 1852. By 1890 nearly 1.2 million people had left through it for the Americas, and about 7.2 million in all.\n\nThe Rijndam was a new Holland America Line ship. Harland and Wolff built her in Belfast, and she was launched in 1901. Her maiden voyage left Rotterdam for New York on 10 October 1901. She carried 280 first-class, 200 second-class and 1,800 third-class passengers. Ida arrived eleven days after that departure, so she was probably aboard the ship's first crossing.",
+   "source_ids": [
+    "H-emigrant-ports-and-ships-1",
+    "H-emigrant-ports-and-ships-2"
+   ]
+  },
+  {
+   "id": "castle-garden-and-ellis-island",
+   "title": "Castle Garden, the Barge Office and Ellis Island",
+   "person_ids": [
+    "hilHerman",
+    "maxStone",
+    "jacobGross",
+    "rubinBolnick",
+    "annaPfriender",
+    "francescaLaRosa"
+   ],
+   "branch": "all",
+   "era": "1855-1914",
+   "summary": "The ancestors arrived across three eras of New York immigration processing, and Ellis Island inspection took hours.",
+   "body": "Castle Garden served as New York's immigration station from 1855 to 1890, under state control. Hil Herman, who came around 1886, and Max Stone, who landed in July 1889, arrived in its last years. Jacob Gross arrived on 19 July 1890, after Castle Garden's era had ended and before Ellis Island opened on 1 January 1892. Anna Holler arrived in 1893 and Ida Bolnick in 1901, both in the Ellis Island period.\n\nA fire destroyed the wooden Ellis Island buildings on 14 June 1897. Processing moved to the Barge Office in Battery Park until a fireproof main building opened on 17 December 1900. Rubin Bolnick's ship manifest dates his arrival to 4 December 1900, two weeks earlier, so he was most likely processed at the Barge Office.\n\nFirst- and second-class passengers got a cursory inspection aboard ship. Steerage passengers went by ferry to the island. Doctors briefly checked each person in the Registry Room for obvious ailments, and legal inspectors questioned them using the ship's manifest, with interpreters. Inspection took three to five hours for those with papers in order. About two percent were excluded, mostly for contagious disease or the likelihood of becoming a public charge.",
+   "source_ids": [
+    "H-castle-garden-and-ellis-island-1",
+    "H-castle-garden-and-ellis-island-2"
+   ]
+  },
+  {
+   "id": "names-and-spellings",
+   "title": "Spellings, Cyrillic clerks and the Ellis Island myth",
+   "person_ids": [
+    "rubinBolnick",
+    "idaBolnick",
+    "hilHerman",
+    "roseHerman",
+    "genevieveReissman",
+    "andrewPileri",
+    "domenicaInteligato",
+    "giuseppinaPileri"
+   ],
+   "branch": "all",
+   "era": "1880-1966",
+   "summary": "Name variants in the family records come from translation, clerks and family choice, not from Ellis Island inspectors.",
+   "body": "The family's papers disagree on spelling, and the Ellis Island name-change story does not explain it. Inspectors checked each person against the ship's manifest, which was written before departure. They had no authority, time or reason to alter names, and no record of a change was created. Names changed when forms were copied from one document to the next, or later, by the immigrant's choice.\n\nThe family's own records show where the variants came from. Rubin is Ruvin in the Gelvonai birth register and Reuvin, son of Shmuel, on his headstone. Ida was Chaya Gitel in Hebrew. Vilna also appears as Wilna, and the town of Ukmerge is Vilkomir, which gives the Wilkomirer society its name. One record gives Rubin's residence as Yelwann, which may be another rendering of Gelvonai. Census takers wrote Hil Herman as Hill Hyman. Rose was registered at birth as Beckie, and the certificate was amended in 1966.\n\nIn Russian Empire records, names passed through Cyrillic and depended on how a clerk heard them. Different spellings often refer to the same person.\n\nSome changes were family decisions. Genevieve Bering took the surname of her stepfather, Arthur Reissman. Andrea Baroncelli became Andrew Pileri when Giuseppe Pileri married his mother and declared him his son.",
+   "source_ids": [
+    "H-names-and-spellings-1",
+    "H-names-and-spellings-2",
+    "H-names-and-spellings-3"
+   ]
+  },
+  {
+   "id": "lower-east-side-to-brooklyn",
+   "title": "From the Lower East Side across the bridges",
+   "person_ids": [
+    "maxBolnick",
+    "florenceFloraGross",
+    "roseHerman",
+    "hilHerman",
+    "annaHerman",
+    "rubinBolnick"
+   ],
+   "branch": "all",
+   "era": "1883-1925",
+   "summary": "Max, Flora and Rose were born on the Lower East Side, and Brooklyn's new bridges and lower rents pulled many families across the river.",
+   "body": "Rose Herman was born at 147 Stanton Street on 12 November 1899. Max Bolnick was born at 53 Rutgers Street on 27 December 1902. Flora Gross was born at 334 East 11th Street on 13 December 1904. All three began on the Lower East Side. Rose and Flora grew up in Brooklyn. Max's family stayed in Manhattan, in East Harlem by the 1920s, and Max moved to Brooklyn after he married.\n\nThe Brooklyn Bridge opened in 1883 and the Fulton Street El was extended in 1889. The Williamsburg Bridge followed in 1903, the subway in 1908 and the Manhattan Bridge in 1909. In the late 1880s garment manufacturers moved shops and workers across the river, and families followed. Rents were lower, and some workers commuted back. Brownsville grew from about 10,000 to 60,000 people between 1899 and 1904. Other families went north to the Upper East Side, Harlem and the Bronx.\n\nHil Herman began as a cloak maker on the Lower East Side. By 1900 he kept a clothing store in Brooklyn. The Grosses moved to Brooklyn soon after Flora's birth. The Bolnicks' stay in Manhattan fits the northward pattern.",
+   "source_ids": [
+    "H-lower-east-side-to-brooklyn-1",
+    "H-lower-east-side-to-brooklyn-2"
+   ]
+  },
+  {
+   "id": "german-brooklyn-and-queens",
+   "title": "German Brooklyn and the move to Middle Village",
+   "person_ids": [
+    "stephanPfriender",
+    "josephHermanPfriender",
+    "annaPfriender",
+    "williamReissman",
+    "jennieWeinman",
+    "andrewNPfriender",
+    "genevieveReissman",
+    "johnAPfriender"
+   ],
+   "branch": "pfriender",
+   "era": "1855-1950",
+   "summary": "The Pfriender and Reissman lines grew up in Brooklyn's German neighborhoods before moving to Queens in the 1920s.",
+   "body": "By 1880, when Stephan Pfriender married in Manhattan, northern Brooklyn had a large German community. Over a million Germans and Austrians came to the United States in the mid-to-late 1800s, and many settled there. They opened breweries, beer halls and restaurants, formed singing societies, and built Lutheran and Catholic churches. Bushwick and Williamsburg had 11 breweries in 1880 and 44 in 1904.\n\nStephan was a baker. The 1897 directory lists him at 560 Third Avenue in south Brooklyn, away from the German heart of Williamsburg and Bushwick. His son Joseph, born in New York in 1887, married Anna Holler at St. Leonard's Church in Brooklyn in 1908. Stephan himself was buried in the Lutheran Cemetery. The records show both Catholic and Lutheran ties in one family.\n\nThe Reissman line also began with German parents. William Bering, a wagon driver born in Brooklyn to German immigrants, married Jennie Weinmann, born in New York to German parents, at St. Brigid's Church in 1908.\n\nIn the 1920s Joseph and Anna moved to Middle Village in Queens. Their son Andrew married Genevieve Reissman at Holy Child Jesus in Richmond Hill in 1928, and their son John was born that September.",
+   "source_ids": [
+    "H-german-brooklyn-and-queens-1"
+   ]
+  },
+  {
+   "id": "lead-poisoning-jacob-gross",
+   "title": "Lead poisoning and a polisher's death",
+   "person_ids": [
+    "jacobGross",
+    "florenceFloraGross",
+    "lenaBleierOr"
+   ],
+   "branch": "bolnick",
+   "era": "1902-1950",
+   "summary": "Jacob Gross died in 1917 of pneumonia after chronic lead poisoning, an industrial disease then being documented in the United States.",
+   "body": "Jacob Gross worked as a metal polisher. In 1910 he polished gold for goldsmiths. He died at 389 Atkins Avenue in Brooklyn on 20 November 1917. The recorded cause was pneumonia following chronic lead poisoning from his work. His daughter Flora was twelve.\n\nLead poisoning was a recognized industrial disease by then. Dr. Alice Hamilton began studying it while living at Hull-House, a Chicago settlement house serving immigrants. Her team's survey found lead in about 77 manufacturing procedures. She published the study in 1911, and it led to a state law requiring safeguards and regular medical examinations for workers in those industries.\n\nLena Bleier was widowed at about 46. She headed the household through the 1920s while her younger children grew up in Brooklyn. In 1940 she lived with Flora and Max Bolnick, and in 1950 with her daughter Celia on Avenue J. Jacob is buried at Mount Carmel Cemetery. He had been naturalized in 1906.",
+   "source_ids": [
+    "H-lead-poisoning-jacob-gross-1",
+    "H-lead-poisoning-jacob-gross-2"
+   ]
+  },
+  {
+   "id": "landsmanshaftn-wilkomirer-society",
+   "title": "The Wilkomirer society plot",
+   "person_ids": [
+    "rubinBolnick",
+    "idaBolnick"
+   ],
+   "branch": "bolnick",
+   "era": "1855-1950",
+   "summary": "Rubin Bolnick lies in the plot of a hometown society for immigrants from Ukmerge, one of more than 2,000 such groups in New York by 1910.",
+   "body": "Rubin Bolnick died in Brooklyn on 8 February 1950. He is buried in the plot of the Wilkomirer society, a club for immigrants from Ukmerge, at Mount Zion Cemetery. His headstone calls him Reuvin, son of Shmuel.\n\nLandsmanshaftn were societies of Jewish immigrants from the same place in the Old Country. They offered community, prayer, mutual aid and burial. They helped new arrivals find work or housing and gave small sums to widows and sick members. Many owned communal cemetery plots, marked by gates or pillars with founders' names. The Krakauer Society was incorporated in 1855. New York had 87 landsmanshaftn in 1892 and more than 2,000 by 1910.\n\nUkmerge, called Vilkomir in Yiddish, was a market town. In 1891 about 10,800 of its 16,448 residents were Jewish, two thirds of the town.\n\nIda Bolnick died in 1923 and is buried at Mount Zion in Maspeth, Queens, with a porcelain portrait on her headstone. Whether she lies in the society plot, and when Rubin joined, is not yet known.",
+   "source_ids": [
+    "H-landsmanshaftn-wilkomirer-society-1",
+    "H-landsmanshaftn-wilkomirer-society-2"
+   ]
+  },
+  {
+   "id": "wwi-draft-and-1918-influenza",
+   "title": "Draft cards and the 1918 epidemic",
+   "person_ids": [
+    "rubinBolnick",
+    "josephHermanPfriender"
+   ],
+   "branch": "all",
+   "era": "1917-1919",
+   "summary": "Three draft registrations and one epidemic shaped New York in 1917 and 1918.",
+   "body": "The United States held three draft registrations for World War I. On 5 June 1917, men aged 21 to 30 registered. On 5 June 1918, men who had turned 21 since then registered. On 12 September 1918, men aged 18 to 45 registered. About 24 million men signed up, roughly 23 percent of the population. The cards record citizenship.\n\nRubin Bolnick was about 38 in September 1918, inside the third registration, and he lived in Manhattan. Joseph Pfriender, born in July 1887, was 29 on 5 June 1917, inside the first. Both would have been required to register. Their cards have not been found yet.\n\nInfluenza arrived that autumn. New York's Health Department first mentioned Spanish influenza in its bulletin on 17 August 1918 and declared an epidemic on 4 October. By November the city counted 20,403 deaths from influenza and pneumonia. Health Commissioner Royal Copeland refused to close schools and theaters. Nationwide, about 675,000 Americans died, with high mortality among adults aged 20 to 40.\n\nNo ancestor in the tree is known to have died of it. Jacob Gross had died the year before, and Hil Herman died on 26 October 1919 of a cause not yet found.",
+   "source_ids": [
+    "H-wwi-draft-and-1918-influenza-1",
+    "H-wwi-draft-and-1918-influenza-2",
+    "H-wwi-draft-and-1918-influenza-3"
+   ]
+  },
+  {
+   "id": "naturalization",
+   "title": "Becoming citizens, 1897 to 1936",
+   "person_ids": [
+    "maxStone",
+    "jacobGross",
+    "rubinBolnick",
+    "francescaLaRosa"
+   ],
+   "branch": "all",
+   "era": "1897-1936",
+   "summary": "Naturalization rules changed in September 1906, and the family's papers fall on both sides of that line.",
+   "body": "Before 27 September 1906, any court of record could naturalize an immigrant: a municipal, county, state or federal court. A person aged 18 or older could file a declaration of intention in any such court. Each clerk designed the record and kept it locally, so formats varied.\n\nMax Stone was naturalized in the Kings County Court in 1897. Rubin Bolnick's naturalization is dated 24 May 1906. Jacob Gross has two dates, 28 July 1903 in the federal court for the Southern District of New York and 21 September 1906 in Brooklyn. They may be a declaration and a final petition. The second falls six days before the Basic Naturalization Act took effect.\n\nAfter the act, courts used standard triplicate forms. A copy went to the Naturalization Service in Washington. A declaration expired if no petition followed within seven years, so some people filed twice.\n\nFrancesca La Rosa filed her papers in 1936, three decades into the new system. Her photograph survives on them, signed by her.",
+   "source_ids": [
+    "H-naturalization-1"
+   ]
+  },
+  {
+   "id": "holocaust-ukmerge",
+   "title": "What happened to Ukmerge in 1941",
+   "person_ids": [
+    "rubinBolnick",
+    "idaBolnick"
+   ],
+   "branch": "bolnick",
+   "era": "1891-1950",
+   "summary": "The town behind the Wilkomirer society was destroyed in 1941.",
+   "body": "Ukmerge was a largely Jewish market town and a major center of Orthodox learning. Jews were 65 percent of its 10,862 residents in 1913. The 1923 census counted 3,885 Jews, 37 percent of the town.\n\nGermany occupied Ukmerge in late June 1941. About 200 arrested Jews were shot in the Pivonija Forest on 4 July. Jews were moved into a ghetto across the river in early August. Between 5 and 18 September, the Jews of Ukmerge and surrounding towns were shot at Pivonija. On 26 September the remaining ghetto residents, mostly the elderly, the sick, women and children, were taken there too. Postwar exhumations found 6,354 bodies. A memorial erected in 1950 did not name the Jewish victims. Across Lithuania the Germans murdered about 90 percent of the country's Jews, and Lithuanian auxiliaries took part in the shootings.\n\nRubin and Ida had left forty years earlier. No relative who stayed behind has been identified yet. The Wilkomirer society plot at Mount Zion keeps the town's name in Brooklyn.",
+   "source_ids": [
+    "H-holocaust-ukmerge-1",
+    "H-holocaust-ukmerge-2"
+   ]
+  },
+  {
+   "id": "depression-and-1942-draft",
+   "title": "From the Depression to the 1942 draft cards",
+   "person_ids": [
+    "maxBolnick",
+    "charlesBolnick",
+    "josephStone",
+    "andrewPileri",
+    "rubinBolnick",
+    "lenaBleierOr"
+   ],
+   "branch": "all",
+   "era": "1930-1942",
+   "summary": "The family's 1930s jobs and the 1942 draft cards show ordinary working lives in Brooklyn during hard years.",
+   "body": "At the Depression's peak, about one third of New York City workers were out of work. Nationally the rate reached about 25 percent by 1933. No unemployment insurance existed anywhere in the United States. Relief came from private charities and a mayor's committee funded largely by city workers' salaries. By February 1931 the city was helping 30,000 families.\n\nThe family's records show working lives through it. Joe Stone drove a taxi in 1930, ran his own candy store in February 1942 and drove a cab again in 1950. Max Bolnick was a beautician in 1940 and worked at the Emerald Beauty Shop in Manhattan in 1942. In 1940 Max and Flora lived on East 3rd Street with their ten-year-old son Charles and Flora's widowed mother Lena.\n\nDraft cards follow. Max's, Joe's and Andrew Pileri's cards are dated February 1942. The fourth registration on 27 April 1942 covered men born between 27 April 1877 and 16 February 1897, aged 45 to 64. Called the old man's draft, it inventoried skills and was not meant for military service. Rubin Bolnick, about 62, registered in it. He lived with his son's family on 48th Street in Brooklyn.",
+   "source_ids": [
+    "H-depression-and-1942-draft-1",
+    "H-depression-and-1942-draft-2"
+   ]
+  }
+ ],
  "mysteries": [
   {
    "id": "Q01",
@@ -17111,7 +17671,10 @@
     "georgPfriender1783",
     "stephanPfriender"
    ],
-   "body": "The oldest records in the tree come from Aixheim, a small Catholic village on the edge of the Swabian Jura in Württemberg. Its parish books, kept in Latin by the priest, record Pfrienders being baptized, married and buried there for more than a century.\n\nConrad Pfriender was baptized in Aixheim in November 1712. Generations of Pfrienders after him stayed in the same village and married into neighboring families. Stephan Pfriender was born there on 19 December 1854. He was the one who left."
+   "body": "The oldest records in the tree come from Aixheim, a small Catholic village on the edge of the Swabian Jura in Württemberg. Its parish books, kept in Latin by the priest, record Pfrienders being baptized, married and buried there for more than a century.\n\nConrad Pfriender was baptized in Aixheim in November 1712. Generations of Pfrienders after him stayed in the same village and married into neighboring families. Stephan Pfriender was born there on 19 December 1854. He was the one who left.",
+   "story_ids": [
+    "wurttemberg-baden-emigration"
+   ]
   },
   {
    "id": "sicily",
@@ -17131,7 +17694,10 @@
     "giuseppePileri",
     "francescaLaRosa"
    ],
-   "body": "Two Sicilian lines run through the family. The La Rosas and Indelicatos lived in Campobello di Mazara and nearby Castelvetrano, farming towns in the province of Trapani, where civil records trace them back to the 1840s. Gioacchino La Rosa was born in Campobello in 1868. His daughter Francesca was born on Via Cavour on 30 January 1909.\n\nGiuseppe Pileri came from Parco, now Altofonte, in the hills above Palermo, where he was born on 5 February 1880. He became a shoemaker and found his way north to Ravenna, where in 1906 he married Giuseppa Baroncelli and gave her two-year-old son Andrea his name."
+   "body": "Two Sicilian lines run through the family. The La Rosas and Indelicatos lived in Campobello di Mazara and nearby Castelvetrano, farming towns in the province of Trapani, where civil records trace them back to the 1840s. Gioacchino La Rosa was born in Campobello in 1868. His daughter Francesca was born on Via Cavour on 30 January 1909.\n\nGiuseppe Pileri came from Parco, now Altofonte, in the hills above Palermo, where he was born on 5 February 1880. He became a shoemaker and found his way north to Ravenna, where in 1906 he married Giuseppa Baroncelli and gave her two-year-old son Andrea his name.",
+   "story_ids": [
+    "sicily-emigration"
+   ]
   },
   {
    "id": "vilna",
@@ -17149,7 +17715,11 @@
     "rubinBolnick",
     "idaBolnick"
    ],
-   "body": "The Bolnicks came from the Jewish market towns around Vilna, then part of the Russian Empire and now Vilnius, Lithuania. A Jewish birth register from Gelvonai records a Ruvin born in March 1878. In Europe the name was written Bolnik, in Cyrillic or Hebrew letters. The extra c and k came later, in America.\n\nRubin married Chaya Gitel, later Ida, in Vilna on 21 March 1900. He was a house painter. Within nine months he was on his way to America."
+   "body": "The Bolnicks came from the Jewish market towns around Vilna, then part of the Russian Empire and now Vilnius, Lithuania. A Jewish birth register from Gelvonai records a Ruvin born in March 1878. In Europe the name was written Bolnik, in Cyrillic or Hebrew letters. The extra c and k came later, in America.\n\nRubin married Chaya Gitel, later Ida, in Vilna on 21 March 1900. He was a house painter. Within nine months he was on his way to America.",
+   "story_ids": [
+    "pale-of-settlement-vilna",
+    "names-and-spellings"
+   ]
   },
   {
    "id": "east",
@@ -17171,7 +17741,11 @@
     "hilHerman",
     "annaHerman"
    ],
-   "body": "Three more Jewish lines began farther south and west. Jacob Gross was born in Hungary in November 1868, and Lena Bleier probably came from Czeke in Zemplén county, in the far northeast of the kingdom.\n\nMax Stone, whose Hebrew name was Yaakov Mordechai, son of Shlomo Leizer, was born in Russian Poland in 1871. Chiel Herman, called Hil, was born there in 1867, and his wife Annie around the same time. All of them left as young adults in the 1880s."
+   "body": "Three more Jewish lines began farther south and west. Jacob Gross was born in Hungary in November 1868, and Lena Bleier probably came from Czeke in Zemplén county, in the far northeast of the kingdom.\n\nMax Stone, whose Hebrew name was Yaakov Mordechai, son of Shlomo Leizer, was born in Russian Poland in 1871. Chiel Herman, called Hil, was born there in 1867, and his wife Annie around the same time. All of them left as young adults in the 1880s.",
+   "story_ids": [
+    "hungary-zemplen",
+    "pogroms-may-laws-conscription"
+   ]
   },
   {
    "id": "first-crossings",
@@ -17193,7 +17767,10 @@
     "lenaBleierOr",
     "annaPfriender"
    ],
-   "body": "Stephan Pfriender was in New York by 1880, when he married Ida in Manhattan. Hil Herman arrived around 1886, Max Stone in July 1889, and Jacob Gross on 19 July 1890. Jacob married Lena in Manhattan, and the couple crossed the Atlantic more than once in their first years.\n\nAnna Holler made the crossing at three years old, sailing from Le Havre on La Normandie with her family from Grafenhausen in Baden and landing in New York on 23 February 1893. Fifteen years later she would marry Stephan's son."
+   "body": "Stephan Pfriender was in New York by 1880, when he married Ida in Manhattan. Hil Herman arrived around 1886, Max Stone in July 1889, and Jacob Gross on 19 July 1890. Jacob married Lena in Manhattan, and the couple crossed the Atlantic more than once in their first years.\n\nAnna Holler made the crossing at three years old, sailing from Le Havre on La Normandie with her family from Grafenhausen in Baden and landing in New York on 23 February 1893. Fifteen years later she would marry Stephan's son.",
+   "story_ids": [
+    "castle-garden-and-ellis-island"
+   ]
   },
   {
    "id": "bakery",
@@ -17213,7 +17790,10 @@
     "hilHerman",
     "maxStone"
    ],
-   "body": "Stephan Pfriender made his living as a baker in Brooklyn. The 1897 city directory lists him at 560 Third Avenue. The shop stayed a bakery for years after, under other owners. His son Joseph, born in 1887, became a machinist.\n\nThe Jewish families were settling in Brooklyn too. Hil Herman went from cloak maker on the Lower East Side to a clothing store in Williamsburg. Max Stone married Annie Cohn in Brooklyn in 1895 and spent his working life waiting tables."
+   "body": "Stephan Pfriender made his living as a baker in Brooklyn. The 1897 city directory lists him at 560 Third Avenue. The shop stayed a bakery for years after, under other owners. His son Joseph, born in 1887, became a machinist.\n\nThe Jewish families were settling in Brooklyn too. Hil Herman went from cloak maker on the Lower East Side to a clothing store in Williamsburg. Max Stone married Annie Cohn in Brooklyn in 1895 and spent his working life waiting tables.",
+   "story_ids": [
+    "german-brooklyn-and-queens"
+   ]
   },
   {
    "id": "rubin-ida",
@@ -17234,7 +17814,11 @@
     "florenceFloraGross",
     "roseHerman"
    ],
-   "body": "Rubin Bolnick sailed from Bremen and reached New York on 4 December 1900. Ida followed ten months later on the Rijndam from Rotterdam, arriving on 21 October 1901 to join her husband. They settled on the Lower East Side, one of the most crowded neighborhoods on earth, and Rubin became a citizen in 1906.\n\nThree grandparents of the next generation were born within a mile of each other there: Rose Herman on Stanton Street in 1899, Max Bolnick at 53 Rutgers Street in 1902, and Flora Gross on East 11th Street in 1904."
+   "body": "Rubin Bolnick sailed from Bremen and reached New York on 4 December 1900. Ida followed ten months later on the Rijndam from Rotterdam, arriving on 21 October 1901 to join her husband. They settled on the Lower East Side, one of the most crowded neighborhoods on earth, and Rubin became a citizen in 1906.\n\nThree grandparents of the next generation were born within a mile of each other there: Rose Herman on Stanton Street in 1899, Max Bolnick at 53 Rutgers Street in 1902, and Flora Gross on East 11th Street in 1904.",
+   "story_ids": [
+    "lower-east-side-to-brooklyn",
+    "naturalization"
+   ]
   },
   {
    "id": "hard-years",
@@ -17257,7 +17841,11 @@
     "jacobGross",
     "hilHerman"
    ],
-   "body": "Joseph Pfriender married Anna Holler at St. Leonard's in Brooklyn in November 1908. Their son Andrew was born on Troutman Street the next spring.\n\nThe decade was hard on the families. William Bering, a wagon driver, died of tuberculosis on Stanhope Street in June 1910, when his daughter Genevieve was thirteen months old. Jacob Gross died in 1917, at 48, of pneumonia after years of lead poisoning from polishing metal. Hil Herman died in October 1919, leaving Annie to run the household on Siegel Street."
+   "body": "Joseph Pfriender married Anna Holler at St. Leonard's in Brooklyn in November 1908. Their son Andrew was born on Troutman Street the next spring.\n\nThe decade was hard on the families. William Bering, a wagon driver, died of tuberculosis on Stanhope Street in June 1910, when his daughter Genevieve was thirteen months old. Jacob Gross died in 1917, at 48, of pneumonia after years of lead poisoning from polishing metal. Hil Herman died in October 1919, leaving Annie to run the household on Siegel Street.",
+   "story_ids": [
+    "lead-poisoning-jacob-gross",
+    "wwi-draft-and-1918-influenza"
+   ]
   },
   {
    "id": "sicily-to-ny",
@@ -17279,7 +17867,10 @@
     "giuseppePileri",
     "giuseppinaPileri"
    ],
-   "body": "Francesca La Rosa was five when she sailed from Palermo with her parents on the Hamburg, arriving in New York on 13 May 1914, weeks before war broke out in Europe.\n\nThe Pileris waited until the war was over. Andrew, seventeen, crossed alone on the Argentina and landed in New York on 24 January 1921. His stepfather Giuseppe followed through Philadelphia in February, and his mother that July."
+   "body": "Francesca La Rosa was five when she sailed from Palermo with her parents on the Hamburg, arriving in New York on 13 May 1914, weeks before war broke out in Europe.\n\nThe Pileris waited until the war was over. Andrew, seventeen, crossed alone on the Argentina and landed in New York on 24 January 1921. His stepfather Giuseppe followed through Philadelphia in February, and his mother that July.",
+   "story_ids": [
+    "emigrant-ports-and-ships"
+   ]
   },
   {
    "id": "weddings",
@@ -17303,7 +17894,8 @@
     "andrewPileri",
     "francescaLaRosa"
    ],
-   "body": "In the late 1920s the children of the immigrants married. Joe Stone, a driver, married Rose Herman in Brooklyn in January 1927. Andrew Pfriender and Genevieve Reissman married at Holy Child Jesus in Richmond Hill in February 1928, both eighteen. The society paper noted her duchess lace veil, the calla lilies, and a honeymoon in the South.\n\nMax Bolnick married Flora Gross at the Hotel St. George in Brooklyn that June. Andrew Pileri married Francesca La Rosa, and their daughter Nina was born on Francesca's 21st birthday, 30 January 1930."
+   "body": "In the late 1920s the children of the immigrants married. Joe Stone, a driver, married Rose Herman in Brooklyn in January 1927. Andrew Pfriender and Genevieve Reissman married at Holy Child Jesus in Richmond Hill in February 1928, both eighteen. The society paper noted her duchess lace veil, the calla lilies, and a honeymoon in the South.\n\nMax Bolnick married Flora Gross at the Hotel St. George in Brooklyn that June. Andrew Pileri married Francesca La Rosa, and their daughter Nina was born on Francesca's 21st birthday, 30 January 1930.",
+   "story_ids": []
   },
   {
    "id": "depression-war",
@@ -17326,7 +17918,11 @@
     "johnAPfriender",
     "charlesBolnick"
    ],
-   "body": "The census of 1940 finds the families scattered across Brooklyn and Queens: Max Bolnick a beautician on East 3rd Street, Joe Stone renting on Warwick Street, the Pfrienders three generations under one roof on 66th Drive in Middle Village.\n\nIn 1942 the government registered nearly every man from 20 to 64 for the draft. The cards survive for Max, for his father Rubin at about 62, for Joe Stone, who now ran a candy store, and for Andrew Pileri, who made chandeliers for the Globe Lighting Company."
+   "body": "The census of 1940 finds the families scattered across Brooklyn and Queens: Max Bolnick a beautician on East 3rd Street, Joe Stone renting on Warwick Street, the Pfrienders three generations under one roof on 66th Drive in Middle Village.\n\nIn 1942 the government registered nearly every man from 20 to 64 for the draft. The cards survive for Max, for his father Rubin at about 62, for Joe Stone, who now ran a candy store, and for Andrew Pileri, who made chandeliers for the Globe Lighting Company.",
+   "story_ids": [
+    "depression-and-1942-draft",
+    "holocaust-ukmerge"
+   ]
   },
   {
    "id": "converge",
@@ -17346,13 +17942,16 @@
     "andrewNPfriender",
     "francescaLaRosa"
    ],
-   "body": "By 1950 the four branches were a few miles apart. John Pfriender, 21 and a commercial artist, lived on 79th Place in Middle Village. Nina Pileri lived a few blocks away with her mother on 82nd Street. They married that spring. John later served in the Army in Korea.\n\nCharles Bolnick married Beverly Stone, whose family lived on Avenue P. The Bolnick, Gross, Stone and Herman lines had joined. From these two marriages came the family that leads to today."
+   "body": "By 1950 the four branches were a few miles apart. John Pfriender, 21 and a commercial artist, lived on 79th Place in Middle Village. Nina Pileri lived a few blocks away with her mother on 82nd Street. They married that spring. John later served in the Army in Korea.\n\nCharles Bolnick married Beverly Stone, whose family lived on Avenue P. The Bolnick, Gross, Stone and Herman lines had joined. From these two marriages came the family that leads to today.",
+   "story_ids": [
+    "landsmanshaftn-wilkomirer-society"
+   ]
   }
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 186,
-  "total_stories": 0,
+  "total_sources": 219,
+  "total_stories": 16,
   "total_mysteries": 9
  }
 }

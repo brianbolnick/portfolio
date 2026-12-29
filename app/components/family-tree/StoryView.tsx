@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { extractYear, getBranchPalette, initialsOf } from "./helpers";
 import { normalizeTown, projectMiller } from "./MigrationMap";
 import { RecordThumb, RecordViewer } from "./RecordViewer";
-import type { FamilyDataset, FactEvent, JourneyScene, MediaItem, Person, RecordImage, WorldPathsData } from "./types";
+import type { FamilyDataset, FactEvent, MediaItem, Person, RecordImage, Story, WorldPathsData } from "./types";
 
 interface StoryViewProps {
   data: FamilyDataset;
@@ -106,6 +106,15 @@ export function StoryView({
     return () => root.removeEventListener("scroll", onScroll);
   }, [scenes.length]);
 
+  const lastSceneOf = useMemo(() => {
+    const m = new Map<string, string>();
+    for (const sc of scenes) for (const id of sc.person_ids) m.set(id, sc.id);
+    return m;
+  }, [scenes]);
+
+  const storyById = useMemo(() => new Map<string, Story>((data.stories || []).map((st) => [st.id, st])), [data.stories]);
+  const [openStory, setOpenStory] = useState<string | null>(null);
+
   const sceneData = useMemo(
     () =>
       scenes.map((sc) => {
@@ -143,12 +152,17 @@ export function StoryView({
             }
           }
           for (const m of p.media || []) {
-            if (m.type !== "record" && !photos.some((x) => x.file === m.file)) photos.push(m);
+            if (m.type === "record" || photos.some((x) => x.file === m.file)) continue;
+            const ym = `${m.caption || ""} ${m.title || ""}`.match(/\b(1[6-9]\d\d|20[0-2]\d)\b/);
+            const yr = ym ? Number(ym[1]) : null;
+            const fits = yr != null ? yr >= y0 - 2 && yr <= y1 + 2 : lastSceneOf.get(p.id) === sc.id;
+            if (fits) photos.push(m);
           }
         }
-        return { scene: sc, people, points: Array.from(points.values()), lines, records: records.slice(0, 6), photos: photos.slice(0, 4) };
+        const history = (sc.story_ids || []).map((id) => storyById.get(id)).filter((st): st is Story => Boolean(st));
+        return { scene: sc, people, points: Array.from(points.values()), lines, records: records.slice(0, 6), photos: photos.slice(0, 4), history };
       }),
-    [scenes, data.people, data.sources]
+    [scenes, data.people, data.sources, lastSceneOf, storyById]
   );
 
   const current = sceneData[active];
@@ -170,7 +184,7 @@ export function StoryView({
         <div className="mx-auto max-w-[560px] px-6 pb-[50vh] pt-24 sm:px-10">
           <p className="text-[11px] font-medium uppercase tracking-[0.08em] text-[#7A756C]">The family story</p>
           <h1 className="mt-2 font-serif text-4xl font-semibold leading-tight text-[#1D1C1A]">From four corners of Europe to New York</h1>
-          {sceneData.map(({ scene, people, records, photos }, i) => (
+          {sceneData.map(({ scene, people, records, photos, history }, i) => (
             <section
               key={scene.id}
               ref={(el) => {
@@ -187,6 +201,55 @@ export function StoryView({
                   <p key={j}>{para}</p>
                 ))}
               </div>
+
+              {history.length > 0 && (
+                <div className="mt-6 space-y-2">
+                  {history.map((st) => {
+                    const open = openStory === st.id;
+                    return (
+                      <div key={st.id} className="rounded-xl border border-black/[0.08] bg-white">
+                        <button
+                          onClick={() => setOpenStory(open ? null : st.id)}
+                          className="flex w-full items-start justify-between gap-3 px-4 py-3 text-left"
+                          aria-expanded={open}
+                        >
+                          <span>
+                            <span className="block text-[11px] font-medium uppercase tracking-[0.06em] text-[#8B6848]">History</span>
+                            <span className="mt-0.5 block font-serif text-[17px] font-semibold leading-snug text-[#1D1C1A]">{st.title}</span>
+                            {!open && st.summary && <span className="mt-1 block text-[13px] leading-snug text-[#5A564F]">{st.summary}</span>}
+                          </span>
+                          <span className="mt-1 text-lg leading-none text-[#7A756C]">{open ? "\u2212" : "+"}</span>
+                        </button>
+                        {open && (
+                          <div className="border-t border-black/[0.06] px-4 pb-4 pt-3">
+                            <div className="space-y-3 text-[14.5px] leading-[1.7] text-[#2B2926]">
+                              {st.body.split("\n\n").map((para, j) => (
+                                <p key={j}>{para}</p>
+                              ))}
+                            </div>
+                            {st.source_ids.length > 0 && (
+                              <ul className="mt-3 space-y-1 text-[12px] text-[#6B675E]">
+                                {st.source_ids.map((sid) => {
+                                  const src = data.sources[sid];
+                                  if (!src) return null;
+                                  return (
+                                    <li key={sid}>
+                                      <a href={src.url} target="_blank" rel="noreferrer" className="underline decoration-black/20 underline-offset-2 hover:text-[#1D1C1A]">
+                                        {src.title}
+                                      </a>
+                                      {src.repository ? `, ${src.repository}` : ""}
+                                    </li>
+                                  );
+                                })}
+                              </ul>
+                            )}
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
+              )}
 
               {photos.length > 0 && (
                 <div className="mt-6 grid grid-cols-2 gap-3">
