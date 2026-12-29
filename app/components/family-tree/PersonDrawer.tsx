@@ -92,7 +92,7 @@ export function PersonDrawer({
   const journey = useMemo(() => {
     if (person.living) return [];
     const pts: Array<{ town: string; year: number | null; label: string }> = [];
-    const town = (pl: string) => pl.split(",")[0].replace(/\(.*\)/, "").trim();
+    const town = (pl: string) => pl.replace(/\([^)]*\)?/g, "").split(",")[0].trim();
     if (person.birth?.place) pts.push({ town: town(person.birth.place), year: extractYear(person.birth.date), label: "Born" });
     const res = [...(person.residences || [])]
       .filter((r) => r.place && r.kind !== "record")
