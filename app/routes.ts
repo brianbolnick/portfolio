@@ -19,6 +19,7 @@ export default [
   route("thoughts/:slug", "routes/thoughts.$slug.tsx"),
   route("agy/tree", "routes/agy.tree.tsx"),
   route("family/tree", "routes/family.tree.tsx"),
+  route("family/comments", "routes/family.comments.ts"),
 
   // Admin routes
   route("admin/login", "routes/admin.login.tsx"),
@@ -28,5 +29,6 @@ export default [
     route("articles", "routes/admin.articles.tsx"),
     route("articles/new", "routes/admin.articles.new.tsx"),
     route("articles/:id", "routes/admin.articles.$id.tsx"),
+    route("comments", "routes/admin.comments.tsx"),
   ]),
 ] satisfies RouteConfig;

@@ -10,6 +10,7 @@ import {
 } from "./helpers";
 import { ChevronDown, ChevronRight, ExternalLink, FileText, GitBranch, X } from "./icons";
 import type { Confidence, FamilyDataset, MediaItem, ParentLink, Person, RecordImage } from "./types";
+import { FamilyComments } from "./FamilyComments";
 import { PlacesLived } from "./PlacesLived";
 import { RecordThumb, RecordViewer } from "./RecordViewer";
 
@@ -772,6 +773,7 @@ export function PersonDrawer({
                 {c.status === "open" && c.settle && <p className="mt-1.5 text-[#5C584F]">Would settle it: {c.settle}</p>}
               </div>
             ))}
+            {!person.living && <FamilyComments personId={person.id} personName={person.name} />}
             {person.living && <p className="text-[#7A756C]">No public notes for living relatives.</p>}
           </div>
         )}

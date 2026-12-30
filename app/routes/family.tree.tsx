@@ -56,6 +56,12 @@ export default function FamilyTreeRoute() {
   const [placeJumpTarget, setPlaceJumpTarget] = useState<string | null>(null);
 
   useEffect(() => {
+    if (!data) return;
+    const id = new URLSearchParams(window.location.search).get("person");
+    if (id && data.people[id]) setSelectedId(id);
+  }, [data]);
+
+  useEffect(() => {
     fetch("/family-tree/data/family-data.json")
       .then((r) => r.json())
       .then((d: FamilyDataset) => setData(d));

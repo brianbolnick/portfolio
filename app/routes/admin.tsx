@@ -10,6 +10,7 @@ export async function loader({ request }: Route.LoaderArgs) {
 
 const navItems = [
   { label: "Articles", href: "/admin/articles" },
+  { label: "Family comments", href: "/admin/comments" },
 ];
 
 export default function AdminLayout() {
