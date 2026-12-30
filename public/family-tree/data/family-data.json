@@ -2211,10 +2211,21 @@
     "kind": "birth",
     "confidence": "probable"
    },
-   "death": null,
+   "death": {
+    "date": "30 Jul 1958",
+    "place": "buried St. John Cemetery, Middle Village, Queens, New York",
+    "lat": 40.72,
+    "lng": -73.84,
+    "sources": [
+     "S270"
+    ],
+    "notes": null,
+    "kind": "death",
+    "confidence": "probable"
+   },
    "burial": null,
    "occupation": null,
-   "biography": "Domenica Indelicato was born in Campobello di Mazara around 1875 to 1879. She married Gioacchino La Rosa in 1899 and came to New York with him and their daughter in 1914. In 1950, aged 71, she lived with her daughter Frances in Middle Village.\n\nDomenica was the family's healer and its anchor. Left to raise her daughters alone, she is remembered as a very strong woman. When her granddaughter was badly stung by bees, she covered the stings with honey, and she knew other herbal remedies. Neighbours came to her to lift the evil eye: she held a bowl of olive oil over the person's head and said prayers.\n\nShe made omelettes for the family and her own pasta, mixing eggs and flour, laying a big board on the mattress under a sheet and rolling the dough out on it.",
+   "biography": "Domenica Indelicato was born in Campobello di Mazara around 1875 to 1879. She married Gioacchino La Rosa in 1899 and came to New York with him and their daughter in 1914. In 1930 she lived in Brooklyn with her youngest, Anna, and in 1950, aged 71, with her daughter Frances in Middle Village. She died in July 1958 and is buried in St. John Cemetery, Middle Village.\n\nDomenica was the family's healer and its anchor. Left to raise her daughters alone, she is remembered as a very strong woman. When her granddaughter was badly stung by bees, she covered the stings with honey, and she knew other herbal remedies. Neighbours came to her to lift the evil eye: she held a bowl of olive oil over the person's head and said prayers.\n\nShe made omelettes for the family and her own pasta, mixing eggs and flour, laying a big board on the mattress under a sheet and rolling the dough out on it.",
    "notes": "",
    "leads": [
     "Her brother Angelo was waiting for them in Brooklyn (per a second reading's reading of the manifest)."
@@ -2355,6 +2366,42 @@
      "notes": null,
      "kind": "immigration",
      "confidence": "proven"
+    },
+    {
+     "date": "24 Jun 1923",
+     "place": "New York (SS Providence from Palermo)",
+     "lat": 38.12,
+     "lng": 13.36,
+     "sources": [
+      "S267"
+     ],
+     "notes": null,
+     "kind": "immigration",
+     "confidence": "probable"
+    },
+    {
+     "date": "31 Jul 1925",
+     "place": "Brooklyn, New York",
+     "lat": 40.65,
+     "lng": -73.95,
+     "sources": [
+      "S263"
+     ],
+     "notes": null,
+     "kind": "naturalization",
+     "confidence": "probable"
+    },
+    {
+     "date": "1932",
+     "place": "New York (SS Conte di Savoia)",
+     "lat": 40.71,
+     "lng": -74.0,
+     "sources": [
+      "S268"
+     ],
+     "notes": null,
+     "kind": "immigration",
+     "confidence": "lead"
     }
    ],
    "living": false,
@@ -2377,13 +2424,14 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "Gioacchino La Rosa was born in Campobello di Mazara in western Sicily on 6 July 1868. He married Domenica Indelicato there in 1899, and their daughter Francesca was born in 1909. In May 1914 the family sailed from Palermo on the Hamburg to join relatives in Brooklyn.\n\nFamily memory says Gioacchino returned to Italy late in life and died there, and that his daughter Jenny was the one who travelled to see him at the end.",
+   "biography": "Gioacchino La Rosa was born in Campobello di Mazara in western Sicily on 6 July 1868. He married Domenica Indelicato there in 1899, and their daughter Francesca was born in 1909. In May 1914 the family sailed from Palermo on the Hamburg to join relatives in Brooklyn.\n\nHe and Domenica had at least five children: Maria (1900), Giovanni (1903), Giovanna (1905), Francesca (1909), all born in Campobello, and Anna, born in Brooklyn in 1916. Only Francesca sailed with her parents in 1914.\n\nHe kept crossing the Atlantic. In June 1923 he came back to New York from Campobello on the Providence, became an American citizen in Brooklyn in July 1925, and arrived again on the Conte di Savoia in 1932, aged 64. By 1930 Domenica was telling the census taker she was a widow. Family memory says he went back to Italy for good and died there, and that Jenny was the daughter who travelled to see him at the end.",
    "notes": "",
    "leads": [
     "Find his departure from New York and his death record in Campobello di Mazara (Antenati); family says he went back to Italy and died there.",
     "Some of his daughters were half-sisters of Francesca (family memory): an earlier or later marriage to check.",
-    "A daughter named Jenny (Giovanna or Vincenza?) visited him before he died.",
-    "Daughter Jenny and her husband Willie owned an Italian bakery (family memory): search censuses for a baker William/Guglielmo with wife Jennie, likely Brooklyn or Queens."
+    "Jenny is Giovanna (b. 25 Oct 1905), who married Vito 'Vilhi' Bica in Brooklyn on 20 Sep 1925; the family says Jenny and Willie owned an Italian bakery.",
+    "Death not found: look in Campobello di Mazara deaths after 1932 (Antenati), and for an outbound sailing after 1932.",
+    "The 1914 arrival lists only Francesca with her parents: when did Maria, Giovanni and Giovanna come over? One of the girls was nearly turned back for an eye infection (family memory)."
    ]
   },
   "josephStone": {
@@ -14853,6 +14901,34 @@
    "citation": "1900 US census, Brooklyn Ward 18, ED 278, sheet 6, 217 Devoe St: Stephan Pfriender household (FamilySearch, image 229)",
    "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6P94-9R2"
   },
+  "S263": {
+   "id": "S263",
+   "title": "US District Court naturalization, Brooklyn, 31 Jul 1925: Gioacchino La Rosa, b. 6 Jul 1868 Campobello, wife Domenica (cert. 96498)",
+   "type": "naturalization",
+   "citation": "US District Court naturalization, Brooklyn, 31 Jul 1925: Gioacchino La Rosa, b. 6 Jul 1868 Campobello, wife Domenica (cert. 96498)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6BMX-LPJS"
+  },
+  "S267": {
+   "id": "S267",
+   "title": "Ellis Island arrival, 24 Jun 1923, SS Providence from Palermo: Gioacchino La Rosa, 55, married, residence Campobello; wife Domenoca Indelicato",
+   "type": "passenger_list",
+   "citation": "Ellis Island arrival, 24 Jun 1923, SS Providence from Palermo: Gioacchino La Rosa, 55, married, residence Campobello; wife Domenoca Indelicato",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:JNJM-N3V"
+  },
+  "S268": {
+   "id": "S268",
+   "title": "New York arrival 1932, SS Conte di Savoia: Gioacchino La Rosa, 64",
+   "type": "passenger_list",
+   "citation": "New York arrival 1932, SS Conte di Savoia: Gioacchino La Rosa, 64",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:24JY-6TS"
+  },
+  "S270": {
+   "id": "S270",
+   "title": "Find a Grave memorial 164943846: Domenica Indelicato La Rosa, d. 30 Jul 1958 (may be burial date), St. John Cemetery, Middle Village, Queens, Sec 48 Row H Grave 118",
+   "type": "grave_index",
+   "citation": "Find a Grave memorial 164943846: Domenica Indelicato La Rosa, d. 30 Jul 1958 (may be burial date), St. John Cemetery, Middle Village, Queens, Sec 48 Row H Grave 118",
+   "url": "https://www.findagrave.com/memorial/164943846"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -17791,6 +17867,13 @@
         "S41"
        ],
        "confidence": "proven"
+      },
+      {
+       "text": "Naturalized on 31 Jul 1925 in Brooklyn, New York.",
+       "sources": [
+        "S263"
+       ],
+       "confidence": "probable"
       }
      ]
     },
@@ -17811,6 +17894,13 @@
         "S41"
        ],
        "confidence": "proven"
+      },
+      {
+       "text": "Died on 30 Jul 1958 in buried St. John Cemetery, Middle Village, Queens, New York.",
+       "sources": [
+        "S270"
+       ],
+       "confidence": "probable"
       }
      ]
     },
@@ -18170,7 +18260,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 236,
+  "total_sources": 240,
   "total_stories": 16,
   "total_mysteries": 9
  }
