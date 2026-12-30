@@ -1857,6 +1857,33 @@
      "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
      "type": "story",
      "confidence": "lead"
+    },
+    {
+     "file": "/family-tree/media/larosa-studio-wedding-group-1940s.jpg",
+     "caption": "Peter, Domenica and Frances, 1940s",
+     "title": "Peter, Domenica and Frances, 1940s",
+     "story": "Peter La Rosa, Frances's mother Domenica, and Frances, all wearing corsages, most likely on the day Frances and Peter married in the 1940s.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/larosa-snapshot-three-women-1940s.jpg",
+     "caption": "Jenny, Nina and Frances, 1940s",
+     "title": "Jenny, Nina and Frances, 1940s",
+     "story": "The family names these three as Frances's sister Jenny on the left, Frances's daughter Nina in the middle, and probably Frances herself on the right.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/larosa-snapshot-doorway-1940s.jpg",
+     "caption": "At a Brooklyn door, 1940s",
+     "title": "At a Brooklyn door, 1940s",
+     "story": "A young woman at the door of number 77, with a Renken's milk crate on the step; Renken's was a Brooklyn dairy. From the La Rosa family's snapshots; not yet identified.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "lead"
     }
    ],
    "residences": [
@@ -2276,6 +2303,33 @@
      "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
      "type": "story",
      "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/larosa-studio-wedding-group-1940s.jpg",
+     "caption": "Peter, Domenica and Frances, 1940s",
+     "title": "Peter, Domenica and Frances, 1940s",
+     "story": "Peter La Rosa, Frances's mother Domenica, and Frances, all wearing corsages, most likely on the day Frances and Peter married in the 1940s.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/larosa-snapshot-cake-1940s.jpg",
+     "caption": "Domenica at a birthday, 1940s",
+     "title": "Domenica at a birthday, 1940s",
+     "story": "Domenica, on the right, watches a young woman blow out the candles. The family identified Domenica; the young woman is not yet named.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/larosa-snapshot-stoop-1940s.jpg",
+     "caption": "On a Brooklyn stoop, 1940s",
+     "title": "On a Brooklyn stoop, 1940s",
+     "story": "Five women in winter coats on a stoop, from the La Rosa family's snapshots. The older woman on the right may be Domenica; nobody has named the group yet.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "lead"
     }
    ],
    "residences": [
