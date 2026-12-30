@@ -1,0 +1,453 @@
+.atlas {
+  --ink: #203a37;
+  --line: #d9dfd8;
+  --paper: #fafaf6;
+  color: var(--ink);
+  background: var(--paper);
+  min-height: 100dvh;
+  font:
+    15px/1.58 Inter,
+    sans-serif;
+}
+.atlas :is(h1, h2, h3, .atlasBrand) {
+  font:
+    normal 36px/1.06 Georgia,
+    serif;
+  letter-spacing: -0.035em;
+}
+.atlas button,
+.atlas a {
+  cursor: pointer;
+}
+.atlas :focus-visible {
+  outline: 3px solid #477fce;
+  outline-offset: 2px;
+}
+.atlas :is(.atlasBar, nav, .zoomDock) {
+  display: flex;
+  align-items: center;
+  position: fixed;
+  z-index: 3;
+  gap: 4px;
+}
+.atlas .atlasBar {
+  top: 22px;
+  left: 26px;
+  right: 26px;
+  pointer-events: none;
+  gap: 12px;
+}
+.atlas .atlasBar > * {
+  pointer-events: auto;
+}
+.atlas :is(nav, .zoomDock, .atlasBar > a, .atlasBar button, .fanLegend) {
+  border: 1px solid #2337361f;
+  border-radius: 30px;
+  background: #ffffffef;
+  box-shadow: 0 3px 15px #132f2a0d;
+  padding: 5px;
+  font:
+    500 14px/1.2 Inter,
+    sans-serif;
+}
+.atlas .atlasBar .atlasBrand {
+  font:
+    italic 24px/1.2 Georgia,
+    serif;
+  padding: 7px 20px;
+}
+.atlas .atlasBar span {
+  margin-right: auto;
+  color: #3e5752;
+  font-size: 13px;
+  background: #fafaf6db;
+  padding: 4px 9px;
+  border-radius: 20px;
+}
+.atlas .atlasBar a,
+.atlas .atlasBar button,
+.atlas nav a,
+.atlas .zoomDock button {
+  padding: 11px 16px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.atlas nav {
+  bottom: 24px;
+  left: 26px;
+}
+.atlas .zoomDock {
+  bottom: 24px;
+  right: 26px;
+}
+.atlas .zoomDock button {
+  padding: 11px;
+}
+.atlas nav a[aria-current],
+.atlas .primaryAction {
+  background: var(--ink);
+  color: white;
+}
+.atlas :is(nav a:not([aria-current]), button, .rosterRow, .atlasBar a):hover {
+  background: #e2ebe6;
+}
+.atlas .fanStage {
+  position: fixed;
+  inset: 0;
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+  overflow: hidden;
+}
+.atlas .fanStage:active {
+  cursor: grabbing;
+}
+.atlas .fanField {
+  font-family: Georgia, serif;
+}
+.atlas .fanField a:focus-visible path:first-of-type {
+  stroke: #3066aa;
+  stroke-width: 4;
+}
+.atlas .fanLegend {
+  position: fixed;
+  bottom: 88px;
+  right: 26px;
+  font-size: 12px;
+  padding: 7px 12px;
+  pointer-events: none;
+}
+.atlas dialog {
+  position: fixed;
+  inset: 12px 12px 12px auto;
+  width: min(435px, 96vw);
+  max-width: none;
+  max-height: none;
+  height: calc(100dvh - 24px);
+  margin: 0;
+  border-radius: 20px;
+  background: #fffffb;
+  color: inherit;
+  box-shadow: 0 10px 40px #18282218;
+  overscroll-behavior: contain;
+}
+.atlas dialog::backdrop {
+  background: #13272126;
+}
+.atlas .sheetContents {
+  padding: 30px;
+  min-height: 100%;
+}
+.atlas .dismiss {
+  position: sticky;
+  float: right;
+  top: 0;
+  width: 36px;
+  height: 36px;
+  font-size: 25px;
+  line-height: 1;
+  background: #edf0eb;
+  border-radius: 50%;
+}
+.atlas small {
+  font:
+    500 12px/1.4 Inter,
+    sans-serif;
+  color: #536966;
+}
+.atlas dialog h2 {
+  clear: both;
+  margin: 18px 0;
+}
+.atlas dialog h3 {
+  font-size: 24px;
+  margin: 26px 0 10px;
+}
+.atlas dialog p {
+  margin: 12px 0;
+}
+.atlas .primaryAction {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 32px;
+}
+.atlas .flag {
+  color: #86441d;
+}
+.atlas .rosterRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+.atlas .rosterRow span {
+  color: #55645c;
+  font-size: 13px;
+  text-align: right;
+}
+.atlas .library {
+  width: min(92%, 1090px);
+  margin: auto;
+  padding: 130px 0;
+}
+.atlas h1 {
+  text-align: center;
+  font-size: clamp(42px, 6vw, 76px);
+  margin-bottom: 30px;
+}
+.atlas input {
+  display: block;
+  padding: 12px 20px;
+  border: 1px solid #9caea7;
+  border-radius: 28px;
+  font-size: 16px;
+  width: min(100%, 470px);
+  margin: 10px auto;
+}
+.atlas .library > p {
+  text-align: center;
+  margin: 16px 0 38px;
+}
+.atlas .shelves {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(235px, 100%), 1fr));
+  gap: 16px;
+}
+.atlas .shelves a {
+  padding: 18px;
+  background: #f1eee3;
+  display: flex;
+  flex-direction: column;
+  border-top: 3px solid #c5bc98;
+  min-height: 200px;
+}
+.atlas .shelves a:nth-child(3n) {
+  background: #e9efeb;
+  border-color: #89a396;
+}
+.atlas .shelves span {
+  font-size: 12px;
+  margin-top: auto;
+  overflow-wrap: anywhere;
+}
+.atlas .library a:hover h2,
+.atlas .chronicle a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.atlas .library h2 {
+  font-size: 25px;
+  margin: 12px 0 26px;
+}
+.atlas .chronology {
+  max-width: 800px;
+}
+.atlas .chronology > a {
+  display: grid;
+  grid-template-columns: 24% 1fr;
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+}
+.atlas time {
+  font:
+    clamp(24px, 4vw, 46px) Georgia,
+    serif;
+}
+.atlas .chronicle {
+  max-width: 670px;
+}
+.atlas .chronicle h2 {
+  text-align: center;
+  font-size: 38px;
+  border-bottom: 1px solid var(--line);
+  padding: 24px;
+  margin-top: 50px;
+}
+.atlas .chronicle .storyPhoto {
+  display: block;
+  margin-top: 14px;
+  line-height: 1.5;
+}
+.atlas .chronicle p {
+  font:
+    21px/1.7 Georgia,
+    serif;
+  margin: 16px 0;
+}
+.atlas article {
+  margin: 42px 0;
+}
+.atlas .geo {
+  height: 100dvh;
+  display: grid;
+  place-items: center;
+  background: #d8e9e9;
+  overflow: auto;
+}
+.atlas .ocean {
+  position: relative;
+  width: max(740px, 100vw);
+  aspect-ratio: 2;
+  background: url("/codex-atlantic.svg") center/100% 100%;
+}
+.atlas .ocean a {
+  position: absolute;
+  transform: translate(-50%, -19px);
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 600;
+  text-shadow: 0 0 5px white;
+}
+.atlas .ocean b {
+  display: grid;
+  place-items: center;
+  margin: auto;
+  background: #173b36;
+  color: white;
+  border: 2px solid white;
+  width: 38px;
+  height: 38px;
+  text-shadow: none;
+  border-radius: 50%;
+}
+.atlas .ocean a:hover b {
+  background: #836134;
+}
+.atlas .geo p {
+  position: fixed;
+  right: 16px;
+  bottom: 18px;
+  font-size: 12px;
+  background: #ffffffc9;
+  padding: 4px 10px;
+}
+@media (max-width: 740px) {
+  .atlas .atlasBar {
+    left: 10px;
+    right: 10px;
+    top: 12px;
+    gap: 5px;
+  }
+  .atlas .atlasBar .atlasBrand {
+    font-size: 19px;
+    margin-right: auto;
+  }
+  .atlas .atlasBar span {
+    display: none;
+  }
+  .atlas .atlasBar a,
+  .atlas .atlasBar button,
+  .atlas .atlasBar .atlasBrand {
+    padding: 10px;
+  }
+  .atlas nav {
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 14px;
+    gap: 0;
+  }
+  .atlas nav a {
+    padding: 10px 2vw;
+    font-size: clamp(11px, 3.1vw, 14px);
+  }
+  .atlas .zoomDock {
+    bottom: 72px;
+    right: 12px;
+    font-size: 12px;
+    gap: 0;
+  }
+  .atlas .fanLegend {
+    bottom: 127px;
+    right: 12px;
+    font-size: 11px;
+  }
+  .atlas dialog {
+    inset: auto 0 0;
+    width: 100%;
+    height: 56dvh;
+    border-radius: 20px 20px 0 0;
+  }
+  .atlas .sheetContents {
+    padding: 18px 22px;
+  }
+  .atlas dialog h2 {
+    font-size: 29px;
+  }
+  .atlas .geo p {
+    bottom: 80px;
+    left: 16px;
+    text-align: center;
+  }
+  .atlas .library {
+    padding-top: 100px;
+  }
+}
+@media (max-width: 1100px) {
+  .atlas .geo p {
+    bottom: 80px;
+  }
+}
+.atlas .placeList {
+  display: none;
+}
+.atlas .plainLink {
+  position: fixed;
+  top: 70px;
+  left: 5%;
+  z-index: 5;
+  padding: 14px;
+  background: white;
+}
+.atlas .fanField text {
+  user-select: none;
+}
+.atlas .atlasBar button,
+.atlas .atlasBar > a {
+  white-space: nowrap;
+}
+.atlas .geo .ocean {
+  width: min(100vw, 170dvh);
+}
+@media (max-width: 740px) {
+  .atlas .geo {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    height: auto;
+    min-height: 100dvh;
+    padding: 90px 0 120px;
+  }
+  .atlas .geo .ocean {
+    width: 100%;
+    flex-shrink: 0;
+  }
+  .atlas .ocean a {
+    font-size: 10px;
+    transform: translate(-50%, -12px);
+  }
+  .atlas .ocean b {
+    width: 24px;
+    height: 24px;
+    border-width: 1px;
+  }
+  .atlas .placeList {
+    display: block;
+    margin: 36px 18px 0;
+    padding: 0 15px;
+    background: #ffffffdb;
+    border-radius: 16px;
+  }
+  .atlas .placeList a:last-child {
+    border: 0;
+  }
+  .atlas .geo p {
+    position: static;
+    margin: 18px;
+    background: transparent;
+  }
+}

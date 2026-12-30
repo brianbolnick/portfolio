@@ -1,0 +1,3951 @@
+{
+  "people": {
+    "c": {
+      "name": "Charles Bolnick",
+      "dates": "d. c. 2009",
+      "place": "Fort Lauderdale area, Florida",
+      "parents": [
+        {
+          "id": "maxb",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "flb",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "KQ95-HW4",
+        "J5G8-P23",
+        "grave",
+        "graveMax",
+        "graveFlorence",
+        "Q2C6-LXSM",
+        "WQZB-J4N2",
+        "maxWed",
+        "maxBorn",
+        "char30"
+      ]
+    },
+    "stone": {
+      "name": "Stone family",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "jstone",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "rstone",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "shop42",
+        "KQG3-8MG",
+        "6X5D-6FYN",
+        "X7X4-2PC",
+        "sodaPhoto",
+        "stepsPhoto",
+        "janStone",
+        "aprStone"
+      ]
+    },
+    "john": {
+      "name": "John Andrew Pfriender",
+      "dates": "1928 – 2017",
+      "place": "Queens and Jericho, New York",
+      "parents": [
+        {
+          "id": "a",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "g",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "pf",
+        "vet",
+        "m28",
+        "birth09",
+        "gg28",
+        "ag28"
+      ]
+    },
+    "pileri": {
+      "name": "Pileri family",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "f",
+          "role": "Mother",
+          "candidate": false
+        },
+        {
+          "id": "andreap",
+          "role": "Father",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "XQX4-VXQX",
+        "XQFR-ZLY3",
+        "JJ36-LN1",
+        "destinationFr",
+        "decFr",
+        "6B6G-SG2V",
+        "W4MF-L3ZM",
+        "arg21"
+      ]
+    },
+    "a": {
+      "name": "Andrew Joseph Pfriender",
+      "dates": "1909 – 1987",
+      "place": "Queens, New York",
+      "parents": [
+        {
+          "id": "jh",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "an",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "pf",
+        "m28",
+        "birth09",
+        "2WZY-C94",
+        "Q2CX-FKJ2",
+        "m08"
+      ]
+    },
+    "g": {
+      "name": "Genevieve Reissman",
+      "dates": "1909 – 1987",
+      "place": "Queens, New York",
+      "parents": [
+        {
+          "id": "wr",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "jw",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "ma28",
+        "bg09",
+        "pf",
+        "m28",
+        "gg28",
+        "ag28",
+        "Q2CX-FKKJ",
+        "2WZY-D3M",
+        "Q2CK-SQDG",
+        "K9GN-WY2",
+        "MJPM-BPZ",
+        "2WN9-W6B",
+        "queens19x29",
+        "queens19x207",
+        "Q2CX-FKJ2"
+      ]
+    },
+    "f": {
+      "name": "Francesca La Rosa Pileri",
+      "dates": "b. 1909",
+      "place": "Campobello di Mazara, Sicily and Brooklyn",
+      "parents": [
+        {
+          "id": "giolar",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "domlar",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "bk28b",
+        "heyPhoto",
+        "JJ36-LN1",
+        "destinationFr",
+        "decFr",
+        "6B6G-SG2V",
+        "XQX4-VXQX",
+        "XQFR-ZLY3"
+      ]
+    },
+    "jh": {
+      "name": "Joseph Herman Pfriender",
+      "dates": "b. 1887",
+      "place": "New York City and Middle Village, Queens",
+      "parents": [
+        {
+          "id": "st",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "idp",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "pf",
+        "2WZY-C94",
+        "Q2CX-FKJ2",
+        "m08",
+        "Q2CK-37ZZ",
+        "cert9303",
+        "pf1905",
+        "mm80",
+        "di28"
+      ]
+    },
+    "an": {
+      "name": "Anna Holler",
+      "dates": "b. c. 1889",
+      "place": "Grafenhausen, Baden and Brooklyn",
+      "parents": [
+        {
+          "id": "ru",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "mk",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "cert9303",
+        "pf",
+        "2WZY-C94",
+        "Q2CX-FKJ2",
+        "m08",
+        "Q2CK-378D"
+      ]
+    },
+    "st": {
+      "name": "Stephan Pfriender",
+      "dates": "1854 – 1930",
+      "place": "Aixheim, Württemberg and New York",
+      "parents": [
+        {
+          "id": "wp",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "mg",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "pf1905",
+        "locJuly19",
+        "locJuly21",
+        "baker",
+        "fixtures",
+        "Q2CK-37ZZ",
+        "m08",
+        "2WZY-C94",
+        "cert9303",
+        "24SM-4FX",
+        "2W21-4D3",
+        "JHXY-X2X",
+        "mm80",
+        "ds30",
+        "aixbirth",
+        "aix90"
+      ]
+    },
+    "idp": {
+      "name": "Ida Hafenfinger",
+      "dates": "",
+      "place": "New York",
+      "parents": [],
+      "records": [
+        "Q2CK-37ZZ",
+        "m08",
+        "2WZY-C94",
+        "cert9303",
+        "mm80",
+        "di28",
+        "pf1905"
+      ]
+    },
+    "ru": {
+      "name": "Rudolf Holler",
+      "dates": "b. 1849",
+      "place": "Grafenhausen, Baden",
+      "parents": [
+        {
+          "id": "ce",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "ap",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "Q2CK-378D",
+        "m08",
+        "2WZY-C94",
+        "cert9303",
+        "QP3C-BNYW",
+        "J4TN-MQH",
+        "V4Y5-WZ5",
+        "QVYT-NRWP",
+        "Q2CK-HHK1",
+        "QVYT-N2Y1"
+      ]
+    },
+    "mk": {
+      "name": "Magdalena Kurz",
+      "dates": "b. 1853",
+      "place": "Grafenhausen, Baden",
+      "parents": [
+        {
+          "id": "eu",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "Q2CK-378D",
+        "m08",
+        "2WZY-C94",
+        "cert9303",
+        "QP3C-BNYW",
+        "J4TN-MQH",
+        "NPL1-YDW",
+        "QVYT-N2Y1",
+        "QK9B-NYSK",
+        "Q2CK-HHK1",
+        "QVYT-NRWP"
+      ]
+    },
+    "wp": {
+      "name": "Wilhelm Pfriender",
+      "dates": "1821 – 1888",
+      "place": "Aixheim, Württemberg",
+      "parents": [
+        {
+          "id": "gp",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "ef",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "24SM-4FX",
+        "2W21-4D3",
+        "Q2CK-37ZZ",
+        "JHXY-X2X",
+        "mm80",
+        "ds30",
+        "aixbirth",
+        "aix90",
+        "D3LK-193Z",
+        "NXRD-JG8",
+        "aix229"
+      ]
+    },
+    "mg": {
+      "name": "Maria Gulden",
+      "dates": "1824 – 1895",
+      "place": "Aixheim, Württemberg",
+      "parents": [
+        {
+          "id": "aixdom",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "aixjose",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "24SM-4FX",
+        "2W21-4D3",
+        "Q2CK-37ZZ",
+        "JHXY-X2X",
+        "mm80",
+        "ds30",
+        "aixbirth",
+        "aix90",
+        "aix126"
+      ]
+    },
+    "gp": {
+      "name": "Georg Pfriender",
+      "dates": "1783 – 1834",
+      "place": "Aixheim, Württemberg",
+      "parents": [
+        {
+          "id": "aixjak",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "aixagn",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "D3LK-193Z",
+        "NXRD-JG8",
+        "JHXY-X2X",
+        "aix90",
+        "aix229",
+        "aix221"
+      ]
+    },
+    "ef": {
+      "name": "Maria Anna Effinger",
+      "dates": "1788 – 1837",
+      "place": "Aixheim, Württemberg",
+      "parents": [
+        {
+          "id": "aixalo",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "aixeli",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "D3LK-193Z",
+        "NXRD-JG8",
+        "JHXY-X2X",
+        "aix90",
+        "aix229"
+      ]
+    },
+    "ce": {
+      "name": "Cölestin Holler",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "ch",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "vh",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "QP3C-BNYW",
+        "J4TN-MQH",
+        "Q2CK-378D",
+        "V4Y5-WZ5",
+        "QVYT-NRWP",
+        "cert9303",
+        "Q2CK-HHK1",
+        "QVYT-N2Y1",
+        "QP36-W7PZ",
+        "J4TF-TX2",
+        "Q2D2-9FCW"
+      ]
+    },
+    "ap": {
+      "name": "Apollonia Fleig",
+      "dates": "b. 1819",
+      "place": "Grafenhausen, Baden",
+      "parents": [
+        {
+          "id": "sf",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "ki",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "QP3C-BNYW",
+        "J4TN-MQH",
+        "Q2CK-378D",
+        "V4Y5-WZ5",
+        "QVYT-NRWP",
+        "cert9303",
+        "Q2CK-HHK1",
+        "QVYT-N2Y1",
+        "QP36-W7PZ",
+        "J4TF-TX2",
+        "QKBT-3RDS",
+        "NPGM-95M",
+        "catalog",
+        "QKBT-35X9"
+      ]
+    },
+    "eu": {
+      "name": "Euphrosina Kurz",
+      "dates": "1815 – 1890",
+      "place": "",
+      "parents": [
+        {
+          "id": "jak",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "ag",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "QP3C-BNYW",
+        "J4TN-MQH",
+        "NPL1-YDW",
+        "QVYT-N2Y1",
+        "QK9B-NYSK",
+        "cert9303",
+        "Q2CK-HHK1",
+        "QVYT-NRWP",
+        "QKBT-3LYX",
+        "QP3C-5C7J",
+        "QP3V-W82Z"
+      ]
+    },
+    "ch": {
+      "name": "Christian Holler",
+      "dates": "1786 – 1831",
+      "place": "Grafenhausen, Baden",
+      "parents": [
+        {
+          "id": "ben",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "ju",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "QP36-W7PZ",
+        "J4TF-TX2",
+        "Q2D2-9FCW",
+        "QKBT-3R31",
+        "QP3Z-W3ZK",
+        "catalog",
+        "ch86"
+      ]
+    },
+    "vh": {
+      "name": "Victoria Hofstätter",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "sh",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "bo",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "QP36-W7PZ",
+        "J4TF-TX2",
+        "Q2D2-9FCW",
+        "QKBT-3R31",
+        "catalog"
+      ]
+    },
+    "sf": {
+      "name": "Sebastian Fleig",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "QP36-W7PZ",
+        "J4TF-TX2",
+        "QKBT-3RDS",
+        "NPGM-95M",
+        "catalog",
+        "QKBT-35X9"
+      ]
+    },
+    "ki": {
+      "name": "Maria Anna Kienz",
+      "dates": "Possibly c. 1786 – 1848",
+      "place": "Grafenhausen, Baden",
+      "parents": [
+        {
+          "id": "kienj",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "balde",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "QP36-W7PZ",
+        "J4TF-TX2",
+        "QKBT-3RDS",
+        "NPGM-95M",
+        "catalog",
+        "QKBT-35X9",
+        "QP36-WW34",
+        "V4YP-YXN",
+        "QK9B-NY9F"
+      ]
+    },
+    "ben": {
+      "name": "Benedict Holler",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "mh",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "ga",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "QKBT-3R31",
+        "QP3Z-W3ZK",
+        "catalog",
+        "ch86",
+        "Q11N-R3N2",
+        "J4Y7-BQD",
+        "ben45",
+        "hol37"
+      ]
+    },
+    "ju": {
+      "name": "Justina Sprang",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "js",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "cr",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "QKBT-3R31",
+        "QP3Z-W3ZK",
+        "catalog",
+        "ch86",
+        "Q11N-R3N2"
+      ]
+    },
+    "sh": {
+      "name": "Sebastian Hofstätter",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "ah",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "rm",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "QKBT-3R31",
+        "catalog",
+        "J4Y7-YRX"
+      ]
+    },
+    "bo": {
+      "name": "Barbara Oberle",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "mo",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "tk",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "QKBT-3R31",
+        "catalog",
+        "J4Y7-YRX"
+      ]
+    },
+    "mh": {
+      "name": "Michael Holler",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "hhg",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "hcl",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "Q11N-R3N2",
+        "J4Y7-BQD",
+        "QKBT-3R31",
+        "ch86",
+        "ben45",
+        "hol37",
+        "hol10",
+        "hol07"
+      ]
+    },
+    "ga": {
+      "name": "Anna Maria Galler",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "gmath",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "gmert",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "Q11N-R3N2",
+        "J4Y7-BQD",
+        "QKBT-3R31",
+        "ch86",
+        "ben45",
+        "hol37",
+        "gal09"
+      ]
+    },
+    "js": {
+      "name": "Jakob Sprang",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "jos",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "ck",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "Q11N-R3N2",
+        "QKBT-3R31",
+        "Q1H4-RQPZ",
+        "QB19-4Q3Z"
+      ]
+    },
+    "cr": {
+      "name": "Catharina Richter",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "gr",
+          "role": "Father",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "Q11N-R3N2",
+        "QKBT-3R31",
+        "Q1H4-RQPZ"
+      ]
+    },
+    "ah": {
+      "name": "Anton Hofstätter",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "J4Y7-YRX",
+        "QKBT-3R31"
+      ]
+    },
+    "rm": {
+      "name": "Rosina Motz",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "J4Y7-YRX",
+        "QKBT-3R31"
+      ]
+    },
+    "maxb": {
+      "name": "Max Bolnick",
+      "dates": "b. 1902?",
+      "place": "",
+      "parents": [
+        {
+          "id": "reb",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "ids",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "KQ95-HW4",
+        "J5G8-P23",
+        "grave",
+        "graveMax",
+        "graveFlorence",
+        "Q2C6-LXSM",
+        "WQZB-J4N2",
+        "maxWed",
+        "maxBorn",
+        "char30",
+        "idaScan",
+        "rubScan",
+        "rubCen",
+        "alexWitness",
+        "rubDraft",
+        "bol05",
+        "bol09"
+      ]
+    },
+    "flb": {
+      "name": "Florence “Flora” Gross Bolnick",
+      "dates": "1904 – 1996",
+      "place": "",
+      "parents": [
+        {
+          "id": "jg",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "lb",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "KQ95-HW4",
+        "J5G8-P23",
+        "grave",
+        "graveMax",
+        "graveFlorence",
+        "Q2C6-LXSM",
+        "WQZB-J4N2",
+        "maxWed",
+        "maxBorn",
+        "char30",
+        "Q2C6-LX37",
+        "gross10",
+        "K9JR-TYG",
+        "gross20",
+        "Q2C2-YP5H",
+        "flora04",
+        "6KMN-Y65P",
+        "gross05",
+        "662N-NTDV",
+        "2WZV-59M",
+        "2WNC-W18",
+        "2WWQ-LRZ",
+        "2W2Y-4ZC"
+      ]
+    },
+    "wr": {
+      "name": "William Bering",
+      "dates": "1884 – 1910",
+      "place": "",
+      "parents": [
+        {
+          "id": "wb",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "astr",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "Q2CX-FKKJ",
+        "2WZY-D3M",
+        "Q2CK-SQDG",
+        "K9GN-WY2",
+        "MJPM-BPZ",
+        "2WN9-W6B",
+        "ma28",
+        "bg09",
+        "queens19x29",
+        "queens19x207",
+        "MSLF-PJZ",
+        "Q2CF-GFBX",
+        "MSLF-PJH"
+      ]
+    },
+    "jw": {
+      "name": "Jennie Weinmann",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "jwei",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "min",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "Q2CX-FKKJ",
+        "Q2CX-FKJ2",
+        "K9GN-WY2",
+        "MJPM-BPZ",
+        "Q2CK-SQDG",
+        "queens19x29",
+        "queens19x207",
+        "2WGK-64H",
+        "2WDC-B4F",
+        "2W3V-BCK",
+        "wein20",
+        "MJ11-HCH",
+        "MP13-6SQ",
+        "Q2CK-SQX9"
+      ]
+    },
+    "mo": {
+      "name": "Michael Oberle",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "ao",
+          "role": "Father",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "J4Y7-YRX",
+        "QKBT-3R31",
+        "7MMJ-6J2M",
+        "J4TF-BP2"
+      ]
+    },
+    "tk": {
+      "name": "Theresia Koelble",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "lk",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "cm",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "J4Y7-YRX",
+        "QKBT-3R31",
+        "Q12Q-6YW2",
+        "7MMJ-6J2M",
+        "J4TF-BP2",
+        "7MMJ-6XT2"
+      ]
+    },
+    "ao": {
+      "name": "Anton Oberle",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "7MMJ-6J2M",
+        "J4TF-BP2"
+      ]
+    },
+    "lk": {
+      "name": "Landelin Kölbler",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "gmk",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "juls",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "Q123-Y9W2",
+        "Q12Q-6YW2",
+        "7MMJ-6J2M",
+        "J4TF-BP2",
+        "7MMJ-6XT2",
+        "Q129-VCT2",
+        "7MMK-37PZ"
+      ]
+    },
+    "cm": {
+      "name": "Christina Mass",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "cma",
+          "role": "Father",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "Q12Q-6YW2",
+        "7MMJ-6J2M",
+        "J4TF-BP2",
+        "7MMJ-6XT2"
+      ]
+    },
+    "gmk": {
+      "name": "Georg Martin Kölbl",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "7MMJ-6XT2",
+        "7MMJ-6J2M",
+        "Q123-Y9W2",
+        "Q129-VCT2"
+      ]
+    },
+    "cma": {
+      "name": "Christoph Mass",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "7MMJ-6XT2",
+        "7MMJ-6J2M"
+      ]
+    },
+    "jos": {
+      "name": "Johann Sprang",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "Q1H4-RQPZ",
+        "Q11N-R3N2"
+      ]
+    },
+    "gr": {
+      "name": "Georg Richter",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "Q1H4-RQPZ",
+        "Q11N-R3N2"
+      ]
+    },
+    "reb": {
+      "name": "Reubin Bolnick",
+      "dates": "b. c. 1878",
+      "place": "Wilna, Russia, possibly Gelvonai",
+      "parents": [
+        {
+          "id": "sambol",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "gitbol",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "rubPhoto",
+        "rubDraft",
+        "rubScan",
+        "rubCen",
+        "vilOrig",
+        "gelOrig",
+        "Q2C6-LXSM",
+        "graveMax",
+        "KQ95-HW4",
+        "maxWed",
+        "maxBorn",
+        "idaScan",
+        "alexWitness",
+        "bol05",
+        "bol09",
+        "gelBirth",
+        "vilWed"
+      ]
+    },
+    "ids": {
+      "name": "Ida Strass",
+      "dates": "b. 1881?",
+      "place": "Russia and Manhattan",
+      "parents": [
+        {
+          "id": "elistr",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "mercoh",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "Q2C6-LXSM",
+        "graveMax",
+        "KQ95-HW4",
+        "maxWed",
+        "maxBorn",
+        "idaScan",
+        "rubScan",
+        "rubCen",
+        "alexWitness",
+        "rubDraft",
+        "bol05",
+        "bol09",
+        "vilWed",
+        "gelOrig",
+        "vilOrig"
+      ]
+    },
+    "jg": {
+      "name": "Jacob Gross",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "Q2C6-LXSM",
+        "Q2C6-LX37",
+        "graveFlorence",
+        "KQ95-HW4",
+        "maxWed",
+        "maxBorn",
+        "gross10",
+        "K9JR-TYG",
+        "gross20",
+        "Q2C2-YP5H",
+        "flora04",
+        "6KMN-Y65P",
+        "gross05",
+        "662N-NTDV",
+        "2WZV-59M",
+        "2WNC-W18",
+        "2WWQ-LRZ",
+        "2W2Y-4ZC"
+      ]
+    },
+    "lb": {
+      "name": "Lena Bleier",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "Q2C6-LXSM",
+        "Q2C6-LX37",
+        "graveFlorence",
+        "KQ95-HW4",
+        "maxWed",
+        "maxBorn",
+        "gross10",
+        "K9JR-TYG",
+        "gross20",
+        "Q2C2-YP5H",
+        "flora04",
+        "6KMN-Y65P",
+        "gross05",
+        "662N-NTDV",
+        "2WZV-59M",
+        "2WNC-W18",
+        "2WWQ-LRZ",
+        "2W2Y-4ZC"
+      ]
+    },
+    "juls": {
+      "name": "Juliana Schaüb",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "Q123-Y9W2",
+        "7MMJ-6XT2",
+        "Q129-VCT2",
+        "7MMK-37PZ"
+      ]
+    },
+    "ck": {
+      "name": "Catharina Kurst",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "QB19-4Q3Z",
+        "Q1H4-RQPZ"
+      ]
+    },
+    "jak": {
+      "name": "Jakob Kurz",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "jok",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "catk",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "QKBT-3LYX",
+        "QP3C-5C7J",
+        "QP3V-W82Z",
+        "QP3Z-W3PK",
+        "J4TF-TYT",
+        "ku83",
+        "grafcat"
+      ]
+    },
+    "ag": {
+      "name": "Agatha Wachenheim",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "bew",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "barw",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "QKBT-3LYX",
+        "QP3C-5C7J",
+        "QP3V-W82Z",
+        "QP3Z-W3PK",
+        "J4TF-TYT",
+        "WXPN-TKZM",
+        "QK9B-NBSC"
+      ]
+    },
+    "jok": {
+      "name": "Johann Kurz",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "jgku",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "amlud",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "QP3Z-W3PK",
+        "J4TF-TYT",
+        "QKBT-3LYX",
+        "ku83",
+        "grafcat",
+        "ku73",
+        "ku47",
+        "ku37"
+      ]
+    },
+    "catk": {
+      "name": "Catharina Richter",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "jori",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "balud",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "QP3Z-W3PK",
+        "J4TF-TYT",
+        "QKBT-3LYX",
+        "ku83",
+        "grafcat",
+        "ri73"
+      ]
+    },
+    "bew": {
+      "name": "Benedict Wachenheim",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "gw",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "amk",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "QP3Z-W3PK",
+        "J4TF-TYT",
+        "QKBT-3LYX",
+        "WXPN-TKZM",
+        "QK9B-NBSC",
+        "WXP6-XG6Z",
+        "WXPN-9ST2"
+      ]
+    },
+    "barw": {
+      "name": "Barbara Kempff",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "frk",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "ams",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "QP3Z-W3PK",
+        "J4TF-TYT",
+        "QKBT-3LYX",
+        "WXPN-TKZM",
+        "QK9B-NBSC",
+        "WXP6-XG6Z"
+      ]
+    },
+    "gw": {
+      "name": "Johann Georg Wachenheim",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "jaw",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "mas",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "WXP6-XG6Z",
+        "WXPN-9ST2",
+        "WXPN-TKZM",
+        "WXPX-PGN2"
+      ]
+    },
+    "amk": {
+      "name": "Anna Maria Kopff",
+      "dates": "",
+      "place": "",
+      "parents": [
+        {
+          "id": "jakop",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "chk",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "WXP6-XG6Z",
+        "WXPN-9ST2",
+        "WXPN-TKZM",
+        "WXPX-PGN2"
+      ]
+    },
+    "frk": {
+      "name": "Franz Kempf",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "WXP6-XG6Z",
+        "WXPN-TKZM",
+        "QP3Z-W3PK"
+      ]
+    },
+    "ams": {
+      "name": "Anna Maria Seelweger",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "WXP6-XG6Z",
+        "WXPN-TKZM",
+        "QP3Z-W3PK"
+      ]
+    },
+    "jaw": {
+      "name": "Jakob Wachenheim",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "WXPX-PGN2",
+        "WXPN-9ST2"
+      ]
+    },
+    "mas": {
+      "name": "Maria Schneider",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "WXPX-PGN2",
+        "WXPN-9ST2"
+      ]
+    },
+    "jakop": {
+      "name": "Jakob Kopff",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "WXPX-PGN2",
+        "WXPN-9ST2"
+      ]
+    },
+    "chk": {
+      "name": "Christina Kopff",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "WXPX-PGN2",
+        "WXPN-9ST2"
+      ]
+    },
+    "jwei": {
+      "name": "John Weinmann",
+      "dates": "1857 – 1924",
+      "place": "",
+      "parents": [
+        {
+          "id": "jweisr",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "gganz",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "Q2CK-SQDG",
+        "K9GN-WY2",
+        "2WGK-64H",
+        "2WDC-B4F",
+        "2W3V-BCK",
+        "wein20",
+        "MJ11-HCH",
+        "MP13-6SQ",
+        "Q2CK-SQX9",
+        "wein24",
+        "2W2L-SPB",
+        "QP3D-3FDD"
+      ]
+    },
+    "min": {
+      "name": "Minnie Beneis",
+      "dates": "b. c. 1859",
+      "place": "",
+      "parents": [
+        {
+          "id": "jbren",
+          "role": "Father",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "Q2CK-SQDG",
+        "K9GN-WY2",
+        "2WGK-64H",
+        "2WDC-B4F",
+        "2W3V-BCK",
+        "wein20",
+        "MJ11-HCH",
+        "MP13-6SQ",
+        "Q2CK-SQX9",
+        "min32",
+        "2WKZ-GP5"
+      ]
+    },
+    "wb": {
+      "name": "William Bering Sr.",
+      "dates": "c. 1849 – 1917",
+      "place": "Possibly Benrath, Prussia",
+      "parents": [
+        {
+          "id": "theober",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "christber",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "Q2CK-SQDG",
+        "2WN9-W6B",
+        "MSLF-PJZ",
+        "Q2CF-GFBX",
+        "MSLF-PJH",
+        "ber83"
+      ]
+    },
+    "astr": {
+      "name": "Annie Strecker",
+      "dates": "b. c. 1861",
+      "place": "Bavaria, tentative",
+      "parents": [
+        {
+          "id": "mstrec",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "bstrec",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "Q2CK-SQDG",
+        "2WN9-W6B",
+        "MSLF-PJZ",
+        "Q2CF-GFBX",
+        "MSLF-PJH",
+        "ber83"
+      ]
+    },
+    "andreap": {
+      "name": "Andrew Pileri",
+      "dates": "b. 1904",
+      "place": "Ravenna, Palermo and Brooklyn",
+      "parents": [
+        {
+          "id": "gipil",
+          "role": "Acknowledged father",
+          "candidate": false
+        },
+        {
+          "id": "giubaron",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "bk28g",
+        "troutPhoto",
+        "decFr",
+        "6B6G-SG2V",
+        "W4MF-L3ZM",
+        "arg21",
+        "JJ36-LN1",
+        "arg21b",
+        "J6KQ-H4M",
+        "rav46",
+        "rav156",
+        "parco22"
+      ]
+    },
+    "giolar": {
+      "name": "Gioacchino La Rosa",
+      "dates": "b. c. 1869",
+      "place": "Campobello, Trapani",
+      "parents": [
+        {
+          "id": "giovsr",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "giusag",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "JJ36-LN1",
+        "destinationFr",
+        "decFr",
+        "6B6G-SG2V",
+        "XQX4-VXQX",
+        "XQFR-ZLY3"
+      ]
+    },
+    "domlar": {
+      "name": "Domenica Indelicato",
+      "dates": "",
+      "place": "Campobello, Trapani",
+      "parents": [
+        {
+          "id": "pietind",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "macc",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "XQXH-6HFB",
+        "XQFD-NWW3",
+        "XQX2-MZLK",
+        "JJ36-LN1",
+        "destinationFr",
+        "decFr",
+        "6B6G-SG2V",
+        "XQX4-VXQX",
+        "XQFR-ZLY3"
+      ]
+    },
+    "jstone": {
+      "name": "Joseph Stone",
+      "dates": "b. c. 1902",
+      "place": "New York",
+      "parents": [
+        {
+          "id": "mxst",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "acst",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "sodaPhoto",
+        "2WHH-Y1J",
+        "shop42",
+        "KQG3-8MG",
+        "6X5D-6FYN",
+        "X7X4-2PC",
+        "stepsPhoto",
+        "janStone",
+        "aprStone",
+        "Q2C6-F3MJ",
+        "Q2C6-N62W",
+        "certstone",
+        "joeScan",
+        "maxStoneScan",
+        "M5Q8-XXB",
+        "K9R7-8YC",
+        "stone00",
+        "stone10",
+        "2W4X-8Y8",
+        "2WCB-6R8",
+        "stone95"
+      ]
+    },
+    "rstone": {
+      "name": "Rose Stone",
+      "dates": "b. c. 1904",
+      "place": "New York",
+      "parents": [
+        {
+          "id": "hher",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "afher",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "Q2C6-N6LW",
+        "stone437",
+        "her437",
+        "KQG3-8MG",
+        "6X5D-6FYN",
+        "X7X4-2PC",
+        "shop42",
+        "sodaPhoto",
+        "stepsPhoto",
+        "janStone",
+        "aprStone",
+        "Q2C6-N62W",
+        "certstone",
+        "murray437"
+      ]
+    },
+    "mxst": {
+      "name": "Max Stone",
+      "dates": "b. c. 1871–72",
+      "place": "Russia and Brooklyn",
+      "parents": [
+        {
+          "id": "salst",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "estcit",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "Q2C6-F3MJ",
+        "Q2C6-N62W",
+        "certstone",
+        "X7X4-2PC",
+        "janStone",
+        "aprStone",
+        "joeScan",
+        "maxStoneScan",
+        "shop42",
+        "M5Q8-XXB",
+        "K9R7-8YC",
+        "stone00",
+        "stone10",
+        "2W4X-8Y8",
+        "2WCB-6R8",
+        "stone95"
+      ]
+    },
+    "acst": {
+      "name": "Anna Cohen",
+      "dates": "b. c. 1874–75",
+      "place": "Russia and Brooklyn",
+      "parents": [
+        {
+          "id": "bencoh",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "gibl",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "Q2C6-F3MJ",
+        "Q2C6-N62W",
+        "certstone",
+        "X7X4-2PC",
+        "janStone",
+        "aprStone",
+        "joeScan",
+        "maxStoneScan",
+        "shop42",
+        "M5Q8-XXB",
+        "K9R7-8YC",
+        "stone00",
+        "stone10",
+        "2W4X-8Y8",
+        "2WCB-6R8",
+        "stone95"
+      ]
+    },
+    "hher": {
+      "name": "Hilel Herman",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "Q2C6-N62W",
+        "certstone",
+        "X7X4-2PC",
+        "janStone",
+        "aprStone",
+        "murray437"
+      ]
+    },
+    "afher": {
+      "name": "Anna Finkelstein",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "Q2C6-N62W",
+        "certstone",
+        "X7X4-2PC",
+        "janStone",
+        "aprStone",
+        "murray437"
+      ]
+    },
+    "theober": {
+      "name": "Theodor Bering",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "ber83",
+        "Q2CF-GFBX",
+        "MSLF-PJH"
+      ]
+    },
+    "christber": {
+      "name": "Christine (surname uncertain)",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "ber83",
+        "Q2CF-GFBX",
+        "MSLF-PJH"
+      ]
+    },
+    "mstrec": {
+      "name": "Michael Strecker",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "ber83",
+        "Q2CF-GFBX"
+      ]
+    },
+    "bstrec": {
+      "name": "Barbara (surname uncertain)",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "ber83",
+        "Q2CF-GFBX"
+      ]
+    },
+    "salst": {
+      "name": "Salomon Stone",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "maxStoneScan",
+        "joeScan",
+        "stone00",
+        "stone10",
+        "2W4X-8Y8",
+        "2WCB-6R8",
+        "stone95"
+      ]
+    },
+    "estcit": {
+      "name": "Ester Citrenberg (?)",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "maxStoneScan",
+        "joeScan",
+        "stone00",
+        "stone10",
+        "2W4X-8Y8",
+        "2WCB-6R8",
+        "stone95"
+      ]
+    },
+    "bencoh": {
+      "name": "Benjamin Cohn",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "maxStoneScan",
+        "joeScan",
+        "stone00",
+        "stone10",
+        "2W4X-8Y8",
+        "2WCB-6R8",
+        "stone95"
+      ]
+    },
+    "gibl": {
+      "name": "Gishe Blumm (?)",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "maxStoneScan",
+        "joeScan",
+        "stone00",
+        "stone10",
+        "2W4X-8Y8",
+        "2WCB-6R8",
+        "stone95"
+      ]
+    },
+    "sambol": {
+      "name": "Samuel Bolnick",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "rubScan",
+        "gelBirth",
+        "vilWed",
+        "gelOrig",
+        "vilOrig",
+        "rubDraft"
+      ]
+    },
+    "gitbol": {
+      "name": "Gitel (surname unknown)",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "rubScan",
+        "gelBirth",
+        "vilWed",
+        "gelOrig",
+        "vilOrig",
+        "rubDraft"
+      ]
+    },
+    "elistr": {
+      "name": "Eli Strashunsky (?)",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "idaScan",
+        "vilWed",
+        "gelOrig",
+        "vilOrig",
+        "rubDraft"
+      ]
+    },
+    "mercoh": {
+      "name": "Meriam Cohen",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "idaScan",
+        "vilWed",
+        "gelOrig",
+        "vilOrig",
+        "rubDraft"
+      ]
+    },
+    "kienj": {
+      "name": "Josef Kienz",
+      "dates": "",
+      "place": "Baden",
+      "parents": [],
+      "records": [
+        "QKBT-35X9",
+        "QP36-WW34",
+        "V4YP-YXN",
+        "QK9B-NY9F"
+      ]
+    },
+    "balde": {
+      "name": "Maria Eva Baldinger",
+      "dates": "",
+      "place": "Baden",
+      "parents": [],
+      "records": [
+        "QKBT-35X9",
+        "QP36-WW34",
+        "V4YP-YXN",
+        "QK9B-NY9F"
+      ]
+    },
+    "giovsr": {
+      "name": "Giovanni La Rosa",
+      "dates": "Possibly c. 1829 – 1905",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [
+        {
+          "id": "gioold",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "mtam",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "XQFR-ZLY3",
+        "XQX4-VXQX",
+        "JJ36-LN1",
+        "6NC1-T17K"
+      ]
+    },
+    "giusag": {
+      "name": "Giuseppa Agugliotta",
+      "dates": "Possibly c. 1842 – 1920",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [
+        {
+          "id": "vag",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "fsci",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "XQFR-ZLY3",
+        "XQX4-VXQX",
+        "JJ36-LN1",
+        "Q2HH-HZGB"
+      ]
+    },
+    "pietind": {
+      "name": "Pietro Indelicato",
+      "dates": "Possibly c. 1843 – 1905",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [
+        {
+          "id": "vind",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "dguc",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "XQXL-93CY",
+        "XQFR-ZLY3",
+        "XQX4-VXQX"
+      ]
+    },
+    "macc": {
+      "name": "Maria Accardo",
+      "dates": "",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [],
+      "records": [
+        "XQFR-ZLY3",
+        "XQX4-VXQX"
+      ]
+    },
+    "vind": {
+      "name": "Vincenzo Indelicato",
+      "dates": "Possibly c. 1810 – 1860",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [
+        {
+          "id": "pietold",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "ftam",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "XQXL-93CY",
+        "XQFR-ZLY3",
+        "XQXL-W89H"
+      ]
+    },
+    "dguc": {
+      "name": "Domenica Guccione",
+      "dates": "Possibly c. 1810 – 1875",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [
+        {
+          "id": "gguc",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "amoc",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "XQXL-93CY",
+        "XQFR-ZLY3",
+        "XQFD-ZNR9"
+      ]
+    },
+    "pietold": {
+      "name": "Pietro Indelicato",
+      "dates": "",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [],
+      "records": [
+        "XQXL-W89H",
+        "XQXL-93CY"
+      ]
+    },
+    "ftam": {
+      "name": "Filippa Tamburello",
+      "dates": "",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [],
+      "records": [
+        "XQXL-W89H",
+        "XQXL-93CY"
+      ]
+    },
+    "gguc": {
+      "name": "Giovanni Guccione",
+      "dates": "",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [],
+      "records": [
+        "XQFD-ZNR9",
+        "XQXL-93CY"
+      ]
+    },
+    "amoc": {
+      "name": "Antonina Moceri",
+      "dates": "",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [],
+      "records": [
+        "XQFD-ZNR9",
+        "XQXL-93CY"
+      ]
+    },
+    "gioold": {
+      "name": "Gioacchino La Rosa",
+      "dates": "Possibly c. 1793 – 1855",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [
+        {
+          "id": "gaslar",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "ecorsa",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "6NC1-T17K",
+        "XQFR-ZLY3",
+        "XQXL-QFMB"
+      ]
+    },
+    "mtam": {
+      "name": "Marianna Tamburello",
+      "dates": "Possibly c. 1791 – 1837",
+      "place": "Campobello di Mazara, Sicily",
+      "parents": [
+        {
+          "id": "atamb",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "vstall",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "6NC1-T17K",
+        "XQFR-ZLY3",
+        "XQFR-DQN2"
+      ]
+    },
+    "vag": {
+      "name": "Vincenzo Aguglitta",
+      "dates": "Possibly c. 1814 – 1864",
+      "place": "Castelvetrano, Sicily",
+      "parents": [
+        {
+          "id": "dag",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "gfer",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "Q2HH-HZGB",
+        "XQFR-ZLY3",
+        "XQKP-1328"
+      ]
+    },
+    "fsci": {
+      "name": "Francesca Scirica",
+      "dates": "Possibly c. 1821 – 1891",
+      "place": "Castelvetrano, Sicily",
+      "parents": [
+        {
+          "id": "vsci",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "rzur",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "Q2HH-HZGB",
+        "XQFR-ZLY3",
+        "XQ6T-M9DP"
+      ]
+    },
+    "dag": {
+      "name": "Damiano Agoglitta",
+      "dates": "",
+      "place": "Castelvetrano, Sicily",
+      "parents": [],
+      "records": [
+        "XQKP-1328",
+        "Q2HH-HZGB"
+      ]
+    },
+    "gfer": {
+      "name": "Giuseppa Ferro",
+      "dates": "",
+      "place": "Castelvetrano, Sicily",
+      "parents": [],
+      "records": [
+        "XQKP-1328",
+        "Q2HH-HZGB"
+      ]
+    },
+    "vsci": {
+      "name": "Vito Scirica",
+      "dates": "Possibly c. 1770 – 1840",
+      "place": "Castelvetrano, Sicily",
+      "parents": [
+        {
+          "id": "gsci",
+          "role": "Father",
+          "candidate": true
+        },
+        {
+          "id": "acra",
+          "role": "Mother",
+          "candidate": true
+        }
+      ],
+      "records": [
+        "XQ6T-M9DP",
+        "Q2HH-HZGB",
+        "XQ6P-918N"
+      ]
+    },
+    "rzur": {
+      "name": "Rosa Zurturrici (?)",
+      "dates": "",
+      "place": "Castelvetrano, Sicily",
+      "parents": [],
+      "records": [
+        "XQ6T-M9DP",
+        "Q2HH-HZGB"
+      ]
+    },
+    "gsci": {
+      "name": "Giuseppe Scirica",
+      "dates": "",
+      "place": "Castelvetrano, Sicily",
+      "parents": [],
+      "records": [
+        "XQ6P-918N",
+        "XQ6T-M9DP"
+      ]
+    },
+    "acra": {
+      "name": "Anna Cragara (?)",
+      "dates": "",
+      "place": "Castelvetrano, Sicily",
+      "parents": [],
+      "records": [
+        "XQ6P-918N",
+        "XQ6T-M9DP"
+      ]
+    },
+    "jweisr": {
+      "name": "Johann Weimann",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "wein24",
+        "wein20",
+        "2W2L-SPB",
+        "QP3D-3FDD"
+      ]
+    },
+    "gganz": {
+      "name": "Gertrud Ganz",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "wein24",
+        "wein20",
+        "2W2L-SPB",
+        "QP3D-3FDD"
+      ]
+    },
+    "jbren": {
+      "name": "John Brenners",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "wein20",
+        "min32",
+        "2WKZ-GP5",
+        "2WDC-B4F",
+        "2W3V-BCK"
+      ]
+    },
+    "atamb": {
+      "name": "Antonino Tamborello",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "XQFR-DQN2",
+        "6NC1-T17K"
+      ]
+    },
+    "vstall": {
+      "name": "Vita Stallone",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "XQFR-DQN2",
+        "6NC1-T17K"
+      ]
+    },
+    "gaslar": {
+      "name": "Gaspare La Rosa",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "XQXL-QFMB",
+        "6NC1-T17K"
+      ]
+    },
+    "ecorsa": {
+      "name": "Epifania Corsa",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "XQXL-QFMB",
+        "6NC1-T17K"
+      ]
+    },
+    "gipil": {
+      "name": "Giuseppe Pileri",
+      "dates": "b. 1880",
+      "place": "Parco, Palermo and Ravenna",
+      "parents": [
+        {
+          "id": "andpar",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "conter",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "arg21",
+        "arg21b",
+        "J6KQ-H4M",
+        "rav46",
+        "rav156",
+        "parco22"
+      ]
+    },
+    "aixdom": {
+      "name": "Dominikus Gulden",
+      "dates": "b. 1793",
+      "place": "Aixheim, Württemberg",
+      "parents": [
+        {
+          "id": "aixjg",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "aixme",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "aix90",
+        "aix126",
+        "aix125",
+        "aixwed19"
+      ]
+    },
+    "aixjose": {
+      "name": "Josepha Held",
+      "dates": "1798 – 1884",
+      "place": "Aixheim, Württemberg",
+      "parents": [
+        {
+          "id": "aixjh",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "aixas",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "aix90",
+        "aix126",
+        "aixwed19"
+      ]
+    },
+    "aixjak": {
+      "name": "Jakob Pfriender",
+      "dates": "1744 – 1809",
+      "place": "Aixheim, Württemberg",
+      "parents": [
+        {
+          "id": "aixgeo",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "aixfr",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "aix229",
+        "aix221",
+        "aix44"
+      ]
+    },
+    "aixagn": {
+      "name": "Agnes Pfriender",
+      "dates": "1749 – 1808",
+      "place": "Aixheim, Württemberg",
+      "parents": [
+        {
+          "id": "aixkon",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "aixmar",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "aix229",
+        "aix221",
+        "aix49"
+      ]
+    },
+    "aixalo": {
+      "name": "Alois Effinger",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix229"
+      ]
+    },
+    "aixeli": {
+      "name": "Elisabeth Sauter (?)",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix229"
+      ]
+    },
+    "aixjg": {
+      "name": "Jakob Gulden",
+      "dates": "1758 – 1836",
+      "place": "Aixheim, Württemberg",
+      "parents": [
+        {
+          "id": "aixphil",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "aixmeold",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "aix126",
+        "aix125",
+        "aixwed19",
+        "aix58"
+      ]
+    },
+    "aixme": {
+      "name": "Maria Effinger",
+      "dates": "1766 – 1856",
+      "place": "Aixheim, Württemberg",
+      "parents": [
+        {
+          "id": "aixge",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "aixhub",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "aix126",
+        "aix125",
+        "aixwed19",
+        "aix66"
+      ]
+    },
+    "aixjh": {
+      "name": "Josef Held",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix126",
+        "aixwed19"
+      ]
+    },
+    "aixas": {
+      "name": "Anna Schneider",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix126",
+        "aixwed19"
+      ]
+    },
+    "aixgeo": {
+      "name": "Georgius Pfriender",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix221",
+        "aix44"
+      ]
+    },
+    "aixfr": {
+      "name": "Franziska Schneider",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix221",
+        "aix44"
+      ]
+    },
+    "aixkon": {
+      "name": "Konrad Pfriender",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix221",
+        "aix49"
+      ]
+    },
+    "aixmar": {
+      "name": "Maria (surname uncertain)",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix221",
+        "aix49"
+      ]
+    },
+    "aixphil": {
+      "name": "Philipp Gulden",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix58",
+        "aix125"
+      ]
+    },
+    "aixmeold": {
+      "name": "Maria Effinger",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix58",
+        "aix125"
+      ]
+    },
+    "aixge": {
+      "name": "Georg Effinger",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix66",
+        "aix125"
+      ]
+    },
+    "aixhub": {
+      "name": "Maria Huber",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "aix66",
+        "aix125"
+      ]
+    },
+    "giubaron": {
+      "name": "Giuseppa Baroncelli",
+      "dates": "b. 1885",
+      "place": "San Biagio, Ravenna",
+      "parents": [
+        {
+          "id": "gaebaron",
+          "role": "Father",
+          "candidate": false
+        },
+        {
+          "id": "giuver",
+          "role": "Mother",
+          "candidate": false
+        }
+      ],
+      "records": [
+        "rav46",
+        "arg21",
+        "arg21b",
+        "rav156"
+      ]
+    },
+    "gaebaron": {
+      "name": "Gaetano Baroncelli",
+      "dates": "",
+      "place": "Ravenna",
+      "parents": [],
+      "records": [
+        "rav46",
+        "rav156"
+      ]
+    },
+    "hhg": {
+      "name": "Hans Georg Holler",
+      "dates": "",
+      "place": "Grafenhausen, Baden",
+      "parents": [],
+      "records": [
+        "hol10",
+        "hol07",
+        "hol37"
+      ]
+    },
+    "hcl": {
+      "name": "Catharina Ludwig",
+      "dates": "",
+      "place": "Grafenhausen, Baden",
+      "parents": [],
+      "records": [
+        "hol10",
+        "hol07",
+        "hol37"
+      ]
+    },
+    "gmath": {
+      "name": "Mathiss Galleer",
+      "dates": "",
+      "place": "Grafenhausen, Baden",
+      "parents": [],
+      "records": [
+        "gal09",
+        "hol37"
+      ]
+    },
+    "gmert": {
+      "name": "Maria Mertzwiler",
+      "dates": "",
+      "place": "Grafenhausen, Baden",
+      "parents": [],
+      "records": [
+        "gal09",
+        "hol37"
+      ]
+    },
+    "giuver": {
+      "name": "Giulia Vernocchi",
+      "dates": "",
+      "place": "Ravenna",
+      "parents": [],
+      "records": [
+        "rav156",
+        "rav46"
+      ]
+    },
+    "andpar": {
+      "name": "Andrea Pileri",
+      "dates": "c. 1840 – before April 1906",
+      "place": "Parco, Palermo",
+      "parents": [],
+      "records": [
+        "parco22",
+        "rav156"
+      ]
+    },
+    "conter": {
+      "name": "Concetta Terranova",
+      "dates": "",
+      "place": "Parco, Palermo",
+      "parents": [],
+      "records": [
+        "parco22",
+        "rav156"
+      ]
+    },
+    "jgku": {
+      "name": "Johann Georg Kurtz",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "ku73",
+        "ku47",
+        "ku37",
+        "ku83",
+        "grafcat",
+        "QP3Z-W3PK"
+      ]
+    },
+    "amlud": {
+      "name": "Anna Maria Ludihauser",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "ku73",
+        "ku47",
+        "ku37",
+        "ku83",
+        "grafcat",
+        "QP3Z-W3PK"
+      ]
+    },
+    "jori": {
+      "name": "Joseph Richter",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "ri73",
+        "ku83",
+        "grafcat",
+        "QP3Z-W3PK"
+      ]
+    },
+    "balud": {
+      "name": "Barbara Ludwig",
+      "dates": "",
+      "place": "",
+      "parents": [],
+      "records": [
+        "ri73",
+        "ku83",
+        "grafcat",
+        "QP3Z-W3PK"
+      ]
+    }
+  },
+  "records": {
+    "KQ95-HW4": {
+      "title": "1940 US census, Brooklyn, ED 24-1839, household 191, line 66",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:KQ95-HW4",
+      "type": "Original image"
+    },
+    "J5G8-P23": {
+      "title": "Social Security Death Index, Broward County",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:J5G8-P23",
+      "type": "Record index"
+    },
+    "grave": {
+      "title": "Charles Bolnick memorial",
+      "url": "https://recordagrave.org/records/Star-of-David-Memorial-Gardens/Garden-of-Jacob/44125/Charles-Bolnick.html",
+      "type": "Candidate"
+    },
+    "graveMax": {
+      "title": "Max Bolnick, Garden of Jacob",
+      "url": "https://recordagrave.org/records/Star-of-David-Memorial-Gardens/Garden-of-Jacob/44126/Max-Bolnick.html",
+      "type": "Candidate photograph"
+    },
+    "graveFlorence": {
+      "title": "Florence Bolnick, Garden of Jacob",
+      "url": "https://recordagrave.org/records/Star-of-David-Memorial-Gardens/Garden-of-Jacob/44127/Florence-Bolnick.html",
+      "type": "Candidate photograph"
+    },
+    "Q2C6-LXSM": {
+      "title": "Brooklyn marriage, June 17, 1928",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2C6-LXSM",
+      "type": "Record index"
+    },
+    "WQZB-J4N2": {
+      "title": "New York City draft registration, Max Bolnick",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:WQZB-J4N2",
+      "type": "Original image"
+    },
+    "maxWed": {
+      "title": "Max Bolnick and Florence Gross, June 17, 1928",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/9334524",
+      "type": "Original image"
+    },
+    "maxBorn": {
+      "title": "Max Bolnick, Manhattan, December 27, 1902",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/1335572",
+      "type": "Original image"
+    },
+    "char30": {
+      "title": "Charles I. Bolnick, Brooklyn birth index, 1930",
+      "url": "https://www.newyorkfamilyhistory.org/online-records/new-york-city-birth-index/617-19302/45",
+      "type": "Printed index"
+    },
+    "shop42": {
+      "title": "Joseph Stone’s candy store, February 15, 1942",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C341-6QBL-S",
+      "type": "Original image"
+    },
+    "KQG3-8MG": {
+      "title": "1940 Brooklyn, AD 22, lines 31–34",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9MY-P5Y7",
+      "type": "Original image"
+    },
+    "6X5D-6FYN": {
+      "title": "1950 Kings, ED 24-269, sheet 2, lines 17–19",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-M3V7-8",
+      "type": "Original image"
+    },
+    "X7X4-2PC": {
+      "title": "1930 Brooklyn, lines 38–40",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRCN-35K",
+      "type": "Original image"
+    },
+    "sodaPhoto": {
+      "title": "Soda, candy and stationery",
+      "url": "https://1940s.nyc/map/photo/nynyma_rec0040_3_06172_0003",
+      "type": "Tax photograph"
+    },
+    "stepsPhoto": {
+      "title": "On the steps at 479 Warwick Street",
+      "url": "https://1940s.nyc/map/photo/nynyma_rec0040_3_04031_0016",
+      "type": "Tax photograph"
+    },
+    "janStone": {
+      "title": "Joseph Stone and Rose Herman, January 5, 1927",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/9744440",
+      "type": "Original image"
+    },
+    "aprStone": {
+      "title": "Joseph Stone and Rose, April 9, 1927",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/9750202",
+      "type": "Original image"
+    },
+    "pf": {
+      "title": "Three generations in Queens",
+      "url": "https://1950census.archives.gov/search/?scheduleId=3929067",
+      "type": "Original image"
+    },
+    "vet": {
+      "title": "Calverton National Cemetery",
+      "url": "https://www.interment.net/united-states/new-york/suffolk-county/calverton/calverton-national-cemetery/transcription/346.php?page=819&sort=za",
+      "type": "Index"
+    },
+    "m28": {
+      "title": "Andrew and Genevieve’s marriage",
+      "url": "https://data.cityofnewyork.us/d/j62e-7maa",
+      "type": "Index"
+    },
+    "birth09": {
+      "title": "Andrew’s Brooklyn birth",
+      "url": "https://data.cityofnewyork.us/d/5gq7-rgmv",
+      "type": "Index"
+    },
+    "gg28": {
+      "title": "Genevieve Reissmann in the Queens license book",
+      "url": "https://archive.org/details/NYC_Marriage_Index_Queens_1928/page/n207/mode/1up",
+      "type": "Original image"
+    },
+    "ag28": {
+      "title": "Andrew J. Pfriender in the Queens license book",
+      "url": "https://archive.org/details/NYC_Marriage_Index_Queens_1928/page/n197/mode/1up",
+      "type": "Original image"
+    },
+    "XQX4-VXQX": {
+      "title": "Francesca La Rosa, January 30, 1909",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQX4-VXQX",
+      "type": "Record index"
+    },
+    "XQFR-ZLY3": {
+      "title": "La Rosa and Indelicato, May 29, 1899",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQFR-ZLY3",
+      "type": "Record index"
+    },
+    "JJ36-LN1": {
+      "title": "Hamburg, May 12, 1914, T715, list 13, lines 3–6",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9T6-8QSM-9",
+      "type": "Original image"
+    },
+    "destinationFr": {
+      "title": "Hamburg, list 13, facing page, lines 3–6",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9T6-8Q91-3",
+      "type": "Original image"
+    },
+    "decFr": {
+      "title": "Brooklyn declaration 438519, November 1936",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM1-NWT3-Z",
+      "type": "Original image"
+    },
+    "6B6G-SG2V": {
+      "title": "Brooklyn federal petition 281949, 1940",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM1-NWT4-D",
+      "type": "Original image"
+    },
+    "W4MF-L3ZM": {
+      "title": "Andrew Pileri, Brooklyn draft card, February 15, 1942",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:W4MF-L3ZM",
+      "type": "Original image"
+    },
+    "arg21": {
+      "title": "Argentina, Palermo to New York, 1921",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C955-P76Q-S",
+      "type": "Original image"
+    },
+    "2WZY-C94": {
+      "title": "Brooklyn birth, April 15, 1909",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2WZY-C94",
+      "type": "Record index"
+    },
+    "Q2CX-FKJ2": {
+      "title": "Queens marriage, February 19, 1928",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2CX-FKJ2",
+      "type": "Record index"
+    },
+    "m08": {
+      "title": "Joseph and Anna’s marriage",
+      "url": "https://data.cityofnewyork.us/d/j62e-7maa",
+      "type": "Index"
+    },
+    "ma28": {
+      "title": "Andrew Pfriender and Genevieve, Queens, 1928",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/9569595",
+      "type": "City index and scan text"
+    },
+    "bg09": {
+      "title": "Genevieve Bering, Brooklyn, May 8, 1909",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/2122431",
+      "type": "City index and scan text"
+    },
+    "Q2CX-FKKJ": {
+      "title": "Queens marriage, Genevieve Reissman, 1928",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2CX-FKKJ",
+      "type": "Record index"
+    },
+    "2WZY-D3M": {
+      "title": "Brooklyn birth, May 8, 1909, Kings 15146",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2WZY-D3M",
+      "type": "Record index"
+    },
+    "Q2CK-SQDG": {
+      "title": "William Bering and Jennie Weinmann, Brooklyn, May 24, 1908",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2CK-SQDG",
+      "type": "Record index"
+    },
+    "K9GN-WY2": {
+      "title": "1915 Queens census, page 44, line 47",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:K9GN-WY2",
+      "type": "Record index"
+    },
+    "MJPM-BPZ": {
+      "title": "1920 Bronx census, household 40, line 57",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MJPM-BPZ",
+      "type": "Record index"
+    },
+    "2WN9-W6B": {
+      "title": "Brooklyn death, June 16, 1910",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2WN9-W6B",
+      "type": "Record index"
+    },
+    "queens19x29": {
+      "title": "Jennie Bering • Queens license 1351",
+      "url": "https://archive.org/details/NYC_Marriage_Index_Queens_1919/page/n28/mode/1up",
+      "type": "Original image"
+    },
+    "queens19x207": {
+      "title": "Arthur Reissman • Queens license 1351",
+      "url": "https://archive.org/details/NYC_Marriage_Index_Queens_1919/page/n206/mode/1up",
+      "type": "Original image"
+    },
+    "bk28b": {
+      "title": "Frances La Rosa in the 1928 Brooklyn marriage license index",
+      "url": "https://archive.org/details/NYC_Marriage_Index_Brooklyn_1928/page/n672/mode/1up",
+      "type": "Original image"
+    },
+    "heyPhoto": {
+      "title": "A fire escape on Heyward Street",
+      "url": "https://1940s.nyc/map/photo/nynyma_rec0040_3_02234_0012",
+      "type": "Tax photograph"
+    },
+    "Q2CK-37ZZ": {
+      "title": "Brooklyn marriage, November 21, 1908",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2CK-37ZZ",
+      "type": "Record index"
+    },
+    "cert9303": {
+      "title": "Joseph Pfriender and Anna Holler, November 21, 1908",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/8515184",
+      "type": "Original image"
+    },
+    "pf1905": {
+      "title": "Joseph and his family in Brooklyn, 1905",
+      "url": "https://www.ancestry.com/imageviewer/collections/7364/images/004296327_00273?pid=936424",
+      "type": "Original image"
+    },
+    "mm80": {
+      "title": "Stephan Pfriender and Ida Juick, August 28, 1880",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/7768792",
+      "type": "Original image"
+    },
+    "di28": {
+      "title": "Ida Pfriender, Brooklyn, 1928",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/5906199",
+      "type": "City index and scan text"
+    },
+    "Q2CK-378D": {
+      "title": "Anna Holler’s marriage entry, 1908",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2CK-378D",
+      "type": "Record index"
+    },
+    "locJuly19": {
+      "title": "Pfriender at 735 Metropolitan Avenue, July 19, 1904",
+      "url": "https://www.loc.gov/resource/sn83030214/1904-07-19/ed-1/?sp=8",
+      "type": "Original image"
+    },
+    "locJuly21": {
+      "title": "Pfriender at 735 Metropolitan Avenue, July 21, 1904",
+      "url": "https://www.loc.gov/resource/sn83030214/1904-07-21/ed-1/?sp=11",
+      "type": "Original image"
+    },
+    "baker": {
+      "title": "A baker on Third Avenue",
+      "url": "https://ldsgenealogy.com/NY/books/Lain-Healys-Brooklyn-Directory-for-the-year-ending-May-1-1897-part-260.htm",
+      "type": "Directory"
+    },
+    "fixtures": {
+      "title": "Bakery fixtures on Third Avenue",
+      "url": "https://rerecord.library.columbia.edu/pdf_files/ldpd_7031148_017_25.pdf#page=40",
+      "type": "Original image"
+    },
+    "24SM-4FX": {
+      "title": "Manhattan marriage, August 28, 1880",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:24SM-4FX",
+      "type": "Record index"
+    },
+    "2W21-4D3": {
+      "title": "Queens death, February 2, 1930",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2W21-4D3",
+      "type": "Record index"
+    },
+    "JHXY-X2X": {
+      "title": "Aixheim marriage, October 20, 1846",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:JHXY-X2X",
+      "type": "Record index"
+    },
+    "ds30": {
+      "title": "Stephen Pfriender, Queens, 1930",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/6183015",
+      "type": "City index and scan text"
+    },
+    "aixbirth": {
+      "title": "Stephanus Pfriender, December 1854",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+003/?pg=102",
+      "type": "Original image"
+    },
+    "aix90": {
+      "title": "Wilhelm Pfriender and Maria Gulden, family 90",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+010/?pg=376",
+      "type": "Original image"
+    },
+    "QP3C-BNYW": {
+      "title": "Baden Catholic marriage 12, November 18, 1878",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QP3C-BNYW",
+      "type": "Record index"
+    },
+    "J4TN-MQH": {
+      "title": "German marriage index, November 18, 1878",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:J4TN-MQH",
+      "type": "Record index"
+    },
+    "V4Y5-WZ5": {
+      "title": "Grafenhausen, Ettenheim, birth August 17, 1849",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:V4Y5-WZ5",
+      "type": "Record index"
+    },
+    "QVYT-NRWP": {
+      "title": "Baden church book duplicates, Grafenhausen, August 17, 1849",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVYT-NRWP",
+      "type": "Record index"
+    },
+    "Q2CK-HHK1": {
+      "title": "New York marriage records, Wilhelmine Holler",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2CK-HHK1",
+      "type": "Record index"
+    },
+    "QVYT-N2Y1": {
+      "title": "Baden church book duplicates, July 18, 1853",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVYT-N2Y1",
+      "type": "Record index"
+    },
+    "NPL1-YDW": {
+      "title": "Grafenhausen, Ettenheim, July 18, 1853",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:NPL1-YDW",
+      "type": "Record index"
+    },
+    "QK9B-NYSK": {
+      "title": "Freiburg L 10, volume 1384, November 25, 1848",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QK9B-NYSK",
+      "type": "Record index"
+    },
+    "D3LK-193Z": {
+      "title": "Aixheim Catholic burial, January 1, 1889",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:D3LK-193Z",
+      "type": "Record index"
+    },
+    "NXRD-JG8": {
+      "title": "Aixheim baptism, May 29, 1821",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:NXRD-JG8",
+      "type": "Record index"
+    },
+    "aix229": {
+      "title": "Georg Pfriender and Anna, family 229",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+010/?pg=230",
+      "type": "Original image"
+    },
+    "aix126": {
+      "title": "Maria Gulden and her parents, family 126",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+010/?pg=130",
+      "type": "Original image"
+    },
+    "aix221": {
+      "title": "Jakob Pfriender and Agnes, family 221",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+010/?pg=222",
+      "type": "Original image"
+    },
+    "QP36-W7PZ": {
+      "title": "Baden Catholic marriages, 1839, entry 6",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QP36-W7PZ",
+      "type": "Record index"
+    },
+    "J4TF-TX2": {
+      "title": "Grafenhausen marriage index, 1839",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:J4TF-TX2",
+      "type": "Record index"
+    },
+    "Q2D2-9FCW": {
+      "title": "Baden church book duplicates, Coelestin Holler",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2D2-9FCW",
+      "type": "Record index"
+    },
+    "QKBT-3RDS": {
+      "title": "Apollonia Fleig, February 8, 1819",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QKBT-3RDS",
+      "type": "Record index"
+    },
+    "NPGM-95M": {
+      "title": "Grafenhausen christening, February 9, 1819",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:NPGM-95M",
+      "type": "Record index"
+    },
+    "catalog": {
+      "title": "Which Grafenhausen?",
+      "url": "https://data.matricula-online.eu/en/deutschland/baden_wuerttemberg/bw-12179/",
+      "type": "Archive catalog"
+    },
+    "QKBT-35X9": {
+      "title": "Grafenhausen wedding, July 11, 1814",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QKBT-35X9",
+      "type": "Record index"
+    },
+    "QKBT-3LYX": {
+      "title": "Grafenhausen birth, January 29, 1815",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QKBT-3LYX",
+      "type": "Record index"
+    },
+    "QP3C-5C7J": {
+      "title": "Baden Catholic marriage, October 2, 1843",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QP3C-5C7J",
+      "type": "Record index"
+    },
+    "QP3V-W82Z": {
+      "title": "Grafenhausen burial index, March 1890",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QP3V-W82Z",
+      "type": "Record index"
+    },
+    "QKBT-3R31": {
+      "title": "Grafenhausen Catholic marriage, February 2, 1812",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QKBT-3R31",
+      "type": "Record index"
+    },
+    "QP3Z-W3ZK": {
+      "title": "Baden marriage index, February 2, 1812",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QP3Z-W3ZK",
+      "type": "Record index"
+    },
+    "ch86": {
+      "title": "Christianus Holler, December 20, 1786",
+      "url": "https://www.ancestry.com/search/collections/9866/records/92761514",
+      "type": "Record index"
+    },
+    "QP36-WW34": {
+      "title": "Freiburg parish index, July 11, 1814",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QP36-WW34",
+      "type": "Record index"
+    },
+    "V4YP-YXN": {
+      "title": "Issidor Fleig, March 27, 1811",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:V4YP-YXN",
+      "type": "Record index"
+    },
+    "QK9B-NY9F": {
+      "title": "Maria Anna Kienz, July 30, 1848",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QK9B-NY9F",
+      "type": "Record index"
+    },
+    "Q11N-R3N2": {
+      "title": "Freiburg Catholic index, October 20, 1770",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q11N-R3N2",
+      "type": "Record index"
+    },
+    "J4Y7-BQD": {
+      "title": "Grafenhausen marriage index, January 28, 1771",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:J4Y7-BQD",
+      "type": "Record index"
+    },
+    "ben45": {
+      "title": "Benedictus Hollers baptized March 21, 1745",
+      "url": "https://www.ancestry.com/search/collections/9866/records/54378075",
+      "type": "Record index"
+    },
+    "hol37": {
+      "title": "Michael Holler and Anna Maria Galleerin, August 19, 1737",
+      "url": "https://www.ancestry.com/search/collections/9870/records/10664959",
+      "type": "Record index"
+    },
+    "J4Y7-YRX": {
+      "title": "Grafenhausen marriage, January 16, 1786",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:J4Y7-YRX",
+      "type": "Record index"
+    },
+    "hol10": {
+      "title": "Joannes Michael Holler baptized September 25, 1710",
+      "url": "https://www.ancestry.com/search/collections/9866/records/71882777",
+      "type": "Record index"
+    },
+    "hol07": {
+      "title": "Holler and Ludwig marriage, 1707",
+      "url": "https://www.ancestry.com/search/collections/9870/records/24588196",
+      "type": "Record index"
+    },
+    "gal09": {
+      "title": "Anna Maria Galleer baptized November 29, 1709",
+      "url": "https://www.ancestry.com/search/collections/9866/records/78073508",
+      "type": "Record index"
+    },
+    "Q1H4-RQPZ": {
+      "title": "Freiburg Catholic marriage, 1723",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q1H4-RQPZ",
+      "type": "Record index"
+    },
+    "QB19-4Q3Z": {
+      "title": "Baden baptism, August 1700",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QB19-4Q3Z",
+      "type": "Record index"
+    },
+    "idaScan": {
+      "title": "Ida Bolnick, August 23, 1923",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/5584620",
+      "type": "Original image"
+    },
+    "rubScan": {
+      "title": "Rubin Bolnick’s second marriage, October 30, 1926",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/9154634",
+      "type": "Original image"
+    },
+    "rubCen": {
+      "title": "Rubin and Ida in Manhattan, household 301",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9R6T-78V",
+      "type": "Original image"
+    },
+    "alexWitness": {
+      "title": "Max Bolnick witnessed Alex’s marriage, October 27, 1929",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/9121445",
+      "type": "Original image"
+    },
+    "rubDraft": {
+      "title": "Rubin’s draft card, Brooklyn, 1942",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DZTW-LYX",
+      "type": "Original image"
+    },
+    "bol05": {
+      "title": "Rachel Bolnik, August 11, 1905",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/1634235",
+      "type": "Original image"
+    },
+    "bol09": {
+      "title": "Charles Bolnich, June 14, 1909",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/2154797",
+      "type": "Original image"
+    },
+    "Q2C6-LX37": {
+      "title": "Florence Gross, Brooklyn marriage, June 17, 1928",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2C6-LX37",
+      "type": "Record index"
+    },
+    "gross10": {
+      "title": "Brooklyn, 1910, sheet 6B, household 104",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RNY-BYP",
+      "type": "Original image"
+    },
+    "K9JR-TYG": {
+      "title": "Flora Gross, New York state census, 1915",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:K9JR-TYG",
+      "type": "Record index"
+    },
+    "gross20": {
+      "title": "Brooklyn, 1920, lines 81–84",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RXN-JNT",
+      "type": "Original image"
+    },
+    "Q2C2-YP5H": {
+      "title": "New York marriage records, Frieda Gross",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2C2-YP5H",
+      "type": "Record index"
+    },
+    "flora04": {
+      "title": "Flora Gross, Manhattan birth, 1904",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/1559052",
+      "type": "Original image"
+    },
+    "6KMN-Y65P": {
+      "title": "Florence Bolnick, federal Social Security index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6KMN-Y65P",
+      "type": "Record index"
+    },
+    "gross05": {
+      "title": "Gross household in Manhattan, 1905",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:9Q97-YSR9-YQR",
+      "type": "Original image"
+    },
+    "662N-NTDV": {
+      "title": "Florence Bolnick burial index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:662N-NTDV",
+      "type": "Record index"
+    },
+    "2WZV-59M": {
+      "title": "Hattie Gross, Brooklyn birth, 1908",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2WZV-59M",
+      "type": "Record index"
+    },
+    "2WNC-W18": {
+      "title": "Hattie Gross, death, 1913",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2WNC-W18",
+      "type": "Record index"
+    },
+    "2WWQ-LRZ": {
+      "title": "Charley Gross, parental names",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2WWQ-LRZ",
+      "type": "Record index"
+    },
+    "2W2Y-4ZC": {
+      "title": "Charles Gross, parental names",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2W2Y-4ZC",
+      "type": "Record index"
+    },
+    "MSLF-PJZ": {
+      "title": "1900 census, Queens",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MSLF-PJZ",
+      "type": "Record index"
+    },
+    "Q2CF-GFBX": {
+      "title": "Brooklyn marriage, June 23, 1883",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2CF-GFBX",
+      "type": "Record index"
+    },
+    "MSLF-PJH": {
+      "title": "Queens census, 1900, Bering household",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MSLF-PJH",
+      "type": "Record index"
+    },
+    "2WGK-64H": {
+      "title": "Queens death, August 12, 1945",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2WGK-64H",
+      "type": "Record index"
+    },
+    "2WDC-B4F": {
+      "title": "Jennie Weiman, Manhattan birth, 1883",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2WDC-B4F",
+      "type": "Record index"
+    },
+    "2W3V-BCK": {
+      "title": "Minnie Weimann, parental names",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2W3V-BCK",
+      "type": "Record index"
+    },
+    "wein20": {
+      "title": "John and Minnie Weinmann in Queens, 1920",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRXQ-J4B",
+      "type": "Original image"
+    },
+    "MJ11-HCH": {
+      "title": "Queens census, 1920",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MJ11-HCH",
+      "type": "Record index"
+    },
+    "MP13-6SQ": {
+      "title": "Brooklyn census, 1910",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MP13-6SQ",
+      "type": "Record index"
+    },
+    "Q2CK-SQX9": {
+      "title": "Jennie Weinmann, 1908 bride",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2CK-SQX9",
+      "type": "Record index"
+    },
+    "7MMJ-6J2M": {
+      "title": "Baden marriage, 1756, DGS 007989405 item 001",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:7MMJ-6J2M",
+      "type": "Record index"
+    },
+    "J4TF-BP2": {
+      "title": "Grafenhausen marriage, 1756",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:J4TF-BP2",
+      "type": "Record index"
+    },
+    "Q12Q-6YW2": {
+      "title": "Baden Catholic baptism, September 26, 1723",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q12Q-6YW2",
+      "type": "Record index"
+    },
+    "7MMJ-6XT2": {
+      "title": "Freiburg Catholic marriage, June 22, 1717",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:7MMJ-6XT2",
+      "type": "Record index"
+    },
+    "Q123-Y9W2": {
+      "title": "Baden Catholic baptism, September 24, 1685",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q123-Y9W2",
+      "type": "Record index"
+    },
+    "Q129-VCT2": {
+      "title": "Baden Catholic burial, April 13, 1747",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q129-VCT2",
+      "type": "Record index"
+    },
+    "7MMK-37PZ": {
+      "title": "Another Kölbl household event, November 24, 1710",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:7MMK-37PZ",
+      "type": "Record index"
+    },
+    "rubPhoto": {
+      "title": "A brick house on 48th Street",
+      "url": "https://1940s.nyc/map/photo/nynyma_rec0040_3_05450_0019",
+      "type": "Tax photograph"
+    },
+    "vilOrig": {
+      "title": "Vilna marriage 158 in Russian and Hebrew",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89GQ-XRW9",
+      "type": "Original image"
+    },
+    "gelOrig": {
+      "title": "Ruvin, third boy recorded in Gelvonai in 1878",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89G3-19X3-N",
+      "type": "Original image"
+    },
+    "gelBirth": {
+      "title": "Ruvin Bolnik, Gelvonai, March 7, 1878",
+      "url": "https://www.familysearch.org/search/film/004219527",
+      "type": "Record index"
+    },
+    "vilWed": {
+      "title": "Ruvel Bolnik and Khaia Stripunsky, Vilna, March 21, 1900",
+      "url": "https://www.familysearch.org/search/film/004219642",
+      "type": "Record index"
+    },
+    "QP3Z-W3PK": {
+      "title": "Grafenhausen Catholic marriage, August 25, 1806",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QP3Z-W3PK",
+      "type": "Record index"
+    },
+    "J4TF-TYT": {
+      "title": "Marriage index, August 25, 1806",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:J4TF-TYT",
+      "type": "Record index"
+    },
+    "ku83": {
+      "title": "Jacobus Kurtz, July 17, 1783",
+      "url": "https://www.ancestry.com/search/collections/9866/records/24470761",
+      "type": "Record index"
+    },
+    "grafcat": {
+      "title": "Grafenhausen parish registers, Ettenheim",
+      "url": "https://www.familysearch.org/en/search/catalog/koha:253779",
+      "type": "Archive catalog"
+    },
+    "WXPN-TKZM": {
+      "title": "Kürzell baptism, February 4, 1784",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:WXPN-TKZM",
+      "type": "Record index"
+    },
+    "QK9B-NBSC": {
+      "title": "Grafenhausen death, March 30, 1858",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QK9B-NBSC",
+      "type": "Record index"
+    },
+    "ku73": {
+      "title": "Joannes Kurtz, October 18, 1773",
+      "url": "https://www.ancestry.com/search/collections/9870/records/15406067",
+      "type": "Record index"
+    },
+    "ku47": {
+      "title": "Joannes Kurtz, July 13, 1747",
+      "url": "https://www.ancestry.com/search/collections/9866/records/106230094",
+      "type": "Record index"
+    },
+    "ku37": {
+      "title": "Kurtz and Ludehuserin, July 29, 1737",
+      "url": "https://www.ancestry.com/search/collections/9870/records/10664798",
+      "type": "Record index"
+    },
+    "ri73": {
+      "title": "Catharina Richter, October 18, 1773",
+      "url": "https://www.ancestry.com/search/collections/9870/records/15406066",
+      "type": "Record index"
+    },
+    "WXP6-XG6Z": {
+      "title": "Kürzell marriage, January 25, 1768",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:WXP6-XG6Z",
+      "type": "Record index"
+    },
+    "WXPN-9ST2": {
+      "title": "Kürzell baptism, August 16, 1739",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:WXPN-9ST2",
+      "type": "Record index"
+    },
+    "WXPX-PGN2": {
+      "title": "Kürzell marriage, August 5, 1737",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:WXPX-PGN2",
+      "type": "Record index"
+    },
+    "wein24": {
+      "title": "John Weinmann, Queens death certificate, 1924",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/10844874",
+      "type": "City index and scan text"
+    },
+    "2W2L-SPB": {
+      "title": "Queens death, August 1, 1924",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2W2L-SPB",
+      "type": "Record index"
+    },
+    "QP3D-3FDD": {
+      "title": "Johann Weimann, Waldkirch baptism register",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QP3D-3FDD",
+      "type": "Record index"
+    },
+    "min32": {
+      "title": "Minna Weinmann, Brooklyn certificate, 1932",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/6196550",
+      "type": "City index and scan text"
+    },
+    "2WKZ-GP5": {
+      "title": "Minna Weinmann, Brooklyn death index, 1932",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2WKZ-GP5",
+      "type": "Record index"
+    },
+    "ber83": {
+      "title": "William Bering and Annie Strecker, Brooklyn, June 23, 1883",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/7671979",
+      "type": "Original image"
+    },
+    "bk28g": {
+      "title": "Andrew Pileri in the 1928 Brooklyn marriage license index",
+      "url": "https://archive.org/details/NYC_Marriage_Index_Brooklyn_1928/page/n881/mode/1up",
+      "type": "Original image"
+    },
+    "troutPhoto": {
+      "title": "One doorway over on Troutman Street",
+      "url": "https://1940s.nyc/map/photo/nynyma_rec0040_3_03175_0042",
+      "type": "Tax photograph"
+    },
+    "arg21b": {
+      "title": "Argentina, destination and birthplace, 1921",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C955-P7V3-P",
+      "type": "Original image"
+    },
+    "J6KQ-H4M": {
+      "title": "Andrea Pileri, passenger index, 1921",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:J6KQ-H4M",
+      "type": "Record index"
+    },
+    "rav46": {
+      "title": "Andrea Baroncelli, Ravenna birth act 46 and 1906 marriage annotation",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-G5J9-969Z",
+      "type": "Original image"
+    },
+    "rav156": {
+      "title": "Pileri and Baroncelli, Ravenna marriage 156, April 19, 1906",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-95N6-6P3",
+      "type": "Original image"
+    },
+    "parco22": {
+      "title": "Giuseppe Pileri, Parco birth 22, February 5, 1880",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-897B-L4MP",
+      "type": "Original image"
+    },
+    "XQXH-6HFB": {
+      "title": "Domenica Indelicato, March 16, 1875",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQXH-6HFB",
+      "type": "Record index"
+    },
+    "XQFD-NWW3": {
+      "title": "Domenica Indelicato, September 20, 1875",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQFD-NWW3",
+      "type": "Record index"
+    },
+    "XQX2-MZLK": {
+      "title": "Domenica Indelicato, December 5, 1878",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQX2-MZLK",
+      "type": "Record index"
+    },
+    "2WHH-Y1J": {
+      "title": "Joseph Stone, 1902 birth index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2WHH-Y1J",
+      "type": "Record index"
+    },
+    "Q2C6-F3MJ": {
+      "title": "Brooklyn marriage, January 5, 1927",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2C6-F3MJ",
+      "type": "Record index"
+    },
+    "Q2C6-N62W": {
+      "title": "Brooklyn marriage, April 9, 1927",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2C6-N62W",
+      "type": "Record index"
+    },
+    "certstone": {
+      "title": "Kings marriage certificates 657 and 6419",
+      "url": "https://data.cityofnewyork.us/d/j62e-7maa",
+      "type": "City index"
+    },
+    "joeScan": {
+      "title": "Joe Stone, 19 Boerum Street, January 17, 1902",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/1411139",
+      "type": "Original image"
+    },
+    "maxStoneScan": {
+      "title": "Max Stone and Annie Cohn, September 1, 1895",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/7642290",
+      "type": "Original image"
+    },
+    "M5Q8-XXB": {
+      "title": "Joseph Stone in Brooklyn, 1910",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M5Q8-XXB",
+      "type": "Record index"
+    },
+    "K9R7-8YC": {
+      "title": "Joseph Stone in New York, 1915",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:K9R7-8YC",
+      "type": "Record index"
+    },
+    "stone00": {
+      "title": "Max and Annie Stone, Brooklyn, 1900",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6WVS-8N",
+      "type": "Original image"
+    },
+    "stone10": {
+      "title": "The Stone siblings in Brooklyn, 1910",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RVJ-6GP",
+      "type": "Original image"
+    },
+    "2W4X-8Y8": {
+      "title": "Benjamin Stone, Brooklyn, June 18, 1899",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2W4X-8Y8",
+      "type": "Record index"
+    },
+    "2WCB-6R8": {
+      "title": "Gussia Stone, Brooklyn, April 26, 1907",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2WCB-6R8",
+      "type": "Record index"
+    },
+    "stone95": {
+      "title": "Max Stone and Annie Cohn, September 1, 1895",
+      "url": "https://data.cityofnewyork.us/d/j62e-7maa",
+      "type": "Index"
+    },
+    "Q2C6-N6LW": {
+      "title": "Rose Herman, Brooklyn, April 9, 1927",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2C6-N6LW",
+      "type": "Record index"
+    },
+    "stone437": {
+      "title": "1320 East 9th Street, Brooklyn",
+      "url": "https://1940s.nyc/map/photo/nynyma_rec0040_3_06571_0011",
+      "type": "Tax photograph"
+    },
+    "her437": {
+      "title": "115 Seigel Street, later parcel view",
+      "url": "https://1940s.nyc/map/photo/nynyma_rec0040_3_03089_0036",
+      "type": "Tax photograph"
+    },
+    "murray437": {
+      "title": "Murray Herman and Rebecca Gottschalk, 1927",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/9746467",
+      "type": "Original image"
+    },
+    "6NC1-T17K": {
+      "title": "Giovanni La Rosa, March 30, 1905",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6NC1-T17K",
+      "type": "Record index"
+    },
+    "Q2HH-HZGB": {
+      "title": "Giuseppa Aguglitta, May 5, 1920",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2HH-HZGB",
+      "type": "Record index"
+    },
+    "XQXL-93CY": {
+      "title": "Pietro Indelicato, May 8, 1905",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQXL-93CY",
+      "type": "Record index"
+    },
+    "XQXL-W89H": {
+      "title": "Vincenzo Indelicato, July 18, 1860",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQXL-W89H",
+      "type": "Record index"
+    },
+    "XQFD-ZNR9": {
+      "title": "Domenica Guccione, January 20, 1875",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQFD-ZNR9",
+      "type": "Record index"
+    },
+    "XQXL-QFMB": {
+      "title": "Maestro Gioachino La Rosa, Campobello, 1855",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQXL-QFMB",
+      "type": "Record index"
+    },
+    "XQFR-DQN2": {
+      "title": "Marianna Tamborello, Campobello, 1837",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQFR-DQN2",
+      "type": "Record index"
+    },
+    "XQKP-1328": {
+      "title": "Vincenzo Agoglitta, December 21, 1864",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQKP-1328",
+      "type": "Record index"
+    },
+    "XQ6T-M9DP": {
+      "title": "Francesca Scirica, August 6, 1891",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQ6T-M9DP",
+      "type": "Record index"
+    },
+    "XQ6P-918N": {
+      "title": "Vito Scirica, December 12, 1840",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQ6P-918N",
+      "type": "Record index"
+    },
+    "aix125": {
+      "title": "Jakob Gulden and Maria, family 125",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+010/?pg=129",
+      "type": "Original image"
+    },
+    "aixwed19": {
+      "title": "Dominikus Gulden and Josepha Held, July 1819",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+005/?pg=12",
+      "type": "Original image"
+    },
+    "aix44": {
+      "title": "Jacobus Pfriender, July 24, 1744",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+001/?pg=49",
+      "type": "Original image"
+    },
+    "aix49": {
+      "title": "Agnes Pfriender, January 14, 1749",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+001/?pg=56",
+      "type": "Original image"
+    },
+    "aix58": {
+      "title": "Jacobus, July 25, 1758",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+001/?pg=67",
+      "type": "Original image"
+    },
+    "aix66": {
+      "title": "Maria Effinger, January 2, 1766",
+      "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+001/?pg=76",
+      "type": "Original image"
+    }
+  }
+}
