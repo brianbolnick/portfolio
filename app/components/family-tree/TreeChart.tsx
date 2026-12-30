@@ -23,7 +23,8 @@ const PAD = 12;
 
 type Slot = { person: Person; key: string; depth: number; x: number; y: number; link?: Confidence; childKey?: string };
 
-const ZOOMS = [0.35, 0.5, 0.65, 0.8, 1, 1.2];
+const ZOOMS = [0.15, 0.25, 0.35, 0.5, 0.65, 0.8, 1, 1.2];
+const DEFAULT_ZOOM = 3;
 
 export function TreeChart({ data, selectedId, maxGenLimit, onSelectPerson }: TreeChartProps) {
   const rootId = useMemo(
@@ -31,7 +32,8 @@ export function TreeChart({ data, selectedId, maxGenLimit, onSelectPerson }: Tre
     [data.people],
   );
   const [focusId, setFocusId] = useState(rootId);
-  const [zoomIdx, setZoomIdx] = useState(4);
+  const [zoomIdx, setZoomIdx] = useState(DEFAULT_ZOOM);
+  const drag = useRef<{ x: number; y: number; left: number; top: number; moved: boolean } | null>(null);
   const scroller = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -141,7 +143,33 @@ export function TreeChart({ data, selectedId, maxGenLimit, onSelectPerson }: Tre
           </button>
         </span>
       </div>
-      <div ref={scroller} className="min-h-0 flex-1 overflow-auto rounded-xl">
+      <div
+        ref={scroller}
+        className="min-h-0 flex-1 cursor-grab overflow-auto rounded-xl active:cursor-grabbing"
+        onPointerDown={(e) => {
+          const el = scroller.current;
+          if (!el || e.pointerType !== "mouse") return;
+          drag.current = { x: e.clientX, y: e.clientY, left: el.scrollLeft, top: el.scrollTop, moved: false };
+        }}
+        onPointerMove={(e) => {
+          const el = scroller.current;
+          const d = drag.current;
+          if (!el || !d) return;
+          const dx = e.clientX - d.x;
+          const dy = e.clientY - d.y;
+          if (!d.moved && Math.abs(dx) + Math.abs(dy) < 4) return;
+          d.moved = true;
+          el.scrollLeft = d.left - dx;
+          el.scrollTop = d.top - dy;
+        }}
+        onPointerUp={() => {
+          setTimeout(() => (drag.current = null), 0);
+        }}
+        onPointerLeave={() => (drag.current = null)}
+        onClickCapture={(e) => {
+          if (drag.current?.moved) e.stopPropagation();
+        }}
+      >
         <svg
           width={width * scale}
           height={height * scale}
