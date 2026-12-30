@@ -670,6 +670,15 @@
      "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
      "type": "group",
      "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/nina-and-robert-pfriender-c1959.jpg",
+     "caption": "Nina and Robert, about 1959",
+     "title": "Nina and Robert, about 1959",
+     "story": "John's wife Nina with their son Robert, about two years old, on the lawn at home.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
     }
    ],
    "residences": [
@@ -1911,6 +1920,15 @@
      "story": "Frances La Rosa and Andrew Pileri's wedding portrait. Their naturalization papers give the wedding as 27 April 1929; she was twenty.",
      "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
      "type": "portrait",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/frances-with-brian-early-1990s.jpg",
+     "caption": "Frances with her great-grandson",
+     "title": "Frances with her great-grandson",
+     "story": "Frances in her eighties holding her great-grandson Brian, not long before she died in 1993.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
      "confidence": "probable"
     }
    ],
