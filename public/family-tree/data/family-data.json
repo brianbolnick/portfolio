@@ -2438,14 +2438,14 @@
     "Dominica Larose"
    ],
    "birth": {
-    "date": "abt 1875",
+    "date": "5 Dec 1878",
     "place": "Campobello di Mazara, Trapani, Sicily",
     "lat": 37.64,
     "lng": 12.75,
     "sources": [
-     "S66"
+     "S280"
     ],
-    "notes": "Ages imply 1875-1879",
+    "notes": "Act 249. An older sister of the same name, born March 1875, died that September. Ages in 1914 (35), 1932 (b. 1878) and 1950 (71) fit 1878; her 1899 marriage gives 24, which fits the 1875 child.",
     "kind": "birth",
     "confidence": "probable"
    },
@@ -15237,6 +15237,13 @@
    "citation": "Find a Grave memorial 164943846: Domenica Indelicato La Rosa, d. 30 Jul 1958 (may be burial date), St. John Cemetery, Middle Village, Queens, Sec 48 Row H Grave 118",
    "url": "https://www.findagrave.com/memorial/164943846"
   },
+  "S280": {
+   "id": "S280",
+   "title": "Campobello di Mazara civil registration (FamilySearch index, Trapani 1906-1928 collection; Antenati Nati 1878 an_ua16096062 image 83): birth of Domenica Indelicato, 5 Dec 1878, act 249, father Pietro Indelicato, mother indexed 'Maria Picardo'; earlier sister Domenica b. 16 Mar 1875 (ark 6NCB-Z1BN), d. 20 Sep 1875 (act 250, ark XQFD-NWW3), parents Pietro Indelicato and Maria Accardo",
+   "type": "civil_registration",
+   "citation": "Campobello di Mazara civil registration (FamilySearch index, Trapani 1906-1928 collection; Antenati Nati 1878 an_ua16096062 image 83): birth of Domenica Indelicato, 5 Dec 1878, act 249, father Pietro Indelicato, mother indexed 'Maria Picardo'; earlier sister Domenica b. 16 Mar 1875 (ark 6NCB-Z1BN), d. 20 Sep 1875 (act 250, ark XQFD-NWW3), parents Pietro Indelicato and Maria Accardo",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6NCY-BVD7"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -16009,7 +16016,7 @@
    "status": "open",
    "settle": "The 1903 arrival manifest is the earliest record and says Hungary.",
    "log": [
-    "C178"
+    "C196"
    ]
   },
   {
@@ -16068,7 +16075,7 @@
    "settle": "Other records call him Hil or Chiel; a clearer copy of the certificate.",
    "log": [
     "C1",
-    "C135"
+    "C125"
    ]
   },
   {
@@ -16078,13 +16085,16 @@
    "readings": [
     "About 1875, from her age (24) at her 1899 marriage",
     "About 1879, from her age (35) on the 1914 manifest",
-    "About 1879, from her age (71) in 1950"
+    "About 1879, from her age (71) in 1950",
+    "An earlier Domenica, born 16 March 1875 to the same parents, died that September; a second Domenica was born 5 December 1878"
    ],
-   "status": "open",
+   "status": "resolved",
    "settle": "Her Campobello birth act, 1873 to 1880.",
    "log": [
-    "C59"
-   ]
+    "C51",
+    "C435"
+   ],
+   "resolution": "Born 5 December 1878 (act 249), probable: the 1875 child of the same name died as an infant. The age of 24 on her 1899 marriage is the outlier."
   },
   {
    "id": "X14",
@@ -16112,8 +16122,7 @@
    "status": "open",
    "settle": "His birth or baptism in Parco, 1830 to 1842.",
    "log": [
-    "C70",
-    "C101"
+    "C97"
    ]
   },
   {
@@ -16135,14 +16144,16 @@
    "person_id": "giuseppinaPileri",
    "fact": "Her daughter Gaetana's birth day",
    "readings": [
-    "20 March 1909, on her NYC death record",
-    "28 or 29 March, on other indexes"
+    "28 March 1909, on her Ravenna birth act (act 189, registered 2 April by her father)",
+    "20 March 1909, on her New York death record",
+    "29 March 1909, on her Find a Grave entry"
    ],
-   "status": "open",
-   "settle": "Gaetana's Ravenna birth act, March 1909.",
+   "status": "resolved",
    "log": [
-    "C430"
-   ]
+    "C430",
+    "C436"
+   ],
+   "resolution": "28 March 1909: the Ravenna birth act was read from the image and checked by a second reader. The later dates are from records made after her death."
   }
  ],
  "chapters": [
@@ -18443,9 +18454,9 @@
      "generation": 5,
      "sentences": [
       {
-       "text": "Born about 1875 in Campobello di Mazara, Trapani, Sicily.",
+       "text": "Born on 5 Dec 1878 in Campobello di Mazara, Trapani, Sicily.",
        "sources": [
-        "S66"
+        "S280"
        ],
        "confidence": "probable"
       },
@@ -18821,7 +18832,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 240,
+  "total_sources": 241,
   "total_stories": 16,
   "total_mysteries": 9
  }
