@@ -291,7 +291,7 @@ export default function FamilyTreeRoute() {
               onSelectPerson={setSelectedId}
             />
           ) : treeDisplay === "chart" ? (
-            <TreeChart data={data} selectedId={selectedId} onSelectPerson={setSelectedId} />
+            <TreeChart data={data} selectedId={selectedId} maxGenLimit={maxGenLimit} onSelectPerson={setSelectedId} />
           ) : (
             <PedigreeGraph
               data={data}

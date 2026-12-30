@@ -1,44 +1,44 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { formatLifeSpan, getBranchPalette } from "./helpers";
 import type { Confidence, FamilyDataset, Person } from "./types";
 
-// Ancestor tree chart: the focus person at the bottom, parents above, connected
-// with elbow lines. Click a card to select; click again to make it the focus.
-// Responsive by depth: phones show 3 generations, wider screens 4 or 5, and the
-// SVG scales to its container. Layout idea from ourfamily.md's tree view (MIT).
+// Ancestor tree chart: the focus person on the left, each generation one column
+// to the right, father above mother, joined by elbow lines. Every generation in
+// the data is drawn (up to the generation limit); the chart scrolls and zooms.
+// Rows are packed by known ancestors only, so missing branches take no space.
+// Click a card to select; click it again to make it the focus.
 
 interface TreeChartProps {
   data: FamilyDataset;
   selectedId: string | null;
+  maxGenLimit: number;
   onSelectPerson: (id: string) => void;
 }
 
-const CARD_W = 168;
-const CARD_H = 62;
-const GAP_X = 14;
-const ROW_H = 118;
+const CARD_W = 176;
+const CARD_H = 56;
+const COL_W = CARD_W + 44;
+const ROW_H = CARD_H + 12;
+const PAD = 12;
 
-type Slot = { person: Person | null; ahn: number; depth: number; x: number; y: number; link?: Confidence };
+type Slot = { person: Person; key: string; depth: number; x: number; y: number; link?: Confidence; childKey?: string };
 
-function useDepth() {
-  const [depth, setDepth] = useState(4);
-  useEffect(() => {
-    const pick = () => setDepth(window.innerWidth < 640 ? 3 : 4);
-    pick();
-    window.addEventListener("resize", pick);
-    return () => window.removeEventListener("resize", pick);
-  }, []);
-  return depth;
-}
+const ZOOMS = [0.15, 0.25, 0.35, 0.5, 0.65, 0.8, 1, 1.2];
+const DEFAULT_ZOOM = 3;
 
-export function TreeChart({ data, selectedId, onSelectPerson }: TreeChartProps) {
+export function TreeChart({ data, selectedId, maxGenLimit, onSelectPerson }: TreeChartProps) {
   const rootId = useMemo(
     () => Object.values(data.people).find((p) => p.ahnentafel === 1)?.id ?? Object.keys(data.people)[0],
     [data.people],
   );
   const [focusId, setFocusId] = useState(rootId);
-  const depth = useDepth();
-  const history = useRef<string[]>([]);
+  const [zoomIdx, setZoomIdx] = useState(DEFAULT_ZOOM);
+  const drag = useRef<{ x: number; y: number; left: number; top: number; moved: boolean } | null>(null);
+  const scroller = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (window.innerWidth < 640) setZoomIdx(2);
+  }, []);
 
   const parents = useMemo(() => {
     const m = new Map<string, { father?: string; mother?: string; fl?: Confidence; ml?: Confidence }>();
@@ -51,29 +51,47 @@ export function TreeChart({ data, selectedId, onSelectPerson }: TreeChartProps) 
     return m;
   }, [data.links]);
 
-  const slots = useMemo(() => {
-    const out: Slot[] = [];
-    const width = 2 ** (depth - 1) * (CARD_W + GAP_X);
-    const walk = (id: string | undefined, ahn: number, d: number, link?: Confidence) => {
-      if (d >= depth) return;
-      const perRow = 2 ** d;
-      const idx = ahn - perRow;
-      const colW = width / perRow;
-      const x = colW * idx + colW / 2;
-      const y = (depth - 1 - d) * ROW_H;
-      const person = id ? data.people[id] ?? null : null;
-      out.push({ person, ahn, depth: d, x, y, link });
-      const p = id ? parents.get(id) : undefined;
-      walk(p?.father, ahn * 2, d + 1, p?.fl);
-      walk(p?.mother, ahn * 2 + 1, d + 1, p?.ml);
-    };
-    walk(focusId, 1, 0);
-    return out;
-  }, [focusId, depth, parents, data.people]);
+  const focusGen = data.people[focusId]?.generation ?? 1;
+  const maxDepth = Math.max(0, maxGenLimit - focusGen);
 
-  const width = 2 ** (depth - 1) * (CARD_W + GAP_X);
-  const height = (depth - 1) * ROW_H + CARD_H;
-  const byAhn = new Map(slots.map((s) => [s.ahn, s]));
+  const { slots, rows, cols } = useMemo(() => {
+    const out: Slot[] = [];
+    let nextRow = 0;
+    let deepest = 0;
+    // Returns the card's centre row: a card with no drawn parents takes the
+    // next free row; otherwise it sits midway between its parents' rows.
+    const walk = (id: string, key: string, d: number, link?: Confidence, childKey?: string): number => {
+      const person = data.people[id];
+      const p = d < maxDepth ? parents.get(id) : undefined;
+      const above: number[] = [];
+      const slotIdx = out.length;
+      out.push({ person, key, depth: d, x: 0, y: 0, link, childKey });
+      deepest = Math.max(deepest, d);
+      if (p?.father && data.people[p.father]) above.push(walk(p.father, `${key}f`, d + 1, p.fl, key));
+      if (p?.mother && data.people[p.mother]) above.push(walk(p.mother, `${key}m`, d + 1, p.ml, key));
+      const row = above.length ? (above[0] + above[above.length - 1]) / 2 : nextRow++;
+      out[slotIdx].x = PAD + d * COL_W;
+      out[slotIdx].y = PAD + row * ROW_H;
+      return row;
+    };
+    if (data.people[focusId]) walk(focusId, "r", 0);
+    return { slots: out, rows: Math.max(1, nextRow), cols: deepest + 1 };
+  }, [focusId, maxDepth, parents, data.people]);
+
+  const width = PAD * 2 + (cols - 1) * COL_W + CARD_W;
+  const height = PAD * 2 + (rows - 1) * ROW_H + CARD_H;
+  const byKey = useMemo(() => new Map(slots.map((s) => [s.key, s])), [slots]);
+  const scale = ZOOMS[zoomIdx];
+
+  // Bring the focus person into view when the focus changes.
+  useLayoutEffect(() => {
+    const el = scroller.current;
+    const root = byKey.get("r");
+    if (!el || !root) return;
+    el.scrollLeft = 0;
+    el.scrollTop = Math.max(0, (root.y + CARD_H / 2) * scale - el.clientHeight / 2);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [focusId]);
 
   const focus = data.people[focusId];
   const child = useMemo(() => {
@@ -81,10 +99,23 @@ export function TreeChart({ data, selectedId, onSelectPerson }: TreeChartProps) 
     return null;
   }, [parents, focusId]);
 
-  const refocus = (id: string) => {
-    history.current.push(focusId);
-    setFocusId(id);
+  const zoomTo = (next: number) => {
+    const i = Math.min(ZOOMS.length - 1, Math.max(0, next));
+    if (i === zoomIdx) return;
+    const el = scroller.current;
+    if (el) {
+      const ratio = ZOOMS[i] / scale;
+      const cx = el.scrollLeft + el.clientWidth / 2;
+      const cy = el.scrollTop + el.clientHeight / 2;
+      requestAnimationFrame(() => {
+        el.scrollLeft = cx * ratio - el.clientWidth / 2;
+        el.scrollTop = cy * ratio - el.clientHeight / 2;
+      });
+    }
+    setZoomIdx(i);
   };
+
+  const btn = "rounded-full border border-black/[0.08] bg-white px-3 py-1 hover:text-[#1D1C1A]";
 
   return (
     <div className="flex h-full w-full flex-col bg-[#FAF9F5] px-3 pb-24 pt-20 sm:px-8">
@@ -93,40 +124,69 @@ export function TreeChart({ data, selectedId, onSelectPerson }: TreeChartProps) 
           Ancestors of <span className="font-semibold text-[#1D1C1A]">{focus?.name}</span>
         </span>
         {child && (
-          <button
-            onClick={() => refocus(child)}
-            className="rounded-full border border-black/[0.08] bg-white px-3 py-1 hover:text-[#1D1C1A]"
-          >
+          <button onClick={() => setFocusId(child)} className={btn}>
             Down one generation
           </button>
         )}
         {focusId !== rootId && (
-          <button
-            onClick={() => setFocusId(rootId)}
-            className="rounded-full border border-black/[0.08] bg-white px-3 py-1 hover:text-[#1D1C1A]"
-          >
+          <button onClick={() => setFocusId(rootId)} className={btn}>
             Back to {data.people[rootId]?.name.split(" ")[0]}
           </button>
         )}
+        <span className="ml-auto flex items-center gap-1">
+          <button onClick={() => zoomTo(zoomIdx - 1)} className={btn} aria-label="Zoom out">
+            −
+          </button>
+          <span className="w-12 text-center tabular-nums">{Math.round(scale * 100)}%</span>
+          <button onClick={() => zoomTo(zoomIdx + 1)} className={btn} aria-label="Zoom in">
+            +
+          </button>
+        </span>
       </div>
-      <div className="min-h-0 flex-1">
+      <div
+        ref={scroller}
+        className="min-h-0 flex-1 cursor-grab overflow-auto rounded-xl active:cursor-grabbing"
+        onPointerDown={(e) => {
+          const el = scroller.current;
+          if (!el || e.pointerType !== "mouse") return;
+          drag.current = { x: e.clientX, y: e.clientY, left: el.scrollLeft, top: el.scrollTop, moved: false };
+        }}
+        onPointerMove={(e) => {
+          const el = scroller.current;
+          const d = drag.current;
+          if (!el || !d) return;
+          const dx = e.clientX - d.x;
+          const dy = e.clientY - d.y;
+          if (!d.moved && Math.abs(dx) + Math.abs(dy) < 4) return;
+          d.moved = true;
+          el.scrollLeft = d.left - dx;
+          el.scrollTop = d.top - dy;
+        }}
+        onPointerUp={() => {
+          setTimeout(() => (drag.current = null), 0);
+        }}
+        onPointerLeave={() => (drag.current = null)}
+        onClickCapture={(e) => {
+          if (drag.current?.moved) e.stopPropagation();
+        }}
+      >
         <svg
-          viewBox={`-8 -8 ${width + 16} ${height + 16}`}
-          preserveAspectRatio="xMidYMid meet"
-          className="h-full w-full"
+          width={width * scale}
+          height={height * scale}
+          viewBox={`0 0 ${width} ${height}`}
           role="img"
           aria-label={`Ancestor chart for ${focus?.name ?? ""}`}
         >
           {slots.map((s) => {
-            if (s.depth === 0 || !s.person) return null;
-            const kid = byAhn.get(Math.floor(s.ahn / 2));
+            const kid = s.childKey ? byKey.get(s.childKey) : undefined;
             if (!kid) return null;
-            const midY = s.y + CARD_H + (ROW_H - CARD_H) / 2;
+            const fromX = kid.x + CARD_W;
+            const midX = fromX + (COL_W - CARD_W) / 2;
             const weak = s.link && s.link !== "proven";
             return (
               <path
-                key={`l${s.ahn}`}
-                d={`M${s.x},${s.y + CARD_H} V${midY} H${kid.x} V${kid.y}`}
+                key={`l${s.key}`}
+                d={`M${fromX},${kid.y + CARD_H / 2} H${midX} V${s.y + CARD_H / 2} H${s.x}`}
                 fill="none"
                 stroke="#B8B3A8"
                 strokeWidth={1.4}
@@ -135,35 +195,20 @@ export function TreeChart({ data, selectedId, onSelectPerson }: TreeChartProps) 
             );
           })}
           {slots.map((s) => {
-            const left = s.x - CARD_W / 2;
-            if (!s.person) {
-              return s.depth === 0 ? null : (
-                <rect
-                  key={s.ahn}
-                  x={left}
-                  y={s.y}
-                  width={CARD_W}
-                  height={CARD_H}
-                  rx={10}
-                  fill="none"
-                  stroke="#D9D5CC"
-                  strokeDasharray="3 4"
-                />
-              );
-            }
             const pal = getBranchPalette(s.person);
             const sel = selectedId === s.person.id;
             const span = formatLifeSpan(s.person);
-            const name = s.person.name.length > 24 ? `${s.person.name.slice(0, 23)}…` : s.person.name;
+            const name = s.person.name.length > 25 ? `${s.person.name.slice(0, 24)}…` : s.person.name;
             const hasParents = !!parents.get(s.person.id);
+            const cx = s.x + CARD_W / 2;
             return (
               <g
-                key={s.ahn}
+                key={s.key}
                 className="cursor-pointer"
-                onClick={() => (sel && s.depth > 0 && hasParents ? refocus(s.person!.id) : onSelectPerson(s.person!.id))}
+                onClick={() => (sel && s.depth > 0 && hasParents ? setFocusId(s.person.id) : onSelectPerson(s.person.id))}
               >
                 <rect
-                  x={left}
+                  x={s.x}
                   y={s.y}
                   width={CARD_W}
                   height={CARD_H}
@@ -174,8 +219,8 @@ export function TreeChart({ data, selectedId, onSelectPerson }: TreeChartProps) 
                   strokeDasharray={s.link === "lead" ? "5 4" : undefined}
                 />
                 <text
-                  x={s.x}
-                  y={s.y + 26}
+                  x={cx}
+                  y={s.y + 24}
                   textAnchor="middle"
                   fill={pal.ink}
                   fontSize={15}
@@ -185,8 +230,8 @@ export function TreeChart({ data, selectedId, onSelectPerson }: TreeChartProps) 
                 </text>
                 {span && (
                   <text
-                    x={s.x}
-                    y={s.y + 45}
+                    x={cx}
+                    y={s.y + 42}
                     textAnchor="middle"
                     fill={pal.ink}
                     fillOpacity={0.66}
@@ -194,11 +239,6 @@ export function TreeChart({ data, selectedId, onSelectPerson }: TreeChartProps) 
                     style={{ fontFamily: "'Inter', system-ui, sans-serif" }}
                   >
                     {span}
-                  </text>
-                )}
-                {s.depth === depth - 1 && hasParents && (
-                  <text x={s.x + CARD_W / 2 - 12} y={s.y + 14} textAnchor="middle" fill={pal.ink} fillOpacity={0.5} fontSize={11}>
-                    ▲
                   </text>
                 )}
               </g>
