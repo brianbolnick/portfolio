@@ -15892,6 +15892,259 @@
    "next_record": "The Kuerzell and Grafenhausen baptism registers, read against each index entry."
   }
  ],
+ "conflicts": [
+  {
+   "id": "X01",
+   "person_id": "maxBolnick",
+   "fact": "Father's given name",
+   "readings": [
+    "Reubin, on Max's 1928 marriage",
+    "Sylster (or Sylter), on his 1902 birth certificate, read the same way by two readers"
+   ],
+   "status": "open",
+   "settle": "A second Brooklyn birth record for a sibling, or the 1902 register's index card.",
+   "log": [
+    "C7"
+   ]
+  },
+  {
+   "id": "X02",
+   "person_id": "maxBolnick",
+   "fact": "Mother's maiden name on the 1902 birth certificate",
+   "readings": [
+    "Stwalinski or Stwolinski (one reader)",
+    "Strahnski or Strashunsky (the other)"
+   ],
+   "status": "open",
+   "settle": "Ida's 1900 Vilna marriage gives Stripunskaya; a clearer copy of the 1902 certificate would decide which spelling the clerk wrote.",
+   "log": [
+    "C7",
+    "C112"
+   ]
+  },
+  {
+   "id": "X03",
+   "person_id": "idaBolnick",
+   "fact": "Father's surname",
+   "readings": [
+    "Anoshinsky, on her death certificate (one reader)",
+    "Strashunsky, on the same certificate (the other)",
+    "Stripunsky, implied by her 1900 Vilna marriage"
+   ],
+   "status": "open",
+   "settle": "Her Vilna birth record, which the Lithuanian archive request asks for.",
+   "log": [
+    "C6",
+    "C112"
+   ]
+  },
+  {
+   "id": "X04",
+   "person_id": "rubinBolnick",
+   "fact": "Year of death",
+   "readings": [
+    "8 Feb 1940, on the JewishGen burial index",
+    "Alive in 1942 (draft registration) and later records"
+   ],
+   "status": "resolved",
+   "resolution": "Read as a transcription error for 1950.",
+   "log": [
+    "C74"
+   ]
+  },
+  {
+   "id": "X05",
+   "person_id": "idaMaier",
+   "fact": "Maiden name",
+   "readings": [
+    "Maier or Meyer, on her 1880 marriage and her death record",
+    "Hafenfinger, on her son Joseph's 1908 marriage"
+   ],
+   "status": "open",
+   "settle": "Hafenfinger may be a stepfather's name; a record of her mother's second marriage would show it.",
+   "log": [
+    "C11",
+    "C12",
+    "C13"
+   ]
+  },
+  {
+   "id": "X06",
+   "person_id": "idaMaier",
+   "fact": "Father's given name",
+   "readings": [
+    "Alexander, on her 1880 marriage",
+    "John, on her 1928 death record (informant unknown)"
+   ],
+   "status": "open",
+   "settle": "Her baptism in Baden.",
+   "log": [
+    "C12",
+    "C13"
+   ]
+  },
+  {
+   "id": "X07",
+   "person_id": "jacobGross",
+   "fact": "Birthplace",
+   "readings": [
+    "Russia, on his death certificate (informant: his wife)",
+    "Hungary, on his naturalization, a child's birth and the 1910 census"
+   ],
+   "status": "open",
+   "settle": "Hungary is the weight of the evidence; his naturalization papers name a town.",
+   "log": [
+    "C8",
+    "C19"
+   ]
+  },
+  {
+   "id": "X08",
+   "person_id": "florenceFloraGross",
+   "fact": "Birthplace and age",
+   "readings": [
+    "Born New York City, aged 20, on her 1923 marriage",
+    "Born Hungary about 1901, on the 1905 and 1910 censuses and the 1903 manifest"
+   ],
+   "status": "open",
+   "settle": "The 1903 arrival manifest is the earliest record and says Hungary.",
+   "log": [
+    "C178"
+   ]
+  },
+  {
+   "id": "X09",
+   "person_id": "genevieveReissman",
+   "fact": "Father",
+   "readings": [
+    "Arthur Reissman, as head of household, 1920 census: daughter",
+    "The same household, 1925 state census: niece",
+    "William, on her 1928 marriage"
+   ],
+   "status": "open",
+   "settle": "Her 1910 birth certificate.",
+   "log": [
+    "C174"
+   ]
+  },
+  {
+   "id": "X10",
+   "person_id": "hilHerman",
+   "fact": "Year he arrived",
+   "readings": [
+    "1888, on the 1905 state census",
+    "1884, on his 1919 records"
+   ],
+   "status": "open",
+   "settle": "His naturalization petition.",
+   "log": [
+    "C149"
+   ]
+  },
+  {
+   "id": "X11",
+   "person_id": "annaHerman",
+   "fact": "Maiden name",
+   "readings": [
+    "Finkelstein, on her daughter Rose's 1927 marriage",
+    "A name beginning Ch- or Tch-, on 1899, 1904 and 1923 records"
+   ],
+   "status": "open",
+   "settle": "Her own marriage record to Hil Herman.",
+   "log": [
+    "C140",
+    "C149"
+   ]
+  },
+  {
+   "id": "X12",
+   "person_id": "roseHerman",
+   "fact": "Father's given name on her 1927 marriage",
+   "readings": [
+    "Herbert or Herbt (one reader)",
+    "A name beginning with H, read differently (the other)"
+   ],
+   "status": "open",
+   "settle": "Other records call him Hil or Chiel; a clearer copy of the certificate.",
+   "log": [
+    "C1",
+    "C135"
+   ]
+  },
+  {
+   "id": "X13",
+   "person_id": "domenicaInteligato",
+   "fact": "Year of birth",
+   "readings": [
+    "About 1875, from her age (24) at her 1899 marriage",
+    "About 1879, from her age (35) on the 1914 manifest",
+    "About 1879, from her age (71) in 1950"
+   ],
+   "status": "open",
+   "settle": "Her Campobello birth act, 1873 to 1880.",
+   "log": [
+    "C59"
+   ]
+  },
+  {
+   "id": "X14",
+   "person_id": "francescaLaRosa",
+   "fact": "Mother's surname on her 1909 birth act",
+   "readings": [
+    "Indelicato (one reader)",
+    "Imbriato or Imbrialo (the other)"
+   ],
+   "status": "resolved",
+   "resolution": "Indelicato: her parents' 1899 marriage and the 1914 manifest both name Domenica Indelicato.",
+   "log": [
+    "C57",
+    "C429"
+   ]
+  },
+  {
+   "id": "X15",
+   "person_id": "andreaPileri",
+   "fact": "Year of birth",
+   "readings": [
+    "About 1833, from his age as a witness in 1856",
+    "About 1839 to 1840, from his age (40) on an 1880 act"
+   ],
+   "status": "open",
+   "settle": "His birth or baptism in Parco, 1830 to 1842.",
+   "log": [
+    "C70",
+    "C101"
+   ]
+  },
+  {
+   "id": "X16",
+   "person_id": "rudolphHoller",
+   "fact": "The portrait labelled with his name",
+   "readings": [
+    "Pinned under his name in the family shadow box",
+    "Shows a man who looks well past 50; he died at 50"
+   ],
+   "status": "open",
+   "settle": "The family may know whether it is Rudolph or his father.",
+   "log": [
+    "C431"
+   ]
+  },
+  {
+   "id": "X17",
+   "person_id": "giuseppinaPileri",
+   "fact": "Her daughter Gaetana's birth day",
+   "readings": [
+    "20 March 1909, on her NYC death record",
+    "28 or 29 March, on other indexes"
+   ],
+   "status": "open",
+   "settle": "Gaetana's Ravenna birth act, March 1909.",
+   "log": [
+    "C430"
+   ]
+  }
+ ],
  "chapters": [
   {
    "id": "bolnick",
