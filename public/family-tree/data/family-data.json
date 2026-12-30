@@ -4966,19 +4966,19 @@
    },
    "death": {
     "date": "5 May 1920",
-    "place": "Trapani province, Sicily (index place may be the registration district)",
+    "place": "via del Popolo, Marsala, Trapani, Sicily",
     "lat": 38.02,
     "lng": 12.51,
     "sources": [
-     "S66"
+     "S259"
     ],
-    "notes": null,
+    "notes": "Marsala death act 262; age 78, born Castelvetrano.",
     "kind": "death",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "burial": null,
    "occupation": null,
-   "biography": "Born about 1842 in Castelvetrano, Trapani, Sicily (probable). Died on 5 May 1920 in Trapani province, Sicily (index place may be the registration district) (probable).",
+   "biography": "Born about 1842 in Castelvetrano, Trapani, Sicily (probable). Died on 5 May 1920 in via del Popolo, Marsala, Trapani, Sicily.",
    "notes": ""
   },
   "gioachinoLaRosa": {
@@ -9167,12 +9167,13 @@
    "child_id": "ninaPfriender",
    "parent_id": "andrewPileri",
    "role": "father",
-   "confidence": "probable",
-   "basis": null,
+   "confidence": "proven",
+   "basis": "original record, two independent readings; family knowledge",
    "sources": [
     "S001",
-    "S62",
-    "S61"
+    "S258",
+    "S61",
+    "S62"
    ],
    "gap": null
   },
@@ -9181,12 +9182,13 @@
    "child_id": "ninaPfriender",
    "parent_id": "francescaLaRosa",
    "role": "mother",
-   "confidence": "probable",
-   "basis": null,
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
     "S001",
-    "S62",
-    "S61"
+    "S258",
+    "S61",
+    "S62"
    ],
    "gap": null
   },
@@ -9264,26 +9266,30 @@
    "child_id": "johnAPfriender",
    "parent_id": "andrewNPfriender",
    "role": "father",
-   "confidence": "probable",
-   "basis": "indirect_records",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
     "S001",
+    "S220",
+    "S232",
     "S61"
    ],
-   "gap": "R1 1940 grandson of Joseph in Andrew's household; R2 1950 son. Index only. Brian: family knowledge."
+   "gap": "1950 census image: Andrew head, Genevieve wife, John son 21; blind read agrees. 1940 index: grandsons in Joseph's household."
   },
   {
    "id": "genevieveReissman--johnAPfriender",
    "child_id": "johnAPfriender",
    "parent_id": "genevieveReissman",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "indirect_records",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
     "S001",
+    "S220",
+    "S232",
     "S61"
    ],
-   "gap": "R1/R2 1940 and 1950 censuses. Index only."
+   "gap": "1950 census image: Genevieve wife of Andrew, John son 21; blind read agrees."
   },
   {
    "id": "giacomoLaRosa--francescaLaRosa",
@@ -9320,26 +9326,28 @@
    "child_id": "charlesBolnick",
    "parent_id": "maxBolnick",
    "role": "father",
-   "confidence": "probable",
-   "basis": "indirect_records",
+   "confidence": "proven",
+   "basis": "original record, one certain reading; family knowledge",
    "sources": [
     "S001",
+    "S225",
     "S61"
    ],
-   "gap": "R4 1940 census son. Index only."
+   "gap": "1940 census image: Max head, Flora wife, Charles son 10; Max and Florence married 1928. Blind read agrees on Flora wife and Charles son 10 but not the surname (low-resolution strip). Confirmed by family."
   },
   {
    "id": "florenceFloraGross--charlesBolnick",
    "child_id": "charlesBolnick",
    "parent_id": "florenceFloraGross",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "indirect_records",
+   "confidence": "proven",
+   "basis": "original record, one certain reading; family knowledge",
    "sources": [
     "S001",
+    "S225",
     "S61"
    ],
-   "gap": "R4 1940 census son. Index only."
+   "gap": "1940 census image: Flora wife, Charles son 10; blind read agrees on both. Confirmed by family."
   },
   {
    "id": "jacobGross--florenceFloraGross",
@@ -9430,10 +9438,12 @@
    "child_id": "beverlyStone",
    "parent_id": "josephStone",
    "role": "father",
-   "confidence": "probable",
-   "basis": "indirect_records",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
     "S001",
+    "S224",
+    "S231",
     "S61"
    ],
    "gap": null
@@ -9443,10 +9453,12 @@
    "child_id": "beverlyStone",
    "parent_id": "roseHerman",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "indirect_records",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
     "S001",
+    "S224",
+    "S231",
     "S61"
    ],
    "gap": null
@@ -9488,14 +9500,15 @@
    "child_id": "josephHermanPfriender",
    "parent_id": "idaMaier",
    "role": "mother",
-   "confidence": "probable",
-   "basis": null,
+   "confidence": "proven",
+   "basis": "original records, two independent readings",
    "sources": [
+    "S260",
     "S47",
-    "S61",
-    "S50"
+    "S50",
+    "S61"
    ],
-   "gap": "1900 census mother Ida; 1908 marriage names mother 'Ida Hafenfinger' (conflict with her Maier birth name)."
+   "gap": "1900 census image: Ida wife of Stephan, Joseph son b. Jul 1887; blind read agrees. 1908 marriage names his mother Ida. Her maiden name is disputed (Maier on the 1880 return and 1928 death; Hafenfinger on the 1908 marriage); the mother herself is not in doubt."
   },
   {
    "id": "wilhelmPfriender--stephanPfriender",
@@ -10189,24 +10202,26 @@
    "child_id": "giuseppaAgugliotta",
    "parent_id": "vincenzoAgugliotta",
    "role": "father",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
+    "S259",
     "S66"
    ],
-   "gap": "1920 death index."
+   "gap": "1920 Marsala death act 262: daughter of the late Vincenzo and the late Scirica Francesca, both formerly of Castelvetrano; blind read agrees. Matches Vincenzo Agoglitta's 1864 and Francesca Scirica's 1891 death acts (husband and wife)."
   },
   {
    "id": "francescaScirica--giuseppaAgugliotta",
    "child_id": "giuseppaAgugliotta",
    "parent_id": "francescaScirica",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
+    "S259",
     "S66"
    ],
-   "gap": "1920 death index."
+   "gap": "1920 Marsala death act 262: daughter of the late Vincenzo and the late Scirica Francesca, both formerly of Castelvetrano; blind read agrees. Matches Vincenzo Agoglitta's 1864 and Francesca Scirica's 1891 death acts (husband and wife)."
   },
   {
    "id": "damianoAgugliotta--vincenzoAgugliotta",
@@ -14810,6 +14825,27 @@
    "citation": "Archivio di Stato di Trapani, Stato civile della restaurazione, Campobello di Mazara, Matrimoni 1865, alphabetical index (image 104), letter I, act 53.",
    "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua1389691/0nmox2q"
   },
+  "S258": {
+   "id": "S258",
+   "title": "1950 US census, Queens, ED 41-1059: Peter and Frances La Rosa household",
+   "type": "census",
+   "citation": "1950 US census, Queens, ED 41-1059: Peter and Frances La Rosa household",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-9QHW-99J7-Z"
+  },
+  "S259": {
+   "id": "S259",
+   "title": "Marsala civil deaths 1920, act 262: Giuseppa Agugliotta (Aguglitta), d. 5 May 1920 (FamilySearch, Morti: Marsala 1920, image 129)",
+   "type": "civil_death",
+   "citation": "Marsala civil deaths 1920, act 262: Giuseppa Agugliotta (Aguglitta), d. 5 May 1920 (FamilySearch, Morti: Marsala 1920, image 129)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:Q2HH-HZGB"
+  },
+  "S260": {
+   "id": "S260",
+   "title": "1900 US census, Brooklyn Ward 18, ED 278, sheet 6, 217 Devoe St: Stephan Pfriender household (FamilySearch, image 229)",
+   "type": "census",
+   "citation": "1900 US census, Brooklyn Ward 18, ED 278, sheet 6, 217 Devoe St: Stephan Pfriender household (FamilySearch, image 229)",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6P94-9R2"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -17615,11 +17651,11 @@
        "confidence": "probable"
       },
       {
-       "text": "Died on 5 May 1920 in Trapani province, Sicily (index place may be the registration district).",
+       "text": "Died on 5 May 1920 in via del Popolo, Marsala, Trapani, Sicily.",
        "sources": [
-        "S66"
+        "S259"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       }
      ]
     },
@@ -18127,7 +18163,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 233,
+  "total_sources": 236,
   "total_stories": 16,
   "total_mysteries": 9
  }
