@@ -652,6 +652,15 @@
      "credit": "Family photograph from Brian's Ancestry tree (Memories)",
      "type": "portrait",
      "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/nina-john-pfriender-wedding-1950.jpg",
+     "caption": "John and Nina Pfriender's wedding, 1950",
+     "title": "John and Nina Pfriender's wedding, 1950",
+     "story": "From John and Nina's wedding album, photographed by the family before the album was passed on. They married in Queens in 1950.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "portrait",
+     "confidence": "probable"
     }
    ],
    "residences": [
@@ -1188,7 +1197,17 @@
    "branch": "pfriender",
    "name": "Andrew N Pfriender",
    "sex": "M",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/pfriender-family-c1968.jpg",
+     "caption": "The Pfriender family, about 1968",
+     "title": "The Pfriender family, about 1968",
+     "story": "The family identified this backyard picture as the German side: Anna (Holler) Pfriender with the cane, her son Andrew and his wife Genevieve in the centre, and their children and grandchildren around them.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
+    }
+   ],
    "residences": [
     {
      "date": "1920",
@@ -1332,7 +1351,17 @@
    "branch": "pfriender",
    "name": "Genevieve Reissman",
    "sex": "F",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/pfriender-family-c1968.jpg",
+     "caption": "The Pfriender family, about 1968",
+     "title": "The Pfriender family, about 1968",
+     "story": "The family identified this backyard picture as the German side: Anna (Holler) Pfriender with the cane, her son Andrew and his wife Genevieve in the centre, and their children and grandchildren around them.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
+    }
+   ],
    "residences": [
     {
      "date": "1935",
@@ -1595,7 +1624,17 @@
    "branch": "pfriender",
    "name": "Anna Holler",
    "sex": "F",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/pfriender-family-c1968.jpg",
+     "caption": "The Pfriender family, about 1968",
+     "title": "The Pfriender family, about 1968",
+     "story": "The family identified this backyard picture as the German side: Anna (Holler) Pfriender with the cane, her son Andrew and his wife Genevieve in the centre, and their children and grandchildren around them.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
+    }
+   ],
    "residences": [
     {
      "date": "1920",
@@ -1773,6 +1812,51 @@
      "credit": "Family photograph from Brian's Ancestry tree (Memories)",
      "type": "portrait",
      "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/ferrantino-studio-portrait.jpg",
+     "caption": "Studio portrait, Brooklyn, about 1940",
+     "title": "Studio portrait, Brooklyn, about 1940",
+     "story": "A mother and daughter photographed at Ferrantino's studio, 863 Broadway, Brooklyn, around 1937 to 1942. The family has not yet said who they are. Frances lived about a mile away on Heyward Street in 1936, and her daughter Nina was the right age for a dress like this one.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "portrait",
+     "confidence": "lead"
+    },
+    {
+     "file": "/family-tree/media/larosa-wedding-1920s-bride.jpg",
+     "caption": "A bride and her family, late 1920s",
+     "title": "A bride and her family, late 1920s",
+     "story": "The clothes date it to about 1927 to 1930. It may be Frances's wedding to Andrew Pileri, with her mother Domenica seated beside her, but nobody has confirmed it.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "lead"
+    },
+    {
+     "file": "/family-tree/media/frances-peter-larosa-wedding.jpg",
+     "caption": "Frances and Peter La Rosa, 1940s",
+     "title": "Frances and Peter La Rosa, 1940s",
+     "story": "Frances with her second husband, Peter La Rosa, in a hand-tinted wedding portrait. They were married by April 1950, when the census found them in Middle Village with Frances's mother and daughter.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "portrait",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/grandmas-fresh-fruitcake-card.jpg",
+     "caption": "Grandma's fresh fruit cake",
+     "title": "Grandma's fresh fruit cake",
+     "story": "A recipe card for a fresh fruit cake made with peaches, blueberries or apples, sour cream and cornflakes. It may be Frances's; the family is still checking whose it is.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "story",
+     "confidence": "lead"
+    },
+    {
+     "file": "/family-tree/media/grandmas-fresh-fruitcake-directions.jpg",
+     "caption": "Grandma's fresh fruit cake, directions",
+     "title": "Grandma's fresh fruit cake, directions",
+     "story": "The back of the fruit cake recipe: an egg topped up with sour cream, flour and cornflakes, sliced fruit, cinnamon, butter and sugar, baked at 350 to 400 degrees.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "story",
+     "confidence": "lead"
     }
    ],
    "residences": [
@@ -2164,6 +2248,33 @@
      "story": "Domenica in old age, holding a grandchild (cropped here). Labeled in the family tree; undated.",
      "credit": "Family photograph from Brian's Ancestry tree (Memories)",
      "type": "portrait",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/larosa-wedding-1920s-party.jpg",
+     "caption": "A Brooklyn wedding, mid-1920s",
+     "title": "A Brooklyn wedding, mid-1920s",
+     "story": "From the La Rosa family's photographs. The clothes date it to about 1924 to 1927. Domenica's daughter Giovanna, called Jenny, married Vito Bica in Brooklyn on 20 September 1925, so this may be her wedding. Nobody in it is identified yet.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "lead"
+    },
+    {
+     "file": "/family-tree/media/larosa-wedding-1920s-bride.jpg",
+     "caption": "A bride and her family, late 1920s",
+     "title": "A bride and her family, late 1920s",
+     "story": "The clothes date it to about 1927 to 1930. It may be Frances's wedding to Andrew Pileri, with her mother Domenica seated beside her, but nobody has confirmed it.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "lead"
+    },
+    {
+     "file": "/family-tree/media/domenica-s-cookie-recipe.jpg",
+     "caption": "Domenica's S cookies",
+     "title": "Domenica's S cookies",
+     "story": "The family credits this recipe to Domenica. The old version makes a big batch, three and a half pounds of flour and a dozen eggs, pressed through a cookie machine. A half recipe sits below it with someone's handwritten baking notes.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "story",
      "confidence": "probable"
     }
    ],
