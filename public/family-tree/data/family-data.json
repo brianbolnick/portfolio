@@ -5221,7 +5221,28 @@
    "name": "Salomon Stone",
    "sex": "M",
    "media": [],
-   "residences": [],
+   "residences": [
+    {
+     "date": "Feb 1903",
+     "place": "New York (SS Rijndam from Rotterdam; last residence Warsaw)",
+     "lat": 40.71,
+     "lng": -74.0,
+     "sources": [],
+     "notes": null,
+     "kind": "immigration",
+     "confidence": "proven"
+    },
+    {
+     "date": "before 1903",
+     "place": "Warsaw, Russian Poland",
+     "lat": null,
+     "lng": null,
+     "sources": [],
+     "notes": null,
+     "kind": "residence",
+     "confidence": "proven"
+    }
+   ],
    "living": false,
    "status": "deceased",
    "variants": [],
@@ -5262,7 +5283,7 @@
     "confidence": "proven"
    },
    "occupation": null,
-   "biography": "Born about 1848 in Russia. Died on 15 May 1919 at 55 Cook St, Brooklyn, Kings, New York, USA. Buried on 15 May 1919 in Montefiore Cemetery, Queens, New York, USA.",
+   "biography": "Born about 1848 in Russia. Arrived in Feb 1903 at New York (SS Rijndam from Rotterdam; last residence Warsaw). Died on 15 May 1919 at 55 Cook St, Brooklyn, Kings, New York, USA. Buried on 15 May 1919 in Montefiore Cemetery, Queens, New York, USA.",
    "notes": ""
   },
   "esterCitrenberg": {
@@ -5273,7 +5294,28 @@
    "name": "Ester Citrenberg",
    "sex": "F",
    "media": [],
-   "residences": [],
+   "residences": [
+    {
+     "date": "Feb 1903",
+     "place": "New York (SS Rijndam from Rotterdam; last residence Warsaw)",
+     "lat": 40.71,
+     "lng": -74.0,
+     "sources": [],
+     "notes": null,
+     "kind": "immigration",
+     "confidence": "proven"
+    },
+    {
+     "date": "before 1903",
+     "place": "Warsaw, Russian Poland",
+     "lat": null,
+     "lng": null,
+     "sources": [],
+     "notes": null,
+     "kind": "residence",
+     "confidence": "proven"
+    }
+   ],
    "living": false,
    "status": "deceased",
    "variants": [
@@ -5318,7 +5360,7 @@
     "confidence": "proven"
    },
    "occupation": null,
-   "biography": "Born on 4 Jan 1850 in Russia. Died on 12 Mar 1922 in Brooklyn, Kings, New York, USA. Buried on 12 Mar 1922 in Montefiore Cemetery, Queens, New York, USA.",
+   "biography": "Born on 4 Jan 1850 in Russia. Arrived in Feb 1903 at New York (SS Rijndam from Rotterdam; last residence Warsaw). Died on 12 Mar 1922 in Brooklyn, Kings, New York, USA. Buried on 12 Mar 1922 in Montefiore Cemetery, Queens, New York, USA.",
    "notes": ""
   },
   "benjaminCohn": {
@@ -12646,7 +12688,7 @@
    "parent_id": "israelStone",
    "role": "father",
    "confidence": "probable",
-   "basis": "death certificate parent names (one certificate, two readings for Solomon's; Esther's father surname read by the first reading + FamilySearch indexer); identity of the deceased with Max's parent strongly supported",
+   "basis": "death certificate parent names (one certificate, two readings for Solomon's; Esther's father surname read by the first reading + FamilySearch indexer); identity of the deceased with Max's parent documented",
    "sources": [
     "S284"
    ],
@@ -12658,7 +12700,7 @@
    "parent_id": "necheCohen",
    "role": "mother",
    "confidence": "probable",
-   "basis": "death certificate parent names (one certificate, two readings for Solomon's; Esther's father surname read by the first reading + FamilySearch indexer); identity of the deceased with Max's parent strongly supported",
+   "basis": "death certificate parent names (one certificate, two readings for Solomon's; Esther's father surname read by the first reading + FamilySearch indexer); identity of the deceased with Max's parent documented",
    "sources": [
     "S284"
    ],
@@ -12670,7 +12712,7 @@
    "parent_id": "isidorZitrilman",
    "role": "father",
    "confidence": "probable",
-   "basis": "death certificate parent names (one certificate, two readings for Solomon's; Esther's father surname read by the first reading + FamilySearch indexer); identity of the deceased with Max's parent strongly supported",
+   "basis": "death certificate parent names (one certificate, two readings for Solomon's; Esther's father surname read by the first reading + FamilySearch indexer); identity of the deceased with Max's parent documented",
    "sources": [
     "S283"
    ],
@@ -16865,6 +16907,11 @@
        "confidence": "proven"
       },
       {
+       "text": "Arrived in Feb 1903 at New York (SS Rijndam from Rotterdam; last residence Warsaw).",
+       "sources": [],
+       "confidence": "proven"
+      },
+      {
        "text": "Died on 15 May 1919 at 55 Cook St, Brooklyn, Kings, New York, USA.",
        "sources": [
         "S284"
@@ -16889,6 +16936,11 @@
        "sources": [
         "S283"
        ],
+       "confidence": "proven"
+      },
+      {
+       "text": "Arrived in Feb 1903 at New York (SS Rijndam from Rotterdam; last residence Warsaw).",
+       "sources": [],
        "confidence": "proven"
       },
       {
