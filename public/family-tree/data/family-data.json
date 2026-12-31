@@ -2473,6 +2473,18 @@
      "confidence": "proven"
     },
     {
+     "date": "1 Apr 1940",
+     "place": "256 Heyward Street, Brooklyn, New York",
+     "lat": 40.65,
+     "lng": -73.95,
+     "sources": [
+      "S298"
+     ],
+     "notes": "Head of household, 61, born Italy; her granddaughter Nina Pileri lives with her. Same building as her daughter Francesca (1936, 1940).",
+     "kind": "residence",
+     "confidence": "proven"
+    },
+    {
      "date": "1950",
      "place": "64-71 82nd St, Middle Village, Queens, New York",
      "lat": 40.72,
@@ -15724,6 +15736,13 @@
    "citation": "Diözesanarchiv Rottenburg-Stuttgart, Aixheim St. Georg, M 0523 B 009 image 61: Aixheim burials 1895, no. 13: Maria Pfriender née Gülden, widow of Wilhelm, daughter of Dominikus and Josepha Held, d. 10 May 1895, bur. 12 May",
    "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+009/?pg=61"
   },
+  "S298": {
+   "id": "S298",
+   "title": "1940 US census, Brooklyn, ED 24-1565, sheet 62B, lines 65-66: 256 Heyward Street, rented $20, Dominic[a] La Rosa, head, 61, b. Italy, alien; granddaughter (Pileri), 10, b. New York",
+   "type": "census",
+   "citation": "1940 US census, Brooklyn, ED 24-1565, sheet 62B, lines 65-66: 256 Heyward Street, rented $20, Dominic[a] La Rosa, head, 61, b. Italy, alien; granddaughter (Pileri), 10, b. New York",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:K7MS-N7G"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -19446,7 +19465,7 @@
  ],
  "stats": {
   "total_people": 227,
-  "total_sources": 252,
+  "total_sources": 253,
   "total_stories": 16,
   "total_mysteries": 9
  }
