@@ -5137,11 +5137,44 @@
    "living": false,
    "status": "deceased",
    "variants": [],
-   "birth": null,
-   "death": null,
-   "burial": null,
+   "birth": {
+    "date": "abt 1848",
+    "place": "Russia",
+    "lat": null,
+    "lng": null,
+    "sources": [
+     "S284"
+    ],
+    "notes": null,
+    "kind": "birth",
+    "confidence": "probable"
+   },
+   "death": {
+    "date": "15 May 1919",
+    "place": "55 Cook St, Brooklyn, Kings, New York, USA",
+    "lat": 40.65,
+    "lng": -73.95,
+    "sources": [
+     "S284"
+    ],
+    "notes": null,
+    "kind": "death",
+    "confidence": "probable"
+   },
+   "burial": {
+    "date": "15 May 1919",
+    "place": "Montefiore Cemetery, Queens, New York, USA",
+    "lat": 40.72,
+    "lng": -73.84,
+    "sources": [
+     "S284"
+    ],
+    "notes": null,
+    "kind": "burial",
+    "confidence": "probable"
+   },
    "occupation": null,
-   "biography": "Salomon Stone was the father of Max Stone.",
+   "biography": "Born about 1848 in Russia (probable). Died on 15 May 1919 at 55 Cook St, Brooklyn, Kings, New York, USA (probable). Buried on 15 May 1919 in Montefiore Cemetery, Queens, New York, USA (probable).",
    "notes": ""
   },
   "esterCitrenberg": {
@@ -5157,13 +5190,47 @@
    "status": "deceased",
    "variants": [
     "Esher Liteman [?]",
-    "Esther Sitroman [?]"
+    "Esther Sitroman [?]",
+    "Esther Stone (née Zitrilman [?])"
    ],
-   "birth": null,
-   "death": null,
-   "burial": null,
+   "birth": {
+    "date": "4 Jan 1850",
+    "place": "Russia",
+    "lat": null,
+    "lng": null,
+    "sources": [
+     "S283"
+    ],
+    "notes": null,
+    "kind": "birth",
+    "confidence": "probable"
+   },
+   "death": {
+    "date": "12 Mar 1922",
+    "place": "Brooklyn, Kings, New York, USA",
+    "lat": 40.65,
+    "lng": -73.95,
+    "sources": [
+     "S283"
+    ],
+    "notes": null,
+    "kind": "death",
+    "confidence": "probable"
+   },
+   "burial": {
+    "date": "12 Mar 1922",
+    "place": "Montefiore Cemetery, Queens, New York, USA",
+    "lat": 40.72,
+    "lng": -73.84,
+    "sources": [
+     "S283"
+    ],
+    "notes": null,
+    "kind": "burial",
+    "confidence": "probable"
+   },
    "occupation": null,
-   "biography": "Ester Citrenberg was the mother of Max Stone.",
+   "biography": "Born on 4 Jan 1850 in Russia (probable). Died on 12 Mar 1922 in Brooklyn, Kings, New York, USA (probable). Buried on 12 Mar 1922 in Montefiore Cemetery, Queens, New York, USA (probable).",
    "notes": ""
   },
   "benjaminCohn": {
@@ -9498,6 +9565,85 @@
    "biography": "Jacobus Effinger is the earliest ancestor on any line of this tree. He lived in Dotternhausen, a village below the Swabian Jura, and was born about 1600, before the Thirty Years' War swept through Württemberg. The parish books there begin only in 1651, so his birth and marriage fall in the years the war destroyed.\n\nThe priest Johann Sauter buried him on 12 March 1684 and called him an octogenarian, a man in his eighties called to eternity amid many calamities. As an obedient son of the Church, the entry adds, he often took the last sacrament.\n\nGallus Effinger, also of Dotternhausen, is probably his son, but no surviving record says so.",
    "notes": "Of Dotternhausen; died 12 Mar 1684 in his eighties, so born about 1600-1604. Surname read Effinger; a second reading was unsure of it.",
    "leads": []
+  },
+  "israelStone": {
+   "id": "israelStone",
+   "ahnentafel": 80,
+   "generation": 7,
+   "branch": "stone",
+   "name": "Israel Stone",
+   "sex": "M",
+   "media": [],
+   "residences": [],
+   "living": false,
+   "status": "deceased",
+   "variants": [],
+   "birth": null,
+   "death": null,
+   "burial": null,
+   "occupation": null,
+   "biography": "Father of Solomon Stone (d. 1919), named on Solomon's death certificate. Russia.",
+   "notes": "Father of Solomon Stone (d. 1919), named on Solomon's death certificate. Russia."
+  },
+  "necheCohen": {
+   "id": "necheCohen",
+   "ahnentafel": 81,
+   "generation": 7,
+   "branch": "stone",
+   "name": "Neche Cohen",
+   "sex": "F",
+   "media": [],
+   "residences": [],
+   "living": false,
+   "status": "deceased",
+   "variants": [],
+   "birth": null,
+   "death": null,
+   "burial": null,
+   "occupation": null,
+   "biography": "Mother of Solomon Stone (d. 1919), named on Solomon's death certificate. Russia.",
+   "notes": "Mother of Solomon Stone (d. 1919), named on Solomon's death certificate. Russia."
+  },
+  "isidorZitrilman": {
+   "id": "isidorZitrilman",
+   "ahnentafel": 82,
+   "generation": 7,
+   "branch": "stone",
+   "name": "Isidor Zitrilman",
+   "sex": "M",
+   "media": [],
+   "residences": [],
+   "living": false,
+   "status": "deceased",
+   "variants": [],
+   "birth": null,
+   "death": null,
+   "burial": null,
+   "occupation": null,
+   "biography": "Father of Esther Stone (d. 1922), named on her death certificate. Russia. Surname read by the first reading and the FamilySearch indexer; a second reading could not read it.",
+   "notes": "Father of Esther Stone (d. 1922), named on her death certificate. Russia. Surname read by the first reading and the FamilySearch indexer; a second reading could not read it."
+  },
+  "leahOhen": {
+   "id": "leahOhen",
+   "ahnentafel": 83,
+   "generation": 7,
+   "branch": "stone",
+   "name": "Leah Ohen [?]",
+   "sex": "F",
+   "media": [],
+   "residences": [],
+   "living": false,
+   "status": "deceased",
+   "variants": [
+    "Leah Ahern (FamilySearch index)",
+    "Leah Ober/Oher (a second reading)"
+   ],
+   "birth": null,
+   "death": null,
+   "burial": null,
+   "occupation": null,
+   "biography": "Mother of Esther Stone (d. 1922). Surname unsettled: Ohen / Ahern / Ober.",
+   "notes": "Mother of Esther Stone (d. 1922). Surname unsettled: Ohen / Ahern / Ober."
   }
  },
  "links": [
@@ -12381,6 +12527,54 @@
     "S218"
    ],
    "gap": "Lead from another researcher's tree. Jacobus's 1684 burial does not name a son: the phrase read as 'filii Galli' is 'filius Ecclesiae' (son of the Church). Both men are of Dotternhausen and of the right ages, but no record yet links them."
+  },
+  {
+   "id": "israelStone--salomonStone",
+   "child_id": "salomonStone",
+   "parent_id": "israelStone",
+   "role": "father",
+   "confidence": "lead",
+   "basis": "single death certificate, informant not stated; and the identity of the deceased with Max Stone's parent is itself only likely",
+   "sources": [
+    "S284"
+   ],
+   "gap": "C460"
+  },
+  {
+   "id": "necheCohen--salomonStone",
+   "child_id": "salomonStone",
+   "parent_id": "necheCohen",
+   "role": "mother",
+   "confidence": "lead",
+   "basis": "single death certificate, informant not stated; and the identity of the deceased with Max Stone's parent is itself only likely",
+   "sources": [
+    "S284"
+   ],
+   "gap": "C460"
+  },
+  {
+   "id": "isidorZitrilman--esterCitrenberg",
+   "child_id": "esterCitrenberg",
+   "parent_id": "isidorZitrilman",
+   "role": "father",
+   "confidence": "lead",
+   "basis": "single death certificate, informant not stated; and the identity of the deceased with Max Stone's parent is itself only likely",
+   "sources": [
+    "S283"
+   ],
+   "gap": "C460"
+  },
+  {
+   "id": "leahOhen--esterCitrenberg",
+   "child_id": "esterCitrenberg",
+   "parent_id": "leahOhen",
+   "role": "mother",
+   "confidence": "lead",
+   "basis": "single death certificate, informant not stated; and the identity of the deceased with Max Stone's parent is itself only likely",
+   "sources": [
+    "S283"
+   ],
+   "gap": "C460"
   }
  ],
  "sources": {
@@ -15252,6 +15446,20 @@
    "citation": "Campobello di Mazara, Nati 1878, atto 249 (Antenati an_ua16096062, image 83) - ORIGINAL ACT, TWO INDEPENDENT READINGS: margin 'Numero 249 / Indelicato Domenica'; registered 6 December 1878 before Maggio Pietro; declarant Indelicato Pietro, villico, of Campobello, who declared that on the 5th of the current month, in a house in Campobello (street name and house number NOT confidently read - see the second reading), from Accardo Maria his wife, villica, living with him, was born a child of female sex, given the name Domenica",
    "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua16096062/5g9EZ79"
   },
+  "S283": {
+   "id": "S283",
+   "title": "NYC death certificate D-K-1922-0006094: Esther Stone, widow, d. 12 Mar 1922 at 228 Wilson/Walton Ave [street disputed], Brooklyn; b. 4 Jan 1850 Russia; 18 yrs in US; father Isidor Zitrilman; mother Leah Ohen [or Cohen; FS index 'Ahern']; former residence 31 Varet St; buried Montefiore Cemetery 12 Mar 1922",
+   "type": "civil_registration",
+   "citation": "NYC death certificate D-K-1922-0006094: Esther Stone, widow, d. 12 Mar 1922 at 228 Wilson/Walton Ave [street disputed], Brooklyn; b. 4 Jan 1850 Russia; 18 yrs in US; father Isidor Zitrilman; mother Leah Ohen [or Cohen; FS index 'Ahern']; former residence 31 Varet St; buried Montefiore Cemetery 12 Mar 1922",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/5500805"
+  },
+  "S284": {
+   "id": "S284",
+   "title": "NYC death certificate D-K-1919-0012432: Salomon [K/L?] Stone, married, d. 15 May 1919 at 55 Cook St, Brooklyn (tenement); b. 1848 Russia; 71; 16 yrs in US; father Israel Stone; mother Neche Cohen; buried Montefiore Cemetery 15 May 1919; physician S. Shafter, 75 Morrell St",
+   "type": "civil_registration",
+   "citation": "NYC death certificate D-K-1919-0012432: Salomon [K/L?] Stone, married, d. 15 May 1919 at 55 Cook St, Brooklyn (tenement); b. 1848 Russia; 71; 16 yrs in US; father Israel Stone; mother Neche Cohen; buried Montefiore Cemetery 15 May 1919; physician S. Shafter, 75 Morrell St",
+   "url": "https://a860-historicalvitalrecords.nyc.gov/view/5284945"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -16475,8 +16683,62 @@
    "id": "stone",
    "title": "Stone, Cohn and Herman",
    "branch": "stone",
-   "span": "1867 to 1977",
+   "span": "1848 to 1977",
    "entries": [
+    {
+     "person_id": "salomonStone",
+     "generation": 6,
+     "sentences": [
+      {
+       "text": "Born about 1848 in Russia.",
+       "sources": [
+        "S284"
+       ],
+       "confidence": "probable"
+      },
+      {
+       "text": "Died on 15 May 1919 at 55 Cook St, Brooklyn, Kings, New York, USA.",
+       "sources": [
+        "S284"
+       ],
+       "confidence": "probable"
+      },
+      {
+       "text": "Buried on 15 May 1919 in Montefiore Cemetery, Queens, New York, USA.",
+       "sources": [
+        "S284"
+       ],
+       "confidence": "probable"
+      }
+     ]
+    },
+    {
+     "person_id": "esterCitrenberg",
+     "generation": 6,
+     "sentences": [
+      {
+       "text": "Born on 4 Jan 1850 in Russia.",
+       "sources": [
+        "S283"
+       ],
+       "confidence": "probable"
+      },
+      {
+       "text": "Died on 12 Mar 1922 in Brooklyn, Kings, New York, USA.",
+       "sources": [
+        "S283"
+       ],
+       "confidence": "probable"
+      },
+      {
+       "text": "Buried on 12 Mar 1922 in Montefiore Cemetery, Queens, New York, USA.",
+       "sources": [
+        "S283"
+       ],
+       "confidence": "probable"
+      }
+     ]
+    },
     {
      "person_id": "maxStone",
      "generation": 5,
@@ -18839,8 +19101,8 @@
   }
  ],
  "stats": {
-  "total_people": 223,
-  "total_sources": 242,
+  "total_people": 227,
+  "total_sources": 244,
   "total_stories": 16,
   "total_mysteries": 9
  }
