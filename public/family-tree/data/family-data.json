@@ -2443,11 +2443,11 @@
     "lat": 37.64,
     "lng": 12.75,
     "sources": [
-     "S280"
+     "S282"
     ],
     "notes": "Act 249. An older sister of the same name, born March 1875, died that September. Ages in 1914 (35), 1932 (b. 1878) and 1950 (71) fit 1878; her 1899 marriage gives 24, which fits the 1875 child.",
     "kind": "birth",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "death": {
     "date": "30 Jul 1958",
@@ -15239,18 +15239,18 @@
    "citation": "Find a Grave memorial 164943846: Domenica Indelicato La Rosa, d. 30 Jul 1958 (may be burial date), St. John Cemetery, Middle Village, Queens, Sec 48 Row H Grave 118",
    "url": "https://www.findagrave.com/memorial/164943846"
   },
-  "S280": {
-   "id": "S280",
-   "title": "Campobello di Mazara civil registration (FamilySearch index, Trapani 1906-1928 collection; Antenati Nati 1878 an_ua16096062 image 83): birth of Domenica Indelicato, 5 Dec 1878, act 249, father Pietro Indelicato, mother indexed 'Maria Picardo'; earlier sister Domenica b. 16 Mar 1875 (ark 6NCB-Z1BN), d. 20 Sep 1875 (act 250, ark XQFD-NWW3), parents Pietro Indelicato and Maria Accardo",
-   "type": "civil_registration",
-   "citation": "Campobello di Mazara civil registration (FamilySearch index, Trapani 1906-1928 collection; Antenati Nati 1878 an_ua16096062 image 83): birth of Domenica Indelicato, 5 Dec 1878, act 249, father Pietro Indelicato, mother indexed 'Maria Picardo'; earlier sister Domenica b. 16 Mar 1875 (ark 6NCB-Z1BN), d. 20 Sep 1875 (act 250, ark XQFD-NWW3), parents Pietro Indelicato and Maria Accardo",
-   "url": "https://www.familysearch.org/ark:/61903/1:1:6NCY-BVD7"
-  },
   "S281": {
    "id": "S281",
    "title": "AncestryDNA, autosomal test of Brian Bolnick: a 225 cM / 2nd-cousin-range match on the paternal side, assigned by Ancestry's common-ancestor analysis to Joseph Stone (1902-1944) and Rose Herman (1904- ), with the relationship path documented in the match's own public linked tree",
    "type": "dna",
    "citation": "AncestryDNA, autosomal test of Brian Bolnick: a 225 cM / 2nd-cousin-range match on the paternal side, assigned by Ancestry's common-ancestor analysis to Joseph Stone (1902-1944) and Rose Herman (1904- ), with the relationship path documented in the match's own public linked tree"
+  },
+  "S282": {
+   "id": "S282",
+   "title": "Campobello di Mazara, Nati 1878, atto 249 (Antenati an_ua16096062, image 83) - ORIGINAL ACT, TWO INDEPENDENT READINGS: margin 'Numero 249 / Indelicato Domenica'; registered 6 December 1878 before Maggio Pietro; declarant Indelicato Pietro, villico, of Campobello, who declared that on the 5th of the current month, in a house in Campobello (street name and house number NOT confidently read - see the second reading), from Accardo Maria his wife, villica, living with him, was born a child of female sex, given the name Domenica",
+   "type": "civil_registration",
+   "citation": "Campobello di Mazara, Nati 1878, atto 249 (Antenati an_ua16096062, image 83) - ORIGINAL ACT, TWO INDEPENDENT READINGS: margin 'Numero 249 / Indelicato Domenica'; registered 6 December 1878 before Maggio Pietro; declarant Indelicato Pietro, villico, of Campobello, who declared that on the 5th of the current month, in a house in Campobello (street name and house number NOT confidently read - see the second reading), from Accardo Maria his wife, villica, living with him, was born a child of female sex, given the name Domenica",
+   "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua16096062/5g9EZ79"
   },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
@@ -16102,7 +16102,7 @@
     "C51",
     "C435"
    ],
-   "resolution": "Born 5 December 1878 (act 249), probable: the 1875 child of the same name died as an infant. The age of 24 on her 1899 marriage is the outlier."
+   "resolution": "Act 249 read in full on Antenati image 83: born 5 Dec 1878 to Indelicato Pietro and ACCARDO Maria, named Domenica. The FamilySearch index's 'Maria Picardo' is an index error. The couple's first Domenica died Sep 1875 (act 250), so the 1899 bride is the 1878 child."
   },
   {
    "id": "X14",
@@ -18464,9 +18464,9 @@
       {
        "text": "Born on 5 Dec 1878 in Campobello di Mazara, Trapani, Sicily.",
        "sources": [
-        "S280"
+        "S282"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       },
       {
        "text": "Arrived on 13 May 1914 at New York.",
