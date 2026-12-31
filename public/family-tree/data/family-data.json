@@ -1843,21 +1843,12 @@
     },
     {
      "file": "/family-tree/media/ferrantino-studio-portrait.jpg",
-     "caption": "Studio portrait, Brooklyn, about 1940",
-     "title": "Studio portrait, Brooklyn, about 1940",
-     "story": "A mother and daughter photographed at Ferrantino's studio, 863 Broadway, Brooklyn, around 1937 to 1942. The family has not yet said who they are. Frances lived about a mile away on Heyward Street in 1936, and her daughter Nina was the right age for a dress like this one.",
+     "caption": "Frances and Nina at Ferrantino's studio, about 1937",
+     "title": "Frances and Nina at Ferrantino's studio, about 1937",
+     "story": "Frances with her daughter Nina, photographed at Ferrantino's studio, 863 Broadway, Brooklyn. Frances wears the same white-dotted dress with the ruffled collar as in the photograph she signed on her November 1936 naturalization declaration. Nina, about seven, may be in her First Communion dress.",
      "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
      "type": "portrait",
-     "confidence": "lead"
-    },
-    {
-     "file": "/family-tree/media/larosa-wedding-1920s-bride.jpg",
-     "caption": "A bride and her family, late 1920s",
-     "title": "A bride and her family, late 1920s",
-     "story": "The clothes date it to about 1927 to 1930. It may be Frances's wedding to Andrew Pileri, with her mother Domenica seated beside her, but nobody has confirmed it.",
-     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
-     "type": "group",
-     "confidence": "lead"
+     "confidence": "probable"
     },
     {
      "file": "/family-tree/media/frances-peter-larosa-wedding.jpg",
@@ -1930,6 +1921,51 @@
      "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
      "type": "group",
      "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/frances-peter-larosa-wedding-day.jpg",
+     "caption": "Frances and Peter La Rosa on their wedding day",
+     "title": "Frances and Peter La Rosa on their wedding day",
+     "story": "Frances and her second husband Peter La Rosa outside a stone building, in the same feathered veil and corsage as their hand-tinted wedding portrait. They were married by April 1950.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "portrait",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/larosa-women-seven-1940s.jpg",
+     "caption": "Domenica and the La Rosa women, late 1940s",
+     "title": "Domenica and the La Rosa women, late 1940s",
+     "story": "Seven women outside a brick house in the late 1940s. Brian's aunt names Domenica, Frances, and Frances's sisters Marion, Jenny and Anna among them. Domenica is almost certainly the white-haired woman on the right; who is who among the others is not yet settled.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/larosa-album-page-c1941.jpg",
+     "caption": "A page from the La Rosa album, early 1940s",
+     "title": "A page from the La Rosa album, early 1940s",
+     "story": "Five snapshots from one album page outside brick houses in Queens or Brooklyn. A girl of about eleven appears with a white-haired older woman and a younger woman in pearls, which fits Nina with her grandmother Domenica and her mother Frances around 1941. Nobody has confirmed it.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "lead"
+    },
+    {
+     "file": "/family-tree/media/larosa-dinner-1940s.jpg",
+     "caption": "A night out, 1940s",
+     "title": "A night out, 1940s",
+     "story": "A dinner table in the 1940s. The man with the moustache looks like Peter La Rosa, and the woman in the sequined hat may be Frances. The others are not named.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "lead"
+    },
+    {
+     "file": "/family-tree/media/stoop-352-musicians-1940s.jpg",
+     "caption": "Guitar and mandolin on the stoop at number 352",
+     "title": "Guitar and mandolin on the stoop at number 352",
+     "story": "Five people on the stoop of number 352, with a guitar and a mandolin. Peter La Rosa was a working musician, and the man at the back with the moustache resembles him. The house and the others are not identified.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "lead"
     }
    ],
    "residences": [
@@ -2363,7 +2399,7 @@
      "file": "/family-tree/media/larosa-wedding-1920s-bride.jpg",
      "caption": "A bride and her family, late 1920s",
      "title": "A bride and her family, late 1920s",
-     "story": "The clothes date it to about 1927 to 1930. It may be Frances's wedding to Andrew Pileri, with her mother Domenica seated beside her, but nobody has confirmed it.",
+     "story": "The clothes date it to about 1926 to 1930. The bride is not Frances: her own 1929 wedding portrait shows a different dress and veil. The seated older woman in the dark dress may be the bride's mother; the family wonders whether she is Domenica.",
      "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
      "type": "group",
      "confidence": "lead"
@@ -2400,6 +2436,24 @@
      "caption": "On a Brooklyn stoop, 1940s",
      "title": "On a Brooklyn stoop, 1940s",
      "story": "Five women in winter coats on a stoop, from the La Rosa family's snapshots. The older woman on the right may be Domenica; nobody has named the group yet.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "lead"
+    },
+    {
+     "file": "/family-tree/media/larosa-women-seven-1940s.jpg",
+     "caption": "Domenica and the La Rosa women, late 1940s",
+     "title": "Domenica and the La Rosa women, late 1940s",
+     "story": "Seven women outside a brick house in the late 1940s. Brian's aunt names Domenica, Frances, and Frances's sisters Marion, Jenny and Anna among them. Domenica is almost certainly the white-haired woman on the right; who is who among the others is not yet settled.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/larosa-album-page-c1941.jpg",
+     "caption": "A page from the La Rosa album, early 1940s",
+     "title": "A page from the La Rosa album, early 1940s",
+     "story": "Five snapshots from one album page outside brick houses in Queens or Brooklyn. A girl of about eleven appears with a white-haired older woman and a younger woman in pearls, which fits Nina with her grandmother Domenica and her mother Frances around 1941. Nobody has confirmed it.",
      "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
      "type": "group",
      "confidence": "lead"
