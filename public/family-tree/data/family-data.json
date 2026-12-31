@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30",
+ "generated_at": "2026-12-31",
  "redacted_living": true,
  "title": "The Bolnick family: consolidated tree",
  "branches": {
@@ -3345,16 +3345,16 @@
    "status": "deceased",
    "variants": [],
    "birth": {
-    "date": "19 Dec 1854",
-    "place": "Aixheim, Wuerttemberg, Germany",
+    "date": "18 Dec 1854",
+    "place": "Aixheim, Württemberg",
     "lat": 48.1,
     "lng": 8.73,
     "sources": [
-     "S64"
+     "S286"
     ],
-    "notes": "Born 18 Dec 1854",
-    "kind": "baptism",
-    "confidence": "probable"
+    "notes": null,
+    "kind": "birth",
+    "confidence": "proven"
    },
    "death": {
     "date": "2 Feb 1930",
@@ -3461,21 +3461,43 @@
     "William Pfriender"
    ],
    "birth": {
-    "date": "29 Mar 1821",
-    "place": "Aixheim, Wuerttemberg, Germany",
+    "date": "29 May 1821",
+    "place": "Aixheim, Württemberg",
     "lat": 48.1,
     "lng": 8.73,
     "sources": [
-     "S173"
+     "S285"
     ],
     "notes": null,
     "kind": "birth",
     "confidence": "proven"
    },
-   "death": null,
-   "burial": null,
+   "death": {
+    "date": "30 Dec 1888",
+    "place": "Aixheim, Württemberg",
+    "lat": 48.1,
+    "lng": 8.73,
+    "sources": [
+     "S290"
+    ],
+    "notes": null,
+    "kind": "death",
+    "confidence": "proven"
+   },
+   "burial": {
+    "date": "1 Jan 1889",
+    "place": "Aixheim, Württemberg",
+    "lat": 48.1,
+    "lng": 8.73,
+    "sources": [
+     "S290"
+    ],
+    "notes": null,
+    "kind": "burial",
+    "confidence": "probable"
+   },
    "occupation": null,
-   "biography": "Born on 29 Mar 1821 in Aixheim, Wuerttemberg, Germany. Married Maria Gulden on 20 Oct 1846 in Aixheim, Wuerttemberg, Germany.",
+   "biography": "Born on 29 May 1821 in Aixheim, Württemberg. Married Maria Gulden on 20 Oct 1846 in Aixheim, Wuerttemberg, Germany. Died on 30 Dec 1888 in Aixheim, Württemberg. Buried on 1 Jan 1889 in Aixheim, Württemberg (probable).",
    "notes": ""
   },
   "mariaGulden": {
@@ -3496,16 +3518,38 @@
     "lat": 48.1,
     "lng": 8.73,
     "sources": [
-     "S65"
+     "S291"
     ],
     "notes": null,
     "kind": "birth",
     "confidence": "probable"
    },
-   "death": null,
-   "burial": null,
+   "death": {
+    "date": "10 May 1895",
+    "place": "Aixheim, Württemberg",
+    "lat": 48.1,
+    "lng": 8.73,
+    "sources": [
+     "S292"
+    ],
+    "notes": null,
+    "kind": "death",
+    "confidence": "probable"
+   },
+   "burial": {
+    "date": "12 May 1895",
+    "place": "Aixheim, Württemberg",
+    "lat": 48.1,
+    "lng": 8.73,
+    "sources": [
+     "S292"
+    ],
+    "notes": null,
+    "kind": "burial",
+    "confidence": "probable"
+   },
    "occupation": null,
-   "biography": "Born on 13 Jun 1824 in Aixheim, Wuerttemberg, Germany (probable).",
+   "biography": "Born on 13 Jun 1824 in Aixheim, Wuerttemberg, Germany (probable). Died on 10 May 1895 in Aixheim, Württemberg (probable). Buried on 12 May 1895 in Aixheim, Württemberg (probable).",
    "notes": ""
   },
   "georgPfriender1783": {
@@ -3547,10 +3591,32 @@
     "kind": "birth",
     "confidence": "proven"
    },
-   "death": null,
-   "burial": null,
+   "death": {
+    "date": "13 Feb 1834",
+    "place": "Aixheim, Württemberg",
+    "lat": 48.1,
+    "lng": 8.73,
+    "sources": [
+     "S287"
+    ],
+    "notes": null,
+    "kind": "death",
+    "confidence": "proven"
+   },
+   "burial": {
+    "date": "16 Feb 1834",
+    "place": "Aixheim, Württemberg",
+    "lat": 48.1,
+    "lng": 8.73,
+    "sources": [
+     "S287"
+    ],
+    "notes": null,
+    "kind": "burial",
+    "confidence": "proven"
+   },
    "occupation": null,
-   "biography": "Born on 5 Mar 1783 in Aixheim, Wuerttemberg, Germany. Married Anna Effinger on 18 Jun 1810 in Aixheim, Wuerttemberg, Germany.",
+   "biography": "Born on 5 Mar 1783 in Aixheim, Wuerttemberg, Germany. Married Anna Effinger on 18 Jun 1810 in Aixheim, Wuerttemberg, Germany. Died on 13 Feb 1834 in Aixheim, Württemberg. Buried on 16 Feb 1834 in Aixheim, Württemberg.",
    "notes": ""
   },
   "annaEffinger": {
@@ -3566,7 +3632,7 @@
    "status": "deceased",
    "variants": [],
    "birth": {
-    "date": "Jul 1788 (6th, a second reading 8th)",
+    "date": "Jul 1788",
     "place": "Aixheim, Württemberg, Germany",
     "lat": 48.1,
     "lng": 8.73,
@@ -3577,10 +3643,32 @@
     "kind": "birth",
     "confidence": "proven"
    },
-   "death": null,
-   "burial": null,
+   "death": {
+    "date": "12 May 1837",
+    "place": "Aixheim, Württemberg",
+    "lat": 48.1,
+    "lng": 8.73,
+    "sources": [
+     "S289"
+    ],
+    "notes": null,
+    "kind": "death",
+    "confidence": "probable"
+   },
+   "burial": {
+    "date": "14 May 1837",
+    "place": "Aixheim, Württemberg",
+    "lat": 48.1,
+    "lng": 8.73,
+    "sources": [
+     "S289"
+    ],
+    "notes": null,
+    "kind": "burial",
+    "confidence": "probable"
+   },
    "occupation": null,
-   "biography": "Born on Jul 1788 (6th, a second reading 8th) in Aixheim, Württemberg, Germany.",
+   "biography": "Born in Jul 1788 in Aixheim, Württemberg, Germany. Died on 12 May 1837 in Aixheim, Württemberg (probable). Buried on 14 May 1837 in Aixheim, Württemberg (probable).",
    "notes": ""
   },
   "jakobPfriender1744": {
@@ -7392,10 +7480,32 @@
     "kind": "birth",
     "confidence": "proven"
    },
-   "death": null,
-   "burial": null,
+   "death": {
+    "date": "27 Jan 1824",
+    "place": "Aixheim, Württemberg",
+    "lat": 48.1,
+    "lng": 8.73,
+    "sources": [
+     "S288"
+    ],
+    "notes": null,
+    "kind": "death",
+    "confidence": "probable"
+   },
+   "burial": {
+    "date": "30 Jan 1824",
+    "place": "Aixheim, Württemberg",
+    "lat": 48.1,
+    "lng": 8.73,
+    "sources": [
+     "S288"
+    ],
+    "notes": null,
+    "kind": "burial",
+    "confidence": "probable"
+   },
    "occupation": null,
-   "biography": "Born on 9 Oct 1758 in Aixheim, Wuerttemberg. Married on 13 Jan 1783 in Aixheim, Wuerttemberg.",
+   "biography": "Born on 9 Oct 1758 in Aixheim, Wuerttemberg. Married on 13 Jan 1783 in Aixheim, Wuerttemberg. Died on 27 Jan 1824 in Aixheim, Württemberg (probable). Buried on 30 Jan 1824 in Aixheim, Württemberg (probable).",
    "notes": "Parent of Anna Effinger (b. 1788), named in her 1810 Aixheim marriage. Weaver (Weber) in Aixheim, 1810."
   },
   "elisabethaEffinger": {
@@ -10031,7 +10141,8 @@
    "sources": [
     "S49",
     "S64",
-    "S65"
+    "S65",
+    "S286"
    ],
    "gap": "1880 marriage names parents William and Maria Gulden; Aixheim baptism 1854 to Wilhelm and Maria."
   },
@@ -10045,7 +10156,8 @@
    "sources": [
     "S49",
     "S64",
-    "S65"
+    "S65",
+    "S286"
    ],
    "gap": "1880 marriage names mother Maria Gulden; 1846 Aixheim marriage Wilhelm + Maria Gulden."
   },
@@ -15460,6 +15572,62 @@
    "citation": "NYC death certificate D-K-1919-0012432: Salomon [K/L?] Stone, married, d. 15 May 1919 at 55 Cook St, Brooklyn (tenement); b. 1848 Russia; 71; 16 yrs in US; father Israel Stone; mother Neche Cohen; buried Montefiore Cemetery 15 May 1919; physician S. Shafter, 75 Morrell St",
    "url": "https://a860-historicalvitalrecords.nyc.gov/view/5284945"
   },
+  "S285": {
+   "id": "S285",
+   "title": "Diözesanarchiv Rottenburg-Stuttgart, Aixheim St. Georg, M 0523 B 002 image 47: Aixheim baptisms 1821, entry 13: Wilhelm, son of Georg Pfriender and Anna Effinger, b. 29 May 1821 2 pm, bapt. same day 5 pm; margin +30.12.1888; family register 229",
+   "type": "church_record",
+   "citation": "Diözesanarchiv Rottenburg-Stuttgart, Aixheim St. Georg, M 0523 B 002 image 47: Aixheim baptisms 1821, entry 13: Wilhelm, son of Georg Pfriender and Anna Effinger, b. 29 May 1821 2 pm, bapt. same day 5 pm; margin +30.12.1888; family register 229",
+   "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+002/?pg=47"
+  },
+  "S286": {
+   "id": "S286",
+   "title": "Diözesanarchiv Rottenburg-Stuttgart, Aixheim St. Georg, M 0523 B 003 image 102: Aixheim baptisms 1854, entry 26: Stephanus, son of Wilhelm Pfriender and Maria Gülden, b. 18 Dec 1854 8 pm, bapt. 19 Dec; family register II/90",
+   "type": "church_record",
+   "citation": "Diözesanarchiv Rottenburg-Stuttgart, Aixheim St. Georg, M 0523 B 003 image 102: Aixheim baptisms 1854, entry 26: Stephanus, son of Wilhelm Pfriender and Maria Gülden, b. 18 Dec 1854 8 pm, bapt. 19 Dec; family register II/90",
+   "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+003/?pg=102"
+  },
+  "S287": {
+   "id": "S287",
+   "title": "Diözesanarchiv Rottenburg-Stuttgart, Aixheim St. Georg, M 0523 B 007 image 61: Aixheim burials 1834, no. 9: Georg Pfriender, son of late Jakob and Agnes Pfriender, husband of Anna Effinger, aged 50y 11m, d. 13 Feb 1834 10 pm, bur. 16 Feb; register 229",
+   "type": "church_record",
+   "citation": "Diözesanarchiv Rottenburg-Stuttgart, Aixheim St. Georg, M 0523 B 007 image 61: Aixheim burials 1834, no. 9: Georg Pfriender, son of late Jakob and Agnes Pfriender, husband of Anna Effinger, aged 50y 11m, d. 13 Feb 1834 10 pm, bur. 16 Feb; register 229",
+   "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+007/?pg=61"
+  },
+  "S288": {
+   "id": "S288",
+   "title": "Diözesanarchiv Rottenburg-Stuttgart, Aixheim St. Georg, M 0523 B 007 image 38: Aixheim burials 1824, no. 3: Aloys Effinger, weaver, son of Joseph Effinger and Anna Holl, husband of Elisabeth Sauter, aged 65y 3m 18d, d. 27 Jan 1824, bur. 30 Jan",
+   "type": "church_record",
+   "citation": "Diözesanarchiv Rottenburg-Stuttgart, Aixheim St. Georg, M 0523 B 007 image 38: Aixheim burials 1824, no. 3: Aloys Effinger, weaver, son of Joseph Effinger and Anna Holl, husband of Elisabeth Sauter, aged 65y 3m 18d, d. 27 Jan 1824, bur. 30 Jan",
+   "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+007/?pg=38"
+  },
+  "S289": {
+   "id": "S289",
+   "title": "Diözesanarchiv Rottenburg-Stuttgart, Aixheim St. Georg, M 0523 B 007 image 70: Aixheim burials 1837, no. 16: Anna Effinger, widow of Georg Pfriender, daughter of Aloys and Elisabeth, d. 12 May 1837, bur. 14 May",
+   "type": "church_record",
+   "citation": "Diözesanarchiv Rottenburg-Stuttgart, Aixheim St. Georg, M 0523 B 007 image 70: Aixheim burials 1837, no. 16: Anna Effinger, widow of Georg Pfriender, daughter of Aloys and Elisabeth, d. 12 May 1837, bur. 14 May",
+   "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+007/?pg=70"
+  },
+  "S290": {
+   "id": "S290",
+   "title": "Diözesanarchiv Rottenburg-Stuttgart, Aixheim St. Georg, M 0523 B 009 image 37: Aixheim burials 1888, no. 17: Wilhelm Pfriender, son of Georg and Anna Effinger, husband of Maria Gülden, d. 30 Dec 1888, bur. 1 Jan 1889 (reported age 67y 9m)",
+   "type": "church_record",
+   "citation": "Diözesanarchiv Rottenburg-Stuttgart, Aixheim St. Georg, M 0523 B 009 image 37: Aixheim burials 1888, no. 17: Wilhelm Pfriender, son of Georg and Anna Effinger, husband of Maria Gülden, d. 30 Dec 1888, bur. 1 Jan 1889 (reported age 67y 9m)",
+   "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+009/?pg=37"
+  },
+  "S291": {
+   "id": "S291",
+   "title": "Diözesanarchiv Rottenburg-Stuttgart, Aixheim St. Georg, M 0523 B 002 image 56: Aixheim baptisms 1824, entry 21: Maria, daughter of Dominikus Gülden and Josepha Held, b. and bapt. 13 Jun 1824; margin d. 10 May 1895",
+   "type": "church_record",
+   "citation": "Diözesanarchiv Rottenburg-Stuttgart, Aixheim St. Georg, M 0523 B 002 image 56: Aixheim baptisms 1824, entry 21: Maria, daughter of Dominikus Gülden and Josepha Held, b. and bapt. 13 Jun 1824; margin d. 10 May 1895",
+   "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+002/?pg=56"
+  },
+  "S292": {
+   "id": "S292",
+   "title": "Diözesanarchiv Rottenburg-Stuttgart, Aixheim St. Georg, M 0523 B 009 image 61: Aixheim burials 1895, no. 13: Maria Pfriender née Gülden, widow of Wilhelm, daughter of Dominikus and Josepha Held, d. 10 May 1895, bur. 12 May",
+   "type": "church_record",
+   "citation": "Diözesanarchiv Rottenburg-Stuttgart, Aixheim St. Georg, M 0523 B 009 image 61: Aixheim burials 1895, no. 13: Maria Pfriender née Gülden, widow of Wilhelm, daughter of Dominikus and Josepha Held, d. 10 May 1895, bur. 12 May",
+   "url": "https://data.matricula-online.eu/en/deutschland/rottenburg-stuttgart/aixheim/M+0523%252C+B+009/?pg=61"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -17450,6 +17618,20 @@
         "S175"
        ],
        "confidence": "proven"
+      },
+      {
+       "text": "Died on 27 Jan 1824 in Aixheim, Württemberg.",
+       "sources": [
+        "S288"
+       ],
+       "confidence": "probable"
+      },
+      {
+       "text": "Buried on 30 Jan 1824 in Aixheim, Württemberg.",
+       "sources": [
+        "S288"
+       ],
+       "confidence": "probable"
       }
      ]
     },
@@ -17597,6 +17779,20 @@
         "S174"
        ],
        "confidence": "proven"
+      },
+      {
+       "text": "Died on 13 Feb 1834 in Aixheim, Württemberg.",
+       "sources": [
+        "S287"
+       ],
+       "confidence": "proven"
+      },
+      {
+       "text": "Buried on 16 Feb 1834 in Aixheim, Württemberg.",
+       "sources": [
+        "S287"
+       ],
+       "confidence": "proven"
       }
      ]
     },
@@ -17605,11 +17801,25 @@
      "generation": 8,
      "sentences": [
       {
-       "text": "Born on Jul 1788 (6th, a second reading 8th) in Aixheim, Württemberg, Germany.",
+       "text": "Born in Jul 1788 in Aixheim, Württemberg, Germany.",
        "sources": [
         "S174"
        ],
        "confidence": "proven"
+      },
+      {
+       "text": "Died on 12 May 1837 in Aixheim, Württemberg.",
+       "sources": [
+        "S289"
+       ],
+       "confidence": "probable"
+      },
+      {
+       "text": "Buried on 14 May 1837 in Aixheim, Württemberg.",
+       "sources": [
+        "S289"
+       ],
+       "confidence": "probable"
       }
      ]
     },
@@ -17757,9 +17967,9 @@
      "generation": 7,
      "sentences": [
       {
-       "text": "Born on 29 Mar 1821 in Aixheim, Wuerttemberg, Germany.",
+       "text": "Born on 29 May 1821 in Aixheim, Württemberg.",
        "sources": [
-        "S173"
+        "S285"
        ],
        "confidence": "proven"
       },
@@ -17769,6 +17979,20 @@
         "S173"
        ],
        "confidence": "proven"
+      },
+      {
+       "text": "Died on 30 Dec 1888 in Aixheim, Württemberg.",
+       "sources": [
+        "S290"
+       ],
+       "confidence": "proven"
+      },
+      {
+       "text": "Buried on 1 Jan 1889 in Aixheim, Württemberg.",
+       "sources": [
+        "S290"
+       ],
+       "confidence": "probable"
       }
      ]
     },
@@ -17779,7 +18003,21 @@
       {
        "text": "Born on 13 Jun 1824 in Aixheim, Wuerttemberg, Germany.",
        "sources": [
-        "S65"
+        "S291"
+       ],
+       "confidence": "probable"
+      },
+      {
+       "text": "Died on 10 May 1895 in Aixheim, Württemberg.",
+       "sources": [
+        "S292"
+       ],
+       "confidence": "probable"
+      },
+      {
+       "text": "Buried on 12 May 1895 in Aixheim, Württemberg.",
+       "sources": [
+        "S292"
        ],
        "confidence": "probable"
       }
@@ -17883,11 +18121,11 @@
      "generation": 6,
      "sentences": [
       {
-       "text": "Baptised on 19 Dec 1854 in Aixheim, Wuerttemberg, Germany.",
+       "text": "Born on 18 Dec 1854 in Aixheim, Württemberg.",
        "sources": [
-        "S64"
+        "S286"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       },
       {
        "text": "Married Ida Juich, born Maier in Aug 1880 in Manhattan, New York.",
@@ -19102,7 +19340,7 @@
  ],
  "stats": {
   "total_people": 227,
-  "total_sources": 244,
+  "total_sources": 252,
   "total_stories": 16,
   "total_mysteries": 9
  }
