@@ -5235,7 +5235,7 @@
     ],
     "notes": null,
     "kind": "birth",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "death": {
     "date": "15 May 1919",
@@ -5247,7 +5247,7 @@
     ],
     "notes": null,
     "kind": "death",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "burial": {
     "date": "15 May 1919",
@@ -5259,10 +5259,10 @@
     ],
     "notes": null,
     "kind": "burial",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "occupation": null,
-   "biography": "Born about 1848 in Russia (probable). Died on 15 May 1919 at 55 Cook St, Brooklyn, Kings, New York, USA (probable). Buried on 15 May 1919 in Montefiore Cemetery, Queens, New York, USA (probable).",
+   "biography": "Born about 1848 in Russia. Died on 15 May 1919 at 55 Cook St, Brooklyn, Kings, New York, USA. Buried on 15 May 1919 in Montefiore Cemetery, Queens, New York, USA.",
    "notes": ""
   },
   "esterCitrenberg": {
@@ -5291,7 +5291,7 @@
     ],
     "notes": null,
     "kind": "birth",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "death": {
     "date": "12 Mar 1922",
@@ -5303,7 +5303,7 @@
     ],
     "notes": null,
     "kind": "death",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "burial": {
     "date": "12 Mar 1922",
@@ -5315,10 +5315,10 @@
     ],
     "notes": null,
     "kind": "burial",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "occupation": null,
-   "biography": "Born on 4 Jan 1850 in Russia (probable). Died on 12 Mar 1922 in Brooklyn, Kings, New York, USA (probable). Buried on 12 Mar 1922 in Montefiore Cemetery, Queens, New York, USA (probable).",
+   "biography": "Born on 4 Jan 1850 in Russia. Died on 12 Mar 1922 in Brooklyn, Kings, New York, USA. Buried on 12 Mar 1922 in Montefiore Cemetery, Queens, New York, USA.",
    "notes": ""
   },
   "benjaminCohn": {
@@ -12645,36 +12645,36 @@
    "child_id": "salomonStone",
    "parent_id": "israelStone",
    "role": "father",
-   "confidence": "lead",
-   "basis": "single death certificate, informant not stated; and the identity of the deceased with Max Stone's parent is itself only likely",
+   "confidence": "probable",
+   "basis": "death certificate parent names (one certificate, two readings for Solomon's; Esther's father surname read by the first reading + FamilySearch indexer); identity of the deceased with Max's parent strongly supported",
    "sources": [
     "S284"
    ],
-   "gap": "C460"
+   "gap": ", C465"
   },
   {
    "id": "necheCohen--salomonStone",
    "child_id": "salomonStone",
    "parent_id": "necheCohen",
    "role": "mother",
-   "confidence": "lead",
-   "basis": "single death certificate, informant not stated; and the identity of the deceased with Max Stone's parent is itself only likely",
+   "confidence": "probable",
+   "basis": "death certificate parent names (one certificate, two readings for Solomon's; Esther's father surname read by the first reading + FamilySearch indexer); identity of the deceased with Max's parent strongly supported",
    "sources": [
     "S284"
    ],
-   "gap": "C460"
+   "gap": ", C465"
   },
   {
    "id": "isidorZitrilman--esterCitrenberg",
    "child_id": "esterCitrenberg",
    "parent_id": "isidorZitrilman",
    "role": "father",
-   "confidence": "lead",
-   "basis": "single death certificate, informant not stated; and the identity of the deceased with Max Stone's parent is itself only likely",
+   "confidence": "probable",
+   "basis": "death certificate parent names (one certificate, two readings for Solomon's; Esther's father surname read by the first reading + FamilySearch indexer); identity of the deceased with Max's parent strongly supported",
    "sources": [
     "S283"
    ],
-   "gap": "C460"
+   "gap": ", C465"
   },
   {
    "id": "leahOhen--esterCitrenberg",
@@ -12686,7 +12686,7 @@
    "sources": [
     "S283"
    ],
-   "gap": "C460"
+   "gap": ", C465"
   }
  ],
  "sources": {
@@ -16862,21 +16862,21 @@
        "sources": [
         "S284"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       },
       {
        "text": "Died on 15 May 1919 at 55 Cook St, Brooklyn, Kings, New York, USA.",
        "sources": [
         "S284"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       },
       {
        "text": "Buried on 15 May 1919 in Montefiore Cemetery, Queens, New York, USA.",
        "sources": [
         "S284"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       }
      ]
     },
@@ -16889,21 +16889,21 @@
        "sources": [
         "S283"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       },
       {
        "text": "Died on 12 Mar 1922 in Brooklyn, Kings, New York, USA.",
        "sources": [
         "S283"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       },
       {
        "text": "Buried on 12 Mar 1922 in Montefiore Cemetery, Queens, New York, USA.",
        "sources": [
         "S283"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       }
      ]
     },
