@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29",
+ "generated_at": "2026-12-30",
  "redacted_living": true,
  "title": "The Bolnick family: consolidated tree",
  "branches": {
@@ -652,6 +652,33 @@
      "credit": "Family photograph from Brian's Ancestry tree (Memories)",
      "type": "portrait",
      "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/nina-john-pfriender-wedding-1950.jpg",
+     "caption": "John and Nina Pfriender's wedding, 1950",
+     "title": "John and Nina Pfriender's wedding, 1950",
+     "story": "From John and Nina's wedding album, photographed by the family before the album was passed on. They married in Queens in 1950.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "portrait",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/pfriender-four-late-1940s.jpg",
+     "caption": "With the Pfriender side, late 1940s",
+     "title": "With the Pfriender side, late 1940s",
+     "story": "John and Nina with John's family. The woman with the corsage is John's sister Joan, who died of leukemia in 1965, aged 33. The older man is probably his father Andrew.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/nina-and-robert-pfriender-c1959.jpg",
+     "caption": "Nina and Robert, about 1959",
+     "title": "Nina and Robert, about 1959",
+     "story": "John's wife Nina with their son Robert, about two years old, on the lawn at home.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
     }
    ],
    "residences": [
@@ -786,7 +813,8 @@
     "His obituary describes him as a promotions executive for Family Circle and the New York Times Magazine Group (per other researchers' trees; obituary text not read by the first reading).",
     "His Korean service was with the 25th Infantry Division, 21st Anti-Aircraft Artillery Automatic Weapons Battalion, 1952-53 (family memorial card).",
     "He served in the New York National Guard (Troop C, 101st Mechanized Cavalry) from 1948 (per another researcher's tree).",
-    "A John A. Pfriender of Jericho patented a folding cat house in 1985."
+    "A John A. Pfriender of Jericho patented a folding cat house in 1985.",
+    "His siblings were Joan, who died of leukemia in North Vancouver in 1965, aged 33; Mike, a police officer in Liberty, New York; and Mary Ann (family memory; Mike not yet in records)."
    ]
   },
   "ninaPfriender": {
@@ -1188,7 +1216,26 @@
    "branch": "pfriender",
    "name": "Andrew N Pfriender",
    "sex": "M",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/pfriender-family-c1968.jpg",
+     "caption": "The Pfriender family, about 1968",
+     "title": "The Pfriender family, about 1968",
+     "story": "The family identified this backyard picture as the German side: Anna (Holler) Pfriender with the cane, her son Andrew and his wife Genevieve in the centre, and their children and grandchildren around them.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/pfriender-four-late-1940s.jpg",
+     "caption": "With the Pfriender side, late 1940s",
+     "title": "With the Pfriender side, late 1940s",
+     "story": "John and Nina with John's family. The woman with the corsage is John's sister Joan, who died of leukemia in 1965, aged 33. The older man is probably his father Andrew.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
+    }
+   ],
    "residences": [
     {
      "date": "1920",
@@ -1316,13 +1363,13 @@
    },
    "burial": null,
    "occupation": null,
-   "biography": "Andrew Pfriender was born on Troutman Street in Brooklyn on 15 April 1909, the son of Joseph Pfriender, a machinist, and Anna Holler, who had come from Baden as a small child. The family moved to Middle Village in Queens in the 1920s.\n\nHe married Genevieve Reissman at the Church of the Holy Child Jesus in Queens on 19 February 1928, when both were eighteen. Their son John was born that September. The young couple lived in his parents' house on 66th Drive, and later his parents lived with them. In 1950 Andrew ran his own gardening business.\n\nAndrew and Genevieve retired to Loch Sheldrake in the Catskills. He died in January 1987.\n\nThe Chat, a Queens society paper, covered the wedding at Holy Child Jesus in Richmond Hill. Genevieve wore white satin and tulle with a veil of duchess lace held by a coronet of orange blossoms, and carried calla lilies. Her cousin Joseph Bayer gave her away and stood as best man. After a wedding supper at Trommers' in Brooklyn the couple left on a trip to the South, then settled in Richmond Hill.",
+   "biography": "Andrew Pfriender was born on Troutman Street in Brooklyn on 15 April 1909, the son of Joseph Pfriender, a machinist, and Anna Holler, who had come from Baden as a small child. The family moved to Middle Village in Queens in the 1920s.\n\nHe married Genevieve Reissman at the Church of the Holy Child Jesus in Queens on 19 February 1928, when both were eighteen. Their son John was born that September. The young couple lived in his parents' house on 66th Drive, and later his parents lived with them. In 1950 Andrew ran his own gardening business.\n\nAndrew and Genevieve retired to Loch Sheldrake in the Catskills. He died in January 1987.\n\nAndrew and Genevieve retired to Sullivan County in the Catskills, to land near Liberty and Loch Sheldrake with many horses that the grandchildren came to ride, and later to a mobile home on the property; his son Mike was a police officer in Liberty. Genevieve knitted her granddaughter a sweater for every birthday.\n\nIn retirement Andrew became an artist. Calling himself Grandpa Pfriender, after Grandma Moses, he made paintings and assemblages from whatever came to hand: craft-store paint, rough carved wood, broken glass, yarn, scrap metal and Genevieve's crochet, with handwritten labels telling each picture's story. His subjects ran from the Pope and the Kennedys to Liberace, the Beatles and Elvis, and many titles are lines from the Bible. A painter who found his work in a local thrift shop drove up with friends in the mid-1980s, and in February 1986 Andrew's work hung in Wild Surmise, a group show at PS 122 in New York. He died less than a year later, in January 1987, aged 77.",
    "notes": "",
    "leads": [
     "In 1940 he worked for the New York City Parks Department; his draft card describes him as 5 feet 11, 210 pounds, with blue eyes (per another researcher's tree).",
     "A wedding report in The Chat (Brooklyn) describes Genevieve's white satin gown and a reception at Trommers' (per another researcher's tree).",
-    "In retirement he made folk art from found materials, later written about by the painter Ken Buhler (per a second reading; identification likely, not confirmed).",
-    "Joseph Bayer, called Genevieve's cousin in the 1928 wedding notice, also witnessed the marriage. An Andrew Bayer witnessed the Pfriender-Holler wedding in 1908, so the Bayer tie may run through the Pfriender side instead. Not yet traced."
+    "Joseph Bayer, called Genevieve's cousin in the 1928 wedding notice, also witnessed the marriage. An Andrew Bayer witnessed the Pfriender-Holler wedding in 1908, so the Bayer tie may run through the Pfriender side instead. Not yet traced.",
+    "The painter Ken Buhler wrote about him in Painters on Paintings; works named include The Falling Leaves, Liberace, Child Live (1981), Lest We Perish and Goodnight Mrs. Calabash."
    ]
   },
   "genevieveReissman": {
@@ -1332,7 +1379,17 @@
    "branch": "pfriender",
    "name": "Genevieve Reissman",
    "sex": "F",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/pfriender-family-c1968.jpg",
+     "caption": "The Pfriender family, about 1968",
+     "title": "The Pfriender family, about 1968",
+     "story": "The family identified this backyard picture as the German side: Anna (Holler) Pfriender with the cane, her son Andrew and his wife Genevieve in the centre, and their children and grandchildren around them.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
+    }
+   ],
    "residences": [
     {
      "date": "1935",
@@ -1595,7 +1652,17 @@
    "branch": "pfriender",
    "name": "Anna Holler",
    "sex": "F",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/pfriender-family-c1968.jpg",
+     "caption": "The Pfriender family, about 1968",
+     "title": "The Pfriender family, about 1968",
+     "story": "The family identified this backyard picture as the German side: Anna (Holler) Pfriender with the cane, her son Andrew and his wife Genevieve in the centre, and their children and grandchildren around them.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
+    }
+   ],
    "residences": [
     {
      "date": "1920",
@@ -1773,6 +1840,96 @@
      "credit": "Family photograph from Brian's Ancestry tree (Memories)",
      "type": "portrait",
      "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/ferrantino-studio-portrait.jpg",
+     "caption": "Studio portrait, Brooklyn, about 1940",
+     "title": "Studio portrait, Brooklyn, about 1940",
+     "story": "A mother and daughter photographed at Ferrantino's studio, 863 Broadway, Brooklyn, around 1937 to 1942. The family has not yet said who they are. Frances lived about a mile away on Heyward Street in 1936, and her daughter Nina was the right age for a dress like this one.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "portrait",
+     "confidence": "lead"
+    },
+    {
+     "file": "/family-tree/media/larosa-wedding-1920s-bride.jpg",
+     "caption": "A bride and her family, late 1920s",
+     "title": "A bride and her family, late 1920s",
+     "story": "The clothes date it to about 1927 to 1930. It may be Frances's wedding to Andrew Pileri, with her mother Domenica seated beside her, but nobody has confirmed it.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "lead"
+    },
+    {
+     "file": "/family-tree/media/frances-peter-larosa-wedding.jpg",
+     "caption": "Frances and Peter La Rosa, 1940s",
+     "title": "Frances and Peter La Rosa, 1940s",
+     "story": "Frances with her second husband, Peter La Rosa, in a hand-tinted wedding portrait. They were married by April 1950, when the census found them in Middle Village with Frances's mother and daughter.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "portrait",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/grandmas-fresh-fruitcake-card.jpg",
+     "caption": "Grandma's fresh fruit cake",
+     "title": "Grandma's fresh fruit cake",
+     "story": "A recipe card for a fresh fruit cake made with peaches, blueberries or apples, sour cream and cornflakes. It may be Frances's; the family is still checking whose it is.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "story",
+     "confidence": "lead"
+    },
+    {
+     "file": "/family-tree/media/grandmas-fresh-fruitcake-directions.jpg",
+     "caption": "Grandma's fresh fruit cake, directions",
+     "title": "Grandma's fresh fruit cake, directions",
+     "story": "The back of the fruit cake recipe: an egg topped up with sour cream, flour and cornflakes, sliced fruit, cinnamon, butter and sugar, baked at 350 to 400 degrees.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "story",
+     "confidence": "lead"
+    },
+    {
+     "file": "/family-tree/media/larosa-studio-wedding-group-1940s.jpg",
+     "caption": "Peter, Domenica and Frances, 1940s",
+     "title": "Peter, Domenica and Frances, 1940s",
+     "story": "Peter La Rosa, Frances's mother Domenica, and Frances, all wearing corsages, most likely on the day Frances and Peter married in the 1940s.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/larosa-snapshot-three-women-1940s.jpg",
+     "caption": "Jenny, Nina and Frances, 1940s",
+     "title": "Jenny, Nina and Frances, 1940s",
+     "story": "The family names these three as Frances's sister Jenny on the left, Frances's daughter Nina in the middle, and probably Frances herself on the right.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/larosa-snapshot-doorway-1940s.jpg",
+     "caption": "At a Brooklyn door, 1940s",
+     "title": "At a Brooklyn door, 1940s",
+     "story": "A young woman at the door of number 77, with a Renken's milk crate on the step; Renken's was a Brooklyn dairy. From the La Rosa family's snapshots; not yet identified.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "lead"
+    },
+    {
+     "file": "/family-tree/media/frances-andrew-pileri-wedding.jpg",
+     "caption": "Frances and Andrew Pileri, 1929",
+     "title": "Frances and Andrew Pileri, 1929",
+     "story": "Frances La Rosa and Andrew Pileri's wedding portrait. Their naturalization papers give the wedding as 27 April 1929; she was twenty.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "portrait",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/frances-with-brian-early-1990s.jpg",
+     "caption": "Frances with her great-grandson",
+     "title": "Frances with her great-grandson",
+     "story": "Frances in her eighties holding her great-grandson Brian, not long before she died in 1993.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
     }
    ],
    "residences": [
@@ -1845,11 +2002,13 @@
    },
    "burial": null,
    "occupation": null,
-   "biography": "Francesca was born on Via Cavour in Campobello di Mazara, Sicily, on 30 January 1909, the daughter of Gioacchino La Rosa and Domenica Indelicato. At five she sailed with her parents from Palermo on the Hamburg, arriving in New York on 13 May 1914.\n\nShe married Andrew Pileri in Brooklyn. Their only child, Nina, was born on 30 January 1930, Francesca's 21st birthday. In 1936 she lived at 256 Heyward Street and filed her naturalization papers, signing the photograph that survives on them.\n\nAfter her marriage to Andrew ended, she married Peter La Rosa, a musician. In 1950 they lived at 64-71 82nd Street in Middle Village with Nina and Francesca's mother Domenica. She died in July 1993.",
+   "biography": "Francesca was born on Via Cavour in Campobello di Mazara, Sicily, on 30 January 1909, the daughter of Gioacchino La Rosa and Domenica Indelicato. At five she sailed with her parents from Palermo on the Hamburg, arriving in New York on 13 May 1914.\n\nShe married Andrew Pileri in Brooklyn. Their only child, Nina, was born on 30 January 1930, Francesca's 21st birthday. In 1936 she lived at 256 Heyward Street and filed her naturalization papers, signing the photograph that survives on them.\n\nAfter her marriage to Andrew ended, she married Peter La Rosa, a musician. He was born in Santa Ninfa, near Campobello, on 13 January 1900, to Angelo La Rosa and Anna Indelicato, Domenica's older sister, so he was Frances's first cousin through their mothers, as the family remembered. The shared surname is a coincidence: the two La Rosa fathers had different parents. Peter had married before, in Brooklyn in 1920. In 1950 he and Frances lived at 64-71 82nd Street in Middle Village with Nina and Domenica. Frances died in July 1993.\n\nFrancesca and her sisters were seamstresses. She told her granddaughter she had worked in a New York sweatshop, and she made her daughter Nina's clothes, which the family remembers as beautiful.",
    "notes": "The tree's 1910, 1915 and 1930 census entries were an adult Frances La Rosa (b. ~1885); events and citations detached.",
    "leads": [
     "She married Peter La Rosa in June 1944 and worked as a dressmaker (per a second reading).",
-    "She died in Mineola on 16 July 1993 (per another researcher's tree)."
+    "She died in Mineola on 16 July 1993 (per another researcher's tree).",
+    "One of her sisters was nearly sent back at immigration for an eye infection (family memory): check Ellis Island detention or exclusion records.",
+    "Peter and Frances's marriage certificate (1940s, NYC) would tie the 1950 Peter to the Santa Ninfa Peter beyond doubt. His Broadway orchestra work is still family memory: Local 802 and copyright records may name him."
    ]
   },
   "lawrenceHowardBolnick": {
@@ -1889,6 +2048,24 @@
      "credit": "NYC Municipal Archives, Tax Department photographs (c. 1940), block 3175 lot 42, via 1940s.nyc.",
      "type": "home",
      "confidence": "proven"
+    },
+    {
+     "file": "/family-tree/media/andrew-pileri-and-nina-1930s.jpg",
+     "caption": "Andrew and Nina, about 1937",
+     "title": "Andrew and Nina, about 1937",
+     "story": "A studio portrait of Andrew Pileri with his daughter Nina, aged about seven.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "portrait",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/frances-andrew-pileri-wedding.jpg",
+     "caption": "Frances and Andrew Pileri, 1929",
+     "title": "Frances and Andrew Pileri, 1929",
+     "story": "Frances La Rosa and Andrew Pileri's wedding portrait. Their naturalization papers give the wedding as 27 April 1929; she was twenty.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "portrait",
+     "confidence": "probable"
     }
    ],
    "residences": [
@@ -1984,6 +2161,15 @@
      "credit": "Family photograph from Brian's Ancestry tree (Memories)",
      "type": "military",
      "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/italian-soldier-c1890s.jpg",
+     "caption": "An Italian soldier",
+     "title": "An Italian soldier",
+     "story": "The family remembers this as Nina's grandfather in Italian army uniform, but not which one: Giuseppe Pileri or Gioacchino La Rosa.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "lead"
     }
    ],
    "residences": [
@@ -2065,7 +2251,7 @@
    },
    "burial": null,
    "occupation": null,
-   "biography": "Giuseppe Pileri was born in Parco, now Altofonte, in the hills above Palermo, on 5 February 1880. A shoemaker, he married Giuseppa Baroncelli in Ravenna on 19 April 1906 and recognized her two-year-old son Andrea as his own.\n\nHe came to America in February 1921, landing at Philadelphia on the Ferdinando Palasciano. In 1950, aged 70, he still worked as a band saw operator and lived with his wife at 51 Sweetman Avenue in Elmont, Long Island. He died there in April 1971.",
+   "biography": "Giuseppe Pileri was born in Parco, now Altofonte, in the hills above Palermo, on 5 February 1880. A shoemaker, he married Giuseppa Baroncelli in Ravenna on 19 April 1906 and recognized her two-year-old son Andrea as his own.\n\nHe came to America in February 1921, landing at Philadelphia on the Ferdinando Palasciano. In 1950, aged 70, he still worked as a band saw operator and lived with his wife at 51 Sweetman Avenue in Elmont, Long Island. He died there in April 1971.\n\nThe family remembers Giuseppe and Giuseppa on Long Island with a big vegetable garden out back, its produce sold or given away. He played the guitar and played cards on a wine barrel outside the house with the men of the neighbourhood. When his granddaughter Nina visited as a girl, they gave her milk with a raw egg beaten in to keep her strong; her own children later got vermouth and Italian cookies there.",
    "notes": "",
    "leads": [
     "He served in the Italian army before his marriage (family photograph in uniform)."
@@ -2140,7 +2326,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "Giuseppa Maria Francesca Baroncelli was born on Via Sabbionara in the San Biagio quarter of Ravenna on 1 March 1885, the daughter of Gaetano Baroncelli and Giulia Vernocchi. Her son Andrea was born in 1904, and she married Giuseppe Pileri in 1906. They had two more children, Alfredo, who died as a baby, and Gaetana.\n\nShe arrived in New York on the Pesaro from Naples on 20 July 1921 with eleven-year-old Gaetana. In 1950 she and Giuseppe lived in Elmont, Long Island.",
+   "biography": "Giuseppa Maria Francesca Baroncelli was born on Via Sabbionara in the San Biagio quarter of Ravenna on 1 March 1885, the daughter of Gaetano Baroncelli and Giulia Vernocchi. Her son Andrea was born in 1904, and she married Giuseppe Pileri in 1906. They had two more children, Alfredo, who died as a baby, and Gaetana.\n\nShe arrived in New York on the Pesaro from Naples on 20 July 1921 with eleven-year-old Gaetana. In 1950 she and Giuseppe lived in Elmont, Long Island.\n\nGaetana, called Gaetanina, died in Manhattan on 19 April 1927, aged 18 and unmarried, while the family lived at 216 East 5th Street. She is buried in Calvary Cemetery in Woodside, Queens. The family remembers her as Andrew's sister Nina, who died young.",
    "notes": "Born Giuseppa Maria Francesca Baroncelli at San Biagio, Ravenna, 1 Mar 1885, daughter of Gaetano Baroncelli and Giulia Vernocchi. Mother of Andrea (b. 1904 under her name, legitimated at her marriage) and married Giuseppe Pileri of Parco at Ravenna 19 Apr 1906; children Alfredo (1907, died an infant) and Gaetana (1909-1927). Arrived New York 20 Jul 1921 with Gaetana.",
    "leads": [
     "Gaetana died in Manhattan in April 1927, aged 18 (per another researcher's tree).",
@@ -2163,6 +2349,60 @@
      "credit": "Family photograph from Brian's Ancestry tree (Memories)",
      "type": "portrait",
      "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/larosa-wedding-1920s-party.jpg",
+     "caption": "A Brooklyn wedding, mid-1920s",
+     "title": "A Brooklyn wedding, mid-1920s",
+     "story": "From the La Rosa family's photographs. The clothes date it to about 1924 to 1927. Domenica's daughter Giovanna, called Jenny, married Vito Bica in Brooklyn on 20 September 1925, so this may be her wedding. Nobody in it is identified yet.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "lead"
+    },
+    {
+     "file": "/family-tree/media/larosa-wedding-1920s-bride.jpg",
+     "caption": "A bride and her family, late 1920s",
+     "title": "A bride and her family, late 1920s",
+     "story": "The clothes date it to about 1927 to 1930. It may be Frances's wedding to Andrew Pileri, with her mother Domenica seated beside her, but nobody has confirmed it.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "lead"
+    },
+    {
+     "file": "/family-tree/media/domenica-s-cookie-recipe.jpg",
+     "caption": "Domenica's S cookies",
+     "title": "Domenica's S cookies",
+     "story": "The family credits this recipe to Domenica. The old version makes a big batch, three and a half pounds of flour and a dozen eggs, pressed through a cookie machine. A half recipe sits below it with someone's handwritten baking notes.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "story",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/larosa-studio-wedding-group-1940s.jpg",
+     "caption": "Peter, Domenica and Frances, 1940s",
+     "title": "Peter, Domenica and Frances, 1940s",
+     "story": "Peter La Rosa, Frances's mother Domenica, and Frances, all wearing corsages, most likely on the day Frances and Peter married in the 1940s.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/larosa-snapshot-cake-1940s.jpg",
+     "caption": "Domenica at a birthday, 1940s",
+     "title": "Domenica at a birthday, 1940s",
+     "story": "Domenica, on the right, watches a young woman blow out the candles. The family identified Domenica; the young woman is not yet named.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/larosa-snapshot-stoop-1940s.jpg",
+     "caption": "On a Brooklyn stoop, 1940s",
+     "title": "On a Brooklyn stoop, 1940s",
+     "story": "Five women in winter coats on a stoop, from the La Rosa family's snapshots. The older woman on the right may be Domenica; nobody has named the group yet.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "lead"
     }
    ],
    "residences": [
@@ -2198,24 +2438,36 @@
     "Dominica Larose"
    ],
    "birth": {
-    "date": "abt 1875",
+    "date": "5 Dec 1878",
     "place": "Campobello di Mazara, Trapani, Sicily",
     "lat": 37.64,
     "lng": 12.75,
     "sources": [
-     "S66"
+     "S280"
     ],
-    "notes": "Ages imply 1875-1879",
+    "notes": "Act 249. An older sister of the same name, born March 1875, died that September. Ages in 1914 (35), 1932 (b. 1878) and 1950 (71) fit 1878; her 1899 marriage gives 24, which fits the 1875 child.",
     "kind": "birth",
     "confidence": "probable"
    },
-   "death": null,
+   "death": {
+    "date": "30 Jul 1958",
+    "place": "buried St. John Cemetery, Middle Village, Queens, New York",
+    "lat": 40.72,
+    "lng": -73.84,
+    "sources": [
+     "S270"
+    ],
+    "notes": null,
+    "kind": "death",
+    "confidence": "probable"
+   },
    "burial": null,
    "occupation": null,
-   "biography": "Domenica Indelicato was born in Campobello di Mazara around 1875 to 1879. She married Gioacchino La Rosa in 1899 and came to New York with him and their daughter in 1914. In 1950, aged 71, she lived with her daughter Frances in Middle Village.",
+   "biography": "Domenica Indelicato was born in Campobello di Mazara around 1875 to 1879. She married Gioacchino La Rosa in 1899 and came to New York with him and their daughter in 1914. In 1930 she lived in Brooklyn with her youngest, Anna, and in 1950, aged 71, with her daughter Frances in Middle Village. She died in July 1958 and is buried in St. John Cemetery, Middle Village.\n\nDomenica was the family's healer and its anchor. Left to raise her daughters alone, she is remembered as a very strong woman. When her granddaughter was badly stung by bees, she covered the stings with honey, and she knew other herbal remedies. Neighbours came to her to lift the evil eye: she held a bowl of olive oil over the person's head and said prayers.\n\nShe made omelettes for the family and her own pasta, mixing eggs and flour, laying a big board on the mattress under a sheet and rolling the dough out on it.\n\nHer recipe for S cookies, the S-shaped Sicilian biscuits, is still in the family. The old version calls for three and a half pounds of flour and a dozen eggs, and the dough goes through a cookie machine.",
    "notes": "",
    "leads": [
-    "Her brother Angelo was waiting for them in Brooklyn (per a second reading's reading of the manifest)."
+    "Her brother Angelo was waiting for them in Brooklyn (per a second reading's reading of the manifest).",
+    "Two 1920s wedding photographs from the family may show her daughters' weddings (Jenny's in 1925, Francesca's around 1929); Nina may know who is in them."
    ]
   },
   "maxBolnick": {
@@ -2328,7 +2580,17 @@
    "branch": "larosa-pileri",
    "name": "Gioacchino La Rosa",
    "sex": "M",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/italian-soldier-c1890s.jpg",
+     "caption": "An Italian soldier",
+     "title": "An Italian soldier",
+     "story": "The family remembers this as Nina's grandfather in Italian army uniform, but not which one: Giuseppe Pileri or Gioacchino La Rosa.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "group",
+     "confidence": "lead"
+    }
+   ],
    "residences": [
     {
      "date": "29 May 1899",
@@ -2353,6 +2615,42 @@
      "notes": null,
      "kind": "immigration",
      "confidence": "proven"
+    },
+    {
+     "date": "24 Jun 1923",
+     "place": "New York (SS Providence from Palermo)",
+     "lat": 38.12,
+     "lng": 13.36,
+     "sources": [
+      "S267"
+     ],
+     "notes": null,
+     "kind": "immigration",
+     "confidence": "probable"
+    },
+    {
+     "date": "31 Jul 1925",
+     "place": "Brooklyn, New York",
+     "lat": 40.65,
+     "lng": -73.95,
+     "sources": [
+      "S263"
+     ],
+     "notes": null,
+     "kind": "naturalization",
+     "confidence": "probable"
+    },
+    {
+     "date": "1932",
+     "place": "New York (SS Conte di Savoia)",
+     "lat": 40.71,
+     "lng": -74.0,
+     "sources": [
+      "S268"
+     ],
+     "notes": null,
+     "kind": "immigration",
+     "confidence": "lead"
     }
    ],
    "living": false,
@@ -2375,9 +2673,15 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "Gioacchino La Rosa was born in Campobello di Mazara in western Sicily on 6 July 1868. He married Domenica Indelicato there in 1899, and their daughter Francesca was born in 1909. In May 1914 the family sailed from Palermo on the Hamburg to join relatives in Brooklyn.",
+   "biography": "Gioacchino La Rosa was born in Campobello di Mazara in western Sicily on 6 July 1868. He married Domenica Indelicato there in 1899, and their daughter Francesca was born in 1909. In May 1914 the family sailed from Palermo on the Hamburg to join relatives in Brooklyn.\n\nHe and Domenica had at least five children: Maria (1900), Giovanni (1903), Giovanna (1905), Francesca (1909), all born in Campobello, and Anna, born in Brooklyn in 1916. Only Francesca sailed with her parents in 1914.\n\nHe kept crossing the Atlantic. In June 1923 he came back to New York from Campobello on the Providence, became an American citizen in Brooklyn in July 1925, and arrived again on the Conte di Savoia in 1932, aged 64. By 1930 Domenica was telling the census taker she was a widow. Family memory says he went back to Italy for good and died there, and that Jenny was the daughter who travelled to see him at the end.",
    "notes": "",
-   "leads": []
+   "leads": [
+    "Find his departure from New York and his death record in Campobello di Mazara (Antenati); family says he went back to Italy and died there.",
+    "Some of his daughters were half-sisters of Francesca (family memory): an earlier or later marriage to check.",
+    "Jenny is Giovanna (b. 25 Oct 1905), who married Vito 'Vilhi' Bica in Brooklyn on 20 Sep 1925; the family says Jenny and Willie owned an Italian bakery.",
+    "Death not found: look in Campobello di Mazara deaths after 1932 (Antenati), and for an outbound sailing after 1932.",
+    "The 1914 arrival lists only Francesca with her parents: when did Maria, Giovanni and Giovanna come over? One of the girls was nearly turned back for an eye infection (family memory)."
+   ]
   },
   "josephStone": {
    "id": "josephStone",
@@ -3741,7 +4045,62 @@
    "branch": "pfriender",
    "name": "Rudolph Holler",
    "sex": "M",
-   "media": [],
+   "media": [
+    {
+     "file": "/family-tree/media/holler-shadow-box.jpg",
+     "caption": "The Holler shadow box",
+     "title": "The Holler shadow box",
+     "story": "The Pfriender family kept a framed case of Rudolph Holler's things: a porcelain soldier's pipe with his name, two medals on chains, a cavalry postcard and an old portrait, all labelled with his name.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "story",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/holler-reservist-pipe.jpg",
+     "caption": "Rudolph's soldier's pipe",
+     "title": "Rudolph's soldier's pipe",
+     "story": "German soldiers finishing their service often bought a painted porcelain pipe bowl with their name, regiment and years. This one is lettered Rudolph Holler and shows a mounted soldier in a blue tunic. The regiment and dates are on the side not yet photographed clearly.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "story",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/holler-medal-1870-71.jpg",
+     "caption": "War medal, 1870-71",
+     "title": "War medal, 1870-71",
+     "story": "The German medal for the Franco-Prussian War, struck for men who served against France in 1870 and 1871. Rudolph turned 21 in August 1870, and Baden's army fought in that war.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "story",
+     "confidence": "probable"
+    },
+    {
+     "file": "/family-tree/media/holler-medal-baden-griffin.jpg",
+     "caption": "A Baden medal from 1849",
+     "title": "A Baden medal from 1849",
+     "story": "A Baden medal with the griffin and the words Fur Badens Ehre; the back reads Leopold, fur treuen Dienst im Kriege. It appears to be Baden's medal for the 1849 campaign, the year Rudolph was born, so it probably belonged to an older relative, perhaps his father Coelestin.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "story",
+     "confidence": "lead"
+    },
+    {
+     "file": "/family-tree/media/holler-medal-baden-leopold.jpg",
+     "caption": "The Leopold medal, reverse",
+     "title": "The Leopold medal, reverse",
+     "story": "The back of the Baden medal: Leopold, for loyal service in war. Grand Duke Leopold ruled Baden from 1830 to 1852. Someone later fitted it with a loop to wear.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "story",
+     "confidence": "lead"
+    },
+    {
+     "file": "/family-tree/media/holler-portrait-labelled.jpg",
+     "caption": "A portrait kept with his things",
+     "title": "A portrait kept with his things",
+     "story": "An old man in a cap and a white beard, pinned in the case under Rudolph's name. Rudolph died at 50, and this man looks older, so it may be someone else in the family.",
+     "credit": "Family collection, shared by the Pfriender family (Dec 2026).",
+     "type": "story",
+     "confidence": "lead"
+    }
+   ],
    "residences": [
     {
      "date": "18 Nov 1878",
@@ -3797,8 +4156,12 @@
    },
    "burial": null,
    "occupation": null,
-   "biography": "Born on 17 Aug 1849 in Grafenhausen, Baden, Germany (probable). Married Magdalena Kurz on 18 Nov 1878 in Grafenhausen, Baden, Germany (probable). Arrived on 23 Feb 1893 at New York. Died on 3 Sep 1899 at 175 Montrose Ave, Brooklyn, New York.",
-   "notes": ""
+   "biography": "Rudolph Holler was born in Grafenhausen, in the Black Forest of Baden, on 17 August 1849. He married Magdalena Kurz there in November 1878. In February 1893 the family crossed from Le Havre and settled in Brooklyn, where he died at 175 Montrose Avenue on 3 September 1899, aged 50.\n\nThe Pfriender family kept a framed case of his things. His porcelain soldier's pipe, lettered with his name, shows a mounted soldier, and with it hangs the German medal for the war of 1870-71, when he was 21. A second medal, from Baden in 1849, is older than he was and probably came from his father's generation.",
+   "notes": "",
+   "leads": [
+    "The pipe's lettering should name his regiment and years of service; a clear photo of all sides would settle where he served.",
+    "The Baden griffin medal appears to be the 1849 campaign medal; his father Coelestin was 34 that year."
+   ]
   },
   "magdalenaKurz": {
    "id": "magdalenaKurz",
@@ -9444,7 +9807,8 @@
     "S001",
     "S224",
     "S231",
-    "S61"
+    "S61",
+    "S281"
    ],
    "gap": null
   },
@@ -9459,7 +9823,8 @@
     "S001",
     "S224",
     "S231",
-    "S61"
+    "S61",
+    "S281"
    ],
    "gap": null
   },
@@ -14846,6 +15211,47 @@
    "citation": "1900 US census, Brooklyn Ward 18, ED 278, sheet 6, 217 Devoe St: Stephan Pfriender household (FamilySearch, image 229)",
    "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6P94-9R2"
   },
+  "S263": {
+   "id": "S263",
+   "title": "US District Court naturalization, Brooklyn, 31 Jul 1925: Gioacchino La Rosa, b. 6 Jul 1868 Campobello, wife Domenica (cert. 96498)",
+   "type": "naturalization",
+   "citation": "US District Court naturalization, Brooklyn, 31 Jul 1925: Gioacchino La Rosa, b. 6 Jul 1868 Campobello, wife Domenica (cert. 96498)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6BMX-LPJS"
+  },
+  "S267": {
+   "id": "S267",
+   "title": "Ellis Island arrival, 24 Jun 1923, SS Providence from Palermo: Gioacchino La Rosa, 55, married, residence Campobello; wife Domenoca Indelicato",
+   "type": "passenger_list",
+   "citation": "Ellis Island arrival, 24 Jun 1923, SS Providence from Palermo: Gioacchino La Rosa, 55, married, residence Campobello; wife Domenoca Indelicato",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:JNJM-N3V"
+  },
+  "S268": {
+   "id": "S268",
+   "title": "New York arrival 1932, SS Conte di Savoia: Gioacchino La Rosa, 64",
+   "type": "passenger_list",
+   "citation": "New York arrival 1932, SS Conte di Savoia: Gioacchino La Rosa, 64",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:24JY-6TS"
+  },
+  "S270": {
+   "id": "S270",
+   "title": "Find a Grave memorial 164943846: Domenica Indelicato La Rosa, d. 30 Jul 1958 (may be burial date), St. John Cemetery, Middle Village, Queens, Sec 48 Row H Grave 118",
+   "type": "grave_index",
+   "citation": "Find a Grave memorial 164943846: Domenica Indelicato La Rosa, d. 30 Jul 1958 (may be burial date), St. John Cemetery, Middle Village, Queens, Sec 48 Row H Grave 118",
+   "url": "https://www.findagrave.com/memorial/164943846"
+  },
+  "S280": {
+   "id": "S280",
+   "title": "Campobello di Mazara civil registration (FamilySearch index, Trapani 1906-1928 collection; Antenati Nati 1878 an_ua16096062 image 83): birth of Domenica Indelicato, 5 Dec 1878, act 249, father Pietro Indelicato, mother indexed 'Maria Picardo'; earlier sister Domenica b. 16 Mar 1875 (ark 6NCB-Z1BN), d. 20 Sep 1875 (act 250, ark XQFD-NWW3), parents Pietro Indelicato and Maria Accardo",
+   "type": "civil_registration",
+   "citation": "Campobello di Mazara civil registration (FamilySearch index, Trapani 1906-1928 collection; Antenati Nati 1878 an_ua16096062 image 83): birth of Domenica Indelicato, 5 Dec 1878, act 249, father Pietro Indelicato, mother indexed 'Maria Picardo'; earlier sister Domenica b. 16 Mar 1875 (ark 6NCB-Z1BN), d. 20 Sep 1875 (act 250, ark XQFD-NWW3), parents Pietro Indelicato and Maria Accardo",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6NCY-BVD7"
+  },
+  "S281": {
+   "id": "S281",
+   "title": "AncestryDNA, autosomal test of Brian Bolnick: a 225 cM / 2nd-cousin-range match on the paternal side, assigned by Ancestry's common-ancestor analysis to Joseph Stone (1902-1944) and Rose Herman (1904- ), with the relationship path documented in the match's own public linked tree",
+   "type": "dna",
+   "citation": "AncestryDNA, autosomal test of Brian Bolnick: a 225 cM / 2nd-cousin-range match on the paternal side, assigned by Ancestry's common-ancestor analysis to Joseph Stone (1902-1944) and Rose Herman (1904- ), with the relationship path documented in the match's own public linked tree"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -15499,6 +15905,263 @@
    "priority": "low",
    "status": "open",
    "next_record": "The Kuerzell and Grafenhausen baptism registers, read against each index entry."
+  }
+ ],
+ "conflicts": [
+  {
+   "id": "X01",
+   "person_id": "maxBolnick",
+   "fact": "Father's given name",
+   "readings": [
+    "Reubin, on Max's 1928 marriage",
+    "Sylster (or Sylter), on his 1902 birth certificate, read the same way by two readers"
+   ],
+   "status": "open",
+   "settle": "A second Brooklyn birth record for a sibling, or the 1902 register's index card.",
+   "log": [
+    "C7"
+   ]
+  },
+  {
+   "id": "X02",
+   "person_id": "maxBolnick",
+   "fact": "Mother's maiden name on the 1902 birth certificate",
+   "readings": [
+    "Stwalinski or Stwolinski (one reader)",
+    "Strahnski or Strashunsky (the other)"
+   ],
+   "status": "open",
+   "settle": "Ida's 1900 Vilna marriage gives Stripunskaya; a clearer copy of the 1902 certificate would decide which spelling the clerk wrote.",
+   "log": [
+    "C7",
+    "C112"
+   ]
+  },
+  {
+   "id": "X03",
+   "person_id": "idaBolnick",
+   "fact": "Father's surname",
+   "readings": [
+    "Anoshinsky, on her death certificate (one reader)",
+    "Strashunsky, on the same certificate (the other)",
+    "Stripunsky, implied by her 1900 Vilna marriage"
+   ],
+   "status": "open",
+   "settle": "Her Vilna birth record, which the Lithuanian archive request asks for.",
+   "log": [
+    "C6",
+    "C112"
+   ]
+  },
+  {
+   "id": "X04",
+   "person_id": "rubinBolnick",
+   "fact": "Year of death",
+   "readings": [
+    "8 Feb 1940, on the JewishGen burial index",
+    "Alive in 1942 (draft registration) and later records"
+   ],
+   "status": "resolved",
+   "resolution": "Read as a transcription error for 1950.",
+   "log": [
+    "C74"
+   ]
+  },
+  {
+   "id": "X05",
+   "person_id": "idaMaier",
+   "fact": "Maiden name",
+   "readings": [
+    "Maier or Meyer, on her 1880 marriage and her death record",
+    "Hafenfinger, on her son Joseph's 1908 marriage"
+   ],
+   "status": "open",
+   "settle": "Hafenfinger may be a stepfather's name; a record of her mother's second marriage would show it.",
+   "log": [
+    "C11",
+    "C12",
+    "C13"
+   ]
+  },
+  {
+   "id": "X06",
+   "person_id": "idaMaier",
+   "fact": "Father's given name",
+   "readings": [
+    "Alexander, on her 1880 marriage",
+    "John, on her 1928 death record (informant unknown)"
+   ],
+   "status": "open",
+   "settle": "Her baptism in Baden.",
+   "log": [
+    "C12",
+    "C13"
+   ]
+  },
+  {
+   "id": "X07",
+   "person_id": "jacobGross",
+   "fact": "Birthplace",
+   "readings": [
+    "Russia, on his death certificate (informant: his wife)",
+    "Hungary, on his naturalization, a child's birth and the 1910 census"
+   ],
+   "status": "open",
+   "settle": "Hungary is the weight of the evidence; his naturalization papers name a town.",
+   "log": [
+    "C8",
+    "C19"
+   ]
+  },
+  {
+   "id": "X08",
+   "person_id": "florenceFloraGross",
+   "fact": "Birthplace and age",
+   "readings": [
+    "Born New York City, aged 20, on her 1923 marriage",
+    "Born Hungary about 1901, on the 1905 and 1910 censuses and the 1903 manifest"
+   ],
+   "status": "open",
+   "settle": "The 1903 arrival manifest is the earliest record and says Hungary.",
+   "log": [
+    "C196"
+   ]
+  },
+  {
+   "id": "X09",
+   "person_id": "genevieveReissman",
+   "fact": "Father",
+   "readings": [
+    "Arthur Reissman, as head of household, 1920 census: daughter",
+    "The same household, 1925 state census: niece",
+    "William, on her 1928 marriage"
+   ],
+   "status": "open",
+   "settle": "Her 1910 birth certificate.",
+   "log": [
+    "C174"
+   ]
+  },
+  {
+   "id": "X10",
+   "person_id": "hilHerman",
+   "fact": "Year he arrived",
+   "readings": [
+    "1888, on the 1905 state census",
+    "1884, on his 1919 records"
+   ],
+   "status": "open",
+   "settle": "His naturalization petition.",
+   "log": [
+    "C149"
+   ]
+  },
+  {
+   "id": "X11",
+   "person_id": "annaHerman",
+   "fact": "Maiden name",
+   "readings": [
+    "Finkelstein, on her daughter Rose's 1927 marriage",
+    "A name beginning Ch- or Tch-, on 1899, 1904 and 1923 records"
+   ],
+   "status": "open",
+   "settle": "Her own marriage record to Hil Herman.",
+   "log": [
+    "C140",
+    "C149"
+   ]
+  },
+  {
+   "id": "X12",
+   "person_id": "roseHerman",
+   "fact": "Father's given name on her 1927 marriage",
+   "readings": [
+    "Herbert or Herbt (one reader)",
+    "A name beginning with H, read differently (the other)"
+   ],
+   "status": "open",
+   "settle": "Other records call him Hil or Chiel; a clearer copy of the certificate.",
+   "log": [
+    "C1",
+    "C125"
+   ]
+  },
+  {
+   "id": "X13",
+   "person_id": "domenicaInteligato",
+   "fact": "Year of birth",
+   "readings": [
+    "About 1875, from her age (24) at her 1899 marriage",
+    "About 1879, from her age (35) on the 1914 manifest",
+    "About 1879, from her age (71) in 1950",
+    "An earlier Domenica, born 16 March 1875 to the same parents, died that September; a second Domenica was born 5 December 1878"
+   ],
+   "status": "resolved",
+   "settle": "Her Campobello birth act, 1873 to 1880.",
+   "log": [
+    "C51",
+    "C435"
+   ],
+   "resolution": "Born 5 December 1878 (act 249), probable: the 1875 child of the same name died as an infant. The age of 24 on her 1899 marriage is the outlier."
+  },
+  {
+   "id": "X14",
+   "person_id": "francescaLaRosa",
+   "fact": "Mother's surname on her 1909 birth act",
+   "readings": [
+    "Indelicato (one reader)",
+    "Imbriato or Imbrialo (the other)"
+   ],
+   "status": "resolved",
+   "resolution": "Indelicato: her parents' 1899 marriage and the 1914 manifest both name Domenica Indelicato.",
+   "log": [
+    "C57",
+    "C429"
+   ]
+  },
+  {
+   "id": "X15",
+   "person_id": "andreaPileri",
+   "fact": "Year of birth",
+   "readings": [
+    "About 1833, from his age as a witness in 1856",
+    "About 1839 to 1840, from his age (40) on an 1880 act"
+   ],
+   "status": "open",
+   "settle": "His birth or baptism in Parco, 1830 to 1842.",
+   "log": [
+    "C97"
+   ]
+  },
+  {
+   "id": "X16",
+   "person_id": "rudolphHoller",
+   "fact": "The portrait labelled with his name",
+   "readings": [
+    "Pinned under his name in the family shadow box",
+    "Shows a man who looks well past 50; he died at 50"
+   ],
+   "status": "open",
+   "settle": "The family may know whether it is Rudolph or his father.",
+   "log": [
+    "C431"
+   ]
+  },
+  {
+   "id": "X17",
+   "person_id": "giuseppinaPileri",
+   "fact": "Her daughter Gaetana's birth day",
+   "readings": [
+    "28 March 1909, on her Ravenna birth act (act 189, registered 2 April by her father)",
+    "20 March 1909, on her New York death record",
+    "29 March 1909, on her Find a Grave entry"
+   ],
+   "status": "resolved",
+   "log": [
+    "C430",
+    "C436"
+   ],
+   "resolution": "28 March 1909: the Ravenna birth act was read from the image and checked by a second reader. The later dates are from records made after her death."
   }
  ],
  "chapters": [
@@ -17784,6 +18447,13 @@
         "S41"
        ],
        "confidence": "proven"
+      },
+      {
+       "text": "Naturalized on 31 Jul 1925 in Brooklyn, New York.",
+       "sources": [
+        "S263"
+       ],
+       "confidence": "probable"
       }
      ]
     },
@@ -17792,9 +18462,9 @@
      "generation": 5,
      "sentences": [
       {
-       "text": "Born about 1875 in Campobello di Mazara, Trapani, Sicily.",
+       "text": "Born on 5 Dec 1878 in Campobello di Mazara, Trapani, Sicily.",
        "sources": [
-        "S66"
+        "S280"
        ],
        "confidence": "probable"
       },
@@ -17804,6 +18474,13 @@
         "S41"
        ],
        "confidence": "proven"
+      },
+      {
+       "text": "Died on 30 Jul 1958 in buried St. John Cemetery, Middle Village, Queens, New York.",
+       "sources": [
+        "S270"
+       ],
+       "confidence": "probable"
       }
      ]
     },
@@ -18163,7 +18840,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 236,
+  "total_sources": 242,
   "total_stories": 16,
   "total_mysteries": 9
  }

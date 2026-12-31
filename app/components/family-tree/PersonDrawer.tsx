@@ -10,6 +10,7 @@ import {
 } from "./helpers";
 import { ChevronDown, ChevronRight, ExternalLink, FileText, GitBranch, X } from "./icons";
 import type { Confidence, FamilyDataset, MediaItem, ParentLink, Person, RecordImage } from "./types";
+import { FamilyComments } from "./FamilyComments";
 import { PlacesLived } from "./PlacesLived";
 import { RecordThumb, RecordViewer } from "./RecordViewer";
 
@@ -112,6 +113,11 @@ export function PersonDrawer({
   const relatedMysteries = useMemo(
     () => data.mysteries.filter((m) => m.person_id === person.id && m.status === "open"),
     [data.mysteries, person.id]
+  );
+
+  const relatedConflicts = useMemo(
+    () => (data.conflicts || []).filter((c) => c.person_id === person.id),
+    [data.conflicts, person.id]
   );
 
   const sourceIds = useMemo(() => {
@@ -752,6 +758,22 @@ export function PersonDrawer({
                 {m.next_record && <p className="mt-1.5 text-[#5E4722]">Next record: {m.next_record}</p>}
               </div>
             ))}
+            {relatedConflicts.map((c) => (
+              <div key={c.id} className="rounded-2xl border border-black/[0.07] bg-white/80 p-3.5">
+                <div className="font-semibold text-[#1D1C1A]">
+                  Records disagree: {c.fact}
+                  {c.status === "resolved" && <span className="ml-1.5 font-normal text-[#7A756C]">(resolved)</span>}
+                </div>
+                <ul className="mt-1.5 list-disc space-y-0.5 pl-4 text-[#4F4B44]">
+                  {c.readings.map((r) => (
+                    <li key={r}>{r}</li>
+                  ))}
+                </ul>
+                {c.resolution && <p className="mt-1.5 text-[#4F4B44]">{c.resolution}</p>}
+                {c.status === "open" && c.settle && <p className="mt-1.5 text-[#5C584F]">Would settle it: {c.settle}</p>}
+              </div>
+            ))}
+            {!person.living && <FamilyComments personId={person.id} personName={person.name} />}
             {person.living && <p className="text-[#7A756C]">No public notes for living relatives.</p>}
           </div>
         )}

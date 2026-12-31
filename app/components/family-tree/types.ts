@@ -101,6 +101,16 @@ export interface Mystery {
   next_record?: string;
 }
 
+export interface Conflict {
+  id: string;
+  person_id: string;
+  fact: string;
+  readings: string[];
+  status: "open" | "resolved";
+  settle?: string;
+  resolution?: string;
+}
+
 export interface ChapterSentence {
   text: string;
   sources: string[];
@@ -131,6 +141,7 @@ export interface FamilyDataset {
   sources: Record<string, SourceRecord>;
   stories: Story[];
   mysteries: Mystery[];
+  conflicts?: Conflict[];
   chapters?: Chapter[];
   journey?: JourneyScene[];
   stats: {
