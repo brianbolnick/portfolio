@@ -9807,7 +9807,8 @@
     "S001",
     "S224",
     "S231",
-    "S61"
+    "S61",
+    "S281"
    ],
    "gap": null
   },
@@ -9822,7 +9823,8 @@
     "S001",
     "S224",
     "S231",
-    "S61"
+    "S61",
+    "S281"
    ],
    "gap": null
   },
@@ -15244,6 +15246,12 @@
    "citation": "Campobello di Mazara civil registration (FamilySearch index, Trapani 1906-1928 collection; Antenati Nati 1878 an_ua16096062 image 83): birth of Domenica Indelicato, 5 Dec 1878, act 249, father Pietro Indelicato, mother indexed 'Maria Picardo'; earlier sister Domenica b. 16 Mar 1875 (ark 6NCB-Z1BN), d. 20 Sep 1875 (act 250, ark XQFD-NWW3), parents Pietro Indelicato and Maria Accardo",
    "url": "https://www.familysearch.org/ark:/61903/1:1:6NCY-BVD7"
   },
+  "S281": {
+   "id": "S281",
+   "title": "AncestryDNA, autosomal test of Brian Bolnick: a 225 cM / 2nd-cousin-range match on the paternal side, assigned by Ancestry's common-ancestor analysis to Joseph Stone (1902-1944) and Rose Herman (1904- ), with the relationship path documented in the match's own public linked tree",
+   "type": "dna",
+   "citation": "AncestryDNA, autosomal test of Brian Bolnick: a 225 cM / 2nd-cousin-range match on the paternal side, assigned by Ancestry's common-ancestor analysis to Joseph Stone (1902-1944) and Rose Herman (1904- ), with the relationship path documented in the match's own public linked tree"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -18832,7 +18840,7 @@
  ],
  "stats": {
   "total_people": 223,
-  "total_sources": 241,
+  "total_sources": 242,
   "total_stories": 16,
   "total_mysteries": 9
  }
