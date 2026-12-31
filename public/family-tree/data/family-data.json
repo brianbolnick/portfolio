@@ -3494,10 +3494,10 @@
     ],
     "notes": null,
     "kind": "burial",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "occupation": null,
-   "biography": "Born on 29 May 1821 in Aixheim, Württemberg. Married Maria Gulden on 20 Oct 1846 in Aixheim, Wuerttemberg, Germany. Died on 30 Dec 1888 in Aixheim, Württemberg. Buried on 1 Jan 1889 in Aixheim, Württemberg (probable).",
+   "biography": "Born on 29 May 1821 in Aixheim, Württemberg. Married Maria Gulden on 20 Oct 1846 in Aixheim, Wuerttemberg, Germany. Died on 30 Dec 1888 in Aixheim, Württemberg. Buried on 1 Jan 1889 in Aixheim, Württemberg.",
    "notes": ""
   },
   "mariaGulden": {
@@ -3522,7 +3522,7 @@
     ],
     "notes": null,
     "kind": "birth",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "death": {
     "date": "10 May 1895",
@@ -3534,7 +3534,7 @@
     ],
     "notes": null,
     "kind": "death",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "burial": {
     "date": "12 May 1895",
@@ -3546,10 +3546,10 @@
     ],
     "notes": null,
     "kind": "burial",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "occupation": null,
-   "biography": "Born on 13 Jun 1824 in Aixheim, Wuerttemberg, Germany (probable). Died on 10 May 1895 in Aixheim, Württemberg (probable). Buried on 12 May 1895 in Aixheim, Württemberg (probable).",
+   "biography": "Born on 13 Jun 1824 in Aixheim, Wuerttemberg, Germany. Died on 10 May 1895 in Aixheim, Württemberg. Buried on 12 May 1895 in Aixheim, Württemberg.",
    "notes": ""
   },
   "georgPfriender1783": {
@@ -3632,7 +3632,7 @@
    "status": "deceased",
    "variants": [],
    "birth": {
-    "date": "Jul 1788",
+    "date": "6 Jul 1788",
     "place": "Aixheim, Württemberg, Germany",
     "lat": 48.1,
     "lng": 8.73,
@@ -3653,7 +3653,7 @@
     ],
     "notes": null,
     "kind": "death",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "burial": {
     "date": "14 May 1837",
@@ -3665,10 +3665,10 @@
     ],
     "notes": null,
     "kind": "burial",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "occupation": null,
-   "biography": "Born in Jul 1788 in Aixheim, Württemberg, Germany. Died on 12 May 1837 in Aixheim, Württemberg (probable). Buried on 14 May 1837 in Aixheim, Württemberg (probable).",
+   "biography": "Born on 6 Jul 1788 in Aixheim, Württemberg, Germany. Died on 12 May 1837 in Aixheim, Württemberg. Buried on 14 May 1837 in Aixheim, Württemberg.",
    "notes": ""
   },
   "jakobPfriender1744": {
@@ -7490,7 +7490,7 @@
     ],
     "notes": null,
     "kind": "death",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "burial": {
     "date": "30 Jan 1824",
@@ -7502,10 +7502,10 @@
     ],
     "notes": null,
     "kind": "burial",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "occupation": null,
-   "biography": "Born on 9 Oct 1758 in Aixheim, Wuerttemberg. Married on 13 Jan 1783 in Aixheim, Wuerttemberg. Died on 27 Jan 1824 in Aixheim, Württemberg (probable). Buried on 30 Jan 1824 in Aixheim, Württemberg (probable).",
+   "biography": "Born on 9 Oct 1758 in Aixheim, Wuerttemberg. Married on 13 Jan 1783 in Aixheim, Wuerttemberg. Died on 27 Jan 1824 in Aixheim, Württemberg. Buried on 30 Jan 1824 in Aixheim, Württemberg.",
    "notes": "Parent of Anna Effinger (b. 1788), named in her 1810 Aixheim marriage. Weaver (Weber) in Aixheim, 1810."
   },
   "elisabethaEffinger": {
@@ -17624,14 +17624,14 @@
        "sources": [
         "S288"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       },
       {
        "text": "Buried on 30 Jan 1824 in Aixheim, Württemberg.",
        "sources": [
         "S288"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       }
      ]
     },
@@ -17801,7 +17801,7 @@
      "generation": 8,
      "sentences": [
       {
-       "text": "Born in Jul 1788 in Aixheim, Württemberg, Germany.",
+       "text": "Born on 6 Jul 1788 in Aixheim, Württemberg, Germany.",
        "sources": [
         "S174"
        ],
@@ -17812,14 +17812,14 @@
        "sources": [
         "S289"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       },
       {
        "text": "Buried on 14 May 1837 in Aixheim, Württemberg.",
        "sources": [
         "S289"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       }
      ]
     },
@@ -17992,7 +17992,7 @@
        "sources": [
         "S290"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       }
      ]
     },
@@ -18005,21 +18005,21 @@
        "sources": [
         "S291"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       },
       {
        "text": "Died on 10 May 1895 in Aixheim, Württemberg.",
        "sources": [
         "S292"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       },
       {
        "text": "Buried on 12 May 1895 in Aixheim, Württemberg.",
        "sources": [
         "S292"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       }
      ]
     },
