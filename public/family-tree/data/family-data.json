@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31",
+ "generated_at": "2027-01-01",
  "redacted_living": true,
  "title": "The Bolnick family: consolidated tree",
  "branches": {
@@ -2015,6 +2015,18 @@
      "notes": "Wife of Peter La Rosa, a musician; her daughter Nina and mother Domenica in the household.",
      "kind": "residence",
      "confidence": "proven"
+    },
+    {
+     "date": "12 Jun 1944",
+     "place": "Brooklyn, New York",
+     "lat": 40.65,
+     "lng": -73.95,
+     "sources": [
+      "S300"
+     ],
+     "notes": "Licence 08615 with Peter La Rosa (her second marriage), indexed under 'Francis Pileri'. Certificate not yet seen.",
+     "kind": "marriage",
+     "confidence": "probable"
     }
    ],
    "living": false,
@@ -15980,6 +15992,13 @@
    "type": "artifact",
    "citation": "Heirloom: Rudolph Holler's reservist pipe, inscription side: 'von Grafenhausen, Amt Ettenheim, b. Lb. Drag. Regt. N. 20, 1 Esc., Mannheim, zug. 2 Nov. 1869'"
   },
+  "S300": {
+   "id": "S300",
+   "title": "NYC marriage licence index, Brooklyn, 12 Jun 1944, licence 08615: Peter LaRosa and 'Francis' Pileri",
+   "type": "index",
+   "citation": "NYC marriage licence index, Brooklyn, 12 Jun 1944, licence 08615: Peter LaRosa and 'Francis' Pileri",
+   "url": "https://www.ancestry.com/search/collections/61406/records/389163"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -19399,6 +19418,13 @@
        "confidence": "proven"
       },
       {
+       "text": "Married on 12 Jun 1944 in Brooklyn, New York.",
+       "sources": [
+        "S300"
+       ],
+       "confidence": "probable"
+      },
+      {
        "text": "Died in 1993 in New York.",
        "sources": [
         "S001"
@@ -19709,7 +19735,7 @@
  ],
  "stats": {
   "total_people": 227,
-  "total_sources": 254,
+  "total_sources": 255,
   "total_stories": 16,
   "total_mysteries": 9
  }
