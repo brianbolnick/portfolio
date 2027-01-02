@@ -175,15 +175,15 @@
    "residences": [
     {
      "date": "1917-1918",
-     "place": "Manhattan, New York, New York",
+     "place": "73 E. 109th St, Manhattan, New York",
      "lat": 40.78,
      "lng": -73.97,
      "sources": [
-      "S023"
+      "S306"
      ],
-     "notes": null,
+     "notes": "Secretary of Branch No. 28, which met at 173 E. Broadway on the 1st and 3rd Thursdays.",
      "kind": "residence",
-     "confidence": "probable"
+     "confidence": "proven"
     },
     {
      "date": "1935",
@@ -295,13 +295,13 @@
     },
     {
      "date": "12 Sep 1918",
-     "place": "E. 109th St, Manhattan, New York",
+     "place": "73 E. 109th St, Manhattan, New York",
      "lat": 40.78,
      "lng": -73.97,
      "sources": [
       "S240"
      ],
-     "notes": "WWI draft card: house number 53 or 73 (first digit unclear), East 109th St; self-employed painter, naturalized; nearest relative Ida. Gives b. Dec 1877, age 40.",
+     "notes": "House number settled by S306 (1917/1918 Jewish Communal Register), which prints 73; the draft card itself is ambiguous between 53 and 73.",
      "kind": "residence",
      "confidence": "proven"
     }
@@ -4726,22 +4726,23 @@
      "place": "Grafenhausen, Baden",
      "lat": 48.0,
      "lng": 8.2,
-     "sources": [
-      "S192"
-     ],
-     "notes": null,
+     "sources": [],
+     "notes": "Grafenhausen marriages 1814, entry 10. Both parties ledig; the bride's father Joseph Kienz already deceased. Read independently twice.",
      "kind": "marriage",
-     "confidence": "probable"
+     "confidence": "proven"
     }
    ],
    "living": false,
    "status": "deceased",
-   "variants": [],
+   "variants": [
+    "Sebastian Flaig",
+    "Sebastian Fleig"
+   ],
    "birth": null,
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "Married Maria Anna Kienz on 11 Jul 1814 in Grafenhausen, Baden (probable).",
+   "biography": "Married Maria Anna Kienz on 11 Jul 1814 in Grafenhausen, Baden.",
    "notes": "",
    "military": null
   },
@@ -4759,12 +4760,10 @@
      "place": "Grafenhausen, Baden",
      "lat": 48.0,
      "lng": 8.2,
-     "sources": [
-      "S192"
-     ],
-     "notes": null,
+     "sources": [],
+     "notes": "Grafenhausen marriages 1814, entry 10. Both parties ledig; the bride's father Joseph Kienz already deceased. Read independently twice.",
      "kind": "marriage",
-     "confidence": "probable"
+     "confidence": "proven"
     }
    ],
    "living": false,
@@ -4776,7 +4775,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "Married Sebastian Fleig on 11 Jul 1814 in Grafenhausen, Baden (probable).",
+   "biography": "Married Sebastian Fleig on 11 Jul 1814 in Grafenhausen, Baden.",
    "notes": "Surname not indexed.",
    "military": null
   },
@@ -4788,7 +4787,18 @@
    "name": "Euphrosina Kurz",
    "sex": "F",
    "media": [],
-   "residences": [],
+   "residences": [
+    {
+     "date": "2 Oct 1843",
+     "place": "Grafenhausen, Baden",
+     "lat": 48.0,
+     "lng": 8.2,
+     "sources": [],
+     "notes": "Married Joseph Haemmerle, a widower. She is recorded as LEDIG, so this was her first marriage.",
+     "kind": "marriage",
+     "confidence": "proven"
+    }
+   ],
    "living": false,
    "status": "deceased",
    "variants": [
@@ -4799,12 +4809,10 @@
     "place": "Grafenhausen, Baden",
     "lat": 48.0,
     "lng": 8.2,
-    "sources": [
-     "S188"
-    ],
-    "notes": null,
+    "sources": [],
+    "notes": "Grafenhausen births 1815, entry 3. Father Jacob Kurz, Weber und Buerger; mother Agatha Wachenheim. Read independently twice.",
     "kind": "baptism",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "death": {
     "date": "5 Mar 1890",
@@ -4820,7 +4828,7 @@
    },
    "burial": null,
    "occupation": null,
-   "biography": "Baptised on 29 Jan 1815 in Grafenhausen, Baden (probable). Died on 5 Mar 1890 in Grafenhausen, Baden (probable).",
+   "biography": "Baptised on 29 Jan 1815 in Grafenhausen, Baden. Married on 2 Oct 1843 in Grafenhausen, Baden. Died on 5 Mar 1890 in Grafenhausen, Baden (probable).",
    "notes": "Widow of Josef Haemmerle by 1853; mother of the illegitimate Maria Magdalena Kurz, b. 18 Jul 1853. Register first name read Euphrosina (the first reading) vs Katharina (a second reading).",
    "military": null
   },
@@ -10878,33 +10886,37 @@
     "S65",
     "S302"
    ],
-   "gap": "1853 baptism register no. 30 names the mother as the widow Kurz of the late Josef Haemmerle; first name Euphrosina (the first reading) vs Katharina (a second reading), index Euphrosina. Kept likely until the first name is settled."
+   "gap": "OPEN PROBLEM, 1 Jan 2027. S309 shows Euphrosina Kurz was LEDIG in Oct 1843 and then married Joseph Haemmerle. A child she bore on 18 Jul 1853 should therefore be surnamed Haemmerle, not Kurz, yet this tree carries the child as Magdalena KURZ on S64/ A first look at the original 1853 act (StAF L 10 Nr. 1382, images 207-208, entry 30, pages 247-248) appears to name Joseph Haemmerle in it, which would mean the child was a Haemmerle by birth and that 'Kurz' entered through the secondary compilations. Bleed-through from the reverse of the leaf stopped a confident reading. Until this is settled, do not upgrade this link and do not treat the surname Kurz for Magdalena as established. Next step: read entry 30 on Nr. 1382 images 207-208 at high zoom, and the 1853 baptism register on images 216-219 (the year closes at No. 55)."
   },
   {
    "id": "jakobKurz--euphrosinaKurz",
    "child_id": "euphrosinaKurz",
    "parent_id": "jakobKurz",
    "role": "father",
-   "confidence": "probable",
-   "basis": "index",
+   "confidence": "proven",
+   "basis": "original_record",
    "sources": [
-    "S65",
-    "S188"
+    "S188",
+    "S307",
+    "S309",
+    "S65"
    ],
-   "gap": "Only Euphrosina Kurz baptized in Grafenhausen 1800-35 (29 Jan 1815, parents Jacob Kurz + Agatha Wachenheim); she married Joseph Haemmerle 1843 and is the mother of Magdalena (1853). Index only."
+   "gap": "Named as her father in two original acts 28 years apart - her 1815 baptism and her 1843 marriage - each read independently twice, both giving Jacob/Jakob Kurz, Weber."
   },
   {
    "id": "agathaWachenheim--euphrosinaKurz",
    "child_id": "euphrosinaKurz",
    "parent_id": "agathaWachenheim",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "index",
+   "confidence": "proven",
+   "basis": "original_record",
    "sources": [
-    "S65",
-    "S188"
+    "S188",
+    "S307",
+    "S309",
+    "S65"
    ],
-   "gap": "Only Euphrosina Kurz baptized in Grafenhausen 1800-35 (29 Jan 1815, parents Jacob Kurz + Agatha Wachenheim); she married Joseph Haemmerle 1843 and is the mother of Magdalena (1853). Index only."
+   "gap": "Named as her mother in both original acts. Held below documented on purpose: both readers give the forename Agatha/Agathe, but the second reader could not resolve the surname on the 1815 act and rated it only medium-low on the 1843 act. The forename and the matching father make the identification solid; the surname rests mainly on one reader."
   },
   {
    "id": "williamReissman--genevieveReissman",
@@ -12671,24 +12683,26 @@
    "child_id": "mAnnaFleig",
    "parent_id": "josephKienz",
    "role": "father",
-   "confidence": "probable",
-   "basis": "index",
+   "confidence": "proven",
+   "basis": "original_record",
    "sources": [
-    "S214"
+    "S214",
+    "S308"
    ],
-   "gap": "Baptism and 1814 marriage index both name the parents."
+   "gap": "Named in the 1814 marriage act as her father and explicitly as already deceased; both readers agree."
   },
   {
    "id": "mariaEvaBaldinger--mAnnaFleig",
    "child_id": "mAnnaFleig",
    "parent_id": "mariaEvaBaldinger",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "index",
+   "confidence": "proven",
+   "basis": "original_record",
    "sources": [
-    "S214"
+    "S214",
+    "S308"
    ],
-   "gap": "Index only."
+   "gap": "Named in the 1814 marriage act as her mother. Held below documented: the second reader could not read her surname, giving only \"M. Eva [?]tlinger\"."
   },
   {
    "id": "sebastianKienz--josephKienz",
@@ -13131,12 +13145,6 @@
    "title": "Selected U.S. Naturalization Records - Original Documents, 1790-1974",
    "type": "secondary reference",
    "citation": "Selected U.S. Naturalization Records - Original Documents, 1790-1974"
-  },
-  "S023": {
-   "id": "S023",
-   "title": "U.S., World War I Draft Registration Cards, 1917-1918",
-   "type": "secondary reference",
-   "citation": "U.S., World War I Draft Registration Cards, 1917-1918"
   },
   "S024": {
    "id": "S024",
@@ -15391,12 +15399,6 @@
    "type": "record",
    "citation": "FamilySearch indexes: Victoria Hofstaetter, bapt. 5 Nov 1786 Grafenhausen; marriage 2 Feb 1812 to Christian Holler; death 8 Dec 1859"
   },
-  "S192": {
-   "id": "S192",
-   "title": "FamilySearch index: marriage, Sebastian Fleig and Maria Anna Kienz, Grafenhausen, 11 Jul 1814",
-   "type": "record",
-   "citation": "FamilySearch index: marriage, Sebastian Fleig and Maria Anna Kienz, Grafenhausen, 11 Jul 1814"
-  },
   "S193": {
    "id": "S193",
    "title": "Marriage, Joannes Sauter (widower) and Anna Singlin, Dotternhausen, 23 Apr 1747",
@@ -15766,7 +15768,7 @@
    "id": "S240",
    "title": "WWI draft registration, Rubin Bolnick, 12 Sep 1918, Local Board 156, New York City (FamilySearch 1:1:7FYG-3BMM)",
    "type": "military",
-   "citation": "Rubin Bolnick, 53 [or 73] E. 109th St, New York; age 40, b. December 1877; white; naturalized citizen; painter, self-employed, at 53 [or 73] E. 109th St; nearest relative Ida Bolnick, same address. Registrar: medium height, medium build, brown eyes, black hair. Order no. 1300. Image read by the first reading 2026-12-28 (house number read 53; the first digit of the home address could be 7).",
+   "citation": "Rubin Bolnick, 53 [or 73] E. 109th St, New York; age 40, b. December 1877; white; naturalized citizen; painter, self-employed, at 53 [or 73] E. 109th St; nearest relative Ida Bolnick, same address. Registrar: medium height, medium build, brown eyes, black hair. Order no. 1300. Image read by the first reading 2026-12-28 (house number read 53; the first digit could be 7). RESOLVED 1 Jan 2027: the 1917/1918 Jewish Communal Register prints \"R. Bolnick, 73 E. 109th St\", so the number is 73 and the a second reading reading was right.",
    "url": "https://www.familysearch.org/ark:/61903/1:1:7FYG-3BMM"
   },
   "S241": {
@@ -16046,6 +16048,30 @@
    "type": "original_record",
    "citation": "Grafenhausen Standesbuch 1839 marriages, Act 6: Coelestin Holler and Apollonia Fleig, 3 Jun 1839 (L 10 Nr. 1381, image 244)",
    "url": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/thumbnails.php?bestand=10028&id=2240239"
+  },
+  "S306": {
+   "id": "S306",
+   "title": "Jewish Communal Register of New York City, 1917-1918, page 872 (branch lists)",
+   "type": "directory",
+   "citation": "\"Branch No. 28, meets at 173 E. B'way, 1st and 3d Thursdays. Sec'y, R. Bolnick, 73 E. 109th St.\" Read from the Genealogy Indexer full-text snippet, 1 Jan 2027. The parent organisation's name is in the section heading, which the snippet does not show."
+  },
+  "S307": {
+   "id": "S307",
+   "title": "Baptism of Euphrosina Kurz, 29 January 1815, Grafenhausen (Baden), entry 3",
+   "type": "parish register",
+   "citation": "\"Den 29ten Januar 1815 wurde dahier Morgens 5 Uhr geboren, und den naemlichen in der Kirche getauft: Euphrosina. Vater, Jacob Kurz, Weber und Buerger dahier. Mutter, Agatha Wachenheim.\" Margin: \"Euphrosina Kurz / 3.\""
+  },
+  "S308": {
+   "id": "S308",
+   "title": "Marriage of Sebastian Fleig and Maria Anna Kienz, 11 July 1814, Grafenhausen (Baden), entry 10",
+   "type": "parish register",
+   "citation": "\"Am 11 July 1814 Morgens 8 Uhr wurde hier ehelich getraut der ledige Sebastian Flaig [Fleig] von [Grafenhausen / Friesenheim - readers disagree]; mit der ledigen M. Anna Kienz, des verstorbenen Joseph Kienz u. der M. Eva Baldinger ehelich Tochter.\" Margin: \"10 / Sebastian Flaig u. M. Anna Kienz.\""
+  },
+  "S309": {
+   "id": "S309",
+   "title": "Marriage of Joseph Haemmerle and Euphrosina Kurz, 2 October 1843, Grafenhausen (Baden), entry 8",
+   "type": "parish register",
+   "citation": "\"Im Jahre 1843 den zweyten October Morgens um acht Uhr wurde hier nach amtlichem Trauschein vom 13ten Sept. No. 20,848, ehelich eingesegnet der hiesige Buerger und Weber Joseph Haemmerle, Wittwer, mit der ledigen Euphrosina Kurz, des hiesigen Webers Jakob Kurz und der Agatha Wachenheim ehelichen Tochter.\""
   },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
@@ -18338,10 +18364,8 @@
      "sentences": [
       {
        "text": "Married Maria Anna Kienz on 11 Jul 1814 in Grafenhausen, Baden.",
-       "sources": [
-        "S192"
-       ],
-       "confidence": "probable"
+       "sources": [],
+       "confidence": "proven"
       }
      ]
     },
@@ -18351,10 +18375,8 @@
      "sentences": [
       {
        "text": "Married Sebastian Fleig on 11 Jul 1814 in Grafenhausen, Baden.",
-       "sources": [
-        "S192"
-       ],
-       "confidence": "probable"
+       "sources": [],
+       "confidence": "proven"
       }
      ]
     },
@@ -18491,10 +18513,13 @@
      "sentences": [
       {
        "text": "Baptised on 29 Jan 1815 in Grafenhausen, Baden.",
-       "sources": [
-        "S188"
-       ],
-       "confidence": "probable"
+       "sources": [],
+       "confidence": "proven"
+      },
+      {
+       "text": "Married on 2 Oct 1843 in Grafenhausen, Baden.",
+       "sources": [],
+       "confidence": "proven"
       },
       {
        "text": "Died on 5 Mar 1890 in Grafenhausen, Baden.",
@@ -19783,7 +19808,7 @@
  ],
  "stats": {
   "total_people": 227,
-  "total_sources": 260,
+  "total_sources": 262,
   "total_stories": 16,
   "total_mysteries": 9
  }
