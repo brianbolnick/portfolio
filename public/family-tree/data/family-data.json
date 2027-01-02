@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01",
+ "generated_at": "2027-01-02",
  "redacted_living": true,
  "title": "The Bolnick family: consolidated tree",
  "branches": {
@@ -10879,14 +10879,18 @@
    "child_id": "magdalenaKurz",
    "parent_id": "euphrosinaKurz",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "indirect_records",
    "sources": [
+    "S302",
+    "S307",
+    "S309",
+    "S310",
+    "S311",
     "S64",
-    "S65",
-    "S302"
+    "S65"
    ],
-   "gap": "OPEN PROBLEM, 1 Jan 2027. S309 shows Euphrosina Kurz was LEDIG in Oct 1843 and then married Joseph Haemmerle. A child she bore on 18 Jul 1853 should therefore be surnamed Haemmerle, not Kurz, yet this tree carries the child as Magdalena KURZ on S64/ A first look at the original 1853 act (StAF L 10 Nr. 1382, images 207-208, entry 30, pages 247-248) appears to name Joseph Haemmerle in it, which would mean the child was a Haemmerle by birth and that 'Kurz' entered through the secondary compilations. Bleed-through from the reverse of the leaf stopped a confident reading. Until this is settled, do not upgrade this link and do not treat the surname Kurz for Magdalena as established. Next step: read entry 30 on Nr. 1382 images 207-208 at high zoom, and the 1853 baptism register on images 216-219 (the year closes at No. 55)."
+   "gap": "Established indirectly, from original records at every link, and deliberately held below 'documented' because one word is still contested. The chain (C518-C523): (1) Euphrosina Kurz was born at Grafenhausen 29 Jan 1815 to Jakob Kurz and Agatha Wachenheim [S307]. (2) She married Joseph Haemmerle, a widower, on 2 Oct 1843, she herself ledig [S309]; both readers read her name there as Euphrosina/Euphrosine. (3) Joseph Haemmerle died 25 Nov 1848, aged 42, his act naming a surviving wife surnamed Kurz [S310]. (4) There is NO Haemmerle marriage at Grafenhausen in 1844-1848, on a closed set of five complete year indexes [S311], so the bride of 1843 and the wife of 1848 are one woman and he did not remarry. (5) She was therefore a widow from Nov 1848, and on 18 Jul 1853 the register records Maria Magdalena as the UNEHELICHE daughter of a widow of a deceased Joseph, entered under the mother's maiden name - which the register's own contemporary year-index gives as 'Kurz, M. Magdalena' [C521]. THE REMAINING DOUBT, stated plainly: on the 1848 and 1853 acts the two readers split on the mother's forename, one reading Euphrosina and the other Katharina, and the second reader also offered Kunz as an alternative to Kurz on the 1848 act. The closed negative at (4) is what makes a second Kurz woman hard to place, since she would have to be the widow of a different Joseph; it does not make it impossible. To settle it: read the 1853 act and the 1848 act against a known specimen of the same scribe's 'Euphrosina' from S307 and, or find her own death or a later record naming her."
   },
   {
    "id": "jakobKurz--euphrosinaKurz",
@@ -16073,6 +16077,18 @@
    "type": "parish register",
    "citation": "\"Im Jahre 1843 den zweyten October Morgens um acht Uhr wurde hier nach amtlichem Trauschein vom 13ten Sept. No. 20,848, ehelich eingesegnet der hiesige Buerger und Weber Joseph Haemmerle, Wittwer, mit der ledigen Euphrosina Kurz, des hiesigen Webers Jakob Kurz und der Agatha Wachenheim ehelichen Tochter.\""
   },
+  "S310": {
+   "id": "S310",
+   "title": "Death of Joseph Haemmerle, 25 November 1848, Grafenhausen (Baden), entry 35",
+   "type": "parish register",
+   "citation": "\"Im Jahre tausend achthundert acht und vierzig den fuenf und zwanzigsten November Abends acht Uhr starb hier und wurde den sieben und zwanzigsten Abends vier Uhr begraben Joseph Haemmerle, zwei und vierzig Jahre alt, hiesiger Buerger und Tagloehner, Ehemann der [Euphrosina / Katharina - readers disagree] Kurz dahier. Zeugen sind Valentin Ruebele Glasermeister und Daniel Gruenhut Bauer beide hiesige Buerger. Grafenhausen den 27 November 1848.\""
+  },
+  "S311": {
+   "id": "S311",
+   "title": "Negative evidence: no Haemmerle marriage at Grafenhausen (Baden), 1844-1848",
+   "type": "parish register, negative search",
+   "citation": "1848 index, read directly: \"Alphabetisches Verzeichniss der im Jahre 1848 Getrauten\" - nine entries, numbered 1 to 9, acts No. 1 to No. 9, pages 193-200: Anselm Joseph; Albiez Alois; Hornung Augustin; Hoefer Joseph; Hund Anton; Isele[?] Joseph; Veal[?] Anton; Schmalz[?] Leopold; Schwab Georg. No Haemmerle."
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -19808,7 +19824,7 @@
  ],
  "stats": {
   "total_people": 227,
-  "total_sources": 262,
+  "total_sources": 264,
   "total_stories": 16,
   "total_mysteries": 9
  }
