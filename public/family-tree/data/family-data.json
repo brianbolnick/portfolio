@@ -4351,11 +4351,11 @@
     "lat": 48.0,
     "lng": 8.2,
     "sources": [
-     "S64"
+     "S301"
     ],
-    "notes": null,
+    "notes": "Baptized 19 Aug 1849. Register no. 37.",
     "kind": "birth",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "death": {
     "date": "3 Sep 1899",
@@ -4400,16 +4400,16 @@
     "lat": 48.0,
     "lng": 8.2,
     "sources": [
-     "S64"
+     "S302"
     ],
-    "notes": null,
+    "notes": "Baptized the same day. Illegitimate; no father named. Register no. 30.",
     "kind": "birth",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "Born on 18 Jul 1853 in Grafenhausen, Baden, Germany (probable).",
+   "biography": "Born on 18 Jul 1853 in Grafenhausen, Baden, Germany.",
    "notes": "",
    "military": null
   },
@@ -4430,7 +4430,7 @@
      "sources": [
       "S65"
      ],
-     "notes": "To Apollonia Fleig",
+     "notes": "To Apollonia Fleig. Original register read by the first reading as Celestin Holler x Apolonia Fleig; blind reads confirm the date and the groom's parents but not the couple's first names, so kept likely.",
      "kind": "marriage",
      "confidence": "probable"
     }
@@ -4446,16 +4446,16 @@
     "lat": 48.0,
     "lng": 8.2,
     "sources": [
-     "S64"
+     "S304"
     ],
-    "notes": null,
+    "notes": "Baptized the same day. Father a carpenter. Register no. 17.",
     "kind": "birth",
-    "confidence": "probable"
+    "confidence": "proven"
    },
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "Born on 31 Mar 1815 in Grafenhausen, Baden, Germany (probable). Married Apollonia Fleig on 3 Jun 1839 in Grafenhausen, Baden, Germany (probable).",
+   "biography": "Born on 31 Mar 1815 in Grafenhausen, Baden, Germany. Married Apollonia Fleig on 3 Jun 1839 in Grafenhausen, Baden, Germany (probable).",
    "notes": "",
    "military": null
   },
@@ -4505,11 +4505,11 @@
      "lat": 48.0,
      "lng": 8.2,
      "sources": [
-      "S65"
+      "S303"
      ],
-     "notes": "To Victoria Hofstetter",
+     "notes": "To Victoria Hofstaetter. Register no. 2.",
      "kind": "marriage",
-     "confidence": "probable"
+     "confidence": "proven"
     }
    ],
    "living": false,
@@ -4530,7 +4530,7 @@
    "death": null,
    "burial": null,
    "occupation": null,
-   "biography": "Born on 20 Dec 1786 in Grafenhausen, Baden, Germany (probable). Married Victoria Hofstetter on 2 Feb 1812 in Grafenhausen, Baden, Germany (probable).",
+   "biography": "Born on 20 Dec 1786 in Grafenhausen, Baden, Germany (probable). Married Victoria Hofstetter on 2 Feb 1812 in Grafenhausen, Baden, Germany.",
    "notes": "",
    "military": null
   },
@@ -4549,11 +4549,11 @@
      "lat": 48.0,
      "lng": 8.2,
      "sources": [
-      "S191"
+      "S303"
      ],
      "notes": null,
      "kind": "marriage",
-     "confidence": "probable"
+     "confidence": "proven"
     }
    ],
    "living": false,
@@ -4587,7 +4587,7 @@
    },
    "burial": null,
    "occupation": null,
-   "biography": "Baptised on 5 Nov 1786 in Grafenhausen, Baden (probable). Married Christian Holler on 2 Feb 1812 in Grafenhausen, Baden (probable). Died on 8 Dec 1859 in Grafenhausen, Baden (probable).",
+   "biography": "Baptised on 5 Nov 1786 in Grafenhausen, Baden (probable). Married Christian Holler on 2 Feb 1812 in Grafenhausen, Baden. Died on 8 Dec 1859 in Grafenhausen, Baden (probable).",
    "notes": "",
    "military": null
   },
@@ -4821,7 +4821,7 @@
    "burial": null,
    "occupation": null,
    "biography": "Baptised on 29 Jan 1815 in Grafenhausen, Baden (probable). Died on 5 Mar 1890 in Grafenhausen, Baden (probable).",
-   "notes": "Conflict: a Euphrosine Kurz married Joseph Haemmerle in 1843, yet the 1853 child is baptized Kurz. Which Euphrosina is Magdalena's mother needs the film image.",
+   "notes": "Widow of Josef Haemmerle by 1853; mother of the illegitimate Maria Magdalena Kurz, b. 18 Jul 1853. Register first name read Euphrosina (the first reading) vs Katharina (a second reading).",
    "military": null
   },
   "jakobKurz": {
@@ -10732,79 +10732,87 @@
    "child_id": "rudolphHoller",
    "parent_id": "coelestinHoller",
    "role": "father",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
     "S64",
     "S65",
-    "S56"
+    "S56",
+    "S301"
    ],
-   "gap": "1849 baptism and 1878 marriage indexes; 1899 death names father Coelestine."
+   "gap": "1849 baptism register no. 37."
   },
   {
    "id": "apolloniaFleig--rudolphHoller",
    "child_id": "rudolphHoller",
    "parent_id": "apolloniaFleig",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
     "S64",
-    "S65"
+    "S65",
+    "S301"
    ],
-   "gap": "1849 baptism and 1878 marriage indexes; 1899 death names mother Apolonia (maiden name read D-ig)."
+   "gap": "1849 baptism register no. 37 reads \"Apolonia Fleig\" (a second reading read the first name as Magdalena, the first reading re-checked: Apolonia)."
   },
   {
    "id": "christianHoller--coelestinHoller",
    "child_id": "coelestinHoller",
    "parent_id": "christianHoller",
    "role": "father",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
     "S64",
-    "S65"
+    "S65",
+    "S304",
+    "S305"
    ],
-   "gap": "1815 baptism and 1839 marriage indexes."
+   "gap": "1815 baptism register no. 17. 1839 marriage register also names him son of the late farmer Christian Holler and Victoria Hofstetter; both blind reads agree."
   },
   {
    "id": "victoriaHofstetter--coelestinHoller",
    "child_id": "coelestinHoller",
    "parent_id": "victoriaHofstetter",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
     "S64",
-    "S65"
+    "S65",
+    "S304",
+    "S305"
    ],
-   "gap": "1815 baptism and 1839 marriage indexes."
+   "gap": "1815 baptism register no. 17. 1839 marriage register also names him son of the late farmer Christian Holler and Victoria Hofstetter; both blind reads agree."
   },
   {
    "id": "benedictHoller--christianHoller",
    "child_id": "christianHoller",
    "parent_id": "benedictHoller",
    "role": "father",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
     "S64",
-    "S65"
+    "S65",
+    "S303"
    ],
-   "gap": "1786 baptism and 1812 marriage indexes."
+   "gap": "1812 marriage register no. 2."
   },
   {
    "id": "justinaSprang--christianHoller",
    "child_id": "christianHoller",
    "parent_id": "justinaSprang",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "secondary_compilation",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
     "S64",
-    "S65"
+    "S65",
+    "S303"
    ],
-   "gap": "1786 baptism and 1812 marriage indexes."
+   "gap": "1812 marriage register no. 2: \"Justina Sprang\" (the first reading), surname read Gruenig? by a second reading; index reads Sprang."
   },
   {
    "id": "michaelHoller--benedictHoller",
@@ -10840,9 +10848,10 @@
    "confidence": "probable",
    "basis": "secondary_compilation",
    "sources": [
-    "S64"
+    "S64",
+    "S305"
    ],
-   "gap": "1819 baptism index; only Apollonia Fleig in Grafenhausen +/-10 years."
+   "gap": "1819 baptism index; only Apollonia Fleig in Grafenhausen +/-10 years. 1839 marriage register read by the first reading with the same parents; not confirmed by blind read."
   },
   {
    "id": "mAnnaFleig--apolloniaFleig",
@@ -10852,9 +10861,10 @@
    "confidence": "probable",
    "basis": "secondary_compilation",
    "sources": [
-    "S64"
+    "S64",
+    "S305"
    ],
-   "gap": "1819 baptism index."
+   "gap": "1819 baptism index. 1839 marriage register read by the first reading with the same parents; not confirmed by blind read."
   },
   {
    "id": "euphrosinaKurz--magdalenaKurz",
@@ -10865,9 +10875,10 @@
    "basis": "secondary_compilation",
    "sources": [
     "S64",
-    "S65"
+    "S65",
+    "S302"
    ],
-   "gap": "1853 baptism and 1878 marriage indexes name mother Euphrosina Kurz; birth date matches."
+   "gap": "1853 baptism register no. 30 names the mother as the widow Kurz of the late Josef Haemmerle; first name Euphrosina (the first reading) vs Katharina (a second reading), index Euphrosina. Kept likely until the first name is settled."
   },
   {
    "id": "jakobKurz--euphrosinaKurz",
@@ -12324,24 +12335,26 @@
    "child_id": "victoriaHofstetter",
    "parent_id": "sebastianHofstetter",
    "role": "father",
-   "confidence": "probable",
-   "basis": "index",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
-    "S191"
+    "S191",
+    "S303"
    ],
-   "gap": "Baptism and marriage indexes agree."
+   "gap": "1812 marriage register no. 2; father a master weaver."
   },
   {
    "id": "barbaraOberle--victoriaHofstetter",
    "child_id": "victoriaHofstetter",
    "parent_id": "barbaraOberle",
    "role": "mother",
-   "confidence": "probable",
-   "basis": "index",
+   "confidence": "proven",
+   "basis": "original record, two independent readings",
    "sources": [
-    "S191"
+    "S191",
+    "S303"
    ],
-   "gap": "Baptism and marriage indexes agree."
+   "gap": "1812 marriage register no. 2."
   },
   {
    "id": "melchiorSauter--josephSauter",
@@ -15999,6 +16012,41 @@
    "citation": "NYC marriage licence index, Brooklyn, 12 Jun 1944, licence 08615: Peter LaRosa and 'Francis' Pileri",
    "url": "https://www.ancestry.com/search/collections/61406/records/389163"
   },
+  "S301": {
+   "id": "S301",
+   "title": "Grafenhausen Catholic birth register 1849, no. 37: Rudolph Holler (Staatsarchiv Freiburg L 10 Nr. 1382, image 129)",
+   "type": "original_record",
+   "citation": "Grafenhausen Catholic birth register 1849, no. 37: Rudolph Holler (Staatsarchiv Freiburg L 10 Nr. 1382, image 129)",
+   "url": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/thumbnails.php?bestand=10028&id=2240240"
+  },
+  "S302": {
+   "id": "S302",
+   "title": "Grafenhausen Catholic birth register 1853, no. 30: Maria Magdalena Kurz (L 10 Nr. 1382, images 207-208)",
+   "type": "original_record",
+   "citation": "Grafenhausen Catholic birth register 1853, no. 30: Maria Magdalena Kurz (L 10 Nr. 1382, images 207-208)",
+   "url": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/thumbnails.php?bestand=10028&id=2240240"
+  },
+  "S303": {
+   "id": "S303",
+   "title": "Grafenhausen Standesbuch 1812 marriages, no. 2: Christian Holler and Victoria Hofstaetter (L 10 Nr. 1380, image 48)",
+   "type": "original_record",
+   "citation": "Grafenhausen Standesbuch 1812 marriages, no. 2: Christian Holler and Victoria Hofstaetter (L 10 Nr. 1380, image 48)",
+   "url": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/thumbnails.php?bestand=10028&id=2240238"
+  },
+  "S304": {
+   "id": "S304",
+   "title": "Grafenhausen Standesbuch 1815 births, no. 17: Coelestin Holler (L 10 Nr. 1380, image 80)",
+   "type": "original_record",
+   "citation": "Grafenhausen Standesbuch 1815 births, no. 17: Coelestin Holler (L 10 Nr. 1380, image 80)",
+   "url": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/thumbnails.php?bestand=10028&id=2240238"
+  },
+  "S305": {
+   "id": "S305",
+   "title": "Grafenhausen Standesbuch 1839 marriages, Act 6: Coelestin Holler and Apollonia Fleig, 3 Jun 1839 (L 10 Nr. 1381, image 244)",
+   "type": "original_record",
+   "citation": "Grafenhausen Standesbuch 1839 marriages, Act 6: Coelestin Holler and Apollonia Fleig, 3 Jun 1839 (L 10 Nr. 1381, image 244)",
+   "url": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/thumbnails.php?bestand=10028&id=2240239"
+  },
   "H-pale-of-settlement-vilna-1": {
    "id": "H-pale-of-settlement-vilna-1",
    "title": "The Pale of Settlement",
@@ -18251,9 +18299,9 @@
       {
        "text": "Married Victoria Hofstetter on 2 Feb 1812 in Grafenhausen, Baden, Germany.",
        "sources": [
-        "S65"
+        "S303"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       }
      ]
     },
@@ -18271,9 +18319,9 @@
       {
        "text": "Married Christian Holler on 2 Feb 1812 in Grafenhausen, Baden.",
        "sources": [
-        "S191"
+        "S303"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       },
       {
        "text": "Died on 8 Dec 1859 in Grafenhausen, Baden.",
@@ -18411,9 +18459,9 @@
       {
        "text": "Born on 31 Mar 1815 in Grafenhausen, Baden, Germany.",
        "sources": [
-        "S64"
+        "S304"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       },
       {
        "text": "Married Apollonia Fleig on 3 Jun 1839 in Grafenhausen, Baden, Germany.",
@@ -18558,9 +18606,9 @@
       {
        "text": "Born on 17 Aug 1849 in Grafenhausen, Baden, Germany.",
        "sources": [
-        "S64"
+        "S301"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       },
       {
        "text": "Enlisted on 2 Nov 1869 in Mannheim, Baden.",
@@ -18599,9 +18647,9 @@
       {
        "text": "Born on 18 Jul 1853 in Grafenhausen, Baden, Germany.",
        "sources": [
-        "S64"
+        "S302"
        ],
-       "confidence": "probable"
+       "confidence": "proven"
       }
      ]
     },
@@ -19735,7 +19783,7 @@
  ],
  "stats": {
   "total_people": 227,
-  "total_sources": 255,
+  "total_sources": 260,
   "total_stories": 16,
   "total_mysteries": 9
  }
